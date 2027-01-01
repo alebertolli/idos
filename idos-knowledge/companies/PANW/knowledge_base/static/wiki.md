@@ -1,117 +1,117 @@
 ## 1. Visión General de la Compañía
 
-Palo Alto Networks, Inc. ([[PANW]]) es un proveedor global de ciberseguridad que desarrolla plataformas y servicios para redes, nube y operaciones de seguridad. Su oferta combina productos con suscripciones y servicios. La información disponible identifica como clientes a empresas de múltiples industrias y proveedores de servicios; no aporta un desglose geográfico de ingresos ni operaciones.
+Palo Alto Networks, Inc. ([[PANW]]) es una empresa de ciberseguridad que desarrolla e integra software, hardware y servicios. Su oferta abarca seguridad de red, seguridad en la nube y operaciones de seguridad. Comercializa directamente y mediante socios, y atiende a empresas de distintos tamaños y sectores, así como a proveedores de servicios. **[AOIF, paso 1; fecha de referencia no especificada]**
 
-La compañía comercializa soluciones de seguridad de red, acceso seguro, seguridad en la nube y protección de operaciones de seguridad. Entre los productos mencionados están Prisma Access, Strata Cloud Manager y Prisma AIRS, orientado a la protección de ecosistemas de inteligencia artificial. La información suministrada no detalla qué productos o segmentos explican la mayor parte de los ingresos.
+Entre los productos mencionados en la investigación figuran Prisma Access, soluciones SASE, Strata Cloud Manager y los firewalls virtuales VM-Series y CN-Series. **[AOIF, paso 1; fecha de referencia no especificada]**
+
+La información disponible describe a PANW como proveedor global, pero no aporta desglose geográfico de ingresos, clientes u operaciones. Su modelo combina productos con suscripciones y servicios; no se proporcionan datos para cuantificar la mezcla entre estas fuentes de ingresos. **[Wiki existente; AOIF, paso 1]**
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los principales drivers de ingresos identificados son:
+**Fuentes de ingresos y drivers identificados**
+- Venta de productos de ciberseguridad y servicios relacionados.
+- Suscripciones asociadas a sus plataformas.
+- Renovaciones y ventas cruzadas entre plataformas, identificadas como variables que conviene monitorear. **[AOIF, paso 8]**
 
-- La adopción y expansión de suscripciones de seguridad.
-- La venta cruzada y ampliación de productos entre clientes existentes.
+La amplitud de la oferta y la integración entre seguridad de red, nube y operaciones pueden respaldar una propuesta de plataforma. El análisis AOIF caracteriza a PANW como líder competitivo, pero califica su moat como estrecho. La evidencia suministrada no incluye métricas de retención, penetración, cuota de mercado, costes de cambio ni resultados de comparaciones con competidores. **[AOIF, pasos 3 y 8]**
 
-La cadena de valor consiste en desarrollar plataformas y servicios de ciberseguridad e integrarlos en soluciones para redes, nube y operaciones de seguridad. La amplitud de cartera, la integración entre categorías y la inteligencia de amenazas podrían apoyar la venta cruzada y la retención; sin embargo, la evidencia aportada no incluye métricas de retención, renovación o ingresos por producto que permitan comprobarlo.
-
-El análisis suministrado califica a PANW como líder competitivo, con un moat estrecho. Señala que la digitalización, la migración a la nube y la complejidad de las amenazas favorecen la demanda sectorial, aunque la industria es competitiva y puede haber presión sobre precios y diferenciación. Dentro del conjunto de compañías relacionadas de la wiki, [[BB]] y [[ACN]] pueden servir como referencias de exposición al sector tecnológico y a servicios empresariales; la información disponible no establece comparaciones directas de productos ni cuotas de mercado.
+La industria se beneficia, según el análisis recibido, de la digitalización y de la adopción de nube, que aumentan la necesidad de proteger sistemas y datos. A la vez, la competencia de proveedores con ofertas integradas puede presionar precios o provocar pérdida de clientes. [[ACN]] pertenece a la lista de compañías relacionadas proporcionada, pero la información disponible no establece una comparación competitiva directa con PANW. **[AOIF, pasos 3 y 5]**
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los datos de investigación suministrados. Los períodos TTM y fiscales no son necesariamente comparables entre sí.
+Las cifras siguientes son las reportadas en los inputs; no se proporcionaron estados financieros ni referencias detalladas a las partidas subyacentes. No deben interpretarse como una serie totalmente homogénea sin validar períodos y definiciones.
 
-| Métrica | Valor reportado | Período / fecha | Fuente o limitación |
+| Métrica | Valor reportado | Período / referencia | Observación |
 |---|---:|---|---|
-| Ingresos | USD 11.480 millones | FY 2026 | StockAnalysis, según el paquete de investigación |
-| Ingresos | USD 9.221 millones | FY 2025 | StockAnalysis, según el paquete de investigación |
-| Crecimiento de ingresos | 30,29% | Período no especificado en el input AOIF | AOIF; base temporal no detallada |
-| Flujo de caja libre (FCF) | USD 4.113 millones | FY 2026 | StockAnalysis, según el paquete de investigación |
-| FCF | USD 4.268 millones | TTM al 2026-10-31 | StockAnalysis, según el paquete de investigación |
-| Crecimiento de FCF | 15,66% | TTM al 2026-10-31 | Reportado por la fuente; no recalculado y sin base temporal de comparación detallada |
-| Margen bruto | 68,96% | TTM al 2026-10-31 | StockAnalysis |
-| Margen bruto | 73,42% | FY 2025 | StockAnalysis |
-| Beneficio neto | USD 455 millones | TTM, período reportado en el input | StockAnalysis; no directamente comparable con FY 2025 |
-| Beneficio neto | USD 1.134 millones | FY 2025 | StockAnalysis |
-| Margen operativo | 4,95% | Período no especificado en el input AOIF | AOIF |
-| ROIC | 3,71% | Período no especificado en el input AOIF | AOIF |
-| Current ratio | 0,66x | 2026-10-31 | StockAnalysis: https://stockanalysis.com/stocks/PANW/statistics/ |
-| EV/EBITDA | 200,65x | Período no especificado en el input AOIF | AOIF |
-| PER | 703,43x | Período no especificado en el input AOIF | AOIF |
-| FCF yield | 0% | Período no especificado en el input AOIF | AOIF; metodología y precio de referencia no especificados |
+| Ingresos | 6.893,0 | FY 2023 | Unidad no especificada en el input DDD |
+| Ingresos | 11.480,0 | FY 2026 | Unidad no especificada en el input DDD |
+| Crecimiento de ingresos | 30,29% | Período no especificado | Dato AOIF; no se proporcionó fórmula ni fuente detallada |
+| FCF | 2.631,0 | FY 2023 | Unidad no especificada en el input DDD |
+| FCF | 4.113,0 | FY 2026 | Unidad no especificada en el input DDD |
+| Crecimiento de FCF | 18,56% | FY 2026, según proveedor | Reportado; el paquete no expone la fórmula |
+| Margen bruto | 73,42% | FY 2025 | Dato DDD |
+| Margen bruto | 68,96% | TTM terminado el 2026-10-31 | Descenso frente a FY 2025; causa y sostenibilidad no identificadas |
+| Ingreso neto | 455,0 | TTM terminado el 2026-10-31 | Unidad no especificada |
+| FCF | 4.268,0 | TTM terminado el 2026-10-31 | Unidad no especificada |
+| Margen operativo | 4,95% | Período no especificado | Dato AOIF; no se especifica base temporal |
+| ROIC | 3,71% | Período no especificado | Dato AOIF; no se especifica método |
+| Current ratio | 0,66x | 2026-10-31 | StockAnalysis; no cruza el umbral configurado de 0,5x |
+| Crecimiento interanual de acciones | No disponible | — | No hay historia comparable para evaluar dilución |
 
-**Lectura y limitaciones:** los ingresos y el FCF reportados muestran crecimiento, pero el margen bruto TTM está por debajo del FY 2025. El beneficio neto TTM también es inferior al dato de FY 2025, aunque los períodos no son comparables directamente. No se proporcionó una serie suficiente para calcular crecimiento de ingresos a tres años, conversión de FCF comparable, dilución interanual ni una evaluación completa de deuda y retornos sobre capital.
+**Fuentes:** DDD, que reporta las cifras financieras anteriores sin incluir referencias específicas para cada dato; AOIF, pasos 2 y 6, sin fechas de referencia ni metodología detallada para varios ratios; StockAnalysis, [estadísticas de PANW](https://stockanalysis.com/stocks/PANW/statistics/), según el dato incorporado en DDD.
+
+El ingreso neto TTM de 455,0 frente a FCF TTM de 4.268,0 implica una conversión calculada muy elevada. El paquete no ofrece la conciliación entre beneficio neto y flujo de caja, ni permite determinar si el resultado depende de partidas no recurrentes. También señala que faltan explicaciones del cambio de deuda. La compresión del margen bruto requiere seguimiento y no se conoce su causa. **[DDD, TTM terminado el 2026-10-31]**
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. No se aportaron datos detallados para verificar esas valoraciones, ni historial comparable de ejecución, estructura de incentivos, remuneración, recompras, adquisiciones o propiedad accionaria de insiders.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se aportan nombres, trayectoria de ejecutivos, remuneración, participaciones accionarias, composición del consejo ni métricas que permitan verificar esas valoraciones. **[AOIF, paso 4; fecha de referencia no especificada]**
 
-Tampoco se proporcionó información sobre composición, independencia, experiencia o comités del consejo de administración. Por tanto, la evaluación de gobierno corporativo es incompleta y debe tratarse como provisional.
+Por tanto, estas calificaciones deben considerarse evaluaciones del análisis recibido, no conclusiones verificadas sobre la gobernanza. Se requiere investigar la estructura de incentivos, la evolución de acciones en circulación y las decisiones de asignación de capital.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis apoyadas parcialmente por los datos:**
+**Caso alcista, sujeto a verificación**
 
-- **Crecimiento de ingresos:** StockAnalysis reporta ingresos de USD 11.480 millones en FY 2026 frente a USD 9.221 millones en FY 2025. El input AOIF también informa crecimiento de ingresos de 30,29%, aunque no especifica el período de cálculo.
-- **Generación de FCF:** se reportan USD 4.113 millones de FCF en FY 2026 y USD 4.268 millones TTM al 2026-10-31. El crecimiento TTM de FCF comunicado por la fuente es 15,66%, sin que el paquete detalle la base de comparación.
-- **Oportunidad sectorial:** la digitalización, la adopción de nube y la creciente complejidad de amenazas son factores estructurales que pueden sostener la demanda de ciberseguridad, según el análisis AOIF.
-- **Venta cruzada e integración:** una cartera que combina seguridad de red, nube y operaciones podría facilitar la ampliación de productos dentro de clientes existentes. Esta es una posibilidad estratégica; faltan métricas de retención, penetración por cliente e ingresos por producto que la confirmen.
-- **Amplitud de oferta:** Prisma Access, Strata Cloud Manager y Prisma AIRS muestran presencia en distintas áreas de seguridad, incluida la protección de ecosistemas de IA. La evidencia disponible no cuantifica su contribución financiera.
+- PANW ofrece productos y servicios en varias áreas de ciberseguridad y combina ventas de productos con suscripciones y servicios. Esa amplitud podría favorecer renovaciones y ventas cruzadas, aunque el paquete no proporciona métricas que confirmen su magnitud. **[AOIF, pasos 1 y 8]**
+- Los ingresos reportados aumentaron de 6.893,0 en FY 2023 a 11.480,0 en FY 2026; el FCF reportado pasó de 2.631,0 a 4.113,0 en el mismo intervalo. La tendencia es compatible con expansión, pero por sí sola no demuestra retornos atractivos sobre el capital ni la sostenibilidad del crecimiento. **[DDD, cifras FY]**
+- El proveedor reportó crecimiento del FCF de 18,56% para FY 2026. La fórmula y los insumos no están disponibles en el paquete, por lo que conviene confirmar su comparabilidad. **[DDD, FY 2026]**
+- La demanda estructural de ciberseguridad podría beneficiarse de la digitalización y de la adopción de nube. El paquete no cuantifica el mercado direccionable ni la penetración de PANW. **[AOIF, paso 3]**
 
-La tesis requiere comprobar que el crecimiento de ingresos se mantiene y que se traduce en FCF y rentabilidad sostenibles. La clasificación de “perfil multibaggers” y el discovery score de 70,58 son etiquetas del paquete de investigación, no evidencia de retornos futuros ni de valor intrínseco.
+**Calificación de oportunidad:** “Investigación requerida; perfil multibagger”, con puntuación 70,58. Es una clasificación del paquete DDD, no una conclusión de valoración. La propia investigación indica que no puede establecerse un error de valoración con la evidencia disponible. **[DDD]**
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista y riesgos identificados:**
+- **Presión competitiva:** ofertas integradas de otros proveedores pueden presionar precios o causar pérdida de clientes. El análisis AOIF asigna a este riesgo impacto alto y probabilidad media. **[AOIF, paso 5]**
+- **Obsolescencia tecnológica:** la evolución rápida del sector puede reducir el atractivo de productos existentes o exigir inversión continua para mantenerlos competitivos. AOIF lo califica con impacto alto y probabilidad alta. **[AOIF, paso 5]**
+- **Compresión del margen bruto:** bajó de 73,42% en FY 2025 a 68,96% en el TTM terminado el 2026-10-31. No se identifica la causa ni se determina si el cambio es transitorio. **[DDD]**
+- **Conversión entre beneficio y FCF:** el ingreso neto TTM reportado fue 455,0 frente a FCF TTM de 4.268,0. Sin conciliación de partidas, no se puede juzgar la calidad o sostenibilidad del flujo. **[DDD, 2026-10-31]**
+- **Retornos y dilución sin validar:** faltan datos sobre retornos sobre capital, reinversión y evolución comparable de acciones. El ROIC de 3,71% reportado por AOIF carece de período y metodología en el paquete. **[DDD; AOIF, paso 2]**
+- **Liquidez corriente:** 0,66x al 2026-10-31, por encima del umbral configurado de 0,5x en DDD; el dato aislado no permite evaluar toda la estructura de capital. **[DDD; fuente indicada: StockAnalysis]**
 
-- **Presión en márgenes:** el margen bruto TTM reportado fue de 68,96%, frente a 73,42% en FY 2025. Si el descenso persiste, podría limitar la conversión del crecimiento de ingresos en rentabilidad.
-- **Beneficio neto menor en la comparación disponible:** se reportaron USD 455 millones TTM frente a USD 1.134 millones en FY 2025. Los períodos no son comparables directamente, por lo que la diferencia exige seguimiento con series homogéneas.
-- **Competencia y presión de precios:** AOIF identifica competencia intensa frente a plataformas integradas y proveedores especializados como riesgo de impacto alto y probabilidad alta.
-- **Cambio tecnológico y amenazas:** nuevas técnicas de ataque o cambios tecnológicos podrían reducir la eficacia o relevancia de productos existentes; AOIF califica este riesgo como de impacto alto y probabilidad media.
-- **Valoración exigente:** AOIF reporta PER de 703,43x y EV/EBITDA de 200,65x, además de margen de seguridad insuficiente. No se proporcionan metodología, fecha ni supuestos suficientes para verificar esos múltiplos o calcular un valor intrínseco.
-- **Volatilidad:** el impulso de precio a 12 meses fue 112,233% y la volatilidad a 90 días 63,792% para el período 2025-12-01 a 2026-12-01, según yfinance en el input DDD. Son datos de comportamiento de mercado, no evidencia del valor fundamental.
-- **Liquidez corriente:** el current ratio reportado fue 0,66x al 2026-10-31. El paquete lo compara con un umbral configurado de 0,5x; la observación por sí sola no constituye una conclusión sobre solvencia.
-- **Dilución y estructura de capital:** no hay una serie comparable de acciones diluidas ni información suficiente sobre deuda para evaluar estos aspectos.
-
-**Triggers de falsación de la tesis:**
-
-1. Los ingresos o el FCF dejan de crecer en períodos comparables.
-2. El margen bruto continúa deteriorándose sin evidencia de estabilización.
-3. El crecimiento no se convierte en rentabilidad o generación de caja sostenible.
+**Triggers de falsación definidos en DDD**
+1. Los ingresos y el FCF comparables dejan de crecer durante períodos sucesivos.
+2. El margen bruto continúa descendiendo sin evidencia de estabilización.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o indicador | Fecha / ventana | Impacto potencial | Estado de la evidencia |
+| Catalizador o hito | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Ingresos de USD 11.480 millones en FY 2026 frente a USD 9.221 millones en FY 2025 | FY 2026 vs. FY 2025 | Si se mantiene en períodos posteriores, respaldaría la continuidad del crecimiento | Cifra histórica reportada por StockAnalysis; no es un evento futuro |
-| FCF de USD 4.113 millones en FY 2026 y USD 4.268 millones TTM | FY 2026 y TTM al 2026-10-31 | La persistencia del FCF y su relación con el beneficio neto ayudarían a validar la calidad del crecimiento | Cifras reportadas; requiere comparación homogénea |
-| Evolución del margen bruto y del beneficio neto | Próximos períodos financieros, sin fecha especificada | Estabilización podría reducir la preocupación por presión de márgenes; deterioro adicional la reforzaría | Seguimiento propuesto en DDD y AOIF; no se identifica una fecha corporativa |
-| Precio y consenso de analistas | Cotización al 2026-12-01 | Referencias de mercado, no catalizador operativo ni valoración intrínseca | Consenso reportado de USD 412,12 frente a cotización de USD 398,42; rango de objetivos USD 190–510 |
+| Comprobar continuidad del crecimiento de ingresos | Próximos períodos reportados; fecha no especificada | Confirmaría o debilitaría la tesis de expansión | Ingresos FY reportados de 6.893,0 en FY 2023 y 11.480,0 en FY 2026. **[DDD]** |
+| Verificar crecimiento y calidad del FCF | Próximos períodos comparables; fecha no especificada | Ayudaría a evaluar la generación de caja y su sostenibilidad | FCF FY reportado de 2.631,0 en FY 2023 y 4.113,0 en FY 2026. **[DDD]** |
+| Seguir la evolución del margen bruto | Próximos períodos reportados; fecha no especificada | La estabilización reduciría la preocupación por la compresión; nuevas caídas la aumentarían | 73,42% en FY 2025 frente a 68,96% TTM al 2026-10-31. **[DDD]** |
+| Revisar renovaciones, suscripciones y ventas cruzadas | Próximos períodos; fecha no especificada | Aclararía la fortaleza de la plataforma y la recurrencia | Identificado como punto de monitoreo, sin métricas cuantificadas. **[AOIF, paso 8]** |
 
-La investigación disponible no identifica un catalizador corporativo futuro con fecha específica. El escenario bear/bull está fechado al 2026-12-02, con horizonte al 2027-12-02: USD 190 para el extremo bajo y USD 510 para el alto. Son anclas del rango publicado de objetivos de analistas, no estimaciones independientes de valor razonable.
+DDD señala que una actualización verificable de ingresos, FCF y márgenes podría cambiar la lectura, pero no incluye una guía futura ni fechas de eventos corporativos.
 
 ## 8. Marco de Valoración
 
-No se puede determinar un valor intrínseco con la información disponible. Los objetivos de analistas son referencias observadas y no bastan para establecer valor razonable. El paquete DDD concluye que no se valida un error de valoración.
+La información recibida no permite estimar con rigor un valor intrínseco: faltan una serie detallada de FCF normalizado, supuestos de crecimiento a largo plazo, retorno sobre capital y datos suficientes para evaluar la reinversión. AOIF también califica el margen de seguridad como insuficiente. **[AOIF, pasos 6 y 8]**
 
-Un análisis futuro debería combinar:
+AOIF reporta PER de 909,73x, EV/EBITDA de 258,19x y FCF yield de 0. No se especifican fecha, metodología ni insumos de esos ratios; no deben tratarse como una valoración independiente verificable. **[AOIF, paso 6]**
 
-- **Valoración basada en flujo de caja:** proyectar ingresos, márgenes, impuestos, inversión y FCF, y evaluar sensibilidad a crecimiento y rentabilidad.
-- **Escenarios operativos:** modelar explícitamente la evolución del margen bruto, el margen operativo y la conversión de ingresos en FCF.
-- **Múltiplos comparables:** contrastar métricas como EV/EBITDA y PER con compañías pertinentes, verificando períodos, ajustes y consistencia contable antes de comparar.
+DDD reporta una cotización observada de **USD 398,42 al 2026-12-01** y un precio objetivo medio de analistas de **USD 436,87 al 2026-12**. El rango reportado va de **USD 190 a USD 560**. Un promedio por encima de la cotización no demuestra por sí mismo infravaloración, especialmente con un rango amplio y sin metodología de estimación aportada. **[DDD]**
 
-Como referencias observadas, DDD reporta un consenso de USD 412,12 y un rango de USD 190–510 frente a una cotización de USD 398,42 al 2026-12-01. AOIF califica el margen de seguridad como insuficiente y comunica PER de 703,43x, EV/EBITDA de 200,65x y FCF yield de 0%. La información no incluye la metodología ni los inputs necesarios para recalcular estos indicadores. Por ello, no deben interpretarse como una valoración intrínseca verificada.
+| Escenario DDD | Precio objetivo | Interpretación indicada en el paquete |
+|---|---:|---|
+| Bajista | USD 190 | Ancla en el extremo inferior del rango observado de objetivos de analistas |
+| Alcista | USD 560 | Ancla en el extremo superior del rango observado de objetivos de analistas |
+
+Los escenarios tienen fecha de análisis **2026-12-31** y horizonte **2027-12-31**. Son referencias ancladas al rango de objetivos reportado, no valoraciones construidas a partir de supuestos explícitos sobre ingresos, márgenes o flujos de caja. **[DDD]**
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué cuota de mercado, penetración y crecimiento por producto o segmento respaldan la oportunidad de mercado?
-2. ¿Cómo evolucionan, en períodos comparables, ingresos, margen bruto, margen operativo, beneficio neto y FCF?
-3. ¿Qué explica la diferencia entre FCF y beneficio neto y cómo cambia la conversión de caja a lo largo del tiempo?
-4. ¿Cuál es la retención de clientes, la tasa de renovación y la expansión de ingresos dentro de cuentas existentes?
-5. ¿Qué contribución a ingresos y crecimiento tienen las suscripciones y los principales productos, incluidos Prisma Access, Strata Cloud Manager y Prisma AIRS?
-6. ¿Cómo evolucionan los retornos sobre capital, la dilución de acciones y la deuda en series comparables?
-7. ¿Qué historial de ejecución, política de remuneración y asignación de capital respaldan las valoraciones cualitativas del management?
-8. ¿Cuáles son la composición, independencia y experiencia relevante del consejo de administración?
-9. ¿Qué supuestos y períodos se usaron para calcular PER, EV/EBITDA, FCF yield y los objetivos de analistas?
-10. ¿Hay períodos posteriores que confirmen estabilización del margen bruto y continuidad del crecimiento de ingresos y FCF?
+1. ¿Qué explica el cambio de deuda y la diferencia entre ingreso neto y FCF reportados?
+2. ¿Qué causa la caída del margen bruto entre FY 2025 y el TTM terminado el 2026-10-31? ¿Hay evidencia de estabilización?
+3. ¿Cuál es la penetración de PANW y el tamaño del mercado direccionable para sus líneas de producto?
+4. ¿Cuáles son la retención bruta y neta, las renovaciones y la contribución de las ventas cruzadas?
+5. ¿Qué retorno sobre capital obtiene la empresa y qué parte del crecimiento requiere reinversión?
+6. ¿Cómo se reconcilian el ingreso neto, el flujo de caja operativo y el FCF, y qué partidas explican la conversión reportada?
+7. ¿Cuál es la evolución de las acciones en circulación y la dilución por compensación accionaria?
+8. ¿Qué períodos y metodologías sustentan el crecimiento de ingresos de 30,29%, el margen operativo de 4,95%, el ROIC de 3,71% y los ratios de valoración informados por AOIF?
+9. ¿Qué evidencia cuantitativa respalda la evaluación de moat estrecho, liderazgo competitivo y alineamiento moderado de insiders?
+10. ¿Cómo se compara PANW con empresas relacionadas de tecnología, como [[ACN]], sin asumir que sean competidores directos?
+
+**Prioridad de investigación:** validar los estados financieros y sus períodos; conciliar beneficio neto con FCF; investigar márgenes, deuda, dilución, retención y retornos sobre capital; y documentar las fuentes y metodologías detrás de los ratios y escenarios de valoración.
 
 ---
 

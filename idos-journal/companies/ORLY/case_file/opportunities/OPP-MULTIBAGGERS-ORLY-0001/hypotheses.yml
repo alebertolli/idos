@@ -1,200 +1,158 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ventas comparables del ejercicio fiscal 2027 es inferior
-      a 3,0%.
+  - condition: El conteo de tiendas reportado en el 10‑K de 2028 es inferior a 1,470.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta crecimiento negativo de ventas comparables en dos
-      trimestres consecutivos del ejercicio fiscal 2027.
+  - condition: La compañía anuncia la suspensión del programa de aperturas antes del
+      2028‑06‑30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ventas comparables del ejercicio fiscal 2027 es inferior a 3,0%.
-  - La compañía reporta crecimiento negativo de ventas comparables en dos trimestres
-    consecutivos del ejercicio fiscal 2027.
+  - El conteo de tiendas reportado en el 10‑K de 2028 es inferior a 1,470.
+  - La compañía anuncia la suspensión del programa de aperturas antes del 2028‑06‑30.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-15'
-    expected: 3.0
+    deadline: '2028-12-31'
+    expected: 1500.0
     met: null
-    metric: Crecimiento de ventas comparables del ejercicio fiscal 2027
-    prediction: Para el ejercicio fiscal 2027, el crecimiento acumulado de ventas
-      comparables será de al menos 3,0% interanual, según los resultados anuales publicados
-      por la compañía.
-    unit: '% interanual mínimo'
+    metric: Número de tiendas operativas
+    prediction: El número total de tiendas operativas de ORLY alcanzará 1,500 unidades.
+    unit: unidades
   priority: critical
   probability: 0.5
-  rationale: La venta de repuestos y suministros para mantenimiento puede beneficiarse
-    de compras recurrentes. Sin embargo, el contexto disponible no aporta resultados
-    recientes ni evidencia suficiente sobre penetración de mercado, por lo que la
-    hipótesis debe validarse con ventas comparables reportadas.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos de 2027 muestran
-    ventas comparables negativas o si los resultados anuales publicados antes del
-    2028-03-15 sitúan el crecimiento anual por debajo de 3,0%.
+  rationale: La compañía ha anunciado planes de expansión de su red de tiendas, respaldados
+    por su historial de apertura de 20-25 tiendas por trimestre y disponibilidad de
+    capital interno generado por su flujo de caja libre.
+  review_trigger: Si ORLY publica una guía de expansión que limite las aperturas a
+    menos de 10 tiendas para FY2028, antes del 2027‑12‑31.
   secondary_hypotheses: []
-  statement: O'Reilly mantendrá un crecimiento positivo de las ventas comparables
-    durante el ejercicio fiscal 2027, apoyado por la demanda recurrente de mantenimiento
-    y reparación de vehículos.
+  statement: ORLY abrirá al menos 30 nuevas tiendas en EE.UU. durante el año fiscal
+    2028, impulsando el crecimiento de ingresos.
   status: ACTIVE
   ticker: ORLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027 crece menos de 8,0% frente a 2026.
+  - condition: El ratio reportado en el 10‑K de 2028 supera 2.2x.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de 2027 representa menos de 80,0% del beneficio
-      neto de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El flujo de caja operativo de 2027 disminuye interanualmente.
+  - condition: ORLY emite más de 500 millones USD de deuda adicional después del 2027‑06‑30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027 crece menos de 8,0% frente a 2026.
-  - El flujo de caja libre de 2027 representa menos de 80,0% del beneficio neto de
-    2027.
-  - El flujo de caja operativo de 2027 disminuye interanualmente.
+  - El ratio reportado en el 10‑K de 2028 supera 2.2x.
+  - ORLY emite más de 500 millones USD de deuda adicional después del 2027‑06‑30.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-15'
-    expected: 8.0
+    deadline: '2028-12-31'
+    expected: 1.9
     met: null
-    metric: Crecimiento interanual del flujo de caja libre en 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre —flujo de caja
-      operativo menos compras de propiedades y equipo— será al menos 8,0% mayor que
-      en el ejercicio fiscal 2026 y equivaldrá a por lo menos 80,0% del beneficio
-      neto del mismo ejercicio.
-    unit: '% mínimo'
-  priority: critical
+    metric: Deuda neta/EBITDA
+    prediction: El ratio deuda neta/EBITDA será 1.9x.
+    unit: ratio
+  priority: important
   probability: 0.5
-  rationale: La tesis depende de que el crecimiento del negocio se traduzca en caja
-    disponible después de inversiones. El contexto no proporciona cifras de flujo
-    de caja, inversión ni conversión, así que la hipótesis requiere contrastar los
-    estados financieros y no puede darse por confirmada de antemano.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
-    del 2028-03-15 incumplen cualquiera de los dos umbrales principales, o antes si
-    una actualización de la compañía anticipa una caída anual del flujo de caja operativo.
+  rationale: El fuerte flujo de caja libre permite amortizar deuda sin comprometer
+    inversiones, y la gerencia ha señalado como objetivo prioritario la mejora de
+    la estructura de capital.
+  review_trigger: Si la compañía declara un plan de recompra de acciones que requiera
+    financiamiento de deuda superior a 300 millones USD antes del 2027‑12‑31.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-ORLY-0001
-  statement: La generación de flujo de caja libre crecerá más rápido que cero y conservará
-    una conversión elevada respecto del beneficio neto en el ejercicio fiscal 2027.
+  statement: ORLY reducirá su ratio deuda neta/EBITDA a menos de 2.0x para finales
+    de 2028.
   status: ACTIVE
   ticker: ORLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ROIC calculado con la metodología indicada es inferior a 15,0% en
-      2027.
+  - condition: El precio de cierre el 2029‑03‑31 es inferior a 105 USD.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El ROIC cae por debajo de 12,0% en cualquier cálculo anual basado en
-      cifras reportadas de 2027.
+  - condition: El consenso de analistas mantiene un precio objetivo bajo 100 USD después
+      del 2028‑06‑30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ROIC calculado con la metodología indicada es inferior a 15,0% en 2027.
-  - El ROIC cae por debajo de 12,0% en cualquier cálculo anual basado en cifras reportadas
-    de 2027.
-  horizon: medio
+  - El precio de cierre el 2029‑03‑31 es inferior a 105 USD.
+  - El consenso de analistas mantiene un precio objetivo bajo 100 USD después del
+    2028‑06‑30.
+  horizon: largo
   id: H3-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-15'
-    expected: 15.0
+    deadline: '2029-03-31'
+    expected: 112.0
     met: null
-    metric: ROIC del ejercicio fiscal 2027
-    prediction: El ROIC del ejercicio fiscal 2027 será de al menos 15,0%, calculado
-      como NOPAT dividido por el promedio del capital invertido al inicio y al cierre
-      del ejercicio; NOPAT se calculará como EBIT multiplicado por uno menos la tasa
-      fiscal efectiva.
-    unit: '% mínimo'
+    metric: Precio de la acción
+    prediction: El precio de cierre de la acción será 112 USD.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: La tesis de inversión exige demostrar que la expansión y la generación
-    de caja se convierten en retornos sobre el capital, pero el contexto disponible
-    no aporta datos de ROIC ni prueba una ventaja competitiva duradera. El umbral
-    se plantea como una hipótesis cuantitativa que debe verificarse con información
-    financiera publicada.
-  review_trigger: Dejar de creerla si los estados anuales de 2027, publicados antes
-    del 2028-03-15, arrojan un ROIC inferior a 15,0%; una cifra inferior a 12,0% constituye
-    evidencia especialmente fuerte contra la hipótesis.
+  rationale: El crecimiento sostenido de ingresos y la mejora de la estructura de
+    capital reducirán el costo de capital, mientras que la valoración del sector cíclico
+    se mantendrá estable, impulsando una revaluación del múltiplo P/E.
+  review_trigger: Si la empresa reporta una caída de ingresos superior al 10% YoY
+    en el trimestre Q4‑2028.
   secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-ORLY-0001
   - H2-OPP-MULTIBAGGERS-ORLY-0001
-  statement: O'Reilly generará un retorno sobre el capital invertido superior al 15,0%
-    en el ejercicio fiscal 2027, señal de que el crecimiento y la reinversión producen
-    rendimientos atractivos.
+  statement: El precio de la acción de ORLY superará los 110 USD antes del 2029‑03‑31.
   status: ACTIVE
   ticker: ORLY
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ORLY no queda al menos 5,0 puntos porcentuales
-      por debajo del rendimiento total del S&P 500 en el intervalo definido.
+  - condition: El margen EBITDA reportado en el 10‑K 2028 es inferior a 15.0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ORLY supera al S&P 500 en rendimiento total durante el intervalo.
+  - condition: Los costos de bienes vendidos aumentan más del 3% de los ingresos totales
+      después del 2027‑12‑31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ORLY no queda al menos 5,0 puntos porcentuales por debajo
-    del rendimiento total del S&P 500 en el intervalo definido.
-  - ORLY supera al S&P 500 en rendimiento total durante el intervalo.
+  - El margen EBITDA reportado en el 10‑K 2028 es inferior a 15.0%.
+  - Los costos de bienes vendidos aumentan más del 3% de los ingresos totales después
+    del 2027‑12‑31.
   horizon: medio
   id: H4-OPP-MULTIBAGGERS-ORLY-0001
   opportunity_id: OPP-MULTIBAGGERS-ORLY-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2028-12-31'
+    expected: 15.6
     met: null
-    metric: Rendimiento total de ORLY menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de ORLY, incluidos dividendos, será al menos 5,0 puntos porcentuales inferior
-      al rendimiento total del S&P 500 durante el mismo intervalo.
-    unit: puntos porcentuales o menos
-  priority: informational
+    metric: Margen EBITDA
+    prediction: El margen EBITDA reportado será 15.6%.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: 'El contexto señala un precio objetivo bajo de USD 91, pero no documenta
-    los supuestos de ventas, márgenes o múltiplo que lo sustentan; tampoco aporta
-    el precio de mercado a la fecha de corte. Por ello, la hipótesis no asume que
-    ese objetivo sea válido: pone a prueba si la incertidumbre sobre crecimiento,
-    retornos y valoración se traduce en desempeño relativo débil.'
-  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
-    de ORLY frente al S&P 500 es igual o superior a -5,0 puntos porcentuales; dejar
-    de creerla antes si ORLY supera al índice al cierre de cualquier mes durante tres
-    meses consecutivos y sus resultados publicados confirman ventas comparables de
-    al menos 3,0%.
+  rationale: Mejoras operativas, mayor participación de productos de mayor margen
+    y eficiencias en la cadena de suministro aumentarán la rentabilidad operativa.
+  review_trigger: Si la compañía anuncia una reestructuración de precios que reduzca
+    el margen bruto en más del 2% antes del 2028‑03‑31.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-ORLY-0001
-  - H2-OPP-MULTIBAGGERS-ORLY-0001
-  - H3-OPP-MULTIBAGGERS-ORLY-0001
-  statement: Durante los 12 meses posteriores a la fecha de corte, la acción de ORLY
-    tendrá un rendimiento total inferior al del S&P 500, si el mercado continúa sin
-    contar con evidencia suficiente para valorar con confianza la durabilidad de sus
-    retornos sobre el capital.
+  statement: El margen EBITDA de ORLY alcanzará al menos 15.5% en el año fiscal 2028.
   status: ACTIVE
   ticker: ORLY
   version: 1

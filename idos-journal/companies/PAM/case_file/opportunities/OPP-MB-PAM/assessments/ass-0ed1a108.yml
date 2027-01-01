@@ -1,0 +1,36 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia mixta'
+- 'Market error: La diferencia entre cotización y objetivos de analistas es observable,
+  pero no demuestra por sí sola un error de valoración ni permite inferir valor intrínseco.'
+- 'Thesis: Pampa Energía combina generación eléctrica, producción de hidrocarburos
+  y petroquímica en Argentina; esa integración puede ofrecer varias fuentes de ingresos,
+  pero no hay desglose suficiente para eval'
+generated_at: '2026-12-31T21:30:18.810050-03:00'
+id: ass-0ed1a108
+recommendation: REVIEW
+risks:
+- analisis: El FCF reportado fue -863.0 para TTM terminado el 2026-09-30, frente a
+    utilidad neta de 676.0 en el mismo período; el paquete no aporta desglose de capex
+    ni capital de trabajo.
+  fuentes:
+  - name: Stock Analysis
+    period_end: '2026-09-30'
+    url: https://stockanalysis.com/stocks/pam/financials/
+  riesgo: Conversión a caja
+- analisis: La deuda total reportada subió de 1,928.0 en FY 2025 a 2,788.0 al 2026-09-30;
+    la escala monetaria de esos datos no es directamente conciliable con EBITDA de
+    otra observación del proveedor.
+  fuentes:
+  - name: Stock Analysis
+    period_end: '2026-09-30'
+    url: https://stockanalysis.com/stocks/pam/financials/
+  riesgo: Apalancamiento
+- analisis: El resumen describe operaciones en Argentina, pero no aporta evidencia
+    cuantitativa sobre exposición regulatoria, cambiaria o contractual.
+  fuentes: []
+  riesgo: Exposición geográfica y regulatoria
+score: 58
+status: COMPLETED
+version: '3.0'

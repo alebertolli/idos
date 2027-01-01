@@ -1,138 +1,140 @@
 ## 1. Visión General de la Compañía
 
-[[PAGS]] (PagSeguro Digital Ltd.) es una plataforma brasileña de pagos y servicios financieros digitales dirigida a consumidores, emprendedores individuales y microcomercios. Su modelo combina la aceptación y el procesamiento de pagos con servicios de banca digital.
+[[PAGS]] (PagSeguro Digital Ltd.) es una plataforma de pagos y servicios financieros digitales enfocada principalmente en Brasil. Atiende a consumidores, emprendedores individuales y empresas pequeñas, combinando aceptación de pagos con cuentas y servicios financieros digitales.
 
-La cadena de valor descrita comprende el desarrollo de tecnología y productos financieros, la incorporación de comercios y usuarios, y el procesamiento de transacciones mediante redes y proveedores asociados. La información disponible identifica a Brasil como su principal geografía, pero no incluye un desglose geográfico completo ni cuantifica la exposición por producto.
+Su actividad descrita incluye adquirencia y procesamiento de pagos por terminales y canales digitales, además de cuentas que ofrecen funciones como pagos, depósitos, recargas, Pix, transferencias y retiros. La información disponible también menciona tarjetas y crédito, aunque no proporciona desgloses suficientes para evaluar su contribución económica.
 
-**Productos identificados:**
-
-- Adquirencia y procesamiento de pagos mediante terminales y soluciones digitales.
-- Servicios de banca digital, incluidos pagos, depósitos, recargas, Pix, transferencias y retiros.
-- La tesis de investigación también menciona crédito, seguros, inversiones y software, pero el paquete no aporta un desglose de ingresos o uso por cada producto.
-
-**Estado de la evaluación:** investigación requerida. La documentación disponible aporta algunos indicadores financieros, pero no permite establecer con suficiente rigor el tamaño del mercado, la cuota de PagSeguro ni la sostenibilidad de su crecimiento y rentabilidad.
+La compañía participa en el sector de pagos y finanzas digitales. Su cadena de valor comprende captar comercios y usuarios, proporcionar cuentas, terminales y canales digitales, y procesar y liquidar transacciones. El material de investigación no permite determinar con precisión la distribución geográfica de los ingresos más allá de la concentración principal en Brasil.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Fuentes de ingresos y drivers
 
-Los ingresos pueden depender de la actividad de aceptación y procesamiento de pagos, la cantidad y actividad de comercios y usuarios, y la adopción de los servicios financieros digitales de la plataforma. Sin un desglose de ingresos por producto, cliente o geografía, no es posible determinar qué factores explicaron el crecimiento histórico ni cuánto aporta cada línea de negocio.
+Los principales drivers descritos son:
 
-### Posición competitiva y moat
+- Volumen de pagos y número de comercios y usuarios activos.
+- Servicios de adquirencia y procesamiento, incluidos terminales y soluciones digitales.
+- Uso de cuentas y otros servicios de banca digital.
+- Actividad de tarjetas y crédito.
 
-AOIF caracteriza la posición de PagSeguro como la de un **retador** en un mercado competitivo. Identifica como posibles ventajas la escala en pagos, el reconocimiento de marca, la base de comercios y consumidores y la integración de servicios. Estas ventajas son hipótesis de análisis, no evidencia confirmada de un moat defendible: no se aportan datos sobre costos de cambio, retención, cuota de mercado, precios relativos o persistencia de márgenes.
+No se proporcionan datos comparables de clientes, volumen procesado, participación de mercado, penetración por segmento, ingresos por producto ni economía unitaria. Por ello, no es posible atribuir el crecimiento reportado a expansión de usuarios, mayor actividad, cambios de precios o mezcla de productos.
 
-Los pagos digitales y los servicios financieros en Brasil están sujetos a competencia intensa, innovación tecnológica y presión potencial sobre comisiones y costos de adquisición. La wiki existente enumera compañías del mismo sector amplio, como [[ADP]], [[ACN]] y [[AAPL]], pero los materiales disponibles no las identifican como competidores directos de PagSeguro. No se establece una comparación competitiva con compañías concretas.
+### Moat y competencia
 
-**Evaluación del moat:** inconclusa con la evidencia disponible. AOIF lo describe como estrecho; DDD señala que no hay evidencia suficiente para concluir que PagSeguro pueda defender márgenes o reinvertir a tasas atractivas.
+El análisis AOIF caracteriza el moat como **estrecho** y la posición competitiva como **retador**. Entre las posibles ventajas menciona escala en pagos, marca, red de comercios y consumidores, y datos transaccionales; son factores potenciales, no ventajas cuantificadas en la evidencia disponible.
+
+El mercado brasileño de pagos y finanzas digitales se describe como competitivo, sujeto a innovación, presión sobre tarifas y entrada de nuevos actores. Esto podría limitar la retención de clientes y la rentabilidad de la adquirencia. Como referencia general de servicios de procesamiento y pagos puede consultarse [[ADP]], aunque la información disponible no establece una comparación directa entre ambas compañías.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los resúmenes de investigación proporcionados. No se detallan unidades para los ingresos ni la metodología de varios indicadores; deben verificarse antes de compararlos o usarlos en una valoración.
-
-| Métrica | Valor observado | Período / fecha | Fuente y limitaciones |
+| Métrica | Observación reportada | Período / fecha | Lectura y limitaciones |
 |---|---:|---|---|
-| Ingresos | 15.159 | FY 2022 | Stock Analysis, según el resumen DDD; unidades no indicadas |
-| Ingresos | 19.743 | FY 2025 | Stock Analysis, según el resumen DDD; unidades no indicadas |
-| Margen bruto | 50,89% | FY 2025 | Stock Analysis, según el resumen DDD |
-| Margen bruto | No especificado | TTM al 2026-09-30 | El resumen indica una mejora reciente, pero no proporciona el valor TTM |
-| Crecimiento de FCF | 28,45% | TTM al 2026-09-30 | Reportado por Stock Analysis; no se identifica con precisión el período comparativo ni la base de cálculo |
-| Current ratio | 1,57x | 2026-09-30 | Stock Analysis; no cruza el umbral de alerta configurado de 0,5x |
-| Crecimiento de ingresos | 1,29 | Período no especificado | Indicador AOIF sin unidad, período ni metodología detallados; no debe interpretarse como tasa verificada |
-| Margen operativo | 37,56% | Período no especificado | AOIF; metodología y período pendientes de validación |
-| ROIC | 41,05% | Período no especificado | AOIF; metodología y período pendientes de validación |
-| PER | 5,8x | Fecha no especificada | AOIF; base de beneficios y precio usados no indicados |
-| EV/EBITDA | 1,23x | Fecha no especificada | AOIF; componentes y período no indicados |
-| FCF yield | 0% | Fecha no especificada | AOIF; cálculo y base no detallados |
+| Ingresos | 15,159 | FY 2022 | Reportado por StockAnalysis; la unidad no está especificada en el paquete. |
+| Ingresos | 19,743 | FY 2025 | Reportado por StockAnalysis; la unidad no está especificada. La serie sugiere un aumento, pero no basta para validar crecimiento comparable ni sus causas. |
+| Margen bruto | 51.75% | TTM terminado el 2026-09-30 | Reportado por StockAnalysis. No se aporta una serie comparable de margen. |
+| Current ratio | 1.57x | Al 2026-09-30 | StockAnalysis. Por encima del umbral de 0.5x señalado en la evaluación; no sustituye un análisis de liquidez completo. |
+| Cobertura de intereses | 0x | TTM al 2026-09-30 | Reportado por StockAnalysis, pero faltan EBIT e intereses reconciliables para interpretar o verificar la métrica. |
+| Flujo de caja libre (FCF) | Serie no reconciliada | Distintos períodos reportados | Las observaciones combinan unidades y períodos no reconciliados. No se puede evaluar conversión de beneficios ni crecimiento comparable del FCF. |
+| ROIC | 41.05 | Período y unidad no especificados | Valor recogido por AOIF; no se proporcionan fuente, inputs ni metodología verificables. No debe tratarse como métrica confirmada. |
+| Margen operativo | 37.56 | Período y unidad no especificados | Valor recogido por AOIF; faltan fuente, período y definición verificables. |
+| Crecimiento de ingresos | 1.29 | Período y unidad no especificados | Indicador de AOIF sin período, unidad ni base de cálculo identificados. |
+| P/E | 5.18 | Fecha y base no especificadas | Indicador de AOIF; no se puede confirmar su comparabilidad o actualidad. |
+| EV/EBITDA | 1.09 | Fecha y base no especificadas | Indicador de AOIF; no se puede confirmar su comparabilidad o actualidad. |
+| FCF yield | 0 | Fecha y base no especificadas | Indicador de AOIF; no se proporciona metodología ni reconciliación. |
 
-DDD indica que los ingresos aumentaron de 15.159 en FY 2022 a 19.743 en FY 2025 y que el margen bruto reportado pasó de 50,89% en FY 2025 a un nivel superior en la observación TTM al 2026-09-30, aunque no facilita el valor de esta última. La combinación sería compatible con expansión del negocio, pero no basta para determinar su causa, calidad o sostenibilidad.
+**Fuentes:** StockAnalysis, [Financials](https://stockanalysis.com/stocks/PAGS/financials/) y [Statistics](https://stockanalysis.com/stocks/PAGS/statistics/), con períodos indicados arriba. Las métricas AOIF se consideran observaciones pendientes de validación porque el paquete no identifica sus fuentes, unidades y períodos.
 
-**Flujo de caja y capital:** el crecimiento de FCF TTM reportado de 28,45% no viene acompañado de una serie comparable, de conversión de beneficios a caja ni de una conciliación con el beneficio neto. AOIF señala que no puede cuantificar la conversión a FCF con los datos disponibles. Tampoco se aportan datos suficientes para evaluar deuda neta, vencimientos, capital regulatorio o una serie de acciones diluidas. La dilución interanual no es evaluable.
+La tendencia financiera fue clasificada como “estable” por AOIF, pero la evidencia resumida no basta para confirmar esa conclusión. No hay datos suficientes sobre deuda, vencimientos, liquidez por componente, acciones diluidas o evolución del capital. La dilución interanual no está disponible por falta de un historial comparable de acciones diluidas.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no proporciona nombres, historial de ejecución, remuneración, participación accionaria individual ni detalles sobre la composición, independencia o comités del consejo de administración. Por ello, estas evaluaciones no pueden verificarse ni ampliarse con evidencia específica.
+La evaluación AOIF caracteriza la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El paquete no incluye evidencia específica que permita comprobar estas calificaciones.
 
-**Información pendiente:** estructura de propiedad y control, compras o ventas de insiders, incentivos de largo plazo, composición del board, supervisión de riesgos y resultados históricos de asignación de capital.
+No se proporcionan nombres de directivos, historial de ejecución, remuneración, propiedad de insiders, composición del consejo, independencia de sus miembros ni políticas de gobierno corporativo. Por tanto, no es posible emitir una evaluación independiente sobre liderazgo, incentivos o supervisión del board.
 
 ## 5. Tesis de Inversión
 
-La hipótesis de inversión a investigar es que PagSeguro puede ampliar su plataforma integrada de pagos y banca digital para consumidores, emprendedores y microcomercios en Brasil, y convertir el crecimiento de actividad y servicios en rentabilidad y flujo de caja sostenibles.
+### Caso alcista — hipótesis por validar
 
-**Evidencia compatible con la hipótesis:**
+La tesis favorable es que PagSeguro podría beneficiarse de la combinación de aceptación de pagos y servicios financieros digitales para consumidores, emprendedores y pequeñas empresas. Si la plataforma consigue aumentar la actividad de comercios y usuarios, ampliar el uso de cuentas y otros servicios y conservar una economía atractiva por cliente, podría sostener el crecimiento y mejorar la monetización.
 
-- Los ingresos reportados aumentaron de 15.159 en FY 2022 a 19.743 en FY 2025. El resumen atribuye estos datos a Stock Analysis, pero no especifica las unidades.
-- El margen bruto reportado fue de 50,89% en FY 2025 y se describe como superior en la observación TTM al 2026-09-30; falta el valor TTM para cuantificar el cambio.
-- Stock Analysis reportó un crecimiento de FCF TTM de 28,45% al 2026-09-30. La comparabilidad y la base del cálculo requieren validación.
-- La oferta combina pagos con servicios de banca digital, lo que podría facilitar la integración de productos para comercios y usuarios. El paquete no cuantifica sus efectos sobre retención, ingresos por cliente o costos.
+La evidencia observada ofrece algunos puntos iniciales para investigar:
 
-Estos datos respaldan una hipótesis de crecimiento, pero no demuestran por sí solos una ventaja competitiva sostenible, una reinversión de alto retorno ni una valoración atractiva. El DDD califica la oportunidad como **investigación requerida**, con evidencia parcial para una tesis de crecimiento. El escenario de valoración no valida un error de mercado.
+- StockAnalysis reporta ingresos de 15,159 en FY 2022 y 19,743 en FY 2025. La unidad y la comparabilidad deben confirmarse antes de interpretar la magnitud del cambio.
+- StockAnalysis reporta un margen bruto TTM de 51.75% al 2026-09-30. Sin una serie histórica comparable, no se puede concluir que exista una expansión sostenida del margen.
+- El modelo integrado descrito reúne pagos, cuentas y otros servicios. La posibilidad de ventas cruzadas constituye una hipótesis, no una sinergia demostrada por los datos proporcionados.
+
+El paquete de investigación asigna un score de descubrimiento de **66.01** al 2026-10-23 y clasifica la oportunidad como **RESEARCH_REQUIRED**. Ese score no constituye por sí mismo evidencia de valor intrínseco ni una decisión de inversión.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+### Caso bajista
 
-| Riesgo | Evaluación reportada | Evidencia o limitación |
-|---|---|---|
-| Competencia y presión sobre precios | Impacto alto; probabilidad alta (AOIF) | Podría presionar comisiones, adquisición de clientes y rentabilidad; no se aporta análisis competitivo cuantificado |
-| Calidad de cartera de crédito | Impacto alto; probabilidad media (AOIF) | El deterioro de préstamos a consumidores o pequeños comercios podría causar pérdidas; no hay datos de cartera, morosidad o provisiones |
-| Moat no demostrado | Riesgo no cuantificado | No se describen diferenciación verificable, costos de cambio ni persistencia de márgenes |
-| Mercado direccionable y cuota desconocidos | Riesgo no cuantificado | No hay datos de tamaño de mercado, penetración, cuota o crecimiento por producto y geografía |
-| Conversión a caja incierta | Riesgo no cuantificado | El FCF TTM reportado carece de serie comparable y conciliación con beneficios |
-| Dilución | No evaluable | Falta una serie comparable de acciones diluidas |
+La combinación de competencia intensa y presión sobre tarifas podría reducir el ingreso por transacción o elevar los costos de captación y retención. La expansión a productos de crédito también puede exponer a la compañía a pérdidas crediticias si se deteriora la capacidad de pago de consumidores o comercios.
 
-### Contra-tesis
+La calidad del crecimiento y la conversión de beneficios a caja no están verificadas. Las cifras de FCF disponibles no tienen períodos y unidades reconciliables; por ello, no se puede determinar si los beneficios se convierten en efectivo de manera consistente. La cobertura de intereses reportada como 0x requiere aclaración antes de extraer conclusiones sobre solvencia.
 
-El crecimiento histórico de ingresos y la mejora del margen bruto podrían no sostenerse si la competencia reduce comisiones o eleva los costos de adquisición. Sin datos de cuota, retención y diferenciación, tampoco se puede determinar si la expansión procede de una ventaja duradera o de condiciones transitorias. La señal de crecimiento de FCF es insuficiente para concluir que los beneficios se convierten en caja de manera consistente.
+### Riesgos y limitaciones identificados
 
-### Triggers de falsación
+| Riesgo o limitación | Evaluación disponible |
+|---|---|
+| Competencia y presión sobre tarifas | AOIF: impacto alto y probabilidad alta. |
+| Deterioro crediticio | AOIF: impacto alto y probabilidad media. |
+| Conversión de beneficios a FCF | No evaluable con la serie de FCF disponible. |
+| Cobertura de intereses | StockAnalysis reporta 0x; faltan inputs reconciliables para verificar e interpretar. |
+| Dilución | No evaluable: falta un historial comparable de acciones diluidas. |
+| Concentración y evolución de la actividad | Faltan datos de clientes, volumen, participación de mercado y penetración por segmento y geografía. |
 
-- Series comparables que muestren una contracción persistente de ingresos o margen bruto frente a los períodos reportados.
-- FCF comparable que se vuelva negativo o que deje de acompañar la evolución del beneficio neto.
-- Evidencia de deterioro sostenido de la cartera de crédito, si esa actividad tiene una contribución material al negocio.
-- Datos que muestren pérdida de cuota o presión persistente sobre comisiones y rentabilidad.
+### Falsadores de la tesis
+
+- Ingresos o margen bruto se contraen en períodos comparables, en vez de sostener las tendencias reportadas.
+- Una reconciliación posterior muestra que el FCF no respalda el beneficio neto y que la divergencia es persistente.
+- Se observa deterioro de la economía de adquirencia por presión sobre tarifas o mayores costos de captación y retención.
+- El desempeño crediticio revela pérdidas incompatibles con la rentabilidad esperada del negocio.
 
 ## 7. Catalizadores y Timeline
 
-No se proporcionan fechas concretas de publicación de resultados u otros eventos corporativos. Los catalizadores identificados son condicionales y deben seguirse cuando se publiquen datos comparables.
-
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia necesaria |
+| Catalizador / evento | Fecha esperada o referencia | Impacto potencial | Qué confirmar |
 |---|---|---|---|
-| Resultados futuros con crecimiento de ingresos y margen bruto | Próximas publicaciones; fecha no indicada | Podrían reforzar o debilitar la hipótesis de expansión rentable | Series comparables, desglose por producto y explicación de los cambios en márgenes |
-| Evidencia de conversión de beneficios en caja | Próximas publicaciones; fecha no indicada | Podría aclarar la calidad de los beneficios y la sostenibilidad del FCF | Conciliación de beneficio neto y flujo de caja, junto con una serie de FCF comparable |
-| Datos de mercado, cuota y penetración | Sin fecha indicada | Podrían permitir evaluar el recorrido de crecimiento y la posición competitiva | Mercado direccionable, penetración y cuota por producto y geografía |
+| Próximos resultados financieros comparables | Sin fecha específica en el paquete | Podrían confirmar o refutar la persistencia del crecimiento de ingresos y la mejora del margen bruto. | Períodos, unidades, definiciones y desglose por producto o segmento. |
+| Reconciliación de FCF con beneficio neto | Sin fecha específica | Permitiría evaluar la conversión de beneficios a caja y la calidad del crecimiento. | FCF comparable, flujo operativo, capex y conciliación entre períodos. |
+| Evolución de pagos y clientes | Sin fecha específica | Aclararía si el crecimiento proviene de más usuarios, mayor volumen, precios o mezcla. | Clientes activos, volumen de pagos, retención, penetración y participación de mercado. |
+| Revisión de expectativas de analistas | Referencia del paquete al 2026-12-31 | Puede cambiar las expectativas observadas, pero no determina el valor intrínseco. | Fecha de cálculo, cobertura y supuestos de los objetivos. |
 
-El resumen DDD fija el **2026-12-02** como fecha de análisis y el **2027-12-02** como horizonte de sus escenarios. Ese horizonte no constituye una fecha de catalizador empresarial.
+El paquete no identifica fechas confirmadas de resultados ni eventos corporativos concretos. Por ello, el timeline anterior es de seguimiento y no una previsión de calendario.
 
 ## 8. Marco de Valoración
 
-AOIF reporta un PER de 5,8x, EV/EBITDA de 1,23x y FCF yield de 0%, pero no especifica fecha de mercado, período de beneficios, metodología ni componentes de cálculo. Estos múltiplos no bastan para concluir que la acción esté barata. AOIF considera que el valor intrínseco no puede estimarse con rigor a partir de los datos proporcionados y califica el margen de seguridad como insuficiente.
+No se puede estimar con rigor un valor intrínseco a partir de la información proporcionada. AOIF marca el margen de seguridad como **insuficiente** y señala que no hay precio y fecha de referencia, estados financieros completos ni datos suficientes para una valoración fundamentada. Los múltiplos de P/E 5.18 y EV/EBITDA 1.09 reportados por AOIF carecen de fecha, fuente y metodología verificables.
 
-DDD registra un consenso observado de precio objetivo de **USD 10,62** —media y mediana— con rango de **USD 6,91 a USD 14,55**. El paquete no incluye la cotización observada necesaria para calcular el retorno implícito. Estos objetivos son referencias de analistas, no una valoración independiente ni prueba de un error de mercado.
+Para una futura valoración sería apropiado contrastar:
 
-| Escenario registrado | Precio objetivo | Interpretación y límites |
-|---|---:|---|
-| Bajista | USD 6,91 | Extremo bajo del rango observado de objetivos de analistas; no es una estimación fundamental independiente |
-| Alcista | USD 14,55 | Extremo alto del rango observado de objetivos de analistas; no es una estimación fundamental independiente |
-| Consenso | USD 10,62 | Media y mediana reportadas; supuestos subyacentes no disponibles |
+1. **Flujo de caja descontado:** con ingresos, márgenes, impuestos, reinversión, capital de trabajo, capex y costo de capital explícitos.
+2. **Valoración por segmentos:** si se obtienen datos separados para adquirencia, cuentas, tarjetas y crédito, evitando tratar negocios con riesgos distintos como una sola unidad.
+3. **Múltiplos comparables:** solo tras normalizar períodos, unidades, tratamiento de caja y deuda, y composición de los negocios.
 
-**Enfoque apropiado para futuras estimaciones:** valoración por escenarios sustentada en ingresos y márgenes por segmento, conversión de caja, costo del riesgo de crédito, necesidades de reinversión y costo de capital. No es posible presentar una sensibilidad cuantitativa fiable hasta validar esos inputs y aclarar las unidades y metodologías de las métricas actuales.
+### Referencias de precio y escenarios incluidos en el paquete
+
+El paquete DDD registra un precio observado de **USD 11.205 al 2026-10-23** y un momentum de precio a 12 meses de **19.4563%**, junto con volatilidad a 90 días de **48.3103%**; estas cifras se atribuyen a Yahoo Finance en el material recibido. No se proporcionó un enlace directo ni una metodología adicional.
+
+El análisis de escenarios registra, en USD, un ancla bajista de **6.78** y una alcista de **12.19**, con fecha de referencia indicada como 2026-12-31 y horizonte 2027-12-31. El paquete aclara que son extremos de objetivos de analistas, no estimaciones de valor intrínseco. No se deben interpretar como una valoración independiente ni como una distribución probabilística.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el mercado direccionable, la penetración y la cuota de PagSeguro por producto y geografía, con fuentes y períodos comparables?
-2. ¿Qué proporción de los ingresos y del beneficio proviene de adquirencia, procesamiento, banca digital, crédito, seguros, inversiones y software?
-3. ¿Qué explican el crecimiento de ingresos entre FY 2022 y FY 2025 y la mejora del margen bruto indicada para TTM al 2026-09-30?
-4. ¿Cuál es la serie comparable de FCF, qué período sustenta el crecimiento reportado de 28,45% y cómo se relaciona con el beneficio neto?
-5. ¿Cuáles son los retornos sobre capital, las necesidades de reinversión y los factores que explican el crecimiento de ingresos?
-6. ¿Hay evidencia de costos de cambio, ventajas de escala, retención superior o poder de precios que permita confirmar un moat?
-7. ¿Qué tamaño y perfil de riesgo tiene la cartera de crédito? ¿Cómo evolucionan morosidad, provisiones y pérdidas?
-8. ¿Cuáles son la deuda neta, los vencimientos, los requisitos de capital y la estructura de financiación?
-9. ¿Cómo han evolucionado las acciones diluidas y qué incentivos o participación accionaria tienen los insiders?
-10. ¿Qué períodos, unidades y metodologías subyacen a las métricas de AOIF: crecimiento de ingresos, margen operativo, ROIC, PER, EV/EBITDA y FCF yield?
-11. ¿Cuál es la composición del consejo de administración y qué mecanismos de supervisión y gobierno corporativo existen?
+1. ¿Cómo evolucionan clientes, volumen de pagos, participación de mercado y penetración por segmento y geografía?
+2. ¿Qué proporción de los ingresos y resultados corresponde a adquirencia, cuentas, tarjetas y crédito?
+3. ¿Son comparables y están correctamente denominadas las cifras de ingresos de FY 2022 y FY 2025?
+4. ¿Cómo ha evolucionado el margen bruto en períodos comparables y qué explica sus cambios?
+5. ¿Cuál es la conciliación entre beneficio neto, flujo operativo, capex y FCF, con unidades y períodos consistentes?
+6. ¿Cuáles son el ROIC verificable, el costo de capital y la reinversión incremental? ¿Qué supuestos sostienen el ROIC de AOIF?
+7. ¿Cuál es la economía unitaria por producto, segmento y cohorte, incluida la retención y el costo de adquisición?
+8. ¿Cuál es la exposición del negocio de crédito a morosidad, pérdidas y cambios en las condiciones económicas?
+9. ¿Qué representan la cobertura de intereses de 0x y los múltiplos reportados por AOIF una vez reconciliados sus inputs?
+10. ¿Cómo han evolucionado deuda, vencimientos, acciones diluidas y participación accionaria de insiders?
+11. ¿Qué información respalda las valoraciones de management, asignación de capital, incentivos y gobierno corporativo?
+12. ¿Qué supuestos explican los objetivos de analistas utilizados como anclas de los escenarios?
 
-**Prioridad de seguimiento:** validar primero fuentes, fechas, unidades y metodologías; después construir series comparables de crecimiento, márgenes y flujo de caja, y completar el análisis de mercado, competencia, crédito y asignación de capital.
+**Estado de investigación:** pendiente de validación financiera y competitiva. Las tendencias observadas justifican seguimiento, pero la evidencia disponible no valida una conclusión sobre valor intrínseco ni una decisión de inversión.
 
 ---
 

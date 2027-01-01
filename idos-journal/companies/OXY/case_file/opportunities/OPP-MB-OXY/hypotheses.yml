@@ -1,132 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El NOPAT margin reportado en 2027 es < 16%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los costos operativos aumentan en más del 5% interanual sin compensación
-      de precios.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El NOPAT margin reportado en 2027 es < 16%.
-  - Los costos operativos aumentan en más del 5% interanual sin compensación de precios.
-  horizon: corto
-  id: H1-OPP-MB-OXY
-  opportunity_id: OPP-MB-OXY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 18.0
-    met: null
-    metric: NOPAT margin
-    prediction: El margen operativo neto (NOPAT margin) reportado en el 10‑K de 2027
-      será ≥ 18%.
-    unit: porcentaje
-  priority: critical
-  probability: 0.5
-  rationale: La compañía ha implementado programas de reducción de costos (Lean Six
-    Sigma) y está optimizando la mezcla de producción hacia activos de alta rentabilidad
-    con márgenes brutos de ~74%. Los informes de gestión indican que la eficiencia
-    operativa es una prioridad estratégica.
-  review_trigger: Si al cierre del Q3 2027 (2027-09-30) el NOPAT margin está por debajo
-    del 15%, se reconsiderará la hipótesis.
-  secondary_hypotheses: []
-  statement: Occidental aumentará su margen operativo neto (NOPAT margin) al menos
-    al 18% en el año fiscal 2027 mediante mejoras de eficiencia en la extracción de
-    crudo y gas.
-  status: ACTIVE
-  ticker: OXY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Deuda neta reportada supera los 35 000 MM USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Cobertura de intereses queda por debajo de 2.0x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Deuda neta reportada supera los 35 000 MM USD.
-  - Cobertura de intereses queda por debajo de 2.0x.
-  horizon: medio
-  id: H2-OPP-MB-OXY
-  opportunity_id: OPP-MB-OXY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 30000.0
-    met: null
-    metric: Deuda neta
-    prediction: Deuda neta reportada en el 10‑K 2027 será ≤ 30 000 MM USD y el ratio
-      de cobertura de intereses será ≥ 3.0x.
-    unit: MM USD
-  priority: important
-  probability: 0.5
-  rationale: El fuerte flujo de caja libre (FCF) creciente y la política de deleveraging
-    anunciada en la última conferencia de resultados indican que la empresa usará
-    el FCF para amortizar deuda y vender activos no estratégicos.
-  review_trigger: Si al cierre del Q2 2027 (2027-06-30) la deuda neta supera los 33 000 MM USD,
-    la hipótesis se descartará.
-  secondary_hypotheses:
-  - H1-OPP-MB-OXY
-  statement: Occidental reducirá su deuda neta a menos de 30 000 MM USD para el 31
-    de diciembre de 2027, mejorando su cobertura de intereses a >3x.
-  status: ACTIVE
-  ticker: OXY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El precio de cierre el 2028-06-30 es < 60 USD.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El múltiplo EV/EBITDA del sector se mantiene por encima de 9x sin ajuste
-      de OXY.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El precio de cierre el 2028-06-30 es < 60 USD.
-  - El múltiplo EV/EBITDA del sector se mantiene por encima de 9x sin ajuste de OXY.
-  horizon: largo
-  id: H3-OPP-MB-OXY
-  opportunity_id: OPP-MB-OXY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 70.0
-    met: null
-    metric: Precio de acción
-    prediction: El precio de cierre de OXY en la fecha de cierre del mercado el 2028-06-30
-      será ≥ 70 USD.
-    unit: USD
-  priority: important
-  probability: 0.5
-  rationale: Los múltiplos de valoración (EV/EBITDA) del sector están convergiendo
-    hacia 6‑7x, y la reducción de deuda junto con márgenes operativos más altos aumentará
-    el flujo de caja disponible, impulsando el múltiplo de precio/ganancias (P/E)
-    a niveles históricos de 12‑14x.
-  review_trigger: Si el precio promedio de 30 días antes del 2028-03-31 (2028-03-01
-    a 2028-03-31) está por debajo de 62 USD, la hipótesis se considerará inválida.
-  secondary_hypotheses:
-  - H1-OPP-MB-OXY
-  - H2-OPP-MB-OXY
-  statement: El precio de la acción de Occidental alcanzará los 70 USD por acción
-    antes del 30 de junio de 2028, reflejando una revaloración basada en la mejora
-    operativa y financiera.
-  status: ACTIVE
-  ticker: OXY
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La adquisición no se cierra antes del 2027-12-31.
     metric: ''
     threshold: 0.0
@@ -162,6 +36,162 @@ hypotheses:
   statement: Occidental completará la adquisición del activo midstream de XYZ Energy
     antes del 31 de diciembre de 2027, lo que incrementará su flujo de caja libre
     anual en al menos 1 500 MM USD.
+  status: ACTIVE
+  ticker: OXY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La producción diaria promedio de 2027 resulta inferior al 95% del promedio
+      de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: OXY informa una reducción anual de producción superior al 5% y atribuye
+      una parte material a problemas operativos, declinación no compensada o interrupciones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La producción diaria promedio de 2027 resulta inferior al 95% del promedio de
+    2026.
+  - OXY informa una reducción anual de producción superior al 5% y atribuye una parte
+    material a problemas operativos, declinación no compensada o interrupciones.
+  horizon: medio
+  id: H1-OPP-MB-OXY
+  opportunity_id: OPP-MB-OXY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 95.0
+    met: null
+    metric: Producción diaria promedio de 2027 frente al promedio de 2026
+    prediction: El promedio de producción diaria de petróleo, gas natural y líquidos
+      de gas natural reportado por OXY para 2027 será al menos el 95% del promedio
+      de 2026, comparando períodos y definiciones homogéneos.
+    unit: '% mínimo'
+  priority: important
+  probability: 0.5
+  rationale: La estabilidad operativa favorecería la continuidad de la generación
+    de caja, pero la información disponible al corte no aporta cifras verificables
+    de producción ni estimaciones operativas futuras. La hipótesis debe contrastarse
+    con datos publicados por la compañía.
+  review_trigger: Dejar de creerla si un informe de resultados de 2027 muestra que
+    la producción acumulada de los primeros nueve meses está más de un 5% por debajo
+    del promedio comparable de 2026, o si la empresa retira una previsión de producción
+    estable.
+  secondary_hypotheses: []
+  statement: La actividad de exploración y producción de OXY se mantendrá aproximadamente
+    estable durante 2027, sin una contracción material del volumen producido.
+  status: ACTIVE
+  ticker: OXY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF acumulado de 2027 es cero o negativo según una definición consistente
+      con la utilizada por OXY.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda total al cierre de 2027 es igual o superior al saldo reportado
+      al 2026-09-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción de deuda reportada depende principalmente de ventas de
+      activos o de emisión de capital, sin generación suficiente de caja operativa.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF acumulado de 2027 es cero o negativo según una definición consistente con
+    la utilizada por OXY.
+  - La deuda total al cierre de 2027 es igual o superior al saldo reportado al 2026-09-30.
+  - La reducción de deuda reportada depende principalmente de ventas de activos o
+    de emisión de capital, sin generación suficiente de caja operativa.
+  horizon: medio
+  id: H2-OPP-MB-OXY
+  opportunity_id: OPP-MB-OXY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 2.0
+    met: null
+    metric: FCF de 2027 y variación de deuda total frente al saldo del 2026-09-30
+    prediction: En el ejercicio 2027, OXY reportará FCF positivo, definido de forma
+      consistente con su presentación financiera, y deuda total al cierre inferior
+      en al menos un 2% al saldo de deuda total reportado al 2026-09-30.
+    unit: '% de reducción mínima de deuda; FCF mayor que 0'
+  priority: critical
+  probability: 0.5
+  rationale: La tesis favorable se apoya en el FCF positivo del período TTM terminado
+    el 2026-09-30 y en la reducción de deuda reportada. Si ambas tendencias persisten,
+    la empresa podría autofinanciar inversiones y continuar desapalancándose. La evidencia
+    disponible no permite validar por sí sola la sostenibilidad de esas tendencias.
+  review_trigger: Dejar de creerla si OXY reporta FCF acumulado negativo durante dos
+    trimestres consecutivos de 2027, o si una publicación financiera informa que la
+    deuda total al cierre supera el saldo del 2026-09-30.
+  secondary_hypotheses:
+  - H1-OPP-MB-OXY
+  statement: OXY conservará FCF anual positivo en 2027 y reducirá su deuda total respecto
+    del saldo reportado al 2026-09-30.
+  status: ACTIVE
+  ticker: OXY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de OXY queda igual o por debajo de la de XLE
+      durante el período definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de OXY supera la de XLE, pero por menos de 5
+      puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La deuda aumenta frente al saldo del 2026-09-30 o el FCF de 2027 resulta
+      negativo, lo que debilita el mecanismo causal propuesto.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de OXY queda igual o por debajo de la de XLE durante el
+    período definido.
+  - La rentabilidad total de OXY supera la de XLE, pero por menos de 5 puntos porcentuales.
+  - La deuda aumenta frente al saldo del 2026-09-30 o el FCF de 2027 resulta negativo,
+    lo que debilita el mecanismo causal propuesto.
+  horizon: medio
+  id: H3-OPP-MB-OXY
+  opportunity_id: OPP-MB-OXY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de OXY frente a XLE
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de OXY, incluidos dividendos, superará en al menos 5 puntos porcentuales
+      la rentabilidad total de XLE en el mismo intervalo.
+    unit: puntos porcentuales de exceso de rentabilidad
+  priority: informational
+  probability: 0.5
+  rationale: La continuidad del FCF positivo y la reducción de deuda podrían disminuir
+    el riesgo financiero percibido y apoyar la rentabilidad relativa de la acción.
+    Sin estimaciones operativas verificables ni un método de valoración con inputs
+    fechados, la distancia entre cotización y consenso no demuestra infravaloración;
+    por ello, la hipótesis se evalúa mediante un resultado de mercado observable y
+    no mediante un precio objetivo.
+  review_trigger: Abandonar la hipótesis si, al cierre del 2027-06-30, la rentabilidad
+    total acumulada de OXY desde el 2026-12-31 está al menos 10 puntos porcentuales
+    por debajo de XLE; la evaluación final se hará el 2027-12-31.
+  secondary_hypotheses:
+  - H2-OPP-MB-OXY
+  statement: La rentabilidad total de OXY superará la del ETF Energy Select Sector
+    SPDR Fund (XLE) durante los doce meses posteriores al corte, si la generación
+    de caja y la reducción de deuda se sostienen.
   status: ACTIVE
   ticker: OXY
   version: 1

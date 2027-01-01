@@ -1,118 +1,122 @@
 ## 1. Visión General de la Compañía
 
-[[PSO]] —Pearson plc— es una compañía internacional de educación que desarrolla y comercializa contenidos, evaluaciones, cualificaciones y soluciones de aprendizaje digital. Opera en cinco segmentos y en varias geografías, según el resumen de investigación disponible; no se proporcionan los nombres de todos los segmentos ni su desglose por región.
+[[PSO]] —Pearson plc— es una compañía internacional del sector educativo. Desarrolla y comercializa contenidos, evaluaciones, cualificaciones, cursos y servicios de aprendizaje. Su cadena de valor abarca la creación o adquisición de contenidos, el desarrollo de plataformas y herramientas digitales, y la prestación de servicios de evaluación y aprendizaje.
 
-Su cadena de valor comprende crear o adquirir contenidos, evaluaciones y tecnología educativa, y adaptarlos a currículos, estándares y necesidades de aprendizaje. Entre los productos identificados figuran evaluaciones profesionales, clínicas y educativas, evaluaciones escolares y cualificaciones como GCSE, A levels e internacionales.
+La información disponible identifica cinco segmentos, pero no aporta sus nombres ni el desglose geográfico o de ingresos por segmento. Entre los productos mencionados figuran evaluaciones profesionales, clínicas, escolares y académicas, además de cualificaciones GCSE, A levels e internacionales. Sus clientes incluyen estudiantes y familias, escuelas, distritos y autoridades educativas.
 
-Sus clientes incluyen estudiantes y familias, escuelas, distritos y autoridades educativas, además de usuarios de formación y aprendizaje empresarial. La actividad combina ventas a instituciones y organismos con productos dirigidos a estudiantes y otros usuarios; los materiales disponibles no detallan el peso de cada canal o modalidad de ingresos.
+El modelo combina productos de contenido y cualificaciones con servicios de evaluación y herramientas digitales. No se proporciona información suficiente para determinar la proporción de ingresos recurrentes, la exposición geográfica o la economía unitaria de cada línea de negocio.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Drivers de ingresos identificados:** demanda de evaluaciones y cualificaciones; venta de contenidos y soluciones educativas; y servicios de aprendizaje digital, inglés y formación empresarial. La investigación no desglosa el crecimiento por segmento ni permite atribuirlo a precios, volumen, adquisiciones o cambios de mezcla.
+### Drivers de ingresos
 
-**Posición competitiva:** la evaluación disponible caracteriza a Pearson como líder, con una ventaja competitiva estrecha. Los activos que podrían respaldarla incluyen escala internacional, reputación de sus cualificaciones y evaluaciones, propiedad intelectual e integración de productos y servicios. Esta caracterización es una evaluación de investigación, no una cuantificación independiente de cuotas de mercado o retornos por producto.
+Los ingresos dependen de la demanda de evaluaciones y cualificaciones, la adopción de contenidos y plataformas de aprendizaje, y los contratos con instituciones y autoridades educativas. La información disponible no incluye cifras comparables de ingresos por producto, segmento o geografía.
 
-La industria combina demanda de educación y actualización de habilidades con digitalización, aprendizaje en línea y nuevas herramientas tecnológicas. Como hipótesis competitiva, las plataformas digitales, los recursos educativos abiertos y la inteligencia artificial podrían presionar la diferenciación, el precio o la demanda de algunos productos.
+### Moat y posición competitiva
 
-Las compañías agrupadas en la wiki como pertenecientes al mismo sector —[[AMX]], [[EA]], [[GOOGL]], [[JOYY]], [[ROKU]], [[SPOT]], [[TEO]], [[VOD]] y [[VZ]]— pueden servir como referencias de exposición a contenidos, tecnología o distribución digital. La información disponible no las identifica como competidores directos de Pearson.
+El análisis disponible caracteriza a Pearson como líder y estima que su ventaja competitiva es estrecha. Las fuentes de ventaja señaladas son las marcas y credenciales reconocidas, las relaciones institucionales, la escala de evaluación y el contenido especializado. No se aportan datos comparativos que permitan medir la durabilidad de estas ventajas frente a competidores concretos.
+
+La industria se está desplazando hacia el aprendizaje digital, la evaluación en línea, las credenciales modulares y la formación continua. La competencia puede incluir plataformas digitales, recursos abiertos, herramientas de inteligencia artificial y proveedores de menor coste. [[GOOGL]] puede ser relevante como referencia de la competencia más amplia por herramientas y servicios digitales, pero la información disponible no establece que sea un competidor directo de Pearson. Las compañías del listado sectorial existente, como [[EA]] y [[SPOT]], tampoco se consideran comparables directos con la evidencia disponible.
 
 ## 3. Perfil Financiero
 
-Las métricas de AOIF se reproducen con las cifras y etiquetas proporcionadas. No se especifican siempre la fecha de referencia, el período o la definición, por lo que no deben interpretarse como una serie homogénea.
+Las cifras financieras suministradas presentan limitaciones de comparabilidad: no se especifica la moneda ni la definición de varias series, y los datos TTM no son directamente equivalentes a los años fiscales. Por ello, las métricas deben tratarse como datos reportados, no como una serie reconciliada.
 
-| Métrica | Valor reportado | Período / observación |
-|---|---:|---|
-| Crecimiento de ingresos | 1,59% | Período no especificado en el input |
-| Margen operativo | 14,12% | Período no especificado |
-| ROIC | 7,73% | Período no especificado |
-| Margen bruto | Mejora reportada | De FY 2022 a TTM al 2026-06-30; no se aportan valores |
-| Ingreso neto | USD 319 millones | TTM al 2026-06-30 |
-| Ingreso neto | USD 434 millones | FY 2024; base no directamente comparable con TTM |
-| Endeudamiento neto | USD 1.422 millones | 2026-06-30 |
-| Endeudamiento neto | USD 1.151 millones | Cierre de FY 2025 |
-| Current ratio | 2,0x | 2026-06-30; Stock Analysis |
-| P/E | 25,42x | AOIF; fecha y base no especificadas |
-| EV/EBITDA | 14,79x | AOIF; fecha y base no especificadas |
-| FCF yield | 0 | AOIF; definición y período no especificados |
+| Métrica | Periodo | Dato reportado | Observaciones |
+|---|---:|---:|---|
+| Ingresos | FY 2022 | 3,841 | Unidad y moneda no especificadas |
+| Ingresos | FY 2023 | 3,674 | Unidad y moneda no especificadas |
+| Ingresos | FY 2024 | 3,552 | Unidad y moneda no especificadas |
+| Ingresos | FY 2025 | 3,577 | Unidad y moneda no especificadas |
+| Ingresos | TTM al 2026-06-30 | 3,634 | El paquete también menciona 4,820 como estadístico TTM; falta reconciliación |
+| Margen bruto | FY 2022 | 46.73% | Serie reportada |
+| Margen bruto | TTM al 2026-06-30 | 52.04% | No demuestra por sí solo mejora de retornos |
+| Margen operativo | Periodo no especificado | 14.12% | El extracto no precisa definición ni periodo comparable |
+| ROIC | Periodo no especificado | 7.73% | El extracto no precisa definición ni periodo comparable |
+| Crecimiento de ingresos | Periodo no especificado | 1.59% | Definición y periodo no disponibles |
+| Crecimiento de FCF | TTM al 2026-06-30 | 22.01% | Dato del proveedor; base de comparación no verificada |
+| Deuda neta | FY 2022 | 737 | Unidad y moneda no especificadas |
+| Deuda neta | 2026-06-30 | 1,422 | Unidad y moneda no especificadas |
+| Current ratio | 2026-06-30 | 2.0x | No cruza el umbral de alerta configurado de 0.5x |
+| Dilución interanual | 2026-06-30 | No disponible | No puede evaluarse frente al umbral de 10% |
 
-El aumento del endeudamiento neto entre el cierre de FY 2025 y el 30 de junio de 2026 es una señal adversa que requiere seguimiento. No se puede calcular net debt/EBITDA ni cobertura de intereses con rigor a partir de los datos suministrados.
+**Lectura financiera:** los ingresos FY 2022–FY 2025 descendieron de 3,841 a 3,577, con una recuperación moderada en FY 2025 frente a FY 2024; esta serie no confirma una reanudación sostenida del crecimiento. El margen bruto reportado aumentó entre FY 2022 y TTM a junio de 2026, pero la falta de una serie comparable limita la interpretación. La deuda neta reportada aumentó frente a FY 2022. No hay cifras suficientes para evaluar de manera independiente la conversión de beneficio a flujo de caja libre.
 
-**Flujo de caja y calidad de beneficios:** la investigación señala que el FCF TTM reportado supera el ingreso neto TTM, pero advierte que la conversión resultante requiere reconciliar definiciones. AOIF indica que no hay datos suficientes de flujo de caja operativo, capex y FCF para calcular conversión. Por tanto, no se considera validada una conclusión sobre la generación de caja.
-
-**Crecimiento y comparabilidad:** los inputs no proporcionan una serie comparable para revenue CAGR a tres años ni crecimiento de FCF. Tampoco permiten separar crecimiento orgánico de precios, volumen, adquisiciones u otros factores.
-
-*Fuente de current ratio:* [Stock Analysis — PSO Statistics](https://stockanalysis.com/stocks/PSO/statistics/). Las demás cifras de esta tabla proceden de los inputs DDD y AOIF; estos no incluyen referencias documentales detalladas para cada métrica.
+**Fuentes disponibles:** las estadísticas de StockAnalysis citadas en el paquete están en [stockanalysis.com/stocks/PSO/statistics](https://stockanalysis.com/stocks/PSO/statistics/). El extracto no proporciona enlaces para las demás cifras financieras.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se incluyen nombres, historial de ejecución, estructura de incentivos, porcentaje de propiedad de insiders ni composición del consejo de administración.
+La evaluación disponible califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. No se proporcionan nombres de ejecutivos, datos de participación accionaria de insiders, estructura de compensación, composición del board, independencia de sus miembros ni historial detallado de decisiones de capital.
 
-En consecuencia, estas calificaciones deben tratarse como señales preliminares, no como una evaluación verificable de personas o prácticas específicas. La investigación adicional debería revisar remuneración ligada a resultados, compras y ventas de insiders, independencia y experiencia del consejo, y retornos obtenidos sobre el capital reinvertido.
+Por tanto, las evaluaciones cualitativas de management deben considerarse preliminares y no sustituyen un análisis de incentivos, gobierno corporativo o desempeño de asignación de capital.
 
 ## 5. Tesis de Inversión
 
-**Caso potencialmente alcista — sujeto a validación:**
+**Caso alcista, sujeto a confirmación:**
 
-- Pearson opera en evaluación, cualificaciones, contenidos y aprendizaje en distintas geografías y segmentos. Esa diversificación podría reducir la dependencia de un único producto o mercado, aunque no se dispone del desglose necesario para medirla.
-- La escala internacional, la reputación de sus cualificaciones y evaluaciones, la propiedad intelectual y la integración de servicios podrían crear barreras de entrada y sostener una ventaja competitiva estrecha.
-- La demanda de educación y actualización de habilidades, junto con la digitalización del aprendizaje, representa un posible motor estructural para sus productos y servicios. La magnitud de la oportunidad y la capacidad de Pearson para capturarla no quedan cuantificadas.
-- AOIF reporta margen operativo de 14,12% y ROIC de 7,73%, pero sin período ni serie de comparación. Son referencias para investigar, no prueba suficiente de crecimiento compuesto de alta calidad.
-- La mejora del margen bruto entre FY 2022 y TTM al 2026-06-30 se recoge como inferencia del análisis DDD; no se proporcionan cifras que permitan verificar su magnitud o persistencia.
+- Pearson reúne evaluaciones, cualificaciones y aprendizaje en una cartera diversificada, con marcas y credenciales reconocidas y relaciones institucionales.
+- El aumento reportado del margen bruto —de 46.73% en FY 2022 a 52.04% TTM al 2026-06-30— podría ser consistente con una mejora operativa, aunque no basta para acreditar una mejora de rentabilidad sobre el capital.
+- El proveedor reporta crecimiento de FCF TTM de 22.01% al 2026-06-30. La señal sería más convincente si se confirma con definiciones comparables y una reconciliación con beneficio neto y flujo de caja.
+- Una serie de ingresos comparable que mostrara estabilización o recuperación, junto con generación de caja sostenida, reforzaría la posibilidad de que la cartera de productos y servicios digitales apoye el crecimiento.
 
-**Estado de la tesis:** investigación requerida. La información disponible no valida todavía crecimiento orgánico duradero, retornos atractivos sobre capital incremental ni una valoración con margen de seguridad suficiente.
+La evidencia actual no confirma una tesis de crecimiento compuesto: la serie de ingresos FY 2022–FY 2025 es débil y el aumento de la deuda neta reportada requiere seguimiento.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Competencia y sustitución:** plataformas digitales, recursos educativos abiertos e inteligencia artificial podrían presionar precios, reducir la diferenciación o sustituir productos. La evaluación de AOIF asigna impacto alto y probabilidad media a este riesgo.
-- **Regulación y contratación pública:** cambios en políticas educativas, currículos, contratación de organismos públicos o regulación de evaluaciones podrían afectar la demanda. AOIF lo califica con impacto alto y probabilidad media.
-- **Deuda:** el endeudamiento neto reportado aumentó de USD 1.151 millones al cierre de FY 2025 a USD 1.422 millones al 2026-06-30. Sin EBITDA, vencimientos y definiciones reconciliadas, no se puede establecer el nivel de apalancamiento ni la suficiencia de cobertura.
-- **Comparabilidad de resultados:** el ingreso neto TTM de USD 319 millones al 2026-06-30 no es directamente comparable con los USD 434 millones de FY 2024. Hace falta una serie homogénea para determinar la tendencia.
-- **Conversión a caja:** la discrepancia entre el FCF TTM reportado y la serie financiera utilizada en la investigación impide concluir sobre la conversión de beneficios en caja.
-- **Asignación de capital y alineamiento:** las valoraciones de management son preliminares y la investigación no aporta detalle sobre decisiones concretas ni incentivos.
-- **Valoración:** no hay estimación intrínseca rigurosa; el margen de seguridad se considera insuficiente en AOIF.
+- **Ingresos y crecimiento:** los ingresos reportados descendieron entre FY 2022 y FY 2024 y solo repuntaron moderadamente en FY 2025. No hay datos comparables suficientes para confirmar una recuperación.
+- **Apalancamiento:** la deuda neta reportada pasó de 737 en FY 2022 a 1,422 al 2026-06-30. La moneda y unidad no están especificadas, lo que impide evaluar su magnitud de forma fiable.
+- **Calidad de caja:** no se proporcionan cifras de flujo de caja operativo, FCF absoluto o conversión del beneficio a caja. El crecimiento de FCF reportado no incluye una base de comparación verificable.
+- **Competencia y sustitución:** las plataformas digitales, los recursos abiertos, la inteligencia artificial y los proveedores de menor coste pueden presionar precios, volúmenes o relevancia de determinados productos.
+- **Regulación y contratación pública:** cambios curriculares, políticas de evaluación o procesos de contratación pública pueden alterar volúmenes y contratos.
+- **Datos financieros inconsistentes:** el paquete reporta dos valores TTM de ingresos —3,634 y 4,820— al 2026-06-30 sin reconciliación, y no especifica moneda o definición comparable.
+- **Valoración:** no se concluye que exista un error de valoración. La cotización y el consenso disponibles no resuelven las incertidumbres sobre crecimiento, caja y deuda.
 
-**Falsadores y señales de deterioro:** debilitarían la tesis una serie comparable que mostrara deterioro persistente de ingresos, margen bruto o FCF; una conciliación que revelara apalancamiento elevado o cobertura insuficiente; y evidencia de que la presión competitiva o regulatoria erosiona el crecimiento o la rentabilidad.
+**Falsadores de la tesis:**
+
+1. Una serie comparable que confirme contracción prolongada de ingresos refutaría la hipótesis de recuperación del crecimiento.
+2. Una reducción sostenida del margen bruto o del FCF debilitaría el argumento de mejora operativa y generación de caja.
+3. La confirmación de que el aumento de deuda neta coincide con deterioro persistente de ingresos o caja reduciría la confianza en la resiliencia financiera.
 
 ## 7. Catalizadores y Timeline
 
-| Evento / catalizador | Fecha esperada | Impacto potencial |
-|---|---|---|
-| Próxima publicación de resultados con datos comparables de ingresos y FCF frente a FY 2025 y la serie histórica | No especificada | Permitiría evaluar crecimiento, conversión de caja y tendencia operativa |
-| Divulgación reconciliable de deuda, liquidez y vencimientos | No especificada | Permitiría calcular apalancamiento y cobertura de intereses con inputs consistentes |
-| Desglose de crecimiento orgánico por segmento y factores de precio, volumen y adquisiciones | No especificada | Ayudaría a identificar las fuentes y la calidad del crecimiento |
+| Catalizador | Fecha esperada | Impacto potencial | Qué debe verificarse |
+|---|---|---|---|
+| Resultados financieros con ingresos comparables | Sin fecha disponible | Alto: permitiría distinguir estabilización de contracción o recuperación | Reconciliación entre FY y TTM, desglose por segmento y moneda |
+| Actualización de generación de caja | Sin fecha disponible | Alto: aclararía la calidad del crecimiento y la capacidad de atender obligaciones | FCF absoluto, conversión frente al beneficio neto y metodología |
+| Evolución de deuda neta | Próxima actualización financiera; fecha no disponible | Medio-alto: ayudaría a evaluar la trayectoria de apalancamiento | Definición, moneda, composición y evolución comparable |
 
-Los inputs no señalan fechas de publicación confirmadas. Por ello, estos puntos son hitos de seguimiento, no eventos calendarizados.
+No se proporcionan fechas de resultados u otros eventos corporativos. Los catalizadores anteriores son hitos de información necesarios para validar la tesis, no eventos con calendario confirmado.
 
 ## 8. Marco de Valoración
 
-La valoración no puede validarse con rigor con la información disponible. AOIF reporta P/E de 25,42x y EV/EBITDA de 14,79x, pero no especifica fecha, metodología o estimaciones subyacentes. También clasifica el margen de seguridad como insuficiente y no estima un valor intrínseco por falta de supuestos verificables sobre crecimiento, márgenes e inversión.
+Los datos disponibles no permiten construir una estimación defendible de valor intrínseco. El análisis AOIF informa PER de 26.5x, EV/EBITDA de 14.98x y FCF yield de 0, pero no especifica suficientemente la fecha, las definiciones ni los inputs para recalcularlos. La evaluación disponible califica el margen de seguridad como insuficiente.
 
-El precio observado fue de **USD 16,575 al 2026-12-01**, según el input DDD; la notación se conserva tal como fue suministrada. Para el 2026-12-02 se reporta un rango de objetivos de analistas de **USD 14,00 a USD 18,30**. El input menciona media y mediana, pero no proporciona sus valores.
+El resumen de mercado reporta una cotización de **USD 16.575 al 2026-12-01** y un consenso de analistas de **USD 16.00**, con rango de **USD 14–18**. Estos valores son referencias reportadas, no una valoración independiente ni una prueba de infravaloración o sobrevaloración.
 
-| Escenario DDD a 2027-12-02 | Precio objetivo | Base indicada |
+| Escenario | Precio objetivo reportado | Interpretación del escenario |
 |---|---:|---|
-| Bajista | USD 14,00 | Extremo bajo del rango de objetivos de analistas |
-| Alcista | USD 18,30 | Extremo alto del rango de objetivos de analistas |
+| Bajista | USD 14 | Extremo bajo del rango de consenso; plausible si los ingresos no repuntan |
+| Alcista | USD 18 | Extremo alto del rango de consenso; plausible si mejora el margen bruto |
+| Base | No disponible | No se proporciona un escenario base defendible |
 
-Estos escenarios son anclas observadas en objetivos de analistas, no una valoración fundamental independiente. No se proporciona un escenario base ni una sensibilidad de valor intrínseco.
+Los escenarios tienen horizonte al **2027-12-01**, con base de análisis al **2026-12-31**, y están denominados en USD. AOIF no aporta escenarios adicionales cuantificados y señala que los valores de USD 14 y USD 18 son anclas de consenso, no resultados de una estimación propia de valor intrínseco.
 
-Una valoración futura debería combinar, como mínimo, un análisis de flujo de caja descontado con múltiplos comparables, especificando crecimiento orgánico por segmento, márgenes, impuestos, capex, capital de trabajo, inversión incremental, coste de capital, deuda neta y número de acciones. Sin esos inputs no es posible determinar si el mercado está subestimando o sobreestimando a Pearson.
+Para mejorar el análisis se requiere reconciliar ingresos y deuda, obtener FCF y beneficio comparables, y definir moneda, periodo y metodología de los múltiplos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento orgánico comparable por segmento y cuánto procede de precios, volumen, adquisiciones o cambios de mezcla?
-2. ¿Qué capital incremental requiere el crecimiento y qué retornos obtiene Pearson sobre ese capital?
-3. ¿Cuáles son los valores y definiciones comparables de ingresos, margen bruto, margen operativo y FCF para los últimos años y períodos TTM?
-4. ¿Cómo se concilian el FCF TTM reportado y la serie financiera utilizada en la investigación?
-5. ¿Cuál es el desglose de flujo de caja operativo, capex, capital de trabajo y dividendos?
-6. ¿Cuál es la deuda neta reconciliada, su calendario de vencimientos y el coste efectivo de financiación? ¿Qué implican esos datos para apalancamiento y cobertura?
-7. ¿Qué proporción de ingresos y beneficios proviene de cada segmento, geografía, canal y tipo de cliente?
-8. ¿Qué evidencia cuantitativa respalda la ventaja competitiva y la caracterización de Pearson como líder? ¿Cómo evoluciona frente a alternativas digitales y recursos abiertos?
-9. ¿Qué mecanismos de remuneración e incentivos tiene el management? ¿Cuál es la propiedad accionaria de insiders y la composición del consejo?
-10. ¿Cómo han evolucionado las acciones en circulación y existe dilución interanual significativa?
-11. ¿Qué supuestos de crecimiento, márgenes, inversión y coste de capital justificarían un valor intrínseco y un margen de seguridad adecuados?
+1. ¿Cuál es la reconciliación entre los ingresos TTM de 3,634 y el estadístico de 4,820, ambos al 2026-06-30?
+2. ¿Qué moneda, unidad y definición contable corresponden a las series de ingresos, deuda neta y demás métricas reportadas?
+3. ¿Cuál es el crecimiento de ingresos comparable por segmento y geografía, y cuánto depende de contratos o productos de renovación periódica?
+4. ¿Qué explica el cambio del margen bruto y cómo evolucionan el margen operativo y los retornos sobre capital en una serie consistente?
+5. ¿Cuál es el FCF absoluto, cómo se reconcilia con el beneficio neto y cuál es la base de comparación del crecimiento TTM de 22.01%?
+6. ¿Cómo se compone la deuda neta reportada y cuál es su trayectoria bajo definiciones comparables?
+7. ¿Qué evidencias sustentan la clasificación de Pearson como líder y el diagnóstico de moat estrecho frente a competidores directos?
+8. ¿Cuáles son los incentivos de los ejecutivos, la participación accionaria de insiders y la composición e independencia del board?
+9. ¿Cuál es la fecha y metodología de los múltiplos PER, EV/EBITDA y FCF yield reportados?
+10. ¿Qué supuestos respaldan el rango de consenso de USD 14–18 y cómo se comparan con una valoración basada en flujos de caja?
 
-**Estado de decisión:** pendiente de validación de la tesis y de decisión del comité.
+**Estado de investigación:** evidencia fundamental mixta e incompleta. La oportunidad requiere investigación adicional antes de validar una tesis de crecimiento o una conclusión sobre valoración.
 
 ---
 

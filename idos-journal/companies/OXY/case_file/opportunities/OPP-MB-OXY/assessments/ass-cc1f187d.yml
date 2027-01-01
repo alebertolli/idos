@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido; evidencia insuficiente para validar una oportunidad
+  de crecimiento compuesto'
+- 'Market error: No validado: el paquete permite observar una brecha frente al consenso,
+  pero no establecer un error de valoración intrínseco.'
+- 'Thesis: OXY combina exposición a exploración y producción de petróleo y gas con
+  actividades de midstream y marketing, y reporta FCF positivo en el período TTM terminado
+  el 2026-09-30. La tesis favorable requi'
+generated_at: '2026-12-31T21:26:03.263046-03:00'
+id: ass-cc1f187d
+recommendation: REVIEW
+risks:
+- observacion: El paquete describe actividades de exploración, desarrollo y producción
+    de petróleo y gas, pero no incluye precios realizados, volúmenes ni sensibilidad
+    financiera.
+  riesgo: Dependencia de condiciones del negocio energético
+- observacion: Hay valores reportados de deuda neta y EBITDA, pero con unidades y
+    escalas no conciliables de forma verificable con la evidencia entregada.
+  riesgo: Visibilidad incompleta sobre deuda relativa a EBITDA
+- observacion: La serie reportada muestra FCF FY 2022 de 11,673, FY 2023 de 6,248,
+    FY 2024 de 5,176 y FY 2025 de 3,825; son valores fuente-reportados sin moneda
+    explícita en el paquete.
+  riesgo: Historial de FCF con variaciones
+- observacion: La estadística reportada es 0 para el TTM terminado el 2026-09-30;
+    el paquete no aporta los inputs que permitan comprobar ese valor.
+  riesgo: Cobertura de intereses no validable
+score: 58
+status: COMPLETED
+version: '3.0'

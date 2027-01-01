@@ -1,172 +1,117 @@
 ## 1. Visión General de la Compañía
 
-Koninklijke Philips N.V. ([[PHG]]) es una compañía global de tecnología sanitaria que desarrolla y comercializa equipos, dispositivos, software y servicios para diagnóstico, tratamiento y atención personal.
+Koninklijke Philips N.V. ([[PHG]]) es una empresa global de tecnología sanitaria. Diseña, fabrica y comercializa equipos, software y servicios para diagnóstico y atención de la salud. Su cartera descrita en los materiales incluye resonancia magnética, tomografía computarizada, rayos X, ultrasonido y sistemas de terapia guiada por imagen.
 
-La cartera descrita en la investigación incluye:
-
-- Diagnóstico por imagen: resonancia magnética, tomografía computarizada, rayos X y ultrasonido.
-- Sistemas y dispositivos de terapia guiada por imagen.
-- Soluciones de Connected Care y Personal Health.
-
-Sus principales clientes incluyen hospitales, sistemas de salud, clínicas y centros de diagnóstico. La cadena de valor abarca investigación y desarrollo, diseño y validación clínica, adquisición de componentes, fabricación y comercialización.
-
-La investigación identifica Diagnosis & Treatment, Connected Care y Personal Health como áreas de negocio. No aporta un desglose geográfico cuantificado ni ingresos por segmento.
-
-Compañías del sector o con exposición relacionada incluyen [[ABT]], [[DHR]], [[JNJ]] y [[CAH]]. Esta lista de referencias sectoriales no implica que todas sean competidores directos de Philips.
+La compañía atiende principalmente a hospitales, sistemas de salud, centros de diagnóstico y clínicas. Su cadena de valor comprende investigación y desarrollo, diseño de dispositivos y software, abastecimiento de componentes, fabricación y prestación de servicios. Los materiales identifican segmentos como Diagnosis & Treatment, Connected Care y Personal Health, pero no aportan desglose financiero por segmento ni detalle geográfico.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+Los ingresos provienen de la venta de equipos, software y servicios para el sector sanitario. La base instalada, la integración de soluciones en flujos clínicos y los costes asociados al cambio de proveedor podrían contribuir a la retención de clientes; los materiales los presentan como ventajas potenciales, no como una medición cuantificada del moat.
 
-Los factores identificados como impulsores de ingresos son:
-
-- Volumen y mezcla de equipos de diagnóstico y terapia vendidos.
-- Demanda de modernización y expansión de infraestructura sanitaria.
-- Demanda de equipos, software y servicios asociados a diagnóstico y atención sanitaria.
-
-La información disponible no cuantifica el crecimiento orgánico, la cuota de mercado ni la penetración de categorías por segmento.
-
-### Ventajas competitivas y moat
-
-La investigación describe posibles ventajas asociadas a:
-
-- Reputación clínica.
-- Base instalada de equipos.
-- Relaciones de largo plazo con hospitales.
-- Conocimiento regulatorio y técnico.
-
-El moat se caracteriza como **estrecho**. La posición competitiva se califica como **líder**, pero no se aportan cuotas de mercado, comparaciones de productos ni datos que permitan verificar esa clasificación de forma independiente. La base instalada y las relaciones con clientes podrían favorecer la continuidad del servicio y la venta de soluciones complementarias; esto es una hipótesis, no una conclusión demostrada por los datos suministrados.
-
-### Dinámica de la industria
-
-La investigación señala como impulsores estructurales el envejecimiento de la población, la digitalización y la necesidad de atención sanitaria. No se proporciona evidencia cuantitativa sobre su efecto en los mercados de Philips ni sobre la intensidad competitiva. Empresas con exposición sanitaria relacionada incluyen [[ABT]], [[DHR]] y [[JNJ]].
+La evaluación disponible califica la amplitud del moat como **estrecha** y la posición competitiva como **líder**. La demanda del sector se apoya, según el análisis recibido, en la modernización de equipos, el diagnóstico avanzado, la digitalización y el envejecimiento de la población. No se aportan comparaciones cuantitativas con competidores. Entre las compañías relacionadas por sector figuran [[DHR]] y [[ABT]].
 
 ## 3. Perfil Financiero
 
-Las cifras de esta sección se reproducen tal como aparecen en los inputs. No se proporcionaron enlaces verificables para las métricas principales. El paquete contiene observaciones TTM al **30 de septiembre de 2026**, que no son directamente comparables con cifras de ejercicios fiscales completos.
+Las cifras reunidas no son plenamente reconciliables: una fuente informa ingresos TTM y datos anuales, mientras que otro análisis reporta una contracción de ingresos del 14 % sin especificar aquí el período de comparación. Por ello, no se debe interpretar esa cifra como una tasa de crecimiento comparable sin validar definiciones y períodos.
 
-| Métrica | Valor reportado | Período / observación | Limitación |
-|---|---:|---|---|
-| Ingresos | USD 17.756 millones | TTM al 30-09-2026 | Comparados en el paquete con USD 18.169 millones de FY 2023; períodos no equivalentes |
-| Ingresos FY 2023 | USD 18.169 millones | FY 2023 | No se proporciona una serie anual comparable completa |
-| Margen bruto | 46,43% | TTM al 30-09-2026 | El paquete lo compara con 40,99% en FY 2023; períodos no equivalentes |
-| Margen bruto FY 2023 | 40,99% | FY 2023 | No se aporta una serie que confirme la sostenibilidad de la mejora |
-| EBITDA | USD 2.500 millones | TTM al 30-09-2026 | Cifra reportada; no se incluye conciliación |
-| Deuda neta | USD 5.388 millones | Al 30-09-2026 | No se aportan vencimientos ni coste de deuda |
-| FCF | Positivo | TTM al 30-09-2026 | Su valor difiere entre las páginas consultadas según el input; no se incluye una cifra reconciliada |
-| Ratio corriente | 1,33x | Al 30-09-2026 | No cruza el umbral de alerta indicado de menos de 0,5x |
-| Margen operativo | 8,8% | Período no especificado en el input | No se especifica el período de referencia |
-| ROIC | 6,62% | Período no especificado en el input | No se especifica el período de referencia |
+| Métrica | Valor reportado | Período / observación |
+|---|---:|---|
+| Ingresos | USD 17.756 millones | TTM al 30-sep-2026 |
+| Ingresos | USD 18.169 millones | FY 2023 |
+| Crecimiento de ingresos | -14 % | Reportado por AOIF; período y base de comparación no especificados en el material |
+| Margen bruto | 40,36 % | FY 2022 |
+| Margen bruto | 46,43 % | TTM al 30-sep-2026 |
+| Flujo de caja libre (FCF) | USD 893 millones | FY 2025 |
+| Flujo de caja libre (FCF) | USD 2.204 millones | TTM al 30-sep-2026 |
+| Crecimiento de FCF | 128,39 % | Reportado por la fuente; período comparativo no identificado en el material |
+| Margen operativo | 8,8 % | Período no especificado en el material |
+| ROIC | 6,62 % | Período no especificado en el material |
+| Deuda neta | -USD 5.388 millones | Al 30-sep-2026; según el dato reportado, el signo negativo requiere confirmar la convención de la fuente |
+| Current ratio | 1,33 | Al 30-sep-2026 |
+| Cobertura de intereses | 0 | Valor reportado; el paquete indica que no puede interpretarse sin aclarar definición o calidad del dato |
 
-La evaluación financiera describe una tendencia de ingresos deteriorada y un ROIC y margen operativo positivos, pero modestos. También señala que no hay una serie cuantificada suficiente para evaluar la conversión de beneficios en flujo de caja libre.
+**Tendencia y limitaciones:** el margen bruto aumentó entre FY 2022 y el TTM a septiembre de 2026. El FCF reportado también fue mayor en el TTM a septiembre de 2026 que en FY 2025, pero los períodos no son equivalentes y el cálculo del crecimiento informado no está documentado en el material. La calidad de la tendencia financiera fue calificada como deteriorándose por AOIF. No se aportan datos suficientes para calcular crecimiento orgánico comparable, necesidades de reinversión o retornos por segmento.
 
-El margen bruto TTM reportado es superior al de FY 2023, pero esa mejora no demuestra por sí sola una mejora de los retornos sobre capital. El FCF TTM se reporta como positivo, aunque las observaciones disponibles no son consistentes entre fuentes y períodos.
-
-No se calculó un CAGR de ingresos de tres años ni un crecimiento comparable de FCF: el dato TTM de 2026 no coincide con un período anual comparable a FY 2023, y el historial de FCF combina períodos distintos.
+Fuente de ingresos, margen bruto, FCF y datos de balance citados en el paquete: [StockAnalysis, Financials](https://stockanalysis.com/stocks/phg/financials/). Ratios y estadística citados: [StockAnalysis, Statistics](https://stockanalysis.com/stocks/PHG/statistics/).
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Sin embargo, los inputs indican expresamente que no contienen datos suficientes sobre compensación, propiedad accionaria de directivos ni decisiones de asignación de capital.
-
-No se proporcionaron nombres o antecedentes del equipo directivo, composición del board, independencia de sus miembros ni estructura de comités. Por tanto, esas calificaciones deben considerarse preliminares y no verificables con la información disponible.
+La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se aportan nombres, métricas de propiedad accionaria de insiders, estructura de incentivos, composición del consejo ni historial detallado de decisiones de capital. Por tanto, esas dimensiones requieren investigación adicional antes de extraer conclusiones más específicas.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por validar
+La tesis a investigar es si Philips puede convertir la mejora observada del margen bruto y del FCF en una recuperación operativa duradera, respaldada por crecimiento de ingresos comparable y una evolución favorable de su estructura financiera.
 
-La tesis positiva consiste en que Philips pueda sostener la mejora de margen y la generación de caja, al tiempo que recupera el crecimiento de ingresos. Si eso ocurre, la combinación de base instalada, relaciones de largo plazo con hospitales y cartera de equipos, software y servicios podría contribuir a reforzar su posición competitiva.
+**Elementos que podrían respaldar el caso alcista, sujetos a confirmación:**
 
-Señales favorables reportadas:
+- El margen bruto reportado pasó de 40,36 % en FY 2022 a 46,43 % en el TTM al 30-sep-2026.
+- El FCF reportado fue de USD 2.204 millones en el TTM al 30-sep-2026, frente a USD 893 millones en FY 2025. La comparación requiere cautela por la diferencia entre ventanas temporales y porque no se identifica el período usado para el crecimiento de FCF de 128,39 %.
+- La empresa opera en mercados donde el análisis recibido identifica impulsores estructurales como modernización de equipos, diagnóstico avanzado y digitalización.
+- La base instalada, la reputación clínica y la integración con procesos sanitarios podrían apoyar la retención de clientes, aunque no se cuantifica su efecto.
 
-- El margen bruto TTM fue de **46,43% al 30-09-2026**, frente a **40,99% en FY 2023**. La comparación es indicativa, pero no usa períodos equivalentes.
-- El FCF TTM se reportó como positivo al 30-09-2026, aunque la cifra y la comparabilidad requieren reconciliación.
-- El ratio corriente reportado fue de **1,33x**, por encima del umbral de alerta de 0,5x empleado en la investigación.
-
-Estos elementos no bastan para confirmar una recuperación rentable. Faltan datos comparables de crecimiento orgánico, retornos incrementales sobre reinversión y evolución sostenible del FCF.
-
-### Referencia de mercado observada
-
-La cotización reportada fue **USD 29,565 al 01-12-2026**. El consenso de precio objetivo informado fue **USD 33,88**, con un rango que comienza en **USD 29,70**; el material también utiliza **USD 41,00** como extremo alto de referencia. Estas cifras son referencias de analistas, no una valoración intrínseca independiente.
-
-**Calificación de investigación:** evidencia fundamental incompleta; tesis pendiente de validar. La investigación no valida un error de valoración.
+Estos puntos no demuestran por sí solos una recuperación. El paquete clasifica la oportunidad como **Investigación requerida**, con un discovery score de 68,18; esa puntuación es una clasificación del análisis recibido, no una estimación de valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+La contra-tesis es que el aumento del margen bruto y del FCF no sea sostenible o no se traduzca en crecimiento rentable. La serie disponible informa ingresos TTM de USD 17.756 millones al 30-sep-2026 frente a USD 18.169 millones en FY 2023; como las ventanas no son idénticas, no permite por sí sola establecer una tasa de crecimiento comparable. AOIF también informa una contracción de ingresos del 14 %, pero el período y la base de comparación no están detallados en el material.
 
-La evidencia disponible no demuestra que el mercado esté subestimando una recuperación. Los ingresos TTM reportados al 30-09-2026 fueron inferiores a los ingresos de FY 2023, aunque la comparación de períodos no es equivalente. La deuda neta reportada y la falta de datos sobre vencimientos y coste de financiación también limitan la evaluación de la flexibilidad financiera.
+**Riesgos identificados:**
 
-Riesgos identificados:
+- **Crecimiento:** los ingresos comparables podrían seguir contrayéndose. No hay datos suficientes para calcular un CAGR de ingresos a tres años.
+- **Márgenes y caja:** la mejora del margen bruto o del FCF podría revertirse; la conversión de beneficio operativo a FCF no está documentada.
+- **Regulatorio, calidad y litigios:** problemas de calidad, retiradas de productos o litigios podrían afectar la confianza, los costes y las ventas. El análisis asigna impacto alto y probabilidad media.
+- **Ejecución:** la recuperación del crecimiento y la continuidad de mejoras operativas no están demostradas. El análisis asigna impacto alto y probabilidad media al riesgo de negocio.
+- **Estructura financiera y calidad de datos:** la deuda neta y la cobertura de intereses requieren aclarar definiciones y convenciones antes de utilizarlas en una conclusión crediticia.
+- **Capital y dilución:** no hay una serie comparable de acciones para evaluar dilución interanual.
+- **Moat:** las ventajas competitivas se califican como estrechas; el material no demuestra la magnitud ni la sostenibilidad de esas ventajas.
 
-| Riesgo | Evaluación reportada | Implicación |
-|---|---|---|
-| Ingresos débiles y dificultad para sostener márgenes y caja | Impacto alto; probabilidad media | Podría impedir una recuperación rentable |
-| Calidad y seguridad de productos, retiradas o litigios | Impacto alto; probabilidad media | Podría afectar ventas, costos y reputación |
-| Deuda neta y falta de información sobre vencimientos | USD 5.388 millones de deuda neta; EBITDA TTM de USD 2.500 millones | No puede evaluarse plenamente el servicio de deuda ni la flexibilidad financiera |
-| Deterioro de margen bruto o FCF | Falsador definido en la investigación | Debilitaría la interpretación de las señales operativas favorables |
+**Falsadores de la tesis de recuperación:**
 
-### Triggers de falsación
-
-- Ingresos comparables que continúen débiles y no muestren recuperación.
-- Deterioro del margen bruto frente al dato reportado de 46,43% TTM al 30-09-2026.
-- FCF inferior o deteriorado respecto de los datos reportados, una vez reconciliadas las discrepancias de fuentes y períodos.
-- Evidencia de que la mejora del margen no se traduzca en retornos adecuados sobre el capital reinvertido.
+1. Que los ingresos comparables continúen contrayéndose en períodos financieros posteriores.
+2. Que el margen bruto se deteriore de forma sostenida frente al 46,43 % TTM reportado al 30-sep-2026.
 
 ## 7. Catalizadores y Timeline
 
-| Hito | Fecha esperada | Impacto potencial | Estado de la evidencia |
+| Catalizador o hito | Fecha / período | Impacto potencial | Evidencia y condición |
 |---|---|---|---|
-| Confirmación de la persistencia de la mejora del margen bruto | Períodos financieros posteriores al 30-09-2026; fecha no especificada | Positivo si la mejora se mantiene en períodos comparables; negativo si se revierte | No se proporciona previsión corporativa |
-| Verificación de la sostenibilidad del FCF | Próximos períodos reportados; fecha no especificada | Positivo si la generación de caja es recurrente y reconciliable | Los datos de FCF disponibles no coinciden entre fuentes |
-| Recuperación de ingresos | Próximos períodos reportados; fecha no especificada | Podría respaldar una tesis de crecimiento rentable si se confirma con datos comparables | No hay crecimiento orgánico por segmento ni previsión cuantificada |
-| Evolución del balance y la deuda | Fecha no especificada | Una reducción de deuda o mayor claridad sobre vencimientos podría reducir la incertidumbre financiera | No se aportan vencimientos ni coste de deuda |
+| Confirmar la continuidad de la mejora del margen bruto | Próximos períodos reportados; fecha no especificada | Positivo si se sostiene; negativo si se revierte | La referencia actual es 46,43 % TTM al 30-sep-2026. [StockAnalysis, Financials](https://stockanalysis.com/stocks/phg/financials/) |
+| Validar conversión y continuidad del FCF | Próximos períodos reportados; fecha no especificada | Positivo si el FCF se mantiene y su conversión es sólida | Se reportan USD 2.204 millones TTM al 30-sep-2026 y USD 893 millones en FY 2025; hace falta una comparación homogénea. [StockAnalysis, Financials](https://stockanalysis.com/stocks/phg/financials/) |
+| Observar crecimiento de ingresos comparable por segmento y región | Próximos reportes; fecha no especificada | Positivo si reaparece crecimiento; negativo si persiste la contracción | Agenda de monitoreo identificada por AOIF; no se aportan cifras por segmento o región. |
+| Evolución de margen operativo, ROIC y FCF | Próximos reportes; fecha no especificada | Determinaría la calidad económica de la recuperación | AOIF recomienda seguir estas métricas; períodos de referencia y series comparables no están especificados. |
 
-La investigación no contiene fechas concretas de resultados, anuncios corporativos ni otros eventos calendarizados. No corresponde asignarles fechas sin evidencia.
+No se proporcionan fechas concretas de publicación de resultados u otros eventos corporativos. Las fechas de valoración y cotización indicadas en el paquete no son catalizadores operativos por sí mismas.
 
 ## 8. Marco de Valoración
 
-La investigación reporta los siguientes múltiplos:
+El valor intrínseco no puede estimarse de forma fiable con los datos recibidos: faltan proyecciones de flujos de caja, deuda neta reconciliada, coste de capital y supuestos de crecimiento y reinversión. Un enfoque apropiado para una investigación posterior sería una valoración por flujos de caja descontados, contrastada con múltiplos de compañías comparables y con escenarios de recuperación, estabilidad y deterioro.
 
-| Indicador | Valor reportado |
-|---|---:|
-| PER | 27,77x |
-| EV/EBITDA | 13,89x |
-| FCF yield | 0% |
+AOIF reporta los siguientes múltiplos, pero el material no especifica fecha exacta de referencia ni metodología:
 
-El paquete no especifica el período de referencia ni las convenciones de cálculo de estos múltiplos. El valor intrínseco se considera **no determinable** con la información proporcionada: faltan, entre otros datos, una estimación sostenible de FCF y supuestos comparables de crecimiento y retornos sobre capital.
-
-El margen de seguridad se califica como **insuficiente**. No se valida un error de valoración a partir del consenso de analistas.
-
-### Referencias de escenarios
-
-Los escenarios a 12 meses, con fecha de análisis **02-12-2026** y horizonte **02-12-2027**, usan extremos observados del rango de analistas como anclas, no una valoración intrínseca propia:
-
-| Escenario | Precio objetivo de referencia | Interpretación |
+| Métrica | Valor reportado | Limitación |
 |---|---:|---|
-| Bajista | USD 29,70 | Extremo bajo observado del rango de analistas |
-| Alcista | USD 41,00 | Extremo alto observado del rango de analistas |
+| PER | 27,55 | No se aportan período de beneficios, fecha de referencia ni normalización. |
+| EV/EBITDA | 13,44 | No se detallan período, ajustes ni definición usada. |
+| FCF yield | 0 % | Debe reconciliarse con las cifras de FCF reportadas antes de interpretarlo. |
+| Margen de seguridad | Insuficiente | Evaluación de AOIF; no se acompaña de un valor intrínseco verificable. |
 
-### Sensibilidad cualitativa
+El paquete DDD informa una cotización observada de USD 29,565 al 1-dic-2026 y un consenso de precio objetivo de USD 32,2 al 31-dic-2026. También presenta USD 25 y USD 41 como anclas bajista y alcista, respectivamente, tomadas de extremos del rango de objetivos de analistas al 31-dic-2026. **No son estimaciones intrínsecas propias** y no permiten concluir que exista un error de valoración.
 
-- **Ingresos:** una recuperación en períodos comparables fortalecería la tesis; una debilidad persistente la debilitaría.
-- **Margen bruto:** la continuidad de la mejora sería favorable, pero debería acompañarse de márgenes operativos y retornos sobre capital adecuados.
-- **FCF:** su interpretación depende de reconciliar las fuentes y demostrar una generación sostenible.
-- **Balance:** deuda neta, vencimientos y coste de deuda son necesarios para valorar la capacidad de inversión y el riesgo financiero.
+La sensibilidad debería centrarse, como mínimo, en crecimiento de ingresos comparable, persistencia del margen bruto, conversión de FCF, reinversión y coste de capital. No hay datos suficientes para cuantificar esos escenarios de manera independiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento orgánico por segmento y región, y cómo evolucionan los pedidos y las ventas comparables?
-2. ¿Qué cuota de mercado y penetración tiene Philips en las categorías relevantes, y cómo se comparan con las de sus competidores?
-3. ¿La mejora del margen bruto continúa en períodos comparables y se traduce en una mejora del margen operativo?
-4. ¿Cuál es el valor de FCF TTM reportado y por qué difiere entre las páginas consultadas?
-5. ¿Qué retornos incrementales obtiene Philips sobre la reinversión y cómo se comparan con su coste de capital?
-6. ¿Cuál es la asignación de capital prevista, incluida la inversión en I+D, posibles adquisiciones, dividendos y reducción de deuda?
-7. ¿Cuáles son los vencimientos, el coste y las condiciones de la deuda neta reportada?
-8. ¿Qué datos sustentan las evaluaciones de calidad del management, alineamiento de insiders y asignación de capital?
-9. ¿Cuál es la composición del board, su independencia y la estructura de supervisión de riesgos y seguridad de productos?
-10. ¿Qué tendencias comparables de crecimiento, márgenes y retornos permiten valorar el negocio y establecer un margen de seguridad?
-
-**Fuentes y límites de evidencia:** los inputs de investigación identifican StockAnalysis para el ratio corriente y la dilución: [estadísticas de PHG en StockAnalysis](https://stockanalysis.com/stocks/PHG/statistics/). No se proporcionaron enlaces específicos para la mayoría de las métricas financieras ni para las demás conclusiones. Los valores y calificaciones anteriores deben tratarse como datos reportados por los inputs, no como cifras auditadas aquí.
+1. ¿Cuál es la cifra reconciliada de ingresos TTM al 30-sep-2026 y qué definiciones explican cualquier diferencia entre fuentes?
+2. ¿A qué período y base de comparación corresponde la contracción de ingresos del 14 % reportada por AOIF?
+3. ¿Se mantiene la mejora del margen bruto en períodos posteriores y cuáles fueron sus impulsores?
+4. ¿Qué período comparativo origina el crecimiento de FCF reportado de 128,39 %? ¿Cómo se reconcilia con las cifras de FY 2025 y TTM?
+5. ¿Cuál es la conversión de beneficio operativo a FCF y qué necesidades de reinversión exige el negocio?
+6. ¿Qué crecimiento orgánico, márgenes, retornos sobre capital y necesidades de reinversión reporta cada segmento?
+7. ¿Cuál es la definición y convención de signo de la deuda neta reportada como -USD 5.388 millones? ¿Cómo debe interpretarse la cobertura de intereses igual a cero?
+8. ¿Cómo evolucionan pedidos, ingresos y márgenes por segmento y región?
+9. ¿Qué evidencia cuantitativa respalda la base instalada, los costes de cambio y la fortaleza de la reputación clínica?
+10. ¿Qué métricas de propiedad de insiders, incentivos y composición del consejo permiten evaluar el alineamiento y la supervisión?
+11. ¿Cuál es la evolución comparable del número de acciones y existe dilución material?
+12. ¿Qué supuestos de crecimiento, riesgo, coste de capital y estructura financiera justifican una valoración intrínseca y un margen de seguridad?
 
 ---
 

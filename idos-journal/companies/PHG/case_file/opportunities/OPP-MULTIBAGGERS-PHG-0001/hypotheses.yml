@@ -1,20 +1,17 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas comparables del FY 2027 crecen menos de 3% frente al FY
-      2026.
+  - condition: Las ventas comparables de FY 2027 crecen menos del 3% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Philips reporta una contracción de ventas comparables en dos trimestres
-      consecutivos de 2027.
+  - condition: El margen EBITA ajustado de FY 2027 cae frente al de FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas comparables del FY 2027 crecen menos de 3% frente al FY 2026.
-  - Philips reporta una contracción de ventas comparables en dos trimestres consecutivos
-    de 2027.
+  - Las ventas comparables de FY 2027 crecen menos del 3% interanual.
+  - El margen EBITA ajustado de FY 2027 cae frente al de FY 2026.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-PHG-0001
   opportunity_id: OPP-MULTIBAGGERS-PHG-0001
@@ -24,44 +21,41 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 3.0
     met: null
-    metric: Crecimiento de ventas comparables del FY 2027 frente al FY 2026
-    prediction: En los resultados del FY 2027, Philips reportará crecimiento de ventas
-      comparables de al menos 3% frente al FY 2026.
+    metric: Crecimiento interanual de ventas comparables en FY 2027
+    prediction: En FY 2027, las ventas comparables crecerán al menos un 3% interanual
+      y el margen EBITA ajustado será igual o superior al de FY 2026.
     unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La recuperación requeriría que la demanda y la ejecución comercial compensaran
-    la debilidad reflejada en los ingresos TTM al 2026-09-30, inferiores a los ingresos
-    del FY 2023. El contexto disponible no aporta evidencia suficiente sobre penetración
-    de mercado ni ventaja competitiva, por lo que esta hipótesis debe validarse con
-    resultados reportados.
-  review_trigger: Dejar de creerla si los resultados del FY 2027 muestran crecimiento
-    de ventas comparables inferior a 3%, o antes si dos trimestres consecutivos de
-    2027 registran contracción.
+  rationale: La mejora observada del margen bruto podría traducirse en crecimiento
+    rentable si Philips convierte la eficiencia operativa y la demanda de sus negocios
+    en mayores ventas comparables sin sacrificar rentabilidad. Sin embargo, la serie
+    disponible muestra ingresos TTM a septiembre de 2026 inferiores a los de FY 2023,
+    por lo que el crecimiento debe demostrarse en resultados futuros.
+  review_trigger: Dejar de creerla cuando Philips publique los resultados de FY 2027
+    si las ventas comparables crecen menos del 3% o el margen EBITA ajustado se contrae
+    frente a FY 2026.
   secondary_hypotheses: []
-  statement: Philips recuperará crecimiento orgánico de ingresos durante el ejercicio
-    2027, aunque la evidencia disponible no permite concluir todavía que haya recuperado
-    una tendencia de crecimiento sostenido.
+  statement: Philips logrará crecimiento orgánico rentable en el ejercicio 2027, en
+    lugar de limitarse a sostener la mejora del margen bruto y del flujo de caja.
   status: ACTIVE
   ticker: PHG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen ajustado EBITA del FY 2027 mejora menos de 1,0 punto porcentual
-      frente al FY 2026.
+  - condition: El margen bruto de FY 2027 queda más de 50 puntos básicos por debajo
+      del de FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen ajustado EBITA del segundo semestre de 2027 es inferior al
-      del primer semestre de 2027.
+  - condition: El flujo de caja libre de FY 2027 es inferior a €1.200 millones.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen ajustado EBITA del FY 2027 mejora menos de 1,0 punto porcentual frente
-    al FY 2026.
-  - El margen ajustado EBITA del segundo semestre de 2027 es inferior al del primer
-    semestre de 2027.
+  - El margen bruto de FY 2027 queda más de 50 puntos básicos por debajo del de FY
+    2026.
+  - El flujo de caja libre de FY 2027 es inferior a €1.200 millones.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-PHG-0001
   opportunity_id: OPP-MULTIBAGGERS-PHG-0001
@@ -69,51 +63,44 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 1.0
+    expected: 50.0
     met: null
-    metric: Variación del margen ajustado EBITA del FY 2027 frente al FY 2026
-    prediction: El margen ajustado EBITA del FY 2027 será al menos 1,0 punto porcentual
-      superior al margen ajustado EBITA del FY 2026.
-    unit: punto porcentual
+    metric: Variación interanual del margen bruto en FY 2027
+    prediction: En FY 2027, el margen bruto anual será al menos 50 puntos básicos
+      superior al de FY 2026 y el flujo de caja libre anual será de al menos €1.200
+      millones.
+    unit: puntos básicos
   priority: critical
   probability: 0.5
-  rationale: La tesis busca comprobar si la reciente mejora de margen puede mantenerse.
-    Un avance verificable exige que el margen ajustado EBITA anual mejore respecto
-    al FY 2026 y que el resultado no se limite a una mejora transitoria. El contexto
-    no incluye cifras de margen ni evidencia sobre la calidad de esa mejora, de modo
-    que la predicción es una prueba futura, no una conclusión.
-  review_trigger: Dejar de creerla al publicarse los resultados del FY 2027 si el
-    margen ajustado EBITA no supera en al menos 1,0 punto porcentual el del FY 2026;
-    también si la mejora del primer semestre se revierte en el segundo.
+  rationale: Si las mejoras de costes, mezcla de productos y ejecución operativa que
+    respaldaron el avance reciente del margen bruto son sostenibles, deberían reflejarse
+    en un margen bruto estable o creciente y en conversión de caja. La serie proporcionada
+    no permite establecer que esa mejora sea estructural ni verificar sus causas.
+  review_trigger: Dejar de creerla al publicarse los resultados de FY 2027 si se incumple
+    cualquiera de los dos umbrales, o antes si Philips reduce su previsión anual de
+    flujo de caja libre por debajo de €1.200 millones.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-PHG-0001
-  statement: Philips sostendrá y ampliará la mejora de rentabilidad operativa mediante
-    conversión del crecimiento de ventas en margen, en lugar de depender únicamente
-    de reducciones de costes puntuales.
+  statement: La mejora del margen bruto se sostendrá durante FY 2027 y contribuirá
+    a generar flujo de caja libre significativo.
   status: ACTIVE
   ticker: PHG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado del FY 2027 es cero o negativo.
+  - condition: La deuda neta al cierre de FY 2027 supera €1.000 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda financiera bruta supera al efectivo y equivalentes al cierre
-      del FY 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La caja neta positiva depende de una reclasificación contable o de
-      partidas excluidas de la definición explícita.
+  - condition: Philips registra deuda neta positiva durante FY 2027 y atribuye el
+      aumento principalmente a flujo de caja operativo insuficiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado del FY 2027 es cero o negativo.
-  - La deuda financiera bruta supera al efectivo y equivalentes al cierre del FY 2027.
-  - La caja neta positiva depende de una reclasificación contable o de partidas excluidas
-    de la definición explícita.
+  - La deuda neta al cierre de FY 2027 supera €1.000 millones.
+  - Philips registra deuda neta positiva durante FY 2027 y atribuye el aumento principalmente
+    a flujo de caja operativo insuficiente.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-PHG-0001
   opportunity_id: OPP-MULTIBAGGERS-PHG-0001
@@ -121,83 +108,76 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 0.0
+    expected: 1000.0
     met: null
-    metric: Flujo de caja libre del FY 2027
-    prediction: En los resultados del FY 2027, Philips reportará flujo de caja libre
-      positivo y caja neta positiva al cierre del ejercicio, calculada como efectivo
-      y equivalentes menos deuda financiera bruta.
-    unit: euros; estrictamente positivo
-  priority: critical
+    metric: Deuda neta al cierre de FY 2027
+    prediction: Al 31 de diciembre de 2027, la deuda neta de Philips será igual o
+      inferior a €1.000 millones; un valor negativo se interpreta como caja neta.
+    unit: millones de euros o menos
+  priority: important
   probability: 0.5
-  rationale: 'El endeudamiento neto descrito al 2026-09-30 era negativo en términos
-    de caja neta. Eso limita la tesis de desapalancamiento: la cuestión comprobable
-    es si la generación de caja evita que la posición neta vuelva a deuda. La caja
-    libre positiva también permitiría distinguir una mejora financiera respaldada
-    por efectivo de una mejora contable.'
-  review_trigger: Dejar de creerla si la publicación de resultados del FY 2027 muestra
-    flujo de caja libre no positivo o deuda financiera bruta superior al efectivo
-    y equivalentes.
+  rationale: La serie reportada muestra deuda neta negativa, compatible con una posición
+    de caja neta. Si el flujo de caja libre se sostiene, esa posición debería mantenerse;
+    un deterioro marcado podría indicar que la mejora de caja no es duradera o que
+    las necesidades de inversión y otros usos de fondos son mayores de lo esperado.
+  review_trigger: Dejar de creerla cuando se publiquen los estados financieros de
+    FY 2027 si la deuda neta supera €1.000 millones, o antes si la empresa anuncia
+    una financiación de deuda que lleve previsiblemente a superar ese umbral.
   secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-PHG-0001
   - H2-OPP-MULTIBAGGERS-PHG-0001
-  statement: Philips generará caja libre positiva y conservará una posición de caja
-    neta al cierre del FY 2027; por tanto, la prueba de reducción de endeudamiento
-    será preservar esa posición, no asumir que existe deuda neta positiva que deba
-    amortizarse.
+  statement: Philips conservará una posición financiera neta sólida y no dependerá
+    de aumentar sustancialmente la deuda para financiar sus operaciones.
   status: ACTIVE
   ticker: PHG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total acumulado de PHG menos el del índice de referencia
-      es inferior a 10 puntos porcentuales al 2028-12-02.
+  - condition: La rentabilidad total acumulada de PHG en euros no supera la del MSCI
+      World Health Care en euros por al menos 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Al 2028-03-31, Philips no cumple H1 o H2 y, pese a ello, la diferencia
-      de rendimiento no alcanza 10 puntos porcentuales.
+  - condition: La rentabilidad total de PHG es inferior a la del índice de referencia
+      mientras no se cumplen los objetivos operativos y financieros de H1 y H2.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total acumulado de PHG menos el del índice de referencia es inferior
-    a 10 puntos porcentuales al 2028-12-02.
-  - Al 2028-03-31, Philips no cumple H1 o H2 y, pese a ello, la diferencia de rendimiento
-    no alcanza 10 puntos porcentuales.
+  - La rentabilidad total acumulada de PHG en euros no supera la del MSCI World Health
+    Care en euros por al menos 5 puntos porcentuales.
+  - La rentabilidad total de PHG es inferior a la del índice de referencia mientras
+    no se cumplen los objetivos operativos y financieros de H1 y H2.
   horizon: largo
   id: H4-OPP-MULTIBAGGERS-PHG-0001
   opportunity_id: OPP-MULTIBAGGERS-PHG-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-02'
-    expected: 10.0
+    deadline: '2028-12-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento total acumulado de PHG menos rendimiento total del STOXX Europe
-      600 Health Care
-    prediction: Entre el 2026-12-02 y el 2028-12-02, el rendimiento total de PHG,
-      incluidos dividendos y expresado en euros, superará en al menos 10 puntos porcentuales
-      al del índice STOXX Europe 600 Health Care, medido también en euros.
-    unit: puntos porcentuales
-  priority: important
+    metric: Rentabilidad total acumulada de PHG menos rentabilidad total del MSCI
+      World Health Care
+    prediction: Entre el 31 de diciembre de 2026 y el 31 de diciembre de 2028, la
+      rentabilidad total de PHG en euros, incluidos dividendos y ajustada por desdoblamientos,
+      superará en al menos 5 puntos porcentuales la del índice MSCI World Health Care
+      en euros.
+    unit: puntos porcentuales como mínimo
+  priority: informational
   probability: 0.5
-  rationale: 'El contexto no aporta valoración, precio objetivo, retornos sobre capital
-    ni evidencia de que el mercado esté subestimando la recuperación. Por ello, la
-    tesis de mercado se formula como una predicción relativa y condicional: la confirmación
-    operativa y financiera debería acompañarse de un rendimiento superior a un índice
-    sectorial comparable.'
-  review_trigger: Dejar de creerla si al 2028-12-02 la rentabilidad total relativa
-    es inferior a 10 puntos porcentuales; reducir la convicción al publicarse el FY
-    2027 si no se cumplen H1 o H2.
+  rationale: Si Philips demuestra que el margen bruto y el flujo de caja libre pueden
+    sostenerse mientras recupera crecimiento, el mercado podría reconocer una mejor
+    calidad de beneficios y reducir el descuento asociado a la falta de crecimiento
+    visible. Esta hipótesis no presupone que la valoración actual sea atractiva, ya
+    que el paquete no incluye precio, múltiplos ni expectativas de mercado.
+  review_trigger: Dejar de creerla el 31 de diciembre de 2028 si PHG no supera al
+    índice de referencia por al menos 5 puntos porcentuales; reevaluar antes si Philips
+    retira sus objetivos financieros por deterioro operativo.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-PHG-0001
   - H2-OPP-MULTIBAGGERS-PHG-0001
-  - H3-OPP-MULTIBAGGERS-PHG-0001
-  statement: Si Philips cumple las pruebas de crecimiento, margen y caja, la acción
-    superará al sector europeo de salud; esta hipótesis somete a prueba si el mercado
-    acaba reconociendo la recuperación, sin dar por demostrada una infravaloración
-    actual.
+  statement: La combinación de crecimiento rentable y generación de caja se traducirá
+    en una rentabilidad bursátil superior a la del sector sanitario global.
   status: ACTIVE
   ticker: PHG
   version: 1
