@@ -1,21 +1,27 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La suma de los flujos de caja operativos de los segmentos distintos
-      de Exploración y Producción cae interanualmente en dos o más trimestres de 2027.
+  - condition: La producción total de hidrocarburos de 2027 crece menos del 2% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no publica información suficiente para calcular la métrica
-      comparable; en ese caso, la hipótesis queda sin confirmar.
+  - condition: La empresa no publica datos comparables suficientes para determinar
+      el cambio interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento reportado depende de adquisiciones y la producción orgánica
+      no aumenta frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La suma de los flujos de caja operativos de los segmentos distintos de Exploración
-    y Producción cae interanualmente en dos o más trimestres de 2027.
-  - La empresa no publica información suficiente para calcular la métrica comparable;
-    en ese caso, la hipótesis queda sin confirmar.
+  - La producción total de hidrocarburos de 2027 crece menos del 2% frente a 2026.
+  - La empresa no publica datos comparables suficientes para determinar el cambio
+    interanual.
+  - El crecimiento reportado depende de adquisiciones y la producción orgánica no
+    aumenta frente a 2026.
   horizon: medio
   id: H1-OPP-MB-TTE
   opportunity_id: OPP-MB-TTE
@@ -23,47 +29,50 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 2.0
     met: null
-    metric: Trimestres de 2027 sin descenso interanual de la suma de flujos de caja
-      operativos de segmentos distintos de Exploración y Producción
-    prediction: En al menos tres de los cuatro trimestres de 2027, la suma de los
-      flujos de caja operativos de los segmentos distintos de Exploración y Producción
-      no caerá interanualmente, según la información segmentaria comparable que publique
+    metric: crecimiento interanual de producción total de hidrocarburos
+    prediction: En el ejercicio 2027, la producción anual total de hidrocarburos aumentará
+      al menos un 2% frente a 2026, según las métricas comparables publicadas por
       la empresa.
-    unit: trimestres de 4
+    unit: '%'
   priority: important
   probability: 0.5
-  rationale: La empresa opera en exploración y producción, LNG, electricidad integrada,
-    refinación y comercialización. Esa combinación podría compensar variaciones entre
-    segmentos, pero la información disponible no demuestra que ya lo haga; la hipótesis
-    se comprobará con resultados segmentarios publicados.
-  review_trigger: Dejar de creerla si los informes trimestrales de 2027 muestran caídas
-    interanuales en esa suma en dos trimestres consecutivos.
+  rationale: El crecimiento de producción puede sostener volúmenes y flujo operativo
+    incluso cuando los precios de los hidrocarburos o la mezcla de ventas presionan
+    los ingresos. La hipótesis debe verificarse con volúmenes reportados, separándolos
+    de los efectos de precio y tipo de cambio.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    de producción inferior al 2% frente a 2026, o si la empresa identifica una reducción
+    estructural de su objetivo de producción.
   secondary_hypotheses: []
-  statement: La integración de las actividades de TotalEnergies permitirá que la generación
-    de caja operativa de sus negocios integrados amortigüe la volatilidad de Exploración
-    y Producción.
+  statement: TotalEnergies mantendrá crecimiento operativo de producción en 2027,
+    señal de resiliencia del negocio pese a la caída de ingresos observada entre FY2022
+    y FY2025.
   status: ACTIVE
   ticker: TTE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-12-31 resulta inferior al 90% del último FCF TTM
-      divulgado a 2026-12-02.
+  - condition: El flujo de caja libre de 2027 es inferior a €10.000 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa cambia la definición de FCF y no ofrece una conciliación
-      que permita compararlo con la base.
+  - condition: La ratio de endeudamiento neto supera el 15% al cierre de 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El cumplimiento del umbral de FCF depende de una reducción de inversión
+      que la empresa clasifique como aplazamiento, no como eficiencia o priorización
+      sostenible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-12-31 resulta inferior al 90% del último FCF TTM divulgado
-    a 2026-12-02.
-  - La empresa cambia la definición de FCF y no ofrece una conciliación que permita
-    compararlo con la base.
+  - El flujo de caja libre de 2027 es inferior a €10.000 millones.
+  - La ratio de endeudamiento neto supera el 15% al cierre de 2027.
+  - El cumplimiento del umbral de FCF depende de una reducción de inversión que la
+    empresa clasifique como aplazamiento, no como eficiencia o priorización sostenible.
   horizon: medio
   id: H2-OPP-MB-TTE
   opportunity_id: OPP-MB-TTE
@@ -71,46 +80,56 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 90.0
+    expected: 10000.0
     met: null
-    metric: FCF TTM al 2027-12-31 como porcentaje de la última cifra TTM disponible
-      a 2026-12-02
-    prediction: El FCF TTM publicado para el periodo de doce meses terminado el 2027-12-31
-      será al menos el 90% del último FCF TTM divulgado por la empresa a 2026-12-02,
-      calculado con la misma definición y moneda.
-    unit: porcentaje mínimo
+    metric: FCF anual de 2027 y ratio de endeudamiento neto al cierre de 2027
+    prediction: En 2027, el flujo de caja libre anual —flujo de caja operativo menos
+      inversiones de capital, usando una definición consistente de la empresa— será
+      de al menos €10.000 millones y la ratio de endeudamiento neto no superará el
+      15% al cierre del ejercicio.
+    unit: millones de euros de FCF como mínimo; endeudamiento neto máximo del 15%
   priority: critical
   probability: 0.5
-  rationale: La evidencia proporcionada indica que la recuperación del FCF TTM coexiste
-    con descensos en los dos ejercicios fiscales previos citados. Por ello, la persistencia
-    del flujo de caja libre es una condición verificable de la tesis, no un resultado
-    asegurado.
-  review_trigger: Dejar de creerla cuando una publicación oficial informe un FCF TTM
-    inferior al umbral del 90%, o cuando la comparación deje de ser reproducible por
-    falta de conciliación.
+  rationale: Un flujo de caja operativo suficiente para cubrir inversión de capital
+    reduce la necesidad de aumentar deuda neta para sostener el negocio. Sin embargo,
+    el FCF depende de precios, mezcla, capital circulante y desembolsos de inversión,
+    por lo que el resultado debe evaluarse junto con esos factores y no atribuirse
+    automáticamente a mejoras operativas.
+  review_trigger: Dejar de creerla cuando los resultados de 2027 reporten FCF inferior
+    a €10.000 millones o endeudamiento neto superior al 15%; también si la empresa
+    revisa al alza sus necesidades de inversión financiadas con deuda.
   secondary_hypotheses:
   - H1-OPP-MB-TTE
-  statement: La recuperación reciente del FCF TTM podrá sostenerse durante el siguiente
-    ciclo anual de reporte, sin una reversión material.
+  statement: La generación de caja de TotalEnergies seguirá financiando inversión
+    y distribuciones sin deteriorar materialmente su posición financiera durante 2027.
   status: ACTIVE
   ticker: TTE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La deuda neta al 2027-12-31 supera en más de un 10% la última cifra
-      divulgada a 2026-12-02.
+  - condition: El margen operativo ajustado de los segmentos de hidrocarburos mejora
+      menos de 1 punto porcentual frente a los doce meses terminados el 31 de diciembre
+      de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No existe una conciliación que permita comparar ambas cifras sobre
-      una base consistente.
+  - condition: La mejora de margen se explica íntegramente por precio o mezcla, sin
+      mejora observable en costes unitarios o eficiencia operativa.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La información publicada no permite calcular una comparación homogénea
+      entre ambos periodos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La deuda neta al 2027-12-31 supera en más de un 10% la última cifra divulgada
-    a 2026-12-02.
-  - No existe una conciliación que permita comparar ambas cifras sobre una base consistente.
+  - El margen operativo ajustado de los segmentos de hidrocarburos mejora menos de
+    1 punto porcentual frente a los doce meses terminados el 31 de diciembre de 2026.
+  - La mejora de margen se explica íntegramente por precio o mezcla, sin mejora observable
+    en costes unitarios o eficiencia operativa.
+  - La información publicada no permite calcular una comparación homogénea entre ambos
+    periodos.
   horizon: medio
   id: H3-OPP-MB-TTE
   opportunity_id: OPP-MB-TTE
@@ -118,77 +137,90 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 110.0
+    expected: 1.0
     met: null
-    metric: Deuda neta al 2027-12-31 como porcentaje de la última cifra divulgada
-      a 2026-12-02
-    prediction: La deuda neta reportada al 2027-12-31 no superará en más de un 10%
-      la última deuda neta divulgada por TotalEnergies a 2026-12-02, usando la misma
-      definición.
-    unit: porcentaje máximo
+    metric: variación del margen operativo ajustado de hidrocarburos
+    prediction: En los doce meses terminados el 31 de diciembre de 2027, el margen
+      operativo ajustado de los segmentos de hidrocarburos será al menos 1 punto porcentual
+      superior al de los doce meses terminados el 31 de diciembre de 2026, y la empresa
+      publicará una conciliación de los principales efectos de precio, volumen, mezcla
+      y costes.
+    unit: punto porcentual como mínimo
   priority: important
   probability: 0.5
-  rationale: Si la generación de caja se sostiene, debería limitar la necesidad de
-    financiar inversiones y distribuciones mediante mayor endeudamiento. Esta relación
-    es una predicción condicionada y debe contrastarse con deuda neta y FCF publicados,
-    sin presuponer un nivel actual no proporcionado.
-  review_trigger: Dejar de creerla en cuanto un informe oficial sitúe la deuda neta
-    por encima del umbral del 110% de la base, o si se rompe la comparabilidad sin
-    conciliación.
+  rationale: La expansión del margen bruto TTM puede reflejar mayor eficiencia, pero
+    también cambios en precios, productos o geografía. Para respaldar una tesis de
+    mejora del negocio, la rentabilidad operativa comparable debería avanzar y la
+    empresa debería permitir distinguir, al menos parcialmente, los efectos de volumen,
+    precio, mezcla y costes.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados de 2027 si el
+    margen comparable no mejora al menos 1 punto porcentual o si la compañía atribuye
+    el avance exclusivamente a factores de precio o mezcla.
   secondary_hypotheses:
+  - H1-OPP-MB-TTE
   - H2-OPP-MB-TTE
-  statement: La conversión de caja permitirá que la deuda neta no aumente de forma
-    sustancial durante 2027.
+  statement: La mejora de márgenes se traducirá en una mejora observable de la rentabilidad
+    operativa, y no será explicada únicamente por precios o mezcla favorables.
   status: ACTIVE
   ticker: TTE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de TotalEnergies supera la del STOXX Europe 600
-      en más de 0 puntos porcentuales durante el periodo definido.
+  - condition: El descuento relativo en EV/EBITDA no se reduce al menos 5 puntos porcentuales
+      frente al nivel calculado al 31 de diciembre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se pueden comparar ambas rentabilidades en euros con dividendos
-      reinvertidos y fechas de inicio y cierre coincidentes.
+  - condition: TotalEnergies pasa a cotizar con un descuento mayor que su descuento
+      inicial frente a la mediana de los comparables.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción aparente del descuento se debe exclusivamente a cambios
+      en la composición del grupo comparable o a diferencias metodológicas entre fechas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de TotalEnergies supera la del STOXX Europe 600 en más de
-    0 puntos porcentuales durante el periodo definido.
-  - No se pueden comparar ambas rentabilidades en euros con dividendos reinvertidos
-    y fechas de inicio y cierre coincidentes.
-  horizon: medio
+  - El descuento relativo en EV/EBITDA no se reduce al menos 5 puntos porcentuales
+    frente al nivel calculado al 31 de diciembre de 2026.
+  - TotalEnergies pasa a cotizar con un descuento mayor que su descuento inicial frente
+    a la mediana de los comparables.
+  - La reducción aparente del descuento se debe exclusivamente a cambios en la composición
+    del grupo comparable o a diferencias metodológicas entre fechas.
+  horizon: largo
   id: H4-OPP-MB-TTE
   opportunity_id: OPP-MB-TTE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 0.0
+    deadline: '2028-12-31'
+    expected: 5.0
     met: null
-    metric: Rentabilidad total de TotalEnergies menos rentabilidad total del STOXX
-      Europe 600
-    prediction: La rentabilidad total de la acción de TotalEnergies, incluidos dividendos,
-      entre 2026-12-02 y 2027-12-02 será inferior o igual a la rentabilidad total
-      del STOXX Europe 600 en el mismo periodo, calculada en euros.
-    unit: puntos porcentuales o menos
+    metric: reducción del descuento de EV/EBITDA frente a la mediana de comparables
+    prediction: Para el 31 de diciembre de 2028, el descuento de TotalEnergies frente
+      a la mediana de Shell, BP y Equinor en EV/EBITDA de los próximos doce meses
+      será al menos 5 puntos porcentuales menor que el descuento observado el 31 de
+      diciembre de 2026, usando la misma fuente y metodología.
+    unit: puntos porcentuales como mínimo
   priority: informational
   probability: 0.5
-  rationale: La información disponible no cuantifica retornos sobre capital, penetración
-    de mercados ni una ventaja competitiva durable; además, la recuperación del FCF
-    TTM coincide con descensos en ejercicios anteriores. Por tanto, no hay base aportada
-    para predecir una revalorización relativa positiva.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la rentabilidad total
-    de TotalEnergies supera la del STOXX Europe 600; antes de esa fecha, la hipótesis
-    permanece abierta.
+  rationale: La visibilidad sobre volúmenes, márgenes y caja puede reducir la incertidumbre
+    sobre la capacidad de financiar reinversión y distribuciones, apoyando una valoración
+    relativa menos deprimida. La comparación solo será informativa si se mantiene
+    una metodología homogénea y se controla, en lo posible, por cambios en precios
+    de materias primas.
+  review_trigger: Dejar de creerla el 31 de diciembre de 2028 si la reducción del
+    descuento relativo es inferior a 5 puntos porcentuales, o antes si TotalEnergies
+    abandona sus objetivos de producción o disciplina de inversión que sustentan la
+    tesis.
   secondary_hypotheses:
+  - H1-OPP-MB-TTE
   - H2-OPP-MB-TTE
   - H3-OPP-MB-TTE
-  statement: La acción de TotalEnergies no obtendrá una rentabilidad total superior
-    a la del mercado amplio europeo durante los próximos doce meses, al no existir
-    evidencia suficiente para afirmar que el mercado subestima la compañía.
+  statement: Si TotalEnergies confirma crecimiento operativo y generación de caja,
+    su descuento de valoración frente a grandes compañías petroleras integradas europeas
+    se reducirá.
   status: ACTIVE
   ticker: TTE
   version: 1

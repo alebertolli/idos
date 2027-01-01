@@ -1,0 +1,28 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia temporal inconsistente'
+- 'Market error: No validado: existe un rango de consenso, pero no evidencia suficiente
+  para comparar expectativas implícitas con una valoración fundamental independiente.'
+- 'Thesis: TJX opera un modelo minorista off-price de indumentaria y hogar con cuatro
+  segmentos. El historial financiero suministrado muestra aumento de ingresos, beneficio
+  neto y FCF hasta el TTM terminado 2026'
+generated_at: '2026-12-31T22:35:10.111167-03:00'
+id: ass-0fd937da
+recommendation: REVIEW
+risks:
+- evidencia: Fechas del Research Intake Package y del resumen financiero.
+  riesgo: 'Inconsistencia de fechas: período financiero terminado 2026-10-31 y consenso
+    observado 2026-12-31 son posteriores al as_of del intake, 2026-10-26.'
+- evidencia: Campos no disponibles en el paquete financiero y el resumen de contexto.
+  riesgo: No hay datos suministrados de retorno sobre capital, inversión incremental,
+    penetración de mercado, cuota o guía prospectiva.
+- evidencia: StockAnalysis statistics, período TTM terminado 2026-10-31.
+  riesgo: La fila de cobertura de intereses reporta 0, pero no se suministra gasto
+    por intereses que permita verificar o interpretar ese valor.
+- evidencia: StockAnalysis financials, período Current terminado 2026-10-31.
+  riesgo: La deuda neta reportada es negativa en caja neta según el campo net_cash_history,
+    pero no se valida un múltiplo deuda neta/EBITDA con inputs compatibles autorizados.
+score: 62
+status: COMPLETED
+version: '3.0'

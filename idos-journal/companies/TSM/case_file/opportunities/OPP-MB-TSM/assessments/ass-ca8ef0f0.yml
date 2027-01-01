@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido'
+- 'Market error: No validado: hay objetivos de analistas observados, pero falta evidencia
+  para concluir que la cotización esté mal valorada.'
+- 'Thesis: La evidencia financiera disponible muestra crecimiento de ingresos y mejora
+  reciente de margen bruto y FCF reportados, pero no basta para determinar la persistencia
+  de esos resultados, la rentabilidad'
+generated_at: '2026-12-31T22:43:41.854015-03:00'
+id: ass-ca8ef0f0
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, estados financieros y estadísticas, período terminado
+    2026-09-30; URLs consignadas en ratios_investigados.
+  riesgo: Las cifras de FCF, efectivo neto, deuda y resultados aparecen en escalas
+    o unidades reportadas que no se pueden conciliar con seguridad entre campos; limita
+    varios ratios.
+- evidencia: Campos geography, products y moat_description vacíos en el resumen financiero;
+    no se aportan fuentes específicas para estos aspectos.
+  riesgo: El paquete no documenta mercado direccionable, penetración, retornos sobre
+    capital, concentración de clientes, capacidad futura ni exposición geográfica
+    cuantificada.
+- evidencia: yfinance, historia de TSM, período 2025-10-31/2026-10-30.
+  riesgo: 'El impulso de precio observado no elimina la variabilidad: el paquete reporta
+    volatilidad a 90 días de 38.6311% y drawdown de 16.3997%.'
+score: 65
+status: COMPLETED
+version: '3.0'

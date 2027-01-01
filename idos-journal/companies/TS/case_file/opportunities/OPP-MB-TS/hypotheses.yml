@@ -1,145 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados de FY 2027 crecen menos de un 5% frente a
-      FY 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa que el crecimiento de ingresos, si lo hubiera,
-      se debe exclusivamente a precios, sin contribución positiva de volúmenes o mezcla.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos consolidados de FY 2027 crecen menos de un 5% frente a FY 2026.
-  - La compañía informa que el crecimiento de ingresos, si lo hubiera, se debe exclusivamente
-    a precios, sin contribución positiva de volúmenes o mezcla.
-  horizon: medio
-  id: H1-OPP-MB-TS
-  opportunity_id: OPP-MB-TS
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos consolidados de FY 2027 frente a FY
-      2026
-    prediction: Los ingresos consolidados de FY 2027 serán al menos un 5% superiores
-      a los de FY 2026 y los informes de resultados mostrarán una contribución positiva
-      de los volúmenes o de la mezcla de productos.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La tesis favorable requiere que los ingresos vuelvan a crecer. La información
-    disponible muestra ingresos TTM inferiores a los de FY 2025, pero no permite identificar
-    si la brecha refleja volúmenes, precios o mezcla de productos; por ello, la recuperación
-    es una hipótesis pendiente de validar, no una tendencia confirmada.
-  review_trigger: Dejar de creerla cuando Tenaris publique los resultados de FY 2027
-    si no alcanza el crecimiento mínimo del 5%; también se abandonará antes si la
-    compañía anuncia una revisión que descarte una recuperación de volúmenes para
-    el conjunto de FY 2027.
-  secondary_hypotheses: []
-  statement: Tenaris recuperará crecimiento de ingresos durante el ejercicio fiscal
-    2027, sin que esa recuperación dependa únicamente de aumentos de precios.
-  status: ACTIVE
-  ticker: TS
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF de FY 2027 es cero o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto de FY 2027 es inferior al 35%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF de FY 2027 es cero o negativo.
-  - El margen bruto de FY 2027 es inferior al 35%.
-  horizon: medio
-  id: H2-OPP-MB-TS
-  opportunity_id: OPP-MB-TS
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 35.0
-    met: null
-    metric: Margen bruto de FY 2027
-    prediction: En FY 2027, el FCF será positivo y el margen bruto anual será de al
-      menos 35%.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: La evidencia disponible confirma FCF TTM positivo y margen bruto TTM
-    de 38,54%, pero no aporta una serie temporal suficiente para demostrar su sostenibilidad
-    ni los requisitos de reinversión. La hipótesis es que la recuperación de actividad
-    no exigirá descuentos o costos adicionales que erosionen materialmente la rentabilidad.
-  review_trigger: Dejar de creerla si los resultados de FY 2027 muestran FCF no positivo
-    o margen bruto inferior al 35%; si un informe trimestral publica FCF negativo,
-    tratarlo como alerta y reevaluar, sin considerarlo por sí solo prueba definitiva
-    por posibles efectos estacionales.
-  secondary_hypotheses:
-  - H1-OPP-MB-TS
-  statement: Tenaris mantendrá una generación de flujo de caja libre positiva y un
-    margen bruto cercano o superior al nivel TTM actualmente indicado, incluso durante
-    la recuperación de ingresos.
-  status: ACTIVE
-  ticker: TS
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón corriente al cierre de FY 2027 es inferior a 2,0x.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las inversiones de capital de FY 2027 caen más de un 20% frente a FY
-      2026, lo que indicaría que la liquidez se preservó mediante una reducción sustancial
-      de la reinversión.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón corriente al cierre de FY 2027 es inferior a 2,0x.
-  - Las inversiones de capital de FY 2027 caen más de un 20% frente a FY 2026, lo
-    que indicaría que la liquidez se preservó mediante una reducción sustancial de
-    la reinversión.
-  horizon: medio
-  id: H3-OPP-MB-TS
-  opportunity_id: OPP-MB-TS
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 2.0
-    met: null
-    metric: Razón corriente al cierre de FY 2027
-    prediction: La razón corriente publicada al cierre de FY 2027 será igual o superior
-      a 2,0x y las inversiones de capital de FY 2027 no serán más de un 20% inferiores
-      a las de FY 2026.
-    unit: x
-  priority: important
-  probability: 0.5
-  rationale: La liquidez corriente aportada es de 3,25x, lo que ofrece un colchón
-    frente a obligaciones de corto plazo. Sin datos sobre composición de activos corrientes,
-    deuda, vencimientos o inversión futura, esa cifra no basta para concluir que la
-    liquidez sea estructural; la predicción pone a prueba si se conserva un nivel
-    holgado.
-  review_trigger: Dejar de creerla cuando se publiquen los estados financieros de
-    FY 2027 si se incumple cualquiera de los dos umbrales; revisar antes si la compañía
-    anuncia recortes de inversión de capital superiores al 20% frente a FY 2026.
-  secondary_hypotheses:
-  - H2-OPP-MB-TS
-  statement: La liquidez corriente de Tenaris seguirá siendo superior a 2,0x al cierre
-    de FY 2027, sin que ello requiera un deterioro material de la inversión productiva.
-  status: ACTIVE
-  ticker: TS
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de TS menos el rendimiento total de MSCI World
       Energy es inferior a 5 puntos porcentuales en el período indicado.
     metric: ''
@@ -188,6 +49,142 @@ hypotheses:
   statement: La acción de Tenaris tendrá un rendimiento total superior al de un índice
     amplio de compañías energéticas durante los próximos doce meses, si la recuperación
     operativa se traduce en crecimiento y FCF positivo.
+  status: ACTIVE
+  ticker: TS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos consolidados de 2027 crecen menos del 5% frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los ingresos de 2027 disminuyen frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos consolidados de 2027 crecen menos del 5% frente a 2026.
+  - Los ingresos de 2027 disminuyen frente a 2026.
+  horizon: medio
+  id: H1-OPP-MB-TS
+  opportunity_id: OPP-MB-TS
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 5.0
+    met: null
+    metric: crecimiento interanual de ingresos consolidados de 2027
+    prediction: En los estados financieros de 2027 publicados antes del 2028-03-31,
+      los ingresos consolidados en dólares serán al menos un 5% superiores a los de
+      2026.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La exposición de Tenaris a tubulares para energía vincula sus ventas
+    con la actividad del sector. La tesis identifica esa demanda como un motor clave,
+    pero la información disponible no demuestra que el mercado esté subestimando su
+    evolución; por ello, esta hipótesis se probará con el crecimiento efectivamente
+    reportado.
+  review_trigger: Dejar de creerla cuando Tenaris publique sus resultados de 2027,
+    o el 2028-03-31 si no los ha publicado antes.
+  secondary_hypotheses: []
+  statement: La demanda de productos tubulares y servicios de Tenaris permitirá que
+    sus ingresos consolidados en 2027 crezcan al menos un 5% frente a 2026, medidos
+    en dólares estadounidenses.
+  status: ACTIVE
+  ticker: TS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La conversión de EBITDA a flujo de caja libre de 2027 es inferior al
+      60%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El flujo de caja libre de 2027 es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La conversión de EBITDA a flujo de caja libre de 2027 es inferior al 60%.
+  - El flujo de caja libre de 2027 es negativo.
+  horizon: medio
+  id: H2-OPP-MB-TS
+  opportunity_id: OPP-MB-TS
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 60.0
+    met: null
+    metric: flujo de caja libre dividido por EBITDA en 2027
+    prediction: Para el ejercicio 2027, el flujo de caja libre —flujo de efectivo
+      de actividades operativas menos inversiones en propiedades, planta y equipo—
+      dividido por el EBITDA reportado será igual o superior al 60%.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La tesis depende de que la rentabilidad de los productos y servicios
+    sostenga la generación de caja y financie la reinversión. La información disponible
+    no permite validar esa conversión ni los retornos incrementales sobre capital,
+    de modo que el flujo de caja reportado será una prueba directa de la parte financiera
+    de la tesis.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales de 2027,
+    o el 2028-03-31 si no se han publicado antes.
+  secondary_hypotheses:
+  - H1-OPP-MB-TS
+  statement: Tenaris convertirá una proporción sustancial de su EBITDA en flujo de
+    caja libre durante 2027, manteniendo una conversión de al menos el 60%.
+  status: ACTIVE
+  ticker: TS
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de TS supera la del índice por menos de 10 puntos
+      porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de TS es igual o inferior a la del índice.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de TS supera la del índice por menos de 10 puntos porcentuales.
+  - La rentabilidad total de TS es igual o inferior a la del índice.
+  horizon: medio
+  id: H3-OPP-MB-TS
+  opportunity_id: OPP-MB-TS
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 10.0
+    met: null
+    metric: rentabilidad total acumulada de TS menos rentabilidad total acumulada
+      del MSCI World Energy Net Return USD
+    prediction: La rentabilidad total de TS, incluidos dividendos y ajustada por distribuciones,
+      entre los cierres del 2026-12-31 y el 2028-12-31 superará en al menos 10 puntos
+      porcentuales la rentabilidad total del MSCI World Energy Net Return USD durante
+      el mismo intervalo.
+    unit: puntos porcentuales mínimos
+  priority: informational
+  probability: 0.5
+  rationale: El impulso de cotización observado en los 12 meses previos al corte no
+    demuestra por sí mismo que exista una oportunidad de valoración. Esta hipótesis
+    somete la posible revalorización a una comparación futura y explícita con un referente
+    sectorial; el crecimiento de ingresos y la conversión de caja ofrecerían respaldo
+    fundamental, pero no garantizan el resultado bursátil.
+  review_trigger: Dejar de creerla el 2028-12-31 al cierre de mercado, o antes si
+    Tenaris anuncia una reducción permanente de dividendos junto con un deterioro
+    material de sus perspectivas de negocio.
+  secondary_hypotheses:
+  - H1-OPP-MB-TS
+  - H2-OPP-MB-TS
+  statement: Desde el cierre del 2026-12-31 hasta el 2028-12-31, las acciones de Tenaris
+    (TS, NYSE) obtendrán una rentabilidad total en dólares superior en al menos 10
+    puntos porcentuales a la del índice MSCI World Energy Net Return USD.
   status: ACTIVE
   ticker: TS
   version: 1

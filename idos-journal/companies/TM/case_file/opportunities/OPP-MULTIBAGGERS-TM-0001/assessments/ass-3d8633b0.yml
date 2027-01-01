@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: el consenso está por encima
+  de la cotización, pero el paquete no aporta método ni inputs suficientes para estimar
+  valor intrínseco.'
+- 'Thesis: La tesis a contrastar es que Toyota pueda sostener crecimiento de ingresos
+  y convertir escala comercial en rentabilidad y flujo de caja; el paquete muestra
+  crecimiento histórico de ingresos, pero FCF '
+generated_at: '2026-12-31T22:37:18.625990-03:00'
+id: ass-3d8633b0
+recommendation: REVIEW
+risks:
+- implicacion: La variabilidad y el signo del FCF limitan la evidencia de conversión
+    de beneficios en caja.
+  riesgo: El FCF TTM figura negativo en las observaciones financieras; la serie histórica
+    también muestra resultados negativos en FY2025, FY2024 y FY2023 (stockanalysis.com,
+    períodos terminados 2026-09-30, 2025-03-31, 2024-03-31 y 2023-03-31).
+- implicacion: La serie reciente no confirma una expansión sostenida del margen.
+  riesgo: El margen bruto reportado pasa de 19.92% en FY2025 a 16.71% en FY2026 y
+    16.93% TTM (stockanalysis.com, períodos terminados 2025-03-31, 2026-03-31 y 2026-09-30).
+- implicacion: No se puede concluir sobre capacidad de servicio de deuda con estos
+    campos tal como están presentados.
+  riesgo: La cobertura de intereses reportada como 0x y la deuda neta reportada negativa
+    en la serie de net_cash requieren aclarar definiciones antes de interpretarlas
+    (stockanalysis.com, período terminado 2026-09-30).
+- implicacion: Esos elementos permanecen como diligencia pendiente para evaluar calidad
+    y durabilidad del crecimiento.
+  riesgo: El paquete no contiene información suficiente sobre mercado direccionable,
+    penetración, retornos sobre capital, reinversión, gobierno corporativo ni erosión
+    competitiva.
+score: 66.99
+status: COMPLETED
+version: '3.0'

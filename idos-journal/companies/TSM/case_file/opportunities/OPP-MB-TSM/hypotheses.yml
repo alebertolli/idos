@@ -54,131 +54,164 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos del trimestre comparable aumentan menos del 5% interanual.
+  - condition: El crecimiento interanual de ingresos reportados en dólares para 2027
+      es inferior al 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos trimestres consecutivos publicados muestran ingresos interanuales
-      iguales o inferiores.
+  - condition: La empresa informa que la comparación anual está impulsada principalmente
+      por efectos de divisa, adquisiciones u otros factores no comparables, y el crecimiento
+      comparable queda por debajo del 15%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos del trimestre comparable aumentan menos del 5% interanual.
-  - Dos trimestres consecutivos publicados muestran ingresos interanuales iguales
-    o inferiores.
+  - El crecimiento interanual de ingresos reportados en dólares para 2027 es inferior
+    al 15%.
+  - La empresa informa que la comparación anual está impulsada principalmente por
+    efectos de divisa, adquisiciones u otros factores no comparables, y el crecimiento
+    comparable queda por debajo del 15%.
   horizon: medio
   id: H1-OPP-MB-TSM
   opportunity_id: OPP-MB-TSM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 15.0
     met: null
-    metric: crecimiento interanual de ingresos trimestrales
-    prediction: En el informe que cubra el trimestre finalizado más próximo al 2027-12-02,
-      los ingresos trimestrales serán al menos un 5% superiores a los del mismo trimestre
-      del año anterior.
-    unit: '%'
-  priority: important
+    metric: Crecimiento interanual de ingresos consolidados de 2027 en USD
+    prediction: Los ingresos consolidados de 2027, medidos en dólares estadounidenses,
+      superarán en al menos un 15% los de 2026. La comparación se realizará con cifras
+      anuales reportadas y, si la empresa publica una serie comparable, con ajustes
+      de divisa constantes.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La empresa fabrica, empaqueta y prueba semiconductores, pero la evidencia
-    disponible no cuantifica demanda, capacidad ni utilización. Por tanto, esta es
-    una hipótesis de continuidad del negocio, no una conclusión respaldada por datos
-    de demanda específicos.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos publicados antes
-    del 2027-12-31 registran ingresos interanuales iguales o inferiores.
+  rationale: La evidencia disponible indica crecimiento de ingresos, pero no demuestra
+    su persistencia ni permite separar crecimiento estructural de efectos cíclicos
+    o de divisas. La hipótesis plantea que la demanda de sus servicios sostendrá el
+    crecimiento en el próximo ejercicio completo.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del cuarto trimestre
+    de 2027 o antes del 2028-03-31, el crecimiento anual reportado es inferior al
+    15% o la empresa reduce su perspectiva de crecimiento para 2027 por debilidad
+    de demanda.
   secondary_hypotheses: []
-  statement: TSMC registrará crecimiento interanual de ingresos durante los próximos
-    cuatro trimestres publicados.
+  statement: TSMC mantendrá crecimiento comparable de ingresos durante 2027, apoyado
+    por demanda de nodos avanzados y servicios de fabricación.
   status: ACTIVE
   ticker: TSM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM al 2027-12-31 es igual o inferior al margen bruto
-      TTM del 2026-12-02.
+  - condition: El margen bruto anual reportado de 2027 es inferior al 55%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Una publicación trimestral muestra una caída del margen bruto TTM de
-      al menos 1 punto porcentual frente al nivel del 2026-12-02.
+  - condition: El FCF de 2027 es cero o negativo bajo la definición especificada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa cambia la clasificación o presentación de partidas de inversión
+      de modo que la comparación con 2026 no sea consistente y no ofrece una conciliación
+      verificable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM al 2027-12-31 es igual o inferior al margen bruto TTM del
-    2026-12-02.
-  - Una publicación trimestral muestra una caída del margen bruto TTM de al menos
-    1 punto porcentual frente al nivel del 2026-12-02.
+  - El margen bruto anual reportado de 2027 es inferior al 55%.
+  - El FCF de 2027 es cero o negativo bajo la definición especificada.
+  - La empresa cambia la clasificación o presentación de partidas de inversión de
+    modo que la comparación con 2026 no sea consistente y no ofrece una conciliación
+    verificable.
   horizon: medio
   id: H2-OPP-MB-TSM
   opportunity_id: OPP-MB-TSM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 1.0
+    deadline: '2028-03-31'
+    expected: 55.0
     met: null
-    metric: variación del margen bruto TTM frente al nivel del 2026-12-02
-    prediction: Al 2027-12-31, el margen bruto TTM reportado será al menos 1 punto
-      porcentual superior al margen bruto TTM correspondiente al 2026-12-02.
-    unit: puntos porcentuales
-  priority: important
+    metric: Margen bruto anual de 2027
+    prediction: 'En el ejercicio 2027, el margen bruto anual reportado será de al
+      menos 55% y el flujo de caja libre anual será positivo, usando una definición
+      consistente de FCF: flujo de caja operativo menos inversión en propiedad, planta
+      y equipo.'
+    unit: porcentaje mínimo; FCF anual además positivo
+  priority: critical
   probability: 0.5
-  rationale: La evidencia disponible indica que el margen bruto TTM supera el del
-    ejercicio fiscal 2025, aunque no identifica la causa ni demuestra sostenibilidad.
-    La hipótesis pone a prueba esa persistencia sin atribuirla a factores no documentados.
-  review_trigger: Dejar de creerla si una publicación trimestral antes del 2027-12-31
-    muestra que el margen bruto TTM cayó al menos 1 punto porcentual respecto del
-    nivel del 2026-12-02.
+  rationale: El contexto señala mejoras recientes del margen bruto y del FCF reportados,
+    pero no aporta suficiente información para determinar si son persistentes ni cuánto
+    capital requiere el crecimiento. La prueba exige que la mejora coexista con inversión
+    elevada y no dependa únicamente de partidas temporales.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
+    del 2028-03-31 muestran margen bruto inferior al 55% o FCF no positivo; también
+    si una reducción de la guía de margen o una revisión sustancial del plan de inversión
+    anticipa ese incumplimiento.
   secondary_hypotheses:
   - H1-OPP-MB-TSM
-  statement: La expansión reciente del margen bruto TTM persistirá y se ampliará modestamente.
+  statement: La mejora reciente del margen bruto y del flujo de caja libre se traducirá
+    en una conversión de caja y una rentabilidad operativa sostenidas durante 2027.
   status: ACTIVE
   ticker: TSM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de TSM no queda al menos 5 puntos porcentuales
-      por debajo del índice en la fecha objetivo.
+  - condition: La rentabilidad total de TSM queda igual o por debajo de la del SOX
+      en el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: TSM supera al índice en rendimiento total durante el período.
+  - condition: TSM supera al SOX, pero por menos de 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La comparación no puede calcularse de forma consistente por falta de
+      precios ajustados por dividendos o por cambios no conciliables en la serie del
+      índice.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de TSM no queda al menos 5 puntos porcentuales por debajo
-    del índice en la fecha objetivo.
-  - TSM supera al índice en rendimiento total durante el período.
+  - La rentabilidad total de TSM queda igual o por debajo de la del SOX en el periodo
+    definido.
+  - TSM supera al SOX, pero por menos de 10 puntos porcentuales.
+  - La comparación no puede calcularse de forma consistente por falta de precios ajustados
+    por dividendos o por cambios no conciliables en la serie del índice.
   horizon: medio
   id: H3-OPP-MB-TSM
   opportunity_id: OPP-MB-TSM
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
+    deadline: '2028-06-30'
+    expected: 10.0
     met: null
-    metric: rendimiento total relativo de TSM frente al índice Philadelphia Semiconductor
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de TSM,
-      expresado en dólares estadounidenses, quedará al menos 5 puntos porcentuales
-      por debajo del rendimiento total del índice Philadelphia Semiconductor.
-    unit: puntos porcentuales
-  priority: informational
+    metric: Rentabilidad total acumulada de TSM menos rentabilidad total acumulada
+      del SOX
+    prediction: Entre el cierre del 2026-12-31 y el 2028-06-30, la rentabilidad total
+      de TSM, incluyendo dividendos y expresada en dólares estadounidenses, superará
+      la rentabilidad total del SOX en al menos 10 puntos porcentuales.
+    unit: puntos porcentuales como mínimo
+  priority: important
   probability: 0.5
-  rationale: La evidencia disponible no permite determinar si las expectativas de
-    los analistas están equivocadas ni validar los supuestos de demanda, márgenes
-    o valoración. La hipótesis es una prueba de mercado prudente ante esa falta de
-    confirmación, no una afirmación de sobrevaloración demostrada.
-  review_trigger: Dejar de creerla al cierre del 2027-12-02 si la diferencia de rendimiento
-    total de TSM menos el del índice es superior a -5 puntos porcentuales.
-  secondary_hypotheses: []
-  statement: La acción de TSMC tendrá un rendimiento inferior al índice Philadelphia
-    Semiconductor durante los próximos doce meses.
+  rationale: La divergencia entre cotización y objetivos observados no prueba por
+    sí misma que exista un error de valoración, y el paquete no contiene una valoración
+    ni expectativas de mercado detalladas. Por ello, la hipótesis se formula como
+    una prueba de resultado relativo observable, no como una afirmación de infravaloración
+    intrínseca.
+  review_trigger: Dejar de creerla al 2028-06-30 si la rentabilidad total relativa
+    acumulada de TSM frente al SOX es inferior a 10 puntos porcentuales; hacerlo antes
+    si TSM presenta una caída relativa de al menos 15 puntos porcentuales frente al
+    SOX al cierre de dos trimestres consecutivos.
+  secondary_hypotheses:
+  - H1-OPP-MB-TSM
+  - H2-OPP-MB-TSM
+  statement: La acción de TSM obtendrá una rentabilidad total superior a la del índice
+    PHLX Semiconductor Sector (SOX) durante los 18 meses posteriores al corte, reflejando
+    una mejora relativa de expectativas operativas y no solo una divergencia puntual
+    entre cotización y objetivos observados.
   status: ACTIVE
   ticker: TSM
   version: 1

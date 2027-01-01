@@ -1,138 +1,165 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen bruto TTM publicado es inferior al 75,0% en la fecha objetivo.
+  - condition: Los ingresos por servicios reales de 2027 crecen menos de 5% frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos reportes consecutivos muestran un margen bruto trimestral inferior
-      al 73,0%.
+  - condition: La compañía no publica información suficiente para calcular una comparación
+      real homogénea; en ese caso, la predicción se considerará no verificada, no
+      confirmada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen bruto TTM publicado es inferior al 75,0% en la fecha objetivo.
-  - Dos reportes consecutivos muestran un margen bruto trimestral inferior al 73,0%.
+  - Los ingresos por servicios reales de 2027 crecen menos de 5% frente a 2026.
+  - La compañía no publica información suficiente para calcular una comparación real
+    homogénea; en ese caso, la predicción se considerará no verificada, no confirmada.
   horizon: medio
   id: H1-OPP-MB-TEO
   opportunity_id: OPP-MB-TEO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 75.0
+    deadline: '2028-03-31'
+    expected: 5.0
     met: null
-    metric: Margen bruto TTM
-    prediction: En la información financiera pública disponible al 2027-12-02, el
-      margen bruto de los últimos doce meses será igual o superior al 75,0%.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Variación interanual real de ingresos por servicios en el ejercicio fiscal
+      2027
+    prediction: En el ejercicio fiscal 2027, los ingresos por servicios, expresados
+      en pesos argentinos constantes y calculados con la metodología de inflación
+      reportada por la compañía, serán al menos un 5% superiores a los del ejercicio
+      fiscal 2026.
+    unit: '% mínimo frente a 2026'
+  priority: critical
   probability: 0.5
-  rationale: El margen bruto TTM reportado es de 77,44%, lo que ofrece una base observable
-    para evaluar si la economía de los servicios se mantiene. Sin datos suficientes
-    sobre penetración, precios, costos por país o ventaja competitiva, la hipótesis
-    se limita a la persistencia del margen y no presupone una mejora estructural.
-  review_trigger: Dejar de creerla si un reporte financiero publicado antes o en 2027-12-02
-    muestra margen bruto TTM inferior al 75,0%, o si dos reportes consecutivos muestran
-    margen bruto trimestral inferior al 73,0%.
+  rationale: La tesis plantea que el desempeño operativo podría respaldar la expansión
+    de valor, pero la información disponible no confirma el mecanismo de crecimiento
+    ni la evolución de la penetración. Esta hipótesis comprobará si el crecimiento
+    nominal supera la inflación usando cifras comparables y reportadas por la compañía;
+    no presupone que el crecimiento ya esté demostrado.
+  review_trigger: Dejar de creerla si los resultados auditados de 2027 muestran crecimiento
+    real de ingresos por servicios inferior a 5%, o si la compañía informa una caída
+    real en dos trimestres consecutivos de 2027.
   secondary_hypotheses: []
-  statement: Telecom Argentina sostendrá un margen bruto elevado durante los próximos
-    doce meses, consistente con la continuidad de su capacidad de prestar servicios
-    a escala.
+  statement: Telecom Argentina aumentará sus ingresos por servicios en términos reales
+    durante 2027, señal de que la demanda y la monetización de sus negocios pueden
+    sostener el crecimiento operativo.
   status: ACTIVE
   ticker: TEO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM publicado para el periodo objetivo es cero o negativo.
+  - condition: La razón deuda financiera neta/EBITDA al cierre de 2027 disminuye menos
+      de 0,3 veces frente al cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica datos suficientes para calcular FCF TTM comparable
-      y no puede conciliarse con sus estados financieros.
+  - condition: La mejora aparente depende de excluir obligaciones financieras o de
+      cambiar la definición de EBITDA respecto de 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La reducción de deuda se consigue mediante una emisión de acciones
+      que aumente en más de 5% el número de acciones en circulación frente al cierre
+      de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM publicado para el periodo objetivo es cero o negativo.
-  - La compañía no publica datos suficientes para calcular FCF TTM comparable y no
-    puede conciliarse con sus estados financieros.
+  - La razón deuda financiera neta/EBITDA al cierre de 2027 disminuye menos de 0,3
+    veces frente al cierre de 2026.
+  - La mejora aparente depende de excluir obligaciones financieras o de cambiar la
+    definición de EBITDA respecto de 2026.
+  - La reducción de deuda se consigue mediante una emisión de acciones que aumente
+    en más de 5% el número de acciones en circulación frente al cierre de 2026.
   horizon: medio
   id: H2-OPP-MB-TEO
   opportunity_id: OPP-MB-TEO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 0.0
+    deadline: '2028-03-31'
+    expected: 0.3
     met: null
-    metric: FCF TTM
-    prediction: El FCF acumulado de los últimos doce meses reportado para el periodo
-      que termine más cerca del 2027-12-02 será mayor que cero, usando la definición
-      de FCF de la compañía y conciliando cambios de definición si los hubiera.
-    unit: mayor que cero en la moneda de reporte
+    metric: Reducción de deuda financiera neta/EBITDA frente al cierre de 2026
+    prediction: Al cierre del ejercicio fiscal 2027, la razón deuda financiera neta/EBITDA
+      de los últimos doce meses será al menos 0,3 veces menor que la calculada al
+      cierre de 2026, usando definiciones consistentes de deuda y EBITDA.
+    unit: veces como mínimo
   priority: critical
   probability: 0.5
-  rationale: El paquete de research reporta FCF TTM positivo, pero también señala
-    que el FCF histórico ha sido volátil. La hipótesis pone a prueba si el resultado
-    reciente persiste, sin inferir que un único periodo pruebe una capacidad estable
-    de autofinanciar inversiones.
-  review_trigger: Dejar de creerla si un reporte publicado antes o en 2027-12-02 muestra
-    FCF TTM cero o negativo; también si cambios contables impiden determinar si el
-    FCF sigue siendo positivo.
+  rationale: La tesis identifica el endeudamiento como un riesgo central y plantea
+    que la generación de caja podría sostener la expansión de valor. La hipótesis
+    vincula esa generación con una mejora medible del apalancamiento; no asume que
+    el flujo de caja o la trayectoria de deuda ya sean suficientes.
+  review_trigger: Dejar de creerla si un reporte trimestral de 2027 muestra que la
+    razón deuda financiera neta/EBITDA supera la del cierre de 2026 y no se revierte
+    en el siguiente reporte, o definitivamente si no alcanza la reducción prevista
+    al publicar los resultados de 2027.
   secondary_hypotheses:
   - H1-OPP-MB-TEO
-  statement: La generación de flujo de caja libre de Telecom Argentina seguirá siendo
-    positiva en los doce meses terminados el 2027-12-02.
+  statement: La generación de caja de Telecom Argentina permitirá reducir su apalancamiento
+    neto durante 2027 sin depender de una dilución material de los accionistas.
   status: ACTIVE
   ticker: TEO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de TEO supera al índice por menos de 10 puntos
-      porcentuales en el periodo.
+  - condition: El múltiplo EV/EBITDA al cierre de 2028 es menos de 10% superior al
+      cierre de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: TEO obtiene un rendimiento total igual o inferior al del índice en
-      el periodo.
+  - condition: El múltiplo aumenta únicamente por una caída de EBITDA, en vez de por
+      un aumento del valor de empresa; esto no contará como confirmación de revaluación.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible calcular ambos múltiplos con una metodología homogénea
+      a partir de datos públicos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de TEO supera al índice por menos de 10 puntos porcentuales
-    en el periodo.
-  - TEO obtiene un rendimiento total igual o inferior al del índice en el periodo.
-  horizon: medio
+  - El múltiplo EV/EBITDA al cierre de 2028 es menos de 10% superior al cierre de
+    2026.
+  - El múltiplo aumenta únicamente por una caída de EBITDA, en vez de por un aumento
+    del valor de empresa; esto no contará como confirmación de revaluación.
+  - No es posible calcular ambos múltiplos con una metodología homogénea a partir
+    de datos públicos.
+  horizon: largo
   id: H3-OPP-MB-TEO
   opportunity_id: OPP-MB-TEO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2029-03-31'
     expected: 10.0
     met: null
-    metric: Rendimiento total relativo de TEO frente al MSCI Emerging Markets Index
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de TEO en
-      dólares estadounidenses, incluyendo distribuciones y ajustado por eventos corporativos,
-      superará en al menos 10 puntos porcentuales al rendimiento total del MSCI Emerging
-      Markets Index en dólares estadounidenses.
-    unit: puntos porcentuales de exceso de rendimiento
+    metric: Variación del múltiplo EV/EBITDA de los últimos doce meses
+    prediction: El múltiplo EV/EBITDA de los últimos doce meses al cierre de 2028
+      será al menos 10% superior al múltiplo calculado al cierre de 2026, usando el
+      mismo tratamiento de deuda, arrendamientos, acciones y conversión de moneda
+      en ambas fechas.
+    unit: '% mínimo frente al cierre de 2026'
   priority: important
   probability: 0.5
-  rationale: La tesis plantea que el mercado podría no reflejar plenamente la persistencia
-    del margen bruto y del FCF TTM positivo. Esa posible revaloración es una hipótesis,
-    no un hecho confirmado; el rendimiento de TEO también puede verse afectado por
-    riesgo país, tipo de cambio, liquidez y otros factores ajenos a la operación.
-  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rendimiento total
-    frente al índice es inferior a 10 puntos porcentuales; retirar la tesis antes
-    si se falsan H1 o H2.
+  rationale: La tesis considera una posible expansión de valor, pero el contexto disponible
+    no permite determinar si la valoración descuenta demasiado o demasiado poco crecimiento.
+    Una mejora sostenida de ingresos y una reducción del apalancamiento podrían disminuir
+    la percepción de riesgo y respaldar una revaluación; esa relación causal es una
+    hipótesis a comprobar, no un hecho establecido.
+  review_trigger: Dejar de creerla si, al cierre de 2028, el múltiplo homogéneo es
+    igual o inferior al de cierre de 2026; la evaluación final se realizará al publicarse
+    la información financiera de cierre de 2028.
   secondary_hypotheses:
   - H1-OPP-MB-TEO
   - H2-OPP-MB-TEO
-  statement: La cotización de TEO tendrá un rendimiento total superior al de un índice
-    amplio de acciones de mercados emergentes durante los próximos doce meses, si
-    persisten las métricas operativas y de caja recientes.
+  statement: El mercado asignará una valoración mayor a Telecom Argentina si la mejora
+    operativa y financiera se confirma, reflejada en una expansión de su múltiplo
+    EV/EBITDA.
   status: ACTIVE
   ticker: TEO
   version: 1

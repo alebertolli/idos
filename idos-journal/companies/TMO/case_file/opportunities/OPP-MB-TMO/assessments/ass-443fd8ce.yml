@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; calidad de evidencia financiera parcial'
+- 'Market error: No se valida un error de valoración; el rango observado sirve únicamente
+  como ancla externa para escenarios.'
+- 'Thesis: Thermo Fisher ofrece soluciones de ciencias de la vida, instrumentos analíticos,
+  diagnósticos especializados, productos de laboratorio y servicios biofarmacéuticos
+  a escala internacional. Los datos di'
+generated_at: '2026-12-31T22:39:20.199812-03:00'
+id: ass-443fd8ce
+recommendation: REVIEW
+risks:
+- evidencia: No se proporcionan medidas de ROIC ni datos suficientes para calcularlo
+    con definiciones compatibles.
+  fuente: https://stockanalysis.com/stocks/tmo/financials/
+  riesgo: La evidencia suministrada no permite evaluar retornos sobre capital ni la
+    productividad de la reinversión.
+- evidencia: El historial de net cash reporta -35.309 millones para Current al 2026-09-26
+    y -30.750 millones para FY 2025.
+  fuente: https://stockanalysis.com/stocks/tmo/financials/
+  riesgo: La deuda neta reportada ha aumentado en valor absoluto en los períodos mostrados.
+- evidencia: Se reporta un valor de acciones en circulación para TTM, pero no una
+    serie histórica comparable.
+  fuente: https://stockanalysis.com/stocks/TMO/statistics/
+  riesgo: No hay datos suficientes para evaluar dilución ni la trayectoria del número
+    de acciones.
+score: 58
+status: COMPLETED
+version: '3.0'
