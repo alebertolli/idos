@@ -379,3 +379,284 @@ events:
   event_type: research:hypothesis_validation_failed
   source: research_worker
   timestamp: '2027-01-01T15:44:20.291918'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-ADP
+    ticker: ADP
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:33:52.440096'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ADP
+    ticker: ADP
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:33:52.457871'
+- data:
+    classification: multibagger
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 65b418b3a2ccddfc0e24bf1f40cd9bcd0f413f9e9b5ebde9401a1fed2fe5bff5
+    opp_id: OPP-MB-ADP
+    original_status: UNDER_RESEARCH
+    score: 81.65
+    strategy_version: '1.5'
+    ticker: ADP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:35:06.785222'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MB-AEG
+    ticker: AEG
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:35:33.233478'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AEG
+    ticker: AEG
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:35:33.253123'
+- data:
+    classification: Investigación requerida; evidencia fundamental incompleta
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: d497d819ecbf559971bcddf485c0945356e0d0b422427ed87c8588cefbce6512
+    opp_id: OPP-MB-AEG
+    original_status: UNDER_RESEARCH
+    score: 42
+    strategy_version: '1.5'
+    ticker: AEG
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:37:08.576129'
+- data:
+    errors:
+    - 'H2: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-009
+    ticker: AEM
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:38:20.359273'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:38:48.087059'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:38:48.109361'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:39:27.172074'
+- data:
+    classification: hype
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 5992d372fd5f7d7d6864e1f0626b9667c559ab094af8241aac181ec5ef9a0d47
+    opp_id: OPP-20261023-011
+    original_status: UNDER_RESEARCH
+    score: 56
+    strategy_version: positive_fundamentals_v1
+    ticker: ALAB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:41:16.302944'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: c7fc07a430f1e563d3656be239374bdceb53ef984184a8e75c68bbe02e357acb
+    opp_id: OPP-20261023-010
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: AMAT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:43:03.693542'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: c8cf8d6dea7ce80022612c5eca59c608420cb036f991409d7d2a6d87f82c015b
+    opp_id: OPP-20261023-012
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: AMD
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:45:04.975153'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-013
+    ticker: AMGN
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:46:15.630773'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: f75ada7ad5d496153e23485d7bb2c22ae17863ed7c6c2f803c09ad76c4aeaa7e
+    opp_id: OPP-20261023-015
+    original_status: UNDER_RESEARCH
+    score: 59
+    strategy_version: positive_fundamentals_v1
+    ticker: AMX
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:48:02.094333'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AMX
+    ticker: AMX
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:48:23.255964'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-AMX
+    ticker: AMX
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:49:04.387091'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    ticker: AMZN
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:49:33.639544'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    ticker: AMZN
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:49:33.669524'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 98920f1dd7c47f77949237ed172848f042666ff85e6a329d7a10e510e78cd2ef
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: '1.5'
+    ticker: AMZN
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:51:05.253144'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 7af5ccb63aac977634baf823238eef9b67d6168d6c7e92dab6ec87cdd9720c88
+    opp_id: OPP-20261023-014
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: positive_fundamentals_v1
+    ticker: ANF
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:52:50.069664'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ANF
+    ticker: ANF
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:53:11.374619'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-ANF
+    ticker: ANF
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:53:57.624421'

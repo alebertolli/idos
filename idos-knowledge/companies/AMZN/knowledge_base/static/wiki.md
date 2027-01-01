@@ -1,120 +1,112 @@
 ## 1. Visión General de la Compañía
 
-Amazon.com, Inc. ([[AMZN]]) es una plataforma diversificada que combina comercio minorista, servicios para vendedores externos, suscripciones, publicidad y computación en la nube. Su cadena de valor incluye facilitar la oferta de productos y servicios, conectar vendedores con clientes y gestionar plataformas e infraestructura.
+Amazon.com, Inc. ([[AMZN]]) opera una plataforma diversificada que combina comercio minorista propio y de terceros, tiendas físicas, logística y entregas, servicios de suscripción, publicidad y computación en la nube (AWS). Atiende a consumidores, vendedores y comercios externos. La información disponible describe actividades comerciales y una cadena logística, pero no aporta un desglose geográfico de ingresos o activos.
 
-Opera en mercados de comercio electrónico, publicidad digital y nube, descritos en la investigación como competitivos, intensivos en inversión y sujetos a cambios tecnológicos. Entre las compañías relacionadas por sector figuran [[EBAY]], [[ETSY]], [[HD]], [[BKNG]] y [[ABNB]]. La información disponible no detalla ingresos o activos por geografía ni por segmento.
+**Lectura de la evidencia:** la descripción del negocio procede del análisis AOIF; no se proporcionaron cifras segmentadas ni una fuente primaria para verificar la contribución relativa de cada actividad.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+### Drivers de ingresos identificados
 
-El modelo incluye:
+- Volumen de ventas minoristas y valor promedio de compra.
+- Comisiones y servicios prestados a vendedores externos.
+- Suscripciones, publicidad y servicios de nube, según la tesis y la descripción del modelo de negocio aportadas por DDD y AOIF.
 
-- Comercio minorista propio y de terceros, en comercio electrónico y tiendas físicas.
-- Servicios para vendedores externos.
-- Suscripciones.
-- Publicidad.
-- AWS, el negocio de computación en la nube.
+No se incluyeron datos que permitan cuantificar el peso, crecimiento o rentabilidad de cada driver.
 
-Los datos aportados no desglosan ingresos, márgenes ni inversión por segmento; por tanto, no permiten determinar cuánto contribuye cada actividad al crecimiento o a la rentabilidad consolidada.
+### Ventajas competitivas
 
-### Ventajas competitivas y dinámica competitiva
+AOIF caracteriza el moat como amplio y la posición competitiva como líder. Atribuye ventajas potenciales a la escala logística, la marca, la densidad de clientes y vendedores, los efectos de red del marketplace y el ecosistema de servicios. Estas valoraciones son conclusiones del análisis recibido; no se aportaron métricas comparables que permitan verificarlas de forma independiente.
 
-La evaluación AOIF caracteriza el moat como amplio y la posición competitiva como líder. Atribuye posibles ventajas a escala, marca, amplitud de oferta, red de vendedores y clientes, infraestructura y capacidades logísticas. Estas son evaluaciones cualitativas del análisis proporcionado, no una demostración cuantitativa de la durabilidad o rentabilidad de cada ventaja.
+### Dinámica competitiva
 
-La compañía compite en comercio electrónico con empresas como [[EBAY]], [[ETSY]] y [[HD]], y en viajes y plataformas digitales con compañías del sector como [[BKNG]] y [[ABNB]]. El material disponible no aporta una comparación directa de cuota de mercado, precios o rentabilidad frente a competidores.
+El comercio electrónico, la publicidad digital y la nube son mercados grandes, sujetos a innovación y competencia. La presión competitiva podría afectar precios, márgenes y participación de mercado. Dentro de las compañías relacionadas incluidas en la lista sectorial, [[EBAY]] y [[ETSY]] son referencias pertinentes para comparar aspectos del marketplace; la lista disponible no basta para construir una comparación integral de competidores en nube, publicidad o comercio minorista.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Fecha / período | Observaciones |
-|---|---:|---|---|
-| Crecimiento de ingresos | 15,35% | Período no especificado en el material | Dato reproducido por AOIF; no se proporcionan los inputs ni la referencia temporal exacta. |
-| Margen operativo | 13,09% | Período no especificado en el material | Dato reproducido por AOIF; falta desglose por segmento. |
-| ROIC | 13,06% | Período no especificado en el material | Dato reproducido por AOIF; no se incluyen metodología ni inputs. |
-| FCF TTM | -46.892, unidad no especificada | TTM al 30-09-2026 | Cifra reportada por el proveedor en DDD. |
-| Ingreso neto TTM | 134.779, unidad no especificada | TTM al 30-09-2026 | Cifra reportada por el proveedor en DDD. |
-| Current ratio | 0,99 | 30-09-2026 | StockAnalysis; no cruza el umbral de alerta configurado de 0,5. |
-| Net cash | -190.615, unidad no especificada | 30-09-2026 | Serie reportada en DDD; la unidad monetaria no está indicada. |
-| FCF yield | 0 | Período no especificado | Dato de AOIF; no se aporta cálculo. Debe reconciliarse con el FCF TTM negativo. |
+| Métrica | Observación disponible | Período / limitación |
+|---|---:|---|
+| Crecimiento de ingresos | 15,35% | AOIF; no se especifica el período ni la metodología |
+| Margen operativo | 13,09% | AOIF; no se especifica el período |
+| ROIC | 13,06% | AOIF; no se especifica el período ni la metodología |
+| Margen bruto | Serie descrita como creciente | DDD cita Stock Analysis, sin valores ni período detallado en el material recibido |
+| Flujo de caja libre (FCF) | −USD 46,89 mil millones | TTM terminado el 2026-09-30 |
+| Utilidad neta | Positiva | TTM; no se proporcionó el importe |
+| Current ratio | 0,99 | Al 2026-09-30 |
+| Net cash | −190.615, en unidades de la fuente no especificadas | DDD; período de referencia no precisado en el material recibido |
+| FCF yield | 0 | AOIF; no se incluyen método ni inputs |
+| PER | 21,82 | AOIF; fecha y metodología no especificadas |
+| EV/EBITDA | 16,93 | AOIF; fecha y metodología no especificadas |
 
-El FCF TTM negativo frente a un ingreso neto TTM positivo señala una conversión de beneficios a caja desfavorable en ese período. La información disponible no determina si se debe a inversión, capital de trabajo u otros factores, ni cuantifica los retornos de la inversión.
+**Fuentes:** Stock Analysis, [estadísticas de AMZN](https://stockanalysis.com/stocks/AMZN/statistics/) y [estados financieros](https://stockanalysis.com/stocks/amzn/financials/), citados por DDD para las observaciones indicadas. Los valores de crecimiento de ingresos, margen operativo, ROIC y múltiplos fueron proporcionados por AOIF, sin referencias adicionales a sus inputs.
 
-AOIF también reporta PER de 21,75 y EV/EBITDA de 16,82, pero no proporciona fecha, inputs ni referencias suficientes para verificar esos múltiplos. No es posible establecer una tendencia financiera comparable con los datos entregados.
+La coexistencia de utilidad neta TTM positiva y FCF TTM negativo requiere aclarar la inversión de capital, el capital de trabajo y otros componentes de caja. Los datos recibidos no permiten atribuir el FCF negativo a una causa concreta ni concluir si es transitorio. Tampoco se aportó una serie comparable para evaluar conversión de beneficios en caja.
 
-Los cálculos de CAGR de ingresos a tres años y crecimiento del FCF fueron clasificados como no disponibles: faltan referencias explícitas para el primero y los períodos/valores de FCF no son comparables para el segundo.
+DDD no calcula el crecimiento del FCF: el valor TTM y el de FY 2025 no son comparables en el material recibido, y la fórmula indicada exige FCF positivo en ambos períodos. El CAGR de ingresos a tres años también figura como no disponible por falta de referencias explícitas a sus inputs. El current ratio de 0,99 no cruza el umbral de alerta configurado por DDD (<0,5). La dilución interanual no es calculable por falta de una observación comparable de acciones.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Estas calificaciones son cualitativas; el material no incluye datos específicos de compensación, transacciones de insiders, participación accionaria ni retornos por inversión que permitan verificarlas.
+AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. El fundamento aportado es que la diversificación permite reinvertir en capacidades de escala, aunque el retorno de esas inversiones necesita validación.
 
-No se proporcionan nombres o composición del consejo, independencia de sus integrantes, comités ni historial de gobierno corporativo. La evaluación de management debe considerarse preliminar.
+Estas son evaluaciones cualitativas del análisis recibido, no hechos corroborados con datos de desempeño o divulgaciones corporativas. No se proporcionaron nombres o trayectoria del equipo directivo, transacciones de insiders, estructura de incentivos, composición del consejo, independencia de sus miembros ni información de gobierno corporativo. Por tanto, no es posible evaluar esos aspectos con rigor a partir del material disponible.
 
 ## 5. Tesis de Inversión
 
-La tesis contrastable es que el crecimiento de ingresos y la expansión del margen bruto puedan sostener retornos atractivos si la compañía convierte sus beneficios e inversiones en flujo de caja y mantiene la rentabilidad de sus distintos negocios.
+**Caso alcista — hipótesis por validar:** [[AMZN]] reúne actividades de comercio, marketplace, suscripciones, publicidad y AWS. La combinación podría ofrecer varios motores de ingresos y oportunidades de reinversión. AOIF también reporta crecimiento de ingresos de 15,35%, margen operativo de 13,09% y ROIC de 13,06%; al no especificarse período, método ni fuentes para esos valores, deben tratarse como datos pendientes de verificación.
 
-**Elementos favorables reportados:**
+La escala logística y la densidad de clientes y vendedores podrían reforzar el marketplace, mientras que la diversificación podría reducir la dependencia de una sola actividad. No obstante, los datos recibidos no muestran resultados, márgenes, inversión ni retornos por segmento, por lo que no prueban qué negocios sostienen el crecimiento o crean más valor.
 
-- DDD identifica crecimiento de ingresos y expansión del margen bruto en los datos examinados, aunque no especifica aquí las cifras ni los períodos comparables.
-- AOIF reporta crecimiento de ingresos de 15,35%, margen operativo de 13,09% y ROIC de 13,06%; la fecha y los inputs de estas métricas no están detallados.
-- La escala, la marca, la red de vendedores y clientes y la infraestructura logística y tecnológica se presentan como posibles fuentes de ventaja competitiva.
-
-**Límites de la tesis:** el FCF TTM reportado fue negativo y no hay información segmentada suficiente para verificar la rentabilidad de AWS, comercio y publicidad por separado. La evaluación general de oportunidad de DDD es “investigación requerida; evidencia incompleta para valorar la oportunidad”. La recomendación AOIF queda pendiente de decisión del board.
-
-**Evidencia:** análisis DDD y AOIF proporcionados en el paquete de investigación; StockAnalysis, [estadísticas de AMZN](https://stockanalysis.com/stocks/AMZN/statistics/).
+DDD reporta un precio objetivo medio y mediano de consenso de USD 327,20 al 2027-01-01, frente a una cotización de USD 270,02 cuya fecha aparece truncada en el material recibido. Esa divergencia es una observación de mercado, no evidencia de infravaloración ni una valoración intrínseca. DDD clasifica la oportunidad como “Investigación requerida”, con una prioridad de investigación de 73,51 y un score general de 62.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+- **Generación de caja:** el FCF TTM fue de −USD 46,89 mil millones al 2026-09-30, pese a que la utilidad neta TTM fue positiva. No se dispone del desglose necesario para distinguir inversión productiva de presión por capital de trabajo u otros factores. Fuente: Stock Analysis, [estadísticas de AMZN](https://stockanalysis.com/stocks/AMZN/statistics/).
+- **Inversión y retornos:** sin datos segmentados de inversión y retornos sobre capital, no puede verificarse que las inversiones de escala produzcan valor.
+- **Liquidez y estructura financiera:** Stock Analysis reporta un current ratio de 0,99 y net cash de −190.615 en unidades no especificadas por el material recibido. Deben revisarse las definiciones, fechas y componentes antes de sacar conclusiones sobre liquidez o apalancamiento.
+- **Competencia:** la presión en comercio electrónico, nube y publicidad podría afectar precios, márgenes o participación. El análisis AOIF califica este riesgo como de impacto alto y probabilidad alta, sin aportar una cuantificación.
+- **Calidad de la evidencia financiera:** varios indicadores de AOIF carecen de período, metodología o referencias identificables, y el paquete no incluye series suficientes para confirmar tendencias.
 
-- **Conversión de beneficios a caja:** FCF TTM de -46.892 al 30-09-2026 frente a ingreso neto TTM de 134.779, según DDD. No se cuantifican las causas ni los retornos asociados.
-- **Inversión y retorno:** inversiones elevadas en centros de datos, logística e inteligencia artificial podrían no producir retornos suficientes o presionar el FCF.
-- **Liquidez y endeudamiento:** current ratio de 0,99 y serie de net cash de -190.615 al 30-09-2026; la unidad de esta última no está especificada.
-- **Competencia:** presión en precios o pérdida de posición en comercio electrónico, publicidad y nube. Entre las compañías relacionadas por sector están [[EBAY]], [[ETSY]], [[HD]] y [[BKNG]].
-- **Concentración de la evidencia:** faltan datos segmentados para identificar qué negocios impulsan el crecimiento y cuáles consumen capital.
+**Contra-tesis:** el FCF negativo podría persistir o reflejar inversiones que no generen retornos suficientes; asimismo, los negocios principales podrían sufrir erosión persistente de márgenes o contribución.
 
-### Contra-tesis
-
-El crecimiento de ingresos y la expansión del margen bruto no bastan para probar retornos atractivos. El FCF negativo, junto con la falta de explicación cuantificada de la inversión y sus resultados, deja abierta la posibilidad de que el crecimiento requiera capital elevado sin una conversión adecuada a caja.
-
-### Falsadores propuestos
-
-- Series posteriores comparables muestran contracción sostenida de ingresos o margen bruto frente a los datos reportados.
-- El FCF continúa negativo o empeora en períodos posteriores sin una explicación cuantificada de la inversión y sus retornos.
+**Triggers de falsación identificados por DDD:**
+1. Una serie comparable muestra que el FCF negativo no se revierte y no corresponde a inversión que genere retornos.
+2. Los resultados por segmento muestran erosión persistente de márgenes o de la contribución de los negocios principales.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Qué comprobar |
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia / estado |
 |---|---|---|---|
-| Próximos resultados financieros | Fecha no especificada | Podrían confirmar o debilitar la tesis de crecimiento y conversión a caja. | Ingresos, margen bruto, FCF, inversión y deuda neta en períodos comparables. |
-| Información financiera por segmento | Fecha no especificada | Permitiría evaluar los motores de crecimiento y rentabilidad. | Ingresos, márgenes e inversión de North America, International y AWS; también sería útil un desglose de publicidad y suscripciones. |
+| Validación del FCF | Sin fecha proporcionada | Permitiría distinguir una necesidad de inversión de una debilidad persistente en generación de caja | DDD solicita una serie comparable desde FY 2025 hasta TTM terminado el 2026-09-30, con desglose de inversión, capital de trabajo y otros factores |
+| Resultados por segmento | Sin fecha proporcionada | Aclararía qué actividades sostienen el crecimiento, los márgenes y los retornos | Faltan ingresos, márgenes, inversión y retornos de North America, International y AWS |
+| Consenso de analistas | Observación al 2027-01-01 | El precio objetivo podría cambiar con nuevas estimaciones y evidencia financiera | DDD informa objetivos medio y mediano de USD 327,20; no constituye un catalizador operativo ni una valoración propia |
 
-No se aportan fechas de publicación concretas ni estimaciones cuantitativas del impacto de estos catalizadores.
+No se aportaron fechas de publicación de resultados, guías de la dirección ni hitos corporativos concretos. La información por segmento y la guía futura podrían cambiar la lectura de la tesis, pero todavía no hay un calendario disponible en los datos recibidos.
 
 ## 8. Marco de Valoración
 
-No puede estimarse un valor intrínseco con rigor a partir del material disponible: faltan previsiones financieras detalladas, precio y número de acciones de referencia y datos verificables suficientes para construir supuestos por segmento.
+**Valor intrínseco:** no determinable con rigor a partir del material disponible. AOIF señala que faltan un precio de referencia, una serie normalizada de FCF y supuestos suficientes. También califica el margen de seguridad como insuficiente.
 
-DDD reporta que, al 31-12-2026, el consenso de analistas era de **USD 327,20**, con un rango de **USD 230 a USD 405**. La cotización reportada en ese análisis está expresada en USD, pero no se incluye aquí su valor. El consenso y sus extremos son referencias de mercado, no estimaciones intrínsecas validadas.
+**Métodos que requieren datos adicionales:**
 
-Como escenarios de referencia a 31-12-2027, DDD usa USD 230 para el escenario bajista y USD 405 para el alcista, anclados en los extremos del consenso. No son objetivos derivados de un modelo fundamental propio. AOIF califica el margen de seguridad como insuficiente y no estima valor intrínseco.
+- **Flujo de caja descontado:** necesita FCF normalizado y comparable, desglose de inversión de capital y capital de trabajo, supuestos de crecimiento, márgenes y tasa de descuento.
+- **Valoración por segmentos:** requiere ingresos, márgenes, inversión y retornos de North America, International y AWS, así como información comparable para las demás actividades.
+- **Múltiplos:** los valores de PER 21,82 y EV/EBITDA 16,93 provienen de AOIF, pero no se especifican fecha, metodología ni comparables; no deben tomarse como una conclusión de valoración.
 
-Para una valoración posterior, sería apropiado analizar los negocios por separado y consolidarlos, con supuestos explícitos sobre crecimiento, márgenes, inversión, conversión a FCF y retornos del capital. El análisis de sensibilidad debería centrarse, como mínimo, en crecimiento por segmento, márgenes operativos, inversión en infraestructura y evolución del FCF. Los datos disponibles no permiten asignar valores fiables a esos supuestos.
+DDD presenta un análisis de escenarios con horizonte al 2028-01-01 y fecha de referencia 2027-01-01. El escenario bajista es USD 230 y el alcista USD 405. Según DDD, ambos se anclan en extremos del rango de objetivos de analistas, no en una valoración intrínseca propia. No se proporcionó un escenario base ni sensibilidad operativa a cambios de crecimiento, márgenes, inversión o generación de caja.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué proporción del FCF negativo al 30-09-2026 se explica por inversión, capital de trabajo u otros factores?
-2. ¿Qué retornos produce la inversión en centros de datos, logística e inteligencia artificial?
-3. ¿Cómo evolucionan ingresos, márgenes, inversión y retornos de North America, International y AWS?
-4. ¿Qué contribución tienen publicidad y suscripciones al crecimiento y al margen consolidado?
-5. ¿Cómo se reconcilian el FCF TTM negativo y el FCF yield reportado como 0 por AOIF?
-6. ¿A qué períodos y fuentes corresponden el crecimiento de ingresos, margen operativo, ROIC y múltiplos reportados por AOIF?
-7. ¿Cuál es la unidad monetaria de las cifras de FCF, ingreso neto y net cash, y son comparables entre períodos?
-8. ¿Qué composición tienen la deuda y las obligaciones de capital, y cómo evoluciona la liquidez?
-9. ¿Cuáles son la compensación, participación accionaria y actividad de insiders, y cómo se compone el consejo?
-10. ¿Qué previsiones financieras y múltiplos verificables sustentan los objetivos de analistas y los escenarios de valoración?
+1. ¿Qué parte del FCF TTM negativo corresponde a inversión de capital, capital de trabajo y otros factores? ¿Cómo se compara con períodos equivalentes?
+2. ¿Cómo evolucionaron ingresos, márgenes, inversión y retornos sobre capital por segmento, en especial en North America, International y AWS?
+3. ¿Qué actividad explica el crecimiento y la rentabilidad reportados por AOIF, y qué períodos y metodologías sustentan sus cifras?
+4. ¿Qué parte de la inversión actual produce retornos y con qué horizonte? ¿Cómo se mide el retorno incremental por segmento?
+5. ¿Cuál es la definición y composición del net cash de −190.615 reportado, y qué período representa?
+6. ¿Cuál es la serie de acciones en circulación y la dilución interanual comparable?
+7. ¿Qué fechas y supuestos respaldan los múltiplos de valoración reportados por AOIF?
+8. ¿Cuáles son la guía de la dirección, las prioridades de asignación de capital y las divulgaciones disponibles sobre incentivos, insiders y consejo?
+9. ¿El FCF se recupera en períodos comparables sin que se deterioren los márgenes o los retornos sobre inversión?
 
-La prioridad de investigación es obtener series financieras comparables y datos por segmento que permitan explicar la inversión, la conversión a caja y los retornos sobre el capital.
+**Prioridad de investigación:** obtener estados financieros comparables y desgloses segmentados; reconciliar utilidad neta con FCF; verificar los períodos, definiciones y fuentes de los indicadores aportados; y actualizar la valoración solo cuando existan supuestos de caja y retornos suficientemente sustentados.
 
 ---
 

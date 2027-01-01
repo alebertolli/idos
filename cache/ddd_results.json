@@ -1,20 +1,119 @@
 {
-  "total": 2,
+  "total": 13,
   "processed": [
     {
-      "opp_id": "OPP-20261023-042",
-      "ticker": "COST",
+      "opp_id": "OPP-MB-ADP",
+      "ticker": "ADP",
       "status": "completed",
-      "score": 78,
-      "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
+      "score": 81.65,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
       "errors": []
     },
     {
-      "opp_id": "OPP-MB-COST",
-      "ticker": "COST",
+      "opp_id": "OPP-MB-AEG",
+      "ticker": "AEG",
+      "status": "completed",
+      "score": 42,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=50)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-009",
+      "ticker": "AEM",
       "status": "hypothesis_validation_failed",
       "score": null,
-      "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
+      "reason": "FORCE re-research UNDER_RESEARCH (score=67)",
+      "errors": [
+        "H2: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-MB-AIG",
+      "ticker": "AIG",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=54)",
+      "errors": [
+        "H1: prediction or trigger references an expired year",
+        "H3: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-011",
+      "ticker": "ALAB",
+      "status": "quality_failed",
+      "score": 56,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=64)",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-010",
+      "ticker": "AMAT",
+      "status": "completed",
+      "score": 62,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=65)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-012",
+      "ticker": "AMD",
+      "status": "completed",
+      "score": 57,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-013",
+      "ticker": "AMGN",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=62)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-20261023-015",
+      "ticker": "AMX",
+      "status": "completed",
+      "score": 59,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=58)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-AMX",
+      "ticker": "AMX",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=57)",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "opp_id": "OPP-MULTIBAGGERS-AMZN-0001",
+      "ticker": "AMZN",
+      "status": "completed",
+      "score": 62,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=51)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-20261023-014",
+      "ticker": "ANF",
+      "status": "completed",
+      "score": 55,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=61)",
+      "errors": []
+    },
+    {
+      "opp_id": "OPP-MB-ANF",
+      "ticker": "ANF",
+      "status": "hypothesis_validation_failed",
+      "score": null,
+      "reason": "FORCE re-research UNDER_RESEARCH (score=60)",
       "errors": [
         "H1: prediction or trigger references an expired year",
         "H2: prediction or trigger references an expired year",
@@ -26,8 +125,54 @@
   "assessments": [],
   "errors": [
     {
-      "ticker": "COST",
-      "opp_id": "OPP-MB-COST",
+      "ticker": "AEM",
+      "opp_id": "OPP-20261023-009",
+      "status": "hypothesis_validation_failed",
+      "error": "H2: prediction or trigger references an expired year",
+      "errors": [
+        "H2: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "AIG",
+      "opp_id": "OPP-MB-AIG",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year; H3: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year",
+        "H3: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "opp_id": "OPP-20261023-011",
+      "status": "quality_failed",
+      "error": "Scenario validation status: invalid_pending_revision",
+      "errors": [
+        "Scenario validation status: invalid_pending_revision"
+      ]
+    },
+    {
+      "ticker": "AMGN",
+      "opp_id": "OPP-20261023-013",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "AMX",
+      "opp_id": "OPP-MB-AMX",
+      "status": "hypothesis_validation_failed",
+      "error": "H1: prediction or trigger references an expired year",
+      "errors": [
+        "H1: prediction or trigger references an expired year"
+      ]
+    },
+    {
+      "ticker": "ANF",
+      "opp_id": "OPP-MB-ANF",
       "status": "hypothesis_validation_failed",
       "error": "H1: prediction or trigger references an expired year; H2: prediction or trigger references an expired year; H3: prediction or trigger references an expired year",
       "errors": [
@@ -38,10 +183,10 @@
     }
   ],
   "status": "failed",
-  "deferred_count": 185,
+  "deferred_count": 178,
   "quarantined_count": 17,
   "capacity_failure": null,
-  "event_type": "quarterly-results",
-  "force": true,
+  "event_type": "monthly",
+  "force": false,
   "stale_days_threshold": 30
 }

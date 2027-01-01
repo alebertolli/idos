@@ -1,119 +1,138 @@
 ## 1. Visión General de la Compañía
 
-Aegon Ltd. (AEG) ofrece productos de seguros, ahorro, jubilación e inversión en América, Países Bajos, Reino Unido y otros mercados. Su actividad incluye planes de jubilación, fondos mutuos y productos de protección, entre otros. La distribución utiliza marcas y canales como Transamerica y World Financial Group.
+Aegon Ltd. (NYSE: AEG) es un grupo asegurador y de servicios financieros. Ofrece productos de seguros, ahorro, jubilación e inversión, y atiende necesidades de protección y planificación financiera de personas y hogares. Su oferta incluye planes de jubilación y fondos mutuos, además de seguros y productos vinculados a unidades, anualidades y productos de retiro.
 
-La compañía opera en el sector de seguros y servicios financieros, una industria madura y regulada. Su modelo combina la comercialización de productos financieros con la gestión de obligaciones de largo plazo frente a clientes. Por ello, los resultados pueden verse afectados por los tipos de interés, los mercados de activos, los diferenciales de crédito y los requisitos regulatorios.
+El modelo genera ingresos mediante primas, comisiones y resultados de inversión. La cadena de valor comprende el diseño y tarificación de productos, su distribución a través de asesores, agentes y canales institucionales, y la administración de pólizas y productos financieros.
 
-Entre las compañías del mismo sector o con exposiciones financieras comparables figuran [[AIG]], [[ING]], [[HSBC]], [[JPM]] y [[LYG]].
+Opera en varias geografías, aunque la información disponible no especifica la contribución de cada región. Pertenece al sector asegurador y de ahorro para el retiro, junto a compañías como [[AIG]] e [[ING]]. También comparte exposición a mercados financieros y a la gestión de inversiones con entidades como [[BX]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-**Fuentes de ingresos y actividad.** Aegon obtiene ingresos de productos de seguros, ahorro, jubilación e inversión. La evidencia disponible identifica planes de jubilación y fondos mutuos, además de productos dirigidos a personas que buscan protección de vida y salud y a ahorradores e inversores individuales. No se dispone de un desglose verificable por segmento de ingresos, beneficios, flujo de caja libre (FCF) o capital empleado.
+**Fuentes de ingresos y factores económicos**
 
-**Cadena de valor.** La actividad comprende el diseño y la tarificación de productos y su distribución mediante marcas y canales propios o relacionados. Las relaciones de largo plazo con clientes, la escala operativa, la marca y la distribución podrían contribuir a una ventaja competitiva.
+- Primas de seguros y productos de protección.
+- Comisiones relacionadas con productos de ahorro, inversión y jubilación.
+- Resultados de inversión asociados a activos financieros.
+- Productos de retiro, anualidades y productos vinculados a unidades.
 
-**Moat y competencia.** La evaluación disponible caracteriza el moat como **estrecho** y la posición competitiva como **retador**. La industria es madura y regulada, con competencia de aseguradoras, gestores de activos y proveedores de planes de jubilación. Estas valoraciones son cualitativas; no se aportan datos suficientes para medir la rentabilidad de cada segmento o validar la durabilidad de las ventajas competitivas.
+La economía del negocio depende, entre otros factores, de la tarificación y suscripción, la persistencia de pólizas, el rendimiento de las inversiones, los costes de distribución y administración, y las condiciones de los mercados financieros. Los datos disponibles no permiten cuantificar la contribución de cada driver ni separar resultados por segmento.
+
+**Posición competitiva y moat**
+
+La marca, la escala, las relaciones con distribuidores y la experiencia en suscripción y administración podrían generar ventajas competitivas. Sin embargo, la evaluación disponible clasifica el moat como **estrecho** y la posición competitiva como **retador**. No se aportan datos comparativos de cuotas de mercado, costes, retención de clientes o rentabilidad por segmento que permitan validar la fortaleza de esas ventajas.
+
+La industria es madura y regulada, con competencia de aseguradoras, gestores de activos y proveedores de ahorro para la jubilación. Entre las compañías relacionadas por sector se encuentran [[AIG]], [[ING]], [[HSBC]] y [[JPM]].
 
 ## 3. Perfil Financiero
 
-Las cifras disponibles proceden de períodos y métricas de comparabilidad limitada. No deben interpretarse como una serie homogénea sin reconciliar definiciones y perímetros.
+Las cifras siguientes son las reportadas por Stock Analysis en la fuente citada. El paquete no especifica la moneda ni ofrece conciliaciones contables; por ello, deben compararse con cautela, especialmente entre cifras anuales y TTM.
 
-| Métrica | Observación disponible | Período / referencia | Limitaciones |
-|---|---:|---|---|
-| Crecimiento de ingresos | -4,21% | Métrica del análisis AOIF; período no especificado | No se proporcionan períodos comparables ni definición detallada |
-| Margen operativo | 4,31% | Métrica del análisis AOIF; período no especificado | Período y base de cálculo no especificados |
-| ROIC | 3,59% | Métrica del análisis AOIF; período no especificado | Falta desglose por segmento y metodología |
-| PER | 13,12 | Métrica del análisis AOIF | Fecha y base de beneficios no especificadas |
-| FCF TTM | 1.741,0 | TTM terminado el 2026-06-30 | No se aporta conciliación ni definición del FCF |
-| FCF FY | 393,0 | FY 2025 | No es directamente comparable con el dato TTM |
-| Current ratio | 1,16 | 2026-06-30 | Umbral de alerta configurado: inferior a 0,5; dato no sustituye un análisis del balance asegurador |
-| EBITDA | No disponible | — | No es posible calcular de forma validada deuda neta/EBITDA |
-| Crecimiento de ingresos a tres años | No disponible | — | Falta un TTM comparable tres años antes |
-| Crecimiento interanual de FCF | No disponible | — | Se comparan un TTM y un año fiscal de distinta duración |
+| Métrica | Periodo | Valor reportado | Lectura |
+|---|---:|---:|---|
+| Ingresos | FY 2022 | 14,287 | Punto de referencia histórico |
+| Ingresos | FY 2025 | 12,193 | Descenso frente a FY 2022 |
+| Crecimiento de ingresos | Periodo indicado por AOIF | -7.71% | Tendencia evaluada como deteriorándose; el paquete no aclara la base temporal del porcentaje |
+| FCF | FY 2022 | 2,600 | Generación anual reportada |
+| FCF | FY 2025 | 393 | Descenso respecto de FY 2022 |
+| Crecimiento de FCF | FY 2025 | -44.73% | Valor reportado por la fuente; no se detallan aquí los inputs ni la moneda |
+| FCF | TTM al 2026-06-30 | 1,741 | Superior a FY 2025, pero no necesariamente comparable con un ejercicio anual |
+| Ingreso neto | FY 2025 | 924 | Resultado anual reportado |
+| Ingreso neto | TTM al 2026-06-30 | 936 | Leve aumento frente al dato FY 2025 según la fuente |
+| Margen operativo | Sin periodo especificado en AOIF | 4.31% | Métrica reportada por el análisis, con periodo y definición no detallados |
+| ROIC | Sin periodo especificado en AOIF | 3.59% | Métrica reportada por el análisis, con periodo y definición no detallados |
+| P/E | Sin fecha especificada en AOIF | 13.18 | Múltiplo reportado; requiere confirmar base de beneficios y fecha |
+| Current ratio | 2026-06-30 | 1.16 | Por encima del umbral de 0.5 utilizado en el análisis |
 
-El análisis AOIF califica la tendencia financiera como deteriorándose y no aporta datos para evaluar la conversión de beneficios en FCF. En el caso de una aseguradora, la interpretación del flujo de caja requiere considerar la naturaleza de sus obligaciones y la evolución del capital. No hay información suficiente para concluir que el crecimiento o la generación de caja sean sostenibles.
+**Interpretación.** Los ingresos reportados bajaron de 14,287 en FY 2022 a 12,193 en FY 2025. El FCF también varió sustancialmente: de 2,600 en FY 2022 a 393 en FY 2025, con una cifra TTM de 1,741 al 2026-06-30. La mejora TTM merece seguimiento, pero no demuestra por sí sola una tendencia sostenible ni es directamente equivalente a una cifra anual.
 
-La estructura de capital tampoco puede evaluarse plenamente: se reportan deuda y caja/inversiones en el paquete de investigación, pero faltan valores comparables, unidades, perímetros y EBITDA validado para una medida de apalancamiento consistente.
+La conversión de FCF no pudo calcularse con los datos disponibles. En una aseguradora, el flujo de caja puede ser volátil y estar condicionado por la naturaleza de los pasivos, las inversiones y los movimientos de capital. No se proporcionan datos suficientes sobre deuda, solvencia, liquidez regulatoria o estructura de capital.
+
+**Fuente financiera:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/aeg/financials/); [Stock Analysis — Statistics](https://stockanalysis.com/stocks/AEG/statistics/). Datos y periodos según el paquete de investigación.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación disponible califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se aportan detalles verificables sobre remuneración, participación accionaria de directivos, composición del consejo, independencia de sus miembros ni historial de decisiones de capital.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. No se proporcionan nombres de ejecutivos, composición del board, participaciones de insiders, remuneración, objetivos de incentivos ni historial detallado de decisiones de capital.
 
-Estas calificaciones deben tratarse como evaluaciones cualitativas preliminares, no como conclusiones respaldadas por información detallada de gobierno corporativo. Se necesita revisar divulgaciones comparables de incentivos, propiedad accionaria y supervisión del consejo.
+Estas valoraciones deben tratarse como evaluaciones del análisis recibido, no como hechos verificados mediante documentación corporativa. La falta de información específica impide juzgar la independencia del board, la alineación entre remuneración y creación de valor o la consistencia de las decisiones de capital.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a verificación:**
+La tesis a investigar es si Aegon puede estabilizar sus ingresos y sostener la generación de caja reciente mientras mantiene su exposición a seguros, ahorro y jubilación.
 
-- Aegon opera en varios mercados y ofrece productos de seguros, ahorro, jubilación e inversión. Esta amplitud podría diversificar sus fuentes de actividad, aunque no se dispone de datos por segmento para medir su contribución.
-- Marcas, canales de distribución y relaciones de largo plazo con clientes podrían respaldar la retención y la captación de negocio.
-- El paquete reporta FCF positivo para el TTM terminado el 2026-06-30 y para FY 2025. Son observaciones de períodos diferentes y no bastan para demostrar una tendencia sostenible.
-- La cotización observada fue **USD 8,725 el 2026-12-01**. El consenso de precio objetivo observado fue **USD 9,80**, con un rango de **USD 9,00 a USD 10,60**. Estos valores son referencias de mercado, no estimaciones independientes de valor intrínseco ni prueba de infravaloración.
-- Una evaluación futura con datos homogéneos podría aclarar la evolución de ingresos, beneficios, caja, capital y apalancamiento.
+**Elementos que podrían respaldar el caso alcista:**
 
-**Conclusión provisional:** la oportunidad está clasificada como **RESEARCH_REQUIRED**. La evidencia disponible no permite validar un error de valoración ni establecer una recomendación de inversión.
+- Aegon participa en necesidades de protección y planificación para la jubilación a través de una oferta que incluye seguros, anualidades y productos de ahorro e inversión.
+- El ingreso neto reportado fue 936 TTM al 2026-06-30, frente a 924 en FY 2025, según [Stock Analysis — Financials](https://stockanalysis.com/stocks/aeg/financials/).
+- El FCF reportado fue 1,741 TTM al 2026-06-30, frente a 393 en FY 2025. Si una explicación consistente y repetible justificara la mejora y esta se mantuviera en periodos comparables, podría mejorar la percepción de generación de caja. La cifra TTM, por sí sola, no valida esa sostenibilidad.
+- La marca, la escala, las relaciones de distribución y la experiencia operativa podrían apoyar la posición competitiva, aunque su efecto económico no está cuantificado.
+
+La evidencia disponible es insuficiente para confirmar una tesis de crecimiento o una ventaja competitiva duradera. El análisis AOIF no pudo estimar con rigor el valor intrínseco, y el paquete clasifica la oportunidad como investigación requerida por evidencia fundamental incompleta.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Riesgos principales:**
+**Caso bajista y riesgos principales**
 
-- **Resultados y comparabilidad:** los datos mezclan cifras TTM y años fiscales, y no permiten establecer tendencias homogéneas de ingresos, beneficios o FCF.
-- **Mercado y balance:** movimientos de tipos de interés, mercados de activos y diferenciales de crédito pueden afectar inversiones y obligaciones.
-- **Regulación y capital:** cambios regulatorios, requisitos de capital o normas de conducta pueden influir en los mercados donde opera.
-- **Apalancamiento:** la falta de EBITDA validado y de datos conciliados impide evaluar de manera fiable el apalancamiento mediante deuda neta/EBITDA.
-- **Competencia:** compite en una industria madura con aseguradoras, gestores de activos y proveedores de planes de jubilación.
-- **Deterioro de tendencias:** la evaluación AOIF describe la tendencia financiera como deteriorándose; faltan datos para confirmar su alcance y persistencia.
-- **Dilución:** no hay historial comparable de acciones para determinar la variación interanual; el riesgo de dilución no puede cuantificarse.
+- **Contracción de ingresos:** los ingresos reportados disminuyeron de 14,287 en FY 2022 a 12,193 en FY 2025. No se desglosan las causas ni los segmentos responsables.
+- **Volatilidad del FCF:** el FCF cayó de 2,600 en FY 2022 a 393 en FY 2025. La cifra TTM de 1,741 podría no ser representativa de la generación recurrente.
+- **Exposición a mercados y tasas:** los cambios en tasas de interés y mercados financieros pueden afectar las inversiones, los pasivos y la solvencia. La evaluación AOIF considera este riesgo de impacto alto y probabilidad media.
+- **Competencia en una industria madura y regulada:** aseguradoras, gestores de activos y proveedores de ahorro para la jubilación compiten por clientes y canales de distribución.
+- **Información insuficiente para evaluar calidad del crecimiento y resiliencia:** no hay datos por segmento ni evidencia de retornos, persistencia de pólizas o evolución comparable que permita explicar las tendencias.
 
-**Contra-tesis.** La diversificación y las marcas no garantizan retornos adecuados sobre capital ni crecimiento rentable. Si los resultados comparables muestran deterioro de ingresos, beneficios o caja, o si el balance exige más capital del esperado, el caso de inversión podría debilitarse. El consenso de analistas, por sí solo, no demuestra que la valoración refleje correctamente esos factores.
+**Falsadores de la tesis**
 
-**Falsadores que deben vigilarse:**
+1. La mejora del FCF TTM no se sostiene en periodos posteriores comparables.
+2. Los ingresos continúan descendiendo en periodos financieros comparables.
+3. La empresa no puede explicar de forma consistente la variación del FCF ni identificar qué parte es recurrente.
 
-- Resultados futuros comparables que contradigan la persistencia del FCF y del beneficio neto positivos reportados.
-- Evidencia de deterioro del balance o de generación de caja que no pueda reconciliarse con las cifras previamente presentadas.
-- Datos segmentados que indiquen retornos persistentemente bajos o que no respalden oportunidades de reinversión.
+El paquete no identifica una insolvencia inmediata: el current ratio reportado fue 1.16 al 2026-06-30, frente al umbral de riesgo señalado de menos de 0.5. Esto no sustituye un análisis de capital y solvencia específico de aseguradoras.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Qué verificar |
+| Fecha o ventana | Evento o dato | Impacto potencial | Estado |
 |---|---|---|---|
-| Publicación de resultados financieros comparables | Próxima publicación financiera; fecha no especificada | Podría confirmar o cuestionar la mejora observada en ingresos, FCF y beneficios | Mismos períodos, definiciones y perímetros; reconciliación de resultados y caja |
-| Mayor transparencia de balance y capital | Próxima divulgación financiera; fecha no especificada | Permitiría evaluar solvencia, apalancamiento y capacidad de distribución o reinversión | Deuda, caja e inversiones con unidades claras; EBITDA cuando sea pertinente; capital y obligaciones |
-| Actualización de datos por segmento | Sin fecha disponible | Ayudaría a identificar qué actividades generan ingresos, beneficios, FCF y retornos | Composición por segmento y evolución de capital empleado |
+| 2026-06-30 | FCF TTM reportado de 1,741 e ingreso neto TTM de 936 | Una explicación de la mejora y su confirmación en periodos comparables ayudarían a evaluar sostenibilidad y calidad de resultados | Datos históricos citados en [Stock Analysis — Financials](https://stockanalysis.com/stocks/aeg/financials/) |
+| Próximas publicaciones de resultados; fecha no especificada | Evolución de ingresos comparables y explicación de las variaciones de FCF | Confirmación de estabilización podría respaldar la tesis; deterioro continuado la debilitaría | Evento de seguimiento, no fecha corporativa confirmada |
+| 2027-01-01 | Precio objetivo medio de analistas reportado de USD 9.80, con cotización observada de USD 8.56 al 2026-12-31 | Referencia de sentimiento o consenso; no constituye valoración propia ni prueba de infravaloración | Ancla de mercado incluida en el paquete |
 
-No se especifican fechas concretas para estos eventos. No deben inferirse calendarios de publicación a partir de la información disponible.
+No se identifican catalizadores corporativos fechados adicionales en la evidencia proporcionada.
 
 ## 8. Marco de Valoración
 
-La evidencia actual no permite estimar de forma fiable el valor intrínseco: faltan precio actual asociado a una fecha de valoración, beneficio normalizado, FCF comparable, composición por segmento y datos suficientes de capital y deuda. La evaluación AOIF también califica el margen de seguridad como **insuficiente** y declara que el valor intrínseco no es estimable con la información disponible.
+El material disponible no permite estimar con rigor un valor intrínseco. En particular, el análisis AOIF informa EV/EBITDA y FCF yield como 0, valores que no deben interpretarse como múltiplos económicos válidos. También falta una serie comparable y contextualizada de beneficios, flujos de caja, capital regulatorio y resultados por segmento.
 
-Para una aseguradora diversificada, el análisis debería priorizar la rentabilidad y el capital por segmento, la calidad y persistencia de los beneficios, la generación de caja reconciliada con las obligaciones del negocio y las necesidades de capital. Un PER aislado o un múltiplo de EBITDA sin definiciones comparables no bastan para determinar el valor.
+**Marco de análisis apropiado para investigar**
 
-**Referencias de mercado observadas:**
+- Evaluar resultados y rentabilidad por segmento, con atención a primas, comisiones, costes, siniestralidad y resultados de inversión.
+- Analizar solvencia, capital regulatorio y sensibilidad de activos y pasivos a tasas, mercados y supuestos actuariales.
+- Usar una valoración basada en resultados normalizados y capital ajustado al riesgo, contrastándola con múltiplos de compañías aseguradoras comparables.
+- Tratar el FCF con cautela hasta reconciliar su definición, composición y relación con los flujos del negocio asegurador.
 
-| Referencia | Valor | Fecha / alcance |
+| Referencia incluida en el paquete | Valor | Limitación |
 |---|---:|---|
-| Cotización observada | USD 8,725 | 2026-12-01 |
-| Objetivo de consenso observado | USD 9,80 | Fecha de referencia del paquete no detallada |
-| Extremo inferior del rango de objetivos | USD 9,00 | Ancla bajista relativa, no valoración independiente |
-| Extremo superior del rango de objetivos | USD 10,60 | Ancla alcista relativa, no valoración independiente |
+| Cotización observada al 2026-12-31 | USD 8.56 | Dato de mercado, no estimación de valor intrínseco |
+| Precio objetivo medio reportado al 2027-01-01 | USD 9.80 | Consenso de analistas; no sustituye una valoración propia |
+| Escenario bajista al 2028-01-01 | USD 9.00 | Ancla inferior observada en el rango de objetivos; no es valoración intrínseca |
+| Escenario alcista al 2028-01-01 | USD 10.60 | Ancla superior observada en el rango de objetivos; no es valoración intrínseca |
+| P/E reportado por AOIF | 13.18 | Periodo, base de beneficios y fecha no especificados |
+| EV/EBITDA y FCF yield reportados por AOIF | 0 | No utilizables como métricas de valoración |
 
-Los escenarios de USD 9,00 y USD 10,60 usan extremos observados del rango de objetivos de analistas. No validan infravaloración, sobrevaloración ni probabilidades de resultado. El paquete fija un horizonte al **2027-12-31**, pero no aporta supuestos operativos suficientes para construir una sensibilidad fundamentada de beneficios, capital o caja.
+Los escenarios son referencias de objetivos de analistas, no escenarios financieros construidos desde supuestos operativos. No se deriva de ellos un margen de seguridad verificable. El análisis AOIF califica el margen de seguridad como insuficiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la composición por segmento de ingresos, beneficios, FCF y capital empleado?
-2. ¿Qué retornos obtiene Aegon sobre el capital, cómo se calculan y qué segmentos los generan?
-3. ¿Qué oportunidades de reinversión respaldan el crecimiento y qué rendimiento se espera de ellas?
-4. ¿Cómo se concilian los FCF reportados para FY 2025 y el TTM terminado el 2026-06-30 con los beneficios, las obligaciones y los flujos de caja del negocio asegurador?
-5. ¿Qué períodos comparables explican la cifra de crecimiento de ingresos de -4,21% y la evaluación de tendencia deteriorándose?
-6. ¿Cuáles son los valores, las definiciones y los perímetros de deuda, caja e inversiones? ¿Qué medida de apalancamiento es apropiada para la compañía?
-7. ¿Cómo evolucionan el capital regulatorio, las necesidades de capital y las obligaciones con asegurados por mercado o segmento?
-8. ¿Qué datos respaldan las evaluaciones de calidad del management, alineamiento de insiders y asignación de capital?
-9. ¿Existe dilución accionaria significativa? Se requiere un historial comparable de acciones en circulación.
-10. ¿Qué supuestos fundamentan el consenso y los objetivos de analistas, y cómo se relacionan con los resultados operativos verificables?
+1. ¿Qué factores explican la caída de ingresos entre FY 2022 y FY 2025? ¿Qué segmentos, geografías, volúmenes, precios o efectos de mercado contribuyeron?
+2. ¿Qué explica la variación del FCF entre ejercicios? ¿Cómo se define y concilia el FCF con los resultados y flujos propios de una aseguradora?
+3. ¿Qué parte del FCF TTM al 2026-06-30 es recurrente y comparable con ejercicios anuales?
+4. ¿Se estabilizan los ingresos en periodos financieros posteriores comparables?
+5. ¿Qué muestran los datos por segmento sobre crecimiento, márgenes, retornos y calidad de la cartera?
+6. ¿Cuál es la posición de capital y solvencia de Aegon, y cómo cambia ante movimientos de tasas y mercados?
+7. ¿Qué evidencia cuantitativa respalda las posibles ventajas de marca, escala, distribución y experiencia de suscripción?
+8. ¿Qué información permite verificar la calidad del management, la asignación de capital, los incentivos, la participación de insiders y la composición del board?
+9. ¿Cuáles son la moneda y las definiciones usadas para las cifras financieras y las métricas reportadas por AOIF?
+10. ¿Qué acciones en circulación comparables de dos periodos permitirían evaluar dilución? El paquete no permite determinarla.
+11. ¿Qué supuestos sustentan el precio objetivo de consenso y los objetivos de USD 9.00 y USD 10.60, y cómo se relacionan con los fundamentos operativos?
 
-**Fuentes incluidas en el paquete de investigación:** análisis DDD y AOIF proporcionados; para el current ratio y la disponibilidad de datos de acciones se cita Stock Analysis, [estadísticas de AEG](https://stockanalysis.com/stocks/AEG/statistics/). Las cifras y evaluaciones no acompañadas de una fuente específica o de una definición metodológica detallada se presentan como datos del paquete, no como hechos independientes verificados.
+**Prioridad de seguimiento:** reconciliar los datos de FCF y sus periodos; investigar las causas de la contracción de ingresos; y obtener información por segmento, solvencia y capital antes de considerar una valoración propia.
 
 ---
 

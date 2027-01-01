@@ -1,208 +1,186 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ANF supera la de XLY por 5 puntos porcentuales
-      o más durante el periodo.
+  - condition: Las ventas comparables acumuladas de los cuatro trimestres son inferiores
+      al 2%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía publica una mejora verificable de ventas y margen operativo
-      que coincide con una rentabilidad total de ANF superior a la de XLY.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de ANF supera la de XLY por 5 puntos porcentuales o más
-    durante el periodo.
-  - La compañía publica una mejora verificable de ventas y margen operativo que coincide
-    con una rentabilidad total de ANF superior a la de XLY.
-  horizon: medio
-  id: H4-OPP-20261023-014
-  opportunity_id: OPP-20261023-014
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-02'
-    expected: -5.0
-    met: null
-    metric: Rentabilidad total de ANF menos rentabilidad total de XLY
-    prediction: Entre 2026-12-02 y 2027-12-02, la rentabilidad total de ANF, incluidos
-      dividendos, será al menos 5 puntos porcentuales inferior a la rentabilidad total
-      del ETF Consumer Discretionary Select Sector SPDR (XLY), medida en dólares estadounidenses.
-    unit: puntos porcentuales
-  priority: important
-  probability: 0.5
-  rationale: El contexto sitúa la cotización cerca del consenso medio y no acredita
-    un descuento claro ni una valoración independiente. Si las expectativas ya reflejan
-    una ejecución razonable, el margen para una revalorización relativa podría ser
-    limitado; esta comparación es una hipótesis de mercado, no una afirmación de valor
-    intrínseco.
-  review_trigger: Dejar de creerla si, en cualquier cierre mensual hasta 2027-12-02,
-    la rentabilidad total acumulada de ANF supera a la de XLY en 5 puntos porcentuales
-    o más y la ventaja no se revierte en el cierre del periodo.
-  secondary_hypotheses:
-  - H1-OPP-20261023-014
-  - H2-OPP-20261023-014
-  - H3-OPP-20261023-014
-  statement: Sin evidencia de una mejora fundamental que supere las expectativas incorporadas
-    en la cotización, ANF no ofrecerá una rentabilidad total superior a la del sector
-    de consumo discrecional estadounidense durante los próximos doce meses.
-  status: ACTIVE
-  ticker: ANF
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Las ventas netas acumuladas de los cuatro trimestres más recientes
-      reportados hasta la fecha objetivo crecen menos de un 3% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa que el crecimiento comparable depende principalmente
-      de mayores descuentos o promociones, sin evidencia de mejora en la demanda subyacente.
+  - condition: ANF no publica ventas comparables y los datos de ventas disponibles
+      no permiten verificar una evolución positiva del negocio comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas netas acumuladas de los cuatro trimestres más recientes reportados
-    hasta la fecha objetivo crecen menos de un 3% interanual.
-  - La empresa informa que el crecimiento comparable depende principalmente de mayores
-    descuentos o promociones, sin evidencia de mejora en la demanda subyacente.
+  - Las ventas comparables acumuladas de los cuatro trimestres son inferiores al 2%.
+  - ANF no publica ventas comparables y los datos de ventas disponibles no permiten
+    verificar una evolución positiva del negocio comparable.
   horizon: medio
   id: H1-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 3.0
+    deadline: '2028-06-30'
+    expected: 2.0
     met: null
-    metric: crecimiento interanual de ventas netas acumuladas de cuatro trimestres
-    prediction: En los cuatro trimestres consecutivos más recientes reportados hasta
-      el 2027-12-31, las ventas netas acumuladas de ANF serán al menos un 3% superiores
-      a las de los cuatro trimestres comparables inmediatamente anteriores, según
-      informes de la empresa.
+    metric: Crecimiento acumulado de ventas comparables interanual en cuatro trimestres
+    prediction: En los cuatro trimestres reportados entre el 2027-01-01 y el 2028-06-30,
+      las ventas comparables acumuladas crecerán al menos un 2% interanual, según
+      la definición que ANF publique para ese indicador.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una cartera de marcas con demanda diferenciada y la integración de canales
-    podrían sostener la conversión y las ventas en distintos entornos de consumo.
-    El contexto disponible plantea este mecanismo, pero no aporta tendencias verificables
-    de ventas, tráfico, cuota de mercado o promociones; por tanto, es una hipótesis
-    por comprobar.
-  review_trigger: Dejar de creerla si, en el informe anual o trimestral que cubra
-    el periodo terminado más próximo al 2027-12-31, las ventas netas de los últimos
-    cuatro trimestres crecen menos de un 3% interanual.
+  rationale: Una demanda que se mantenga a través de los canales y las marcas reduciría
+    la dependencia de un único motor de crecimiento. El expediente plantea esta posibilidad,
+    pero no aporta series recientes de ventas comparables ni datos desglosados por
+    marca o canal que la confirmen.
+  review_trigger: Dejar de creerla si, al publicarse los resultados del cuarto trimestre
+    reportado dentro del plazo, el crecimiento comparable acumulado es inferior al
+    2%; también si dos trimestres consecutivos reportan ventas comparables negativas.
   secondary_hypotheses: []
-  statement: La cartera de marcas y el modelo omnicanal permitirán a ANF aumentar
-    sus ventas sin depender de descuentos generalizados.
+  statement: Las marcas de ANF y su distribución omnicanal sostendrán un crecimiento
+    positivo de ventas comparables durante los próximos cuatro trimestres reportados.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo acumulado de los cuatro trimestres más recientes
-      reportados es inferior al 8%.
+  - condition: El margen operativo acumulado de los cuatro trimestres es inferior
+      al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado de esos cuatro trimestres es igual
-      o inferior a cero.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa revisa o reclasifica sus cifras de forma que los umbrales
-      de margen o caja dejen de cumplirse.
+  - condition: ANF registra pérdidas operativas acumuladas en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo acumulado de los cuatro trimestres más recientes reportados
-    es inferior al 8%.
-  - El flujo de caja libre acumulado de esos cuatro trimestres es igual o inferior
-    a cero.
-  - La empresa revisa o reclasifica sus cifras de forma que los umbrales de margen
-    o caja dejen de cumplirse.
+  - El margen operativo acumulado de los cuatro trimestres es inferior al 8%.
+  - ANF registra pérdidas operativas acumuladas en el periodo.
   horizon: medio
   id: H2-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
+    deadline: '2028-06-30'
     expected: 8.0
     met: null
-    metric: margen operativo acumulado de cuatro trimestres
-    prediction: En los cuatro trimestres consecutivos más recientes reportados hasta
-      el 2027-12-31, el margen operativo acumulado será de al menos el 8% y el flujo
-      de caja libre acumulado será positivo. Se calculará el margen como resultado
-      operativo dividido por ventas netas y el flujo de caja libre como flujo de caja
-      operativo menos compras de propiedad y equipo.
-    unit: porcentaje mínimo; además, flujo de caja libre acumulado positivo
+    metric: Margen operativo acumulado de cuatro trimestres
+    prediction: En los cuatro trimestres reportados entre el 2027-01-01 y el 2028-06-30,
+      el margen operativo acumulado será igual o superior al 8%, calculado como ingreso
+      operativo dividido por ventas netas.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Si la demanda de las marcas se sostiene y el canal omnicanal se gestiona
-    sin deterioro material de costes, la empresa podría proteger sus márgenes y financiar
-    inventario e inversiones con caja operativa. El contexto no proporciona cifras
-    actuales de márgenes, inventario ni conversión de caja, de modo que la hipótesis
-    requiere validación en estados financieros.
-  review_trigger: Dejar de creerla cuando un informe disponible hasta el 2027-12-31
-    muestre, para los cuatro trimestres acumulados más recientes, un margen operativo
-    inferior al 8% o flujo de caja libre no positivo.
+  rationale: Si la demanda de marca se sostiene y la empresa controla descuentos,
+    costes e inventarios, podría proteger su rentabilidad pese a la exposición al
+    ciclo. El expediente no incluye una serie reciente de márgenes comparables ni
+    información suficiente sobre promociones para verificar esa capacidad.
+  review_trigger: Dejar de creerla si los resultados publicados para los cuatro trimestres
+    muestran un margen operativo acumulado inferior al 8%, o si dos trimestres consecutivos
+    registran pérdidas operativas.
   secondary_hypotheses:
   - H1-OPP-20261023-014
-  statement: ANF conservará una rentabilidad operativa suficiente para convertir el
-    crecimiento de ventas en flujo de caja libre positivo.
+  statement: ANF conservará una rentabilidad operativa positiva y un margen operativo
+    de al menos el 8% durante los próximos cuatro trimestres reportados.
   status: ACTIVE
   ticker: ANF
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ANF menos la rentabilidad total del S&P 500
-      entre ambas fechas es inferior a 5 puntos porcentuales.
+  - condition: El flujo de caja libre acumulado de los cuatro trimestres es inferior
+      a 200 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: ANF obtiene una rentabilidad total negativa durante el periodo, aunque
-      supere al índice.
+  - condition: El flujo de caja libre acumulado es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ANF menos la rentabilidad total del S&P 500 entre ambas
-    fechas es inferior a 5 puntos porcentuales.
-  - ANF obtiene una rentabilidad total negativa durante el periodo, aunque supere
-    al índice.
+  - El flujo de caja libre acumulado de los cuatro trimestres es inferior a 200 millones
+    de dólares.
+  - El flujo de caja libre acumulado es negativo.
   horizon: medio
   id: H3-OPP-20261023-014
   opportunity_id: OPP-20261023-014
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 200.0
     met: null
-    metric: rentabilidad total relativa de ANF frente al S&P 500
-    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2027-12-31, la
-      rentabilidad total de ANF, incluidos dividendos reinvertidos, superará en al
-      menos 5 puntos porcentuales la del índice S&P 500, medida en dólares estadounidenses.
-    unit: puntos porcentuales de exceso mínimo
+    metric: Flujo de caja libre acumulado en cuatro trimestres
+    prediction: El flujo de caja libre acumulado entre el 2027-01-01 y el 2028-06-30
+      será de al menos 200 millones de dólares, definido como flujo de caja operativo
+      menos compras de propiedad y equipo.
+    unit: millones de dólares, mínimo
   priority: important
   probability: 0.5
-  rationale: El contexto sitúa la cotización entre objetivos observados de analistas
-    y ligeramente por debajo de su media, lo que sustenta una valoración justa provisional,
-    no una infravaloración demostrada. Si los resultados operativos y financieros
-    confirman resiliencia, podrían respaldar una revisión favorable de expectativas;
-    no se dispone aquí de precios, consenso actualizado ni múltiplos para justificar
-    un objetivo de valor intrínseco.
-  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la rentabilidad total
-    relativa frente al S&P 500 es inferior a 5 puntos porcentuales; no interpretar
-    el resultado como prueba de infravaloración o sobrevaloración intrínseca.
+  rationale: 'La combinación de rentabilidad operativa y una gestión disciplinada
+    del capital de trabajo podría convertir las ventas en caja disponible. Esta hipótesis
+    no presupone que ya exista una trayectoria duradera: el expediente no aporta cifras
+    recientes suficientes de flujo de caja, deuda o inventarios para comprobarla.'
+  review_trigger: Dejar de creerla si, al publicarse el último reporte trimestral
+    comprendido en el plazo, el flujo de caja libre acumulado es inferior a 200 millones
+    de dólares; abandonar antes si dos trimestres consecutivos muestran flujo de caja
+    libre negativo.
   secondary_hypotheses:
   - H1-OPP-20261023-014
   - H2-OPP-20261023-014
-  statement: La cotización de ANF ofrecerá una rentabilidad total superior a la del
-    mercado durante los próximos doce meses, al confirmarse que la generación de ventas
-    y caja es más resistente de lo que descuenta el mercado.
+  statement: ANF generará flujo de caja libre acumulado positivo de al menos 200 millones
+    de dólares durante los próximos cuatro trimestres reportados.
+  status: ACTIVE
+  ticker: ANF
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de ANF menos el rendimiento total de XLY es inferior
+      a 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: ANF obtiene un rendimiento total inferior al de XLY durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de ANF menos el rendimiento total de XLY es inferior a 10
+    puntos porcentuales.
+  - ANF obtiene un rendimiento total inferior al de XLY durante el periodo.
+  horizon: medio
+  id: H4-OPP-20261023-014
+  opportunity_id: OPP-20261023-014
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-01'
+    expected: 10.0
+    met: null
+    metric: Rendimiento total relativo de ANF frente a XLY
+    prediction: Entre el 2027-01-01 y el 2028-01-01, el rendimiento total de ANF,
+      incluidos dividendos, superará en al menos 10 puntos porcentuales el rendimiento
+      total del ETF Consumer Discretionary Select Sector SPDR Fund (XLY).
+    unit: puntos porcentuales, mínimo
+  priority: informational
+  probability: 0.5
+  rationale: 'Si las marcas sostienen las ventas y la empresa convierte el crecimiento
+    en margen y caja, el mercado podría valorar mejor la durabilidad del negocio.
+    Es una hipótesis de desempeño relativo, no una conclusión sobre valor intrínseco:
+    el expediente no incluye datos suficientes para estimar una valoración independiente.'
+  review_trigger: Dejar de creerla al cierre del 2028-01-01 si la rentabilidad total
+    relativa de ANF frente a XLY es inferior a 10 puntos porcentuales; revisar antes
+    si se publica una reducción material de las previsiones de ventas o margen de
+    ANF.
+  secondary_hypotheses:
+  - H1-OPP-20261023-014
+  - H2-OPP-20261023-014
+  - H3-OPP-20261023-014
+  statement: Durante los 12 meses siguientes al corte, la acción de ANF tendrá un
+    rendimiento total superior al de un índice amplio del sector de consumo discrecional,
+    reflejando una revisión favorable de las expectativas del mercado.
   status: ACTIVE
   ticker: ANF
   version: 1

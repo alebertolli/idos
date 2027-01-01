@@ -1,155 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ingresos del ejercicio fiscal 2027 frente al ejercicio
-      fiscal 2026 es inferior al 25%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa atribuye una caída material de ingresos a retrasos o cancelaciones
-      de programas de clientes, sin compensación suficiente de otros productos o clientes.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento de ingresos del ejercicio fiscal 2027 frente al ejercicio fiscal
-    2026 es inferior al 25%.
-  - La empresa atribuye una caída material de ingresos a retrasos o cancelaciones
-    de programas de clientes, sin compensación suficiente de otros productos o clientes.
-  horizon: medio
-  id: H1-OPP-20261023-011
-  opportunity_id: OPP-20261023-011
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 25.0
-    met: null
-    metric: Crecimiento interanual de ingresos del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, los ingresos aumentarán al menos un 25%
-      frente a los ingresos del ejercicio fiscal 2026, según los estados financieros
-      anuales publicados.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La expansión de sistemas de IA puede elevar la demanda de conectividad
-    de alta velocidad; una cartera de productos que resuelva más necesidades de cada
-    sistema podría sostener las ventas más allá de programas individuales. La hipótesis
-    queda condicionada a que la demanda se traduzca en ingresos reconocidos y no solo
-    en anuncios o diseños potenciales.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
-    ejercicio fiscal 2027 si el crecimiento interanual queda por debajo del 25%, o
-    antes si la empresa anuncia la cancelación de programas que haga inalcanzable
-    ese umbral.
-  secondary_hypotheses:
-  - H2-OPP-20261023-011
-  - H3-OPP-20261023-011
-  statement: Astera Labs mantendrá un crecimiento elevado al ampliar el contenido
-    de conectividad por sistema en plataformas de nube e IA.
-  status: ACTIVE
-  ticker: ALAB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre acumulado del ejercicio fiscal 2027 es cero
-      o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La generación de caja operativa depende de una reducción extraordinaria
-      de inventario o de un aplazamiento de pagos que la empresa identifique como
-      no recurrente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre acumulado del ejercicio fiscal 2027 es cero o negativo.
-  - La generación de caja operativa depende de una reducción extraordinaria de inventario
-    o de un aplazamiento de pagos que la empresa identifique como no recurrente.
-  horizon: medio
-  id: H2-OPP-20261023-011
-  opportunity_id: OPP-20261023-011
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 0.0
-    met: null
-    metric: Flujo de caja libre acumulado del ejercicio fiscal 2027
-    prediction: La suma del flujo de caja libre de los cuatro trimestres del ejercicio
-      fiscal 2027 será positiva, usando la definición de flujo de caja libre que la
-      empresa reporte o, en su defecto, flujo de caja operativo menos inversiones
-      en propiedad y equipo.
-    unit: dólares; mayor que cero
-  priority: critical
-  probability: 0.5
-  rationale: Si la demanda y las rampas de productos aumentan los ingresos sin exigir
-    un crecimiento desproporcionado de costes e inventario, la empresa debería convertir
-    parte de ese crecimiento en caja. Un deterioro de márgenes, cobros o inventarios
-    podría impedir esa conversión incluso con ventas crecientes.
-  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
-    el flujo de caja libre acumulado es cero o negativo, o antes si la empresa informa
-    de una necesidad estructural de financiación para sostener las operaciones.
-  secondary_hypotheses:
-  - H1-OPP-20261023-011
-  statement: El crecimiento de Astera Labs se traducirá en generación de caja operativa
-    positiva y no dependerá de financiar de forma recurrente las operaciones con capital
-    externo.
-  status: ACTIVE
-  ticker: ALAB
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La empresa no divulga dos implementaciones adicionales en producción
-      en clientes distintos para la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Las divulgaciones disponibles describen únicamente pilotos, pruebas,
-      disponibilidad general o planes futuros, sin confirmar uso en producción.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La empresa no divulga dos implementaciones adicionales en producción en clientes
-    distintos para la fecha objetivo.
-  - Las divulgaciones disponibles describen únicamente pilotos, pruebas, disponibilidad
-    general o planes futuros, sin confirmar uso en producción.
-  horizon: medio
-  id: H3-OPP-20261023-011
-  opportunity_id: OPP-20261023-011
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-06-30'
-    expected: 2.0
-    met: null
-    metric: Implementaciones adicionales de COSMOS en producción divulgadas en clientes
-      distintos
-    prediction: Antes de la fecha objetivo, Astera Labs divulgará al menos dos implementaciones
-      adicionales de COSMOS en producción en clientes distintos, indicando que están
-      desplegadas comercialmente y no solo en evaluación.
-    unit: implementaciones
-  priority: important
-  probability: 0.5
-  rationale: El software de gestión y optimización puede aumentar la utilidad de las
-    soluciones de conectividad y favorecer su integración en sistemas completos. Sin
-    embargo, la adopción solo cuenta como evidencia de esta hipótesis si la empresa
-    identifica implementaciones en producción, no únicamente disponibilidad del producto,
-    pruebas o acuerdos de evaluación.
-  review_trigger: Dejar de creerla el 2028-06-30 si no se han divulgado dos implementaciones
-    adicionales que cumplan el criterio de producción, o antes si la empresa comunica
-    que COSMOS no se comercializará o que su adopción se limita a pruebas.
-  secondary_hypotheses:
-  - H1-OPP-20261023-011
-  statement: COSMOS y la integración de software con hardware contribuirán a ampliar
-    la adopción de Astera Labs en sistemas de clientes, más allá de los componentes
-    individuales.
-  status: ACTIVE
-  ticker: ALAB
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de ALAB menos la del SOX es inferior a 10 puntos
       porcentuales en el periodo establecido.
     metric: ''
@@ -199,6 +50,150 @@ hypotheses:
   statement: Si Astera Labs confirma crecimiento y ejecución, la acción obtendrá una
     rentabilidad total superior a la del índice de semiconductores SOX durante los
     próximos doce meses.
+  status: ACTIVE
+  ticker: ALAB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos de dos trimestres consecutivos publicados hasta la fecha
+      objetivo crecen menos del 30% interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa informa una pérdida relevante de programas de diseño o una
+      reducción de pedidos que se traduzca en crecimiento interanual negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos de dos trimestres consecutivos publicados hasta la fecha objetivo
+    crecen menos del 30% interanual.
+  - La empresa informa una pérdida relevante de programas de diseño o una reducción
+    de pedidos que se traduzca en crecimiento interanual negativo.
+  horizon: medio
+  id: H1-OPP-20261023-011
+  opportunity_id: OPP-20261023-011
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 30.0
+    met: null
+    metric: Crecimiento interanual de ingresos trimestrales
+    prediction: En los resultados publicados hasta el 2027-12-31, los ingresos de
+      al menos dos trimestres consecutivos crecerán un 30% o más interanual, comparados
+      con los mismos trimestres del año anterior.
+    unit: porcentaje mínimo en cada uno de al menos dos trimestres consecutivos
+  priority: critical
+  probability: 0.5
+  rationale: La mayor escala y complejidad de los sistemas de IA puede elevar la necesidad
+    de soluciones de conectividad y retimers. El crecimiento TTM alto mencionado en
+    el contexto es compatible con esta tesis, pero no demuestra que la demanda persista
+    ni que la empresa conserve sus programas de diseño.
+  review_trigger: Dejar de creerla si dos trimestres consecutivos publicados antes
+    del 2027-12-31 muestran crecimiento interanual inferior al 30%, o si la empresa
+    confirma la pérdida de un programa que reduzca materialmente sus ingresos esperados.
+  secondary_hypotheses: []
+  statement: Astera Labs mantendrá un crecimiento elevado de ingresos, impulsado por
+    la demanda de conectividad para infraestructura de nube e inteligencia artificial.
+  status: ACTIVE
+  ticker: ALAB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de FCF del ejercicio fiscal 2027 es inferior al 15%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La generación positiva de FCF depende de una liberación temporal de
+      capital circulante y el flujo de caja operativo antes de ese efecto no cubre
+      las inversiones de capital.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de FCF del ejercicio fiscal 2027 es inferior al 15%.
+  - La generación positiva de FCF depende de una liberación temporal de capital circulante
+    y el flujo de caja operativo antes de ese efecto no cubre las inversiones de capital.
+  horizon: medio
+  id: H2-OPP-20261023-011
+  opportunity_id: OPP-20261023-011
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 15.0
+    met: null
+    metric: Margen de flujo de caja libre del ejercicio fiscal 2027
+    prediction: Para el ejercicio fiscal 2027, el margen de flujo de caja libre —flujo
+      de caja operativo menos inversiones de capital, dividido por ingresos— será
+      igual o superior al 15%, según los estados financieros anuales publicados como
+      máximo el 2028-03-31.
+    unit: porcentaje mínimo de los ingresos
+  priority: critical
+  probability: 0.5
+  rationale: La generación de FCF reportada en la información de contexto sugiere
+    que el negocio puede generar caja, pero no acredita que sea recurrente ni que
+    se mantenga al crecer. La hipótesis requiere comprobar el flujo de caja operativo,
+    las inversiones y el capital circulante durante un periodo completo.
+  review_trigger: Dejar de creerla cuando la publicación anual del ejercicio fiscal
+    2027 muestre un margen de FCF inferior al 15%, o revele que la caja positiva se
+    explica principalmente por efectos temporales de capital circulante.
+  secondary_hypotheses:
+  - H1-OPP-20261023-011
+  statement: Astera Labs convertirá parte del crecimiento de ingresos en flujo de
+    caja libre, sin que el aumento de costes y capital circulante erosione sustancialmente
+    la generación de caja.
+  status: ACTIVE
+  ticker: ALAB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ALAB iguala o supera la del índice SOX durante
+      el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La diferencia de rentabilidad entre ALAB y SOX es superior a menos
+      10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ALAB iguala o supera la del índice SOX durante el periodo
+    definido.
+  - La diferencia de rentabilidad entre ALAB y SOX es superior a menos 10 puntos porcentuales.
+  horizon: medio
+  id: H3-OPP-20261023-011
+  opportunity_id: OPP-20261023-011
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-01'
+    expected: -10.0
+    met: null
+    metric: Rentabilidad total de ALAB menos rentabilidad total del índice SOX
+    prediction: Entre el cierre del 2027-01-01 y el cierre del 2028-01-01, la rentabilidad
+      total de ALAB será al menos 10 puntos porcentuales inferior a la del índice
+      PHLX Semiconductor Sector (SOX), usando precios de cierre y dividendos reinvertidos
+      cuando corresponda.
+    unit: puntos porcentuales o menos entre 2027-01-01 y 2028-01-01
+  priority: important
+  probability: 0.5
+  rationale: El contexto considera exigente la valoración en relación con la evidencia
+    disponible y señala que faltan datos primarios sobre recurrencia, concentración
+    de clientes, márgenes y durabilidad de los programas. Si esas incertidumbres persisten,
+    el mercado puede asignar a ALAB una rentabilidad inferior a la de empresas comparables
+    del sector, incluso si los ingresos siguen creciendo.
+  review_trigger: Dejar de creerla al cierre del 2028-01-01 si ALAB iguala o supera
+    la rentabilidad total del índice SOX durante el periodo, o si la diferencia queda
+    por encima de menos 10 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-20261023-011
+  - H2-OPP-20261023-011
+  statement: La valoración exigente señalada en la tesis limitará la rentabilidad
+    relativa de ALAB si el crecimiento y la evidencia de durabilidad no justifican
+    las expectativas incorporadas en el precio.
   status: ACTIVE
   ticker: ALAB
   version: 1
