@@ -608,28 +608,6 @@
       "next_attempt_date": "2027-01-01"
     },
     {
-      "opp_id": "OPP-20261023-042",
-      "ticker": "COST",
-      "score": 55,
-      "current_status": "UNDER_RESEARCH",
-      "reason": "FORCE re-research UNDER_RESEARCH (score=55)",
-      "force_reprocess": true,
-      "trigger_type": null,
-      "event_evidence": null,
-      "next_attempt_date": "2027-01-01"
-    },
-    {
-      "opp_id": "OPP-MB-COST",
-      "ticker": "COST",
-      "score": 53,
-      "current_status": "UNDER_RESEARCH",
-      "reason": "FORCE re-research UNDER_RESEARCH (score=53)",
-      "force_reprocess": true,
-      "trigger_type": null,
-      "event_evidence": null,
-      "next_attempt_date": "2027-01-01"
-    },
-    {
       "opp_id": "OPP-20261023-001",
       "ticker": "CRM",
       "score": 59,
@@ -2071,6 +2049,28 @@
       "event_evidence": null,
       "attempt_count": 1,
       "last_error": "H1: prediction or trigger references an expired year",
+      "next_attempt_date": "2027-01-02"
+    },
+    {
+      "opp_id": "OPP-MB-COST",
+      "ticker": "COST",
+      "score": 53,
+      "current_status": "UNDER_RESEARCH",
+      "reason": "configured event trigger: quarterly_results (status=UNDER_RESEARCH)",
+      "force_reprocess": true,
+      "trigger_type": "quarterly_results",
+      "event_evidence": {
+        "event_type": "quarterly_results",
+        "ticker": "COST",
+        "occurred_at": "2026-12-10",
+        "source_name": "Yahoo Finance earnings calendar via yfinance",
+        "source_url": "https://finance.yahoo.com/calendar/earnings/?symbol=COST",
+        "summary": "El calendario de resultados indica la fecha 2026-12-10. La fecha no confirma por s\u00ed sola la publicaci\u00f3n del reporte; Research debe verificar el resultado en una fuente primaria.",
+        "observed_at": "2027-01-01T18:41:03.916990+00:00",
+        "event_id": "f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f"
+      },
+      "attempt_count": 1,
+      "last_error": "H1: prediction or trigger references an expired year; H2: prediction or trigger references an expired year; H3: prediction or trigger references an expired year",
       "next_attempt_date": "2027-01-02"
     }
   ]

@@ -42,17 +42,17 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La tarifa media anual se mantiene en $120 o menos al 31/12/2027.
+  - condition: La tarifa anual se mantiene sin cambios o el aumento es menor a $5.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La tasa de renovación cae por debajo del 88% al 31/12/2027.
+  - condition: Los ingresos por membresías crecen menos del 1% YoY en Q4 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La tarifa media anual se mantiene en $120 o menos al 31/12/2027.
-  - La tasa de renovación cae por debajo del 88% al 31/12/2027.
+  - La tarifa anual se mantiene sin cambios o el aumento es menor a $5.
+  - Los ingresos por membresías crecen menos del 1% YoY en Q4 2027.
   horizon: corto
   id: H1-OPP-20261023-042
   opportunity_id: OPP-20261023-042
@@ -60,139 +60,146 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-12-31'
-    expected: 125.0
+    expected: 15.0
     met: null
-    metric: tarifa_media_anual
-    prediction: La tarifa media anual de la membresía Gold en EE.UU. será de $125
-      y la tasa de renovación será ≥ 90% al cierre del año fiscal 2027.
+    metric: incremento_tarifa
+    prediction: Aprobación y publicación de un aumento de $15 en la tarifa Gold y
+      Executive antes del 2027-12-31, con ingresos por membresías creciendo al menos
+      3% YoY en el reporte Q4 2027.
     unit: USD
   priority: critical
   probability: 0.5
-  rationale: Históricamente Costco ha logrado aumentos de tarifas sin erosionar la
-    retención gracias a su propuesta de valor y bajo churn; la presión inflacionaria
-    y la necesidad de financiar expansión internacional hacen probable un ajuste de
-    precios.
-  review_trigger: Si la junta directiva anuncia oficialmente que no habrá aumento
-    de tarifa antes del 2027-06-30.
+  rationale: El historial muestra aumentos de tarifas cada 3‑5 años que se traducen
+    en mayores ingresos sin afectar significativamente la tasa de renovación; la presión
+    inflacionaria y la necesidad de financiar la expansión internacional refuerzan
+    la decisión.
+  review_trigger: Si el anuncio oficial de tarifas se difiere más allá del 2028-03-31.
   secondary_hypotheses: []
-  statement: Costco incrementará la tarifa de membresía en EE.UU. en 2027 y mantendrá
-    la tasa de renovación superior al 90%.
+  statement: Costco incrementará la tarifa anual de membresía en EE.UU. en $15 antes
+    de fin de 2027, impulsando un crecimiento del 3% en ingresos por membresías.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ratio FCF/EBIT se mantiene por debajo del 80% al 31/03/2028.
+  - condition: FCF/Ingresos reportado ≤ 3.5% en el FY 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El EBIT disminuye más del 5% interanual en el mismo periodo.
+  - condition: Incremento de costos operativos supera el crecimiento de ingresos en
+      más del 2%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ratio FCF/EBIT se mantiene por debajo del 80% al 31/03/2028.
-  - El EBIT disminuye más del 5% interanual en el mismo periodo.
+  - FCF/Ingresos reportado ≤ 3.5% en el FY 2028.
+  - Incremento de costos operativos supera el crecimiento de ingresos en más del 2%.
   horizon: medio
   id: H2-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 85.0
+    deadline: '2028-12-31'
+    expected: 4.5
     met: null
-    metric: conversion_fcf
-    prediction: FCF/EBIT será de 85% o más al 31/03/2028.
+    metric: margen_fcf
+    prediction: FCF/Ingresos > 4.5% en el reporte anual de 2028.
     unit: '%'
   priority: important
   probability: 0.5
-  rationale: Mejoras operativas, mayor eficiencia logística y el aumento de tarifas
-    de membresía elevarán el EBIT mientras que los gastos de capital se mantendrán
-    estables, impulsando la conversión de FCF.
-  review_trigger: Si el reporte de resultados del Q1 2028 muestra una caída del ingreso
-    neto superior al 5% YoY.
+  rationale: Mejoras en la gestión de inventario, automatización de centros de distribución
+    y control de costos laborales han reducido el gasto operativo, mientras que la
+    expansión de ventas de marca propia aumenta la rentabilidad.
+  review_trigger: Si el reporte FY 2028 muestra un margen de FCF ≤ 3.5% antes del
+    2029-02-15.
   secondary_hypotheses:
   - H1-OPP-20261023-042
-  statement: El ratio de conversión de flujo de caja libre (FCF) sobre EBIT de Costco
-    superará el 85% en el primer trimestre de 2028.
+  statement: El margen de flujo de caja libre (FCF) de Costco superará el 4.5% al
+    cierre del FY 2028.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: EV/EBITDA cae por debajo de 13x al 31/12/2029.
+  - condition: EV/EBITDA se mantiene ≥ 13.5 en 2028-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El precio de la acción sube más del 15% sin cambio significativo en
+      EBITDA.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - EV/EBITDA cae por debajo de 13x al 31/12/2029.
-  horizon: largo
+  - EV/EBITDA se mantiene ≥ 13.5 en 2028-06-30.
+  - El precio de la acción sube más del 15% sin cambio significativo en EBITDA.
+  horizon: medio
   id: H3-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-12-31'
-    expected: 15.5
+    deadline: '2028-06-30'
+    expected: 12.0
     met: null
     metric: EV/EBITDA
-    prediction: EV/EBITDA será de 15.5x al 31/12/2029.
+    prediction: EV/EBITDA ≤ 12.0 en la fecha de cierre del 2028-06-30.
     unit: x
-  priority: informational
+  priority: important
   probability: 0.5
-  rationale: El moat de membresía, la generación de flujo de caja estable y la percepción
-    de bajo riesgo en el sector consumer defensive sostendrán una valoración premium
-    frente a sus pares.
-  review_trigger: Si S&P Dow Jones Indices rebaja la calificación de Costco a 'underweight'
-    antes del 2029-06-30.
+  rationale: El consenso del mercado tiende a sobrevalorar la capacidad de crecimiento
+    en mercados maduros; la saturación de tiendas en EE.UU. y la presión de costos
+    reducen las expectativas de crecimiento de EBITDA, mientras que la capitalización
+    de mercado no se ajusta rápidamente.
+  review_trigger: Si el múltiplo EV/EBITDA está por encima de 13.5 al 2028-07-31.
   secondary_hypotheses:
-  - H1-OPP-20261023-042
   - H2-OPP-20261023-042
-  statement: El múltiplo EV/EBITDA de Costco se mantendrá por encima de 15x hasta
-    finales de 2029.
+  statement: El múltiplo EV/EBITDA de Costco caerá por debajo de 12x antes del 30
+    de junio de 2028, reflejando una valoración más prudente frente a la competencia.
   status: ACTIVE
   ticker: COST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: No se inaugura ninguna nueva tienda en Japón o México durante 2028.
+  - condition: Menos de 8 nuevas tiendas internacionales abiertas al 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento de ventas internacionales es inferior al 2% YoY al Q4
-      2028.
+  - condition: Anuncios de cancelación o retraso de proyectos de expansión mayores
+      a 6 meses.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - No se inaugura ninguna nueva tienda en Japón o México durante 2028.
-  - El crecimiento de ventas internacionales es inferior al 2% YoY al Q4 2028.
-  horizon: medio
+  - Menos de 8 nuevas tiendas internacionales abiertas al 2028-12-31.
+  - Anuncios de cancelación o retraso de proyectos de expansión mayores a 6 meses.
+  horizon: largo
   id: H4-OPP-20261023-042
   opportunity_id: OPP-20261023-042
   parent_id: ''
   predictions:
   - actual: null
     deadline: '2028-12-31'
-    expected: 5.0
+    expected: 15.0
     met: null
-    metric: nuevas_tiendas
-    prediction: Se contabilizarán 5 nuevas tiendas internacionales y las ventas fuera
-      de EE.UU. crecerán un 5% interanual al Q4 2028.
+    metric: nuevas_tiendas_extranjero
+    prediction: Número de tiendas internacionales operativas ≥ 15 nuevas al cierre
+      de 2028.
     unit: tiendas
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: Con la saturación del mercado doméstico, la estrategia de expansión se
-    enfocará en Asia y América Latina, donde la penetración de membresías es baja
-    y la demanda de formato de club está creciendo.
-  review_trigger: Si la compañía publica un comunicado anunciando la suspensión de
-    la expansión internacional antes del 2028-03-31.
+  rationale: La estrategia de internacionalización busca compensar la saturación del
+    mercado doméstico; la empresa ha anunciado planes de expansión en Asia y Europa,
+    y los indicadores de demanda local (crecimiento del PIB y penetración de membresías)
+    son favorables.
+  review_trigger: Si la empresa comunica la suspensión de la expansión internacional
+    antes del 2028-06-30.
   secondary_hypotheses:
-  - H2-OPP-20261023-042
-  statement: Costco abrirá al menos 5 nuevas tiendas internacionales (3 en Japón y
-    2 en México) antes del 31/12/2028, impulsando un crecimiento de ventas internacionales
-    del 5% YoY.
+  - H1-OPP-20261023-042
+  - H3-OPP-20261023-042
+  statement: Costco abrirá al menos 15 nuevas tiendas fuera de EE.UU. antes del 31
+    de diciembre de 2028.
   status: ACTIVE
   ticker: COST
   version: 1

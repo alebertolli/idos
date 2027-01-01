@@ -320,3 +320,62 @@ events:
   event_type: research:force_reprocess
   source: research_worker
   timestamp: '2027-01-01T14:16:48.192093'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence:
+      event_id: f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f
+      event_type: quarterly_results
+      observed_at: '2027-01-01T18:41:03.916990+00:00'
+      occurred_at: '2026-12-10'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=COST
+      summary: El calendario de resultados indica la fecha 2026-12-10. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: COST
+    event_type: quarterly_results
+    hypotheses: 4
+    input_snapshot_sha256: f839420fd3c39e72af58996bdf9e580414f38ef9f228d40b18a425e4ff8d167a
+    opp_id: OPP-20261023-042
+    original_status: UNDER_RESEARCH
+    score: 78
+    strategy_version: positive_fundamentals_v1
+    ticker: COST
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T15:43:00.774456'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T15:43:26.439450'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence:
+      event_id: f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f
+      event_type: quarterly_results
+      observed_at: '2027-01-01T18:41:03.916990+00:00'
+      occurred_at: '2026-12-10'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=COST
+      summary: El calendario de resultados indica la fecha 2026-12-10. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: COST
+    event_type: quarterly_results
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T15:44:20.291918'
