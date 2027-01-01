@@ -1,56 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos por licencias es ≥10% en FY2027.
+  - condition: Los ingresos por regalías del ejercicio fiscal 2028 son menos de un
+      18% superiores a los del ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa que la adopción de CSS o la demanda de chips basados
+      en Arm no se traduce en mayores regalías durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos por licencias es ≥10% en FY2027.
-  horizon: medio
-  id: H4-OPP-20261023-016
-  opportunity_id: OPP-20261023-016
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
-    met: null
-    metric: Crecimiento interanual de ingresos totales por licencias
-    prediction: El crecimiento interanual de los ingresos totales por licencias será
-      <5% en FY2027.
-    unit: '%'
-  priority: informational
-  probability: 0.5
-  rationale: Los reguladores de EE. UU. y la UE están considerando medidas más estrictas
-    que podrían impedir que Arm venda licencias de sus diseños avanzados a fabricantes
-    chinos, reduciendo la exposición a uno de sus mayores mercados.
-  review_trigger: Si al cierre del Q2 2027 los ingresos totales por licencias crecen
-    al menos un 10% YoY o la participación de ingresos de China supera el 20% del
-    total.
-  secondary_hypotheses: []
-  statement: Las restricciones de exportación de tecnología a China limitarán el crecimiento
-    total de ingresos por licencias a menos del 5% interanual en FY2027.
-  status: ACTIVE
-  ticker: ARM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos por royalties del ejercicio fiscal 2028 crecen menos del
-      15% frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no informa ingresos por royalties comparables para ambos
-      ejercicios y no es posible reconstruirlos con partidas divulgadas de forma consistente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos por royalties del ejercicio fiscal 2028 crecen menos del 15% frente
-    al ejercicio fiscal 2026.
-  - La empresa no informa ingresos por royalties comparables para ambos ejercicios
-    y no es posible reconstruirlos con partidas divulgadas de forma consistente.
+  - Los ingresos por regalías del ejercicio fiscal 2028 son menos de un 18% superiores
+    a los del ejercicio fiscal 2026.
+  - La compañía informa que la adopción de CSS o la demanda de chips basados en Arm
+    no se traduce en mayores regalías durante el periodo.
   horizon: medio
   id: H1-OPP-20261023-016
   opportunity_id: OPP-20261023-016
@@ -58,50 +23,50 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-05-31'
-    expected: 15.0
+    expected: 18.0
     met: null
-    metric: Crecimiento acumulado de ingresos por royalties del ejercicio fiscal 2028
-      frente al ejercicio fiscal 2026
-    prediction: En los resultados publicados para el ejercicio fiscal terminado el
-      31 de marzo de 2028, los ingresos por royalties del ejercicio fiscal 2028 serán
-      al menos un 15% superiores a los del ejercicio fiscal 2026, calculados con la
-      misma definición contable.
+    metric: Crecimiento acumulado de ingresos por regalías, ejercicio fiscal 2026
+      a ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal 2028, los ingresos por regalías serán al menos
+      un 18% superiores a los del ejercicio fiscal 2026, según los estados financieros
+      anuales de Arm.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: Una plataforma de IP ampliamente adoptada puede generar ingresos recurrentes
-    cuando sus diseños se incorporan a productos que se venden durante varios años.
-    La tesis plantea que las cargas de IA y la mayor complejidad de los diseños podrían
-    elevar el valor económico por diseño, pero la información proporcionada no verifica
-    todavía ese efecto.
-  review_trigger: 'Dejar de creerla si los resultados auditados del ejercicio fiscal
-    2028 muestran un crecimiento acumulado de royalties inferior al 15% frente al
-    ejercicio fiscal 2026; fecha límite: 2028-05-31.'
-  secondary_hypotheses: []
-  statement: La demanda sostenida de diseños basados en Arm y el aumento del valor
-    de los diseños monetizados mantendrán un crecimiento de royalties de dos dígitos
-    durante los próximos dos ejercicios fiscales.
+  rationale: CSS permite a los clientes integrar subsistemas de cómputo Arm más completos,
+    lo que puede elevar el valor sujeto a regalías por chip y reducir el tiempo de
+    diseño. La demanda de servidores con Arm y de dispositivos con mayores capacidades
+    de IA ofrece una vía adicional de expansión; el resultado debe reflejarse en los
+    ingresos por regalías publicados por la compañía.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 muestran que los ingresos por regalías crecieron menos de un 10% frente al
+    ejercicio fiscal 2026 y la dirección no identifica pedidos o diseños contratados
+    que sustenten una aceleración posterior.
+  secondary_hypotheses:
+  - H2-OPP-20261023-016
+  statement: La expansión de Arm Compute Subsystems (CSS) y la demanda de cómputo
+    para IA sostendrán un crecimiento de doble dígito alto en los ingresos por regalías
+    de Arm.
   status: ACTIVE
   ticker: ARM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen operativo ajustado del ejercicio fiscal 2028 es igual o superior
-      al 45%.
+  - condition: El margen operativo no-GAAP del ejercicio fiscal 2028 aumenta menos
+      de 2 puntos porcentuales frente al ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa modifica la definición de margen ajustado de modo que no
-      sea posible comparar el resultado con la definición utilizada antes del ejercicio
-      fiscal 2028.
+  - condition: El margen operativo no-GAAP del ejercicio fiscal 2028 es inferior al
+      del ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen operativo ajustado del ejercicio fiscal 2028 es igual o superior al
-    45%.
-  - La empresa modifica la definición de margen ajustado de modo que no sea posible
-    comparar el resultado con la definición utilizada antes del ejercicio fiscal 2028.
+  - El margen operativo no-GAAP del ejercicio fiscal 2028 aumenta menos de 2 puntos
+    porcentuales frente al ejercicio fiscal 2026.
+  - El margen operativo no-GAAP del ejercicio fiscal 2028 es inferior al del ejercicio
+    fiscal 2026.
   horizon: medio
   id: H2-OPP-20261023-016
   opportunity_id: OPP-20261023-016
@@ -109,77 +74,137 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-05-31'
-    expected: 45.0
+    expected: 2.0
     met: null
-    metric: Margen operativo ajustado del ejercicio fiscal 2028
-    prediction: El margen operativo ajustado del ejercicio fiscal terminado el 31
-      de marzo de 2028 será inferior al 45%, usando la definición de margen ajustado
-      divulgada por Arm para ese ejercicio.
-    unit: porcentaje máximo
+    metric: Variación del margen operativo no-GAAP, ejercicio fiscal 2026 a ejercicio
+      fiscal 2028
+    prediction: El margen operativo no-GAAP del ejercicio fiscal 2028 será al menos
+      2 puntos porcentuales superior al margen operativo no-GAAP del ejercicio fiscal
+      2026, calculado con la misma definición reportada por Arm.
+    unit: puntos porcentuales como mínimo
   priority: important
   probability: 0.5
-  rationale: La demanda de IA puede aumentar las oportunidades comerciales, pero la
-    captura de valor depende de la conversión de diseños en licencias y royalties,
-    así como de los costes de desarrollo, ventas y soporte. La negociación de grandes
-    clientes también puede limitar el apalancamiento operativo.
-  review_trigger: 'Dejar de creerla si los resultados del ejercicio fiscal 2028 informan
-    un margen operativo ajustado igual o superior al 45%, con una definición comparable;
-    fecha límite: 2028-05-31.'
+  rationale: El modelo de licencias y regalías puede escalar sobre una base de propiedad
+    intelectual reutilizable y generar apalancamiento operativo. La hipótesis requiere
+    que los ingresos crezcan más rápido que los gastos operativos y que la inversión
+    necesaria para competir en IA y desarrollar CSS no deteriore los márgenes.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
+    una caída interanual del margen operativo no-GAAP y Arm atribuye esa caída a un
+    aumento estructural de gastos, sin una mejora prevista para el ejercicio fiscal
+    2028.
   secondary_hypotheses:
   - H1-OPP-20261023-016
-  statement: 'El crecimiento de los ingresos no se traducirá por completo en rentabilidad:
-    la inversión necesaria para competir y monetizar nuevas oportunidades limitará
-    la expansión del margen operativo ajustado.'
+  statement: El crecimiento de los ingresos de Arm se traducirá en una mejora de la
+    rentabilidad operativa, sin que el gasto en I+D y comercialización absorba la
+    mayor parte del crecimiento incremental.
   status: ACTIVE
   ticker: ARM
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ARM supera al del Nasdaq-100 en 10 puntos porcentuales
-      o más durante el periodo definido.
+  - condition: Los ingresos por licencias y otros ingresos de propiedad intelectual
+      del ejercicio fiscal 2028 son iguales o inferiores a los del ejercicio fiscal
+      2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No es posible calcular rendimientos totales comparables para ARM y
-      el Nasdaq-100 con precios y distribuciones verificables.
+  - condition: Arm informa de cancelaciones o restricciones regulatorias que reduzcan
+      materialmente la capacidad de licenciar su propiedad intelectual y esas pérdidas
+      no son compensadas por nuevos acuerdos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ARM supera al del Nasdaq-100 en 10 puntos porcentuales
-    o más durante el periodo definido.
-  - No es posible calcular rendimientos totales comparables para ARM y el Nasdaq-100
-    con precios y distribuciones verificables.
+  - Los ingresos por licencias y otros ingresos de propiedad intelectual del ejercicio
+    fiscal 2028 son iguales o inferiores a los del ejercicio fiscal 2026.
+  - Arm informa de cancelaciones o restricciones regulatorias que reduzcan materialmente
+    la capacidad de licenciar su propiedad intelectual y esas pérdidas no son compensadas
+    por nuevos acuerdos.
   horizon: medio
   id: H3-OPP-20261023-016
   opportunity_id: OPP-20261023-016
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: -10.0
+    deadline: '2028-05-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento total de ARM menos rendimiento total del Nasdaq-100
-    prediction: Desde el cierre del 2 de diciembre de 2026 hasta el cierre del 2 de
-      diciembre de 2027, el rendimiento total de ARM será al menos 10 puntos porcentuales
-      inferior al del índice Nasdaq-100, incluyendo dividendos cuando corresponda.
-    unit: puntos porcentuales o menos
+    metric: Crecimiento acumulado de ingresos por licencias y otros ingresos de propiedad
+      intelectual, ejercicio fiscal 2026 a ejercicio fiscal 2028
+    prediction: Los ingresos por licencias y otros ingresos de propiedad intelectual
+      del ejercicio fiscal 2028 serán al menos un 5% superiores a los del ejercicio
+      fiscal 2026.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis identifica como riesgo que el mercado sobreestime la monetización
-    de la IA, la capacidad de negociación frente a grandes clientes o la persistencia
-    del crecimiento. Sin datos de valoración independiente ni una cotización de referencia
-    en el contexto, esta hipótesis se formula como una prueba de rendimiento relativo,
-    no como una estimación de valor razonable.
-  review_trigger: Dejar de creerla si al cierre del 2 de diciembre de 2027 ARM no
-    ha quedado rezagada frente al Nasdaq-100 por al menos 10 puntos porcentuales,
-    calculado sobre rendimiento total.
+  rationale: RISC-V ofrece una alternativa abierta que puede atraer diseños sensibles
+    a costes, mientras que las restricciones de exportación o licenciamiento en Estados
+    Unidos y China pueden limitar acuerdos. Sin embargo, sustituir una arquitectura
+    establecida exige inversión en software, herramientas y validación; la hipótesis
+    se comprobará mediante los ingresos por licencias publicados y los avisos regulatorios
+    de Arm.
+  review_trigger: Dejar de creerla si Arm comunica una restricción regulatoria que
+    bloquea licencias relevantes en China o Estados Unidos y estima que el impacto
+    anualizado no será compensado en los dos ejercicios fiscales siguientes.
+  secondary_hypotheses:
+  - H1-OPP-20261023-016
+  statement: La competencia de RISC-V y las restricciones regulatorias no impedirán
+    que Arm mantenga un crecimiento positivo de ingresos por licencias y otros ingresos
+    de propiedad intelectual.
+  status: ACTIVE
+  ticker: ARM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ARM iguala o supera la de SOXX en el periodo
+      definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Arm cumple o supera su guía de ingresos en al menos cuatro trimestres
+      consecutivos y, aun así, la acción obtiene una rentabilidad relativa inferior
+      a SOXX por menos de 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ARM iguala o supera la de SOXX en el periodo definido.
+  - Arm cumple o supera su guía de ingresos en al menos cuatro trimestres consecutivos
+    y, aun así, la acción obtiene una rentabilidad relativa inferior a SOXX por menos
+    de 10 puntos porcentuales.
+  horizon: medio
+  id: H4-OPP-20261023-016
+  opportunity_id: OPP-20261023-016
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: -10.0
+    met: null
+    metric: Rentabilidad total relativa de ARM frente a SOXX
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 30 de
+      junio de 2028, la rentabilidad total de ARM, incluidos dividendos y medida en
+      dólares estadounidenses, será al menos 10 puntos porcentuales inferior a la
+      rentabilidad total de SOXX.
+    unit: puntos porcentuales como máximo
+  priority: important
+  probability: 0.5
+  rationale: Una tecnología diferenciada y un modelo de regalías atractivo no garantizan
+    que el precio de la acción ofrezca una rentabilidad superior. Si la valoración
+    exige una aceleración excepcional y los ingresos publicados no validan ese ritmo,
+    la compresión de múltiplos puede pesar sobre la acción incluso con crecimiento
+    positivo del negocio.
+  review_trigger: Dejar de creerla si, al cierre del 30 de junio de 2027, ARM ha superado
+    a SOXX en rentabilidad total desde el 31 de diciembre de 2026 y los últimos resultados
+    publicados muestran que los ingresos por regalías crecen al menos un 18% interanual.
   secondary_hypotheses:
   - H1-OPP-20261023-016
   - H2-OPP-20261023-016
-  statement: La valoración de ARM estará expuesta a una corrección relativa si las
-    expectativas de crecimiento incorporadas en el precio superan la conversión efectiva
-    de adopción en ingresos y rentabilidad.
+  - H3-OPP-20261023-016
+  statement: La acción de Arm obtendrá una rentabilidad total inferior a la del índice
+    iShares Semiconductor ETF (SOXX) durante los próximos 18 meses, si las expectativas
+    de crecimiento ya incorporadas en su valoración superan la conversión observable
+    de adopción de IA y CSS en ingresos.
   status: ACTIVE
   ticker: ARM
   version: 1

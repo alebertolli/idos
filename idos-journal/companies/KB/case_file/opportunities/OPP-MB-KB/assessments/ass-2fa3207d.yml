@@ -1,0 +1,31 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No se puede validar un error de valoración con la evidencia suministrada:
+  falta un rango de consenso válido y no hay inputs suficientes para un método de
+  valoración identificable.'
+- 'Thesis: KB Financial Group es un grupo financiero con actividades de depósitos
+  y préstamos, entre otros servicios, en Corea del Sur y otros mercados descritos
+  en el resumen. La evidencia disponible muestra in'
+generated_at: '2026-12-31T23:44:54.403380-03:00'
+id: ass-2fa3207d
+recommendation: REVIEW
+risks:
+- fuente: https://stockanalysis.com/stocks/kb/financials/ (períodos hasta 2026-09-30);
+    https://stockanalysis.com/stocks/KB/statistics/ (período TTM terminado 2026-09-30).
+  riesgo: 'La cobertura de caja libre es difícil de interpretar: el paquete contiene
+    series de FCF con importes reportados y una observación TTM de otra escala/unidad,
+    sin reconciliación.'
+- fuente: https://stockanalysis.com/stocks/KB/statistics/ (período TTM terminado 2026-09-30).
+  riesgo: Los campos de current ratio, margen bruto e interest coverage aparecen como
+    cero en el extracto, mientras que EBIT y EBITDA figuran como n/a; no se pueden
+    interpretar como métricas económicas verificadas.
+- fuente: Resumen financiero de contexto, fecha de análisis 2026-12-31; sin URL específica
+    proporcionada.
+  riesgo: El negocio financiero está expuesto a la calidad de activos, las condiciones
+    de crédito, los tipos de interés y la regulación; el paquete no aporta datos para
+    cuantificar esas exposiciones.
+score: 42
+status: COMPLETED
+version: '3.0'

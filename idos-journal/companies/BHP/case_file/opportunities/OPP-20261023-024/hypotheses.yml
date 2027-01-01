@@ -1,76 +1,22 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de BHP menos la del índice de referencia es inferior
-      a 5 puntos porcentuales al 2027-11-20.
+  - condition: La producción de cobre del ejercicio fiscal 2028 resulta inferior al
+      105% de la producción del ejercicio fiscal 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BHP obtiene una rentabilidad total inferior a la del índice durante
-      el periodo.
+  - condition: BHP reduce su previsión de producción de cobre del ejercicio fiscal
+      2028 en más de un 5% respecto de su previsión inicial comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de BHP menos la del índice de referencia es inferior a 5
-    puntos porcentuales al 2027-11-20.
-  - BHP obtiene una rentabilidad total inferior a la del índice durante el periodo.
+  - La producción de cobre del ejercicio fiscal 2028 resulta inferior al 105% de la
+    producción del ejercicio fiscal 2026.
+  - BHP reduce su previsión de producción de cobre del ejercicio fiscal 2028 en más
+    de un 5% respecto de su previsión inicial comparable.
   horizon: medio
-  id: H4-OPP-20261023-024
-  opportunity_id: OPP-20261023-024
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: Rentabilidad total relativa de BHP frente al S&P/ASX 200 Resources
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, la rentabilidad
-      total de BHP en dólares australianos, con dividendos reinvertidos, superará
-      en al menos 5 puntos porcentuales la del índice S&P/ASX 200 Resources en el
-      mismo periodo.
-    unit: puntos porcentuales como mínimo
-  priority: important
-  probability: 0.5
-  rationale: 'El contexto plantea que el mercado podría estar infravalorando la calidad
-    de los activos de bajo costo y la opcionalidad de cobre y potasa, aunque también
-    advierte que la cotización por debajo del consenso no demuestra por sí sola un
-    margen de seguridad y que la valoración es indeterminada. La hipótesis es, por
-    tanto, relativa y comprobable: una rentabilidad superior al índice sectorial no
-    probaría valor intrínseco, pero sí refutaría la expectativa de desempeño inferior
-    durante el periodo.'
-  review_trigger: Dejar de creerla si, al 2027-11-20, la rentabilidad total relativa
-    de BHP es inferior a 5 puntos porcentuales; antes de esa fecha, reconsiderarla
-    si se materializa una caída persistente de producción o un deterioro del balance
-    que invalide las hipótesis operativas o financieras asociadas.
-  secondary_hypotheses:
-  - H1-OPP-20261023-024
-  - H2-OPP-20261023-024
-  - H3-OPP-20261023-024
-  statement: En los doce meses siguientes al corte, la acción de BHP obtendrá una
-    rentabilidad total superior a la del índice S&P/ASX 200 Resources, lo que sería
-    compatible con una mejora relativa de la valoración o de las expectativas sobre
-    sus activos.
-  status: ACTIVE
-  ticker: BHP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La producción atribuible de cobre del ejercicio fiscal 2028 es inferior
-      al 5% por encima de la del ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía reduce o retrasa proyectos que sean necesarios para alcanzar
-      ese crecimiento.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La producción atribuible de cobre del ejercicio fiscal 2028 es inferior al 5%
-    por encima de la del ejercicio fiscal 2026.
-  - La compañía reduce o retrasa proyectos que sean necesarios para alcanzar ese crecimiento.
-  horizon: largo
   id: H1-OPP-20261023-024
   opportunity_id: OPP-20261023-024
   parent_id: ''
@@ -79,46 +25,51 @@ hypotheses:
     deadline: '2028-08-31'
     expected: 5.0
     met: null
-    metric: Variación de producción atribuible de cobre del ejercicio fiscal 2028
-      frente al ejercicio fiscal 2026
-    prediction: En los resultados del ejercicio fiscal 2028, BHP reportará producción
-      atribuible de cobre al menos un 5% superior a la del ejercicio fiscal 2026.
-    unit: '% mínimo'
+    metric: Variación de la producción de cobre del ejercicio fiscal 2028 frente al
+      ejercicio fiscal 2026
+    prediction: En el ejercicio fiscal 2028, la producción de cobre de BHP será al
+      menos un 5% superior a la del ejercicio fiscal 2026, según las cifras comparables
+      divulgadas por la compañía.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: Una mayor contribución de proyectos y activos de cobre podría elevar
-    la producción si la ejecución compensa las interrupciones operativas y las restricciones
-    de mineral. La información disponible no confirma el calendario ni la magnitud
-    de esa contribución; la hipótesis requiere validación con resultados y guías de
-    producción.
-  review_trigger: Dejar de creerla si BHP comunica antes del 2028-06-30 una guía revisada
-    que implique crecimiento inferior al 5% frente al ejercicio fiscal 2026, o si
-    los resultados del ejercicio fiscal 2028 incumplen el umbral.
+  rationale: La cartera diversificada y la exposición al cobre podrían permitir crecimiento
+    de volumen si los proyectos y las operaciones existentes se ejecutan según lo
+    previsto. La evidencia recibida no confirma todavía el ritmo ni el calendario
+    de ese crecimiento, por lo que esta hipótesis exige validación con resultados
+    operativos publicados.
+  review_trigger: Dejar de creerla si un informe operativo de BHP reduce en más de
+    un 5% la previsión comparable para el ejercicio fiscal 2028, o si el resultado
+    anual publicado para ese ejercicio no alcanza el umbral previsto.
   secondary_hypotheses: []
-  statement: La producción atribuible de cobre de BHP aumentará en el ejercicio fiscal
-    2028 frente al ejercicio fiscal 2026, impulsada por la cartera de activos y proyectos
-    de crecimiento.
+  statement: BHP aumentará su producción de cobre mediante mejoras operativas y puesta
+    en marcha de capacidad de crecimiento, sin depender exclusivamente de precios
+    más altos.
   status: ACTIVE
   ticker: BHP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta/EBITDA ajustado supera 1,0x al cierre del ejercicio
-      fiscal 2027.
+  - condition: El flujo de caja libre del ejercicio fiscal 2027 es igual o inferior
+      a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta aumenta frente al cierre del ejercicio fiscal 2026 sin
-      una explicación temporal respaldada por inversiones identificables y una senda
-      de reducción comunicada.
+  - condition: La deuda neta al cierre del ejercicio fiscal 2027 supera 1,5 veces
+      el EBITDA reportado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BHP aumenta su inversión de capital anual en más de un 15% frente al
+      ejercicio fiscal 2026 sin elevar su previsión de producción o capacidad futura.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta/EBITDA ajustado supera 1,0x al cierre del ejercicio fiscal
-    2027.
-  - La deuda neta aumenta frente al cierre del ejercicio fiscal 2026 sin una explicación
-    temporal respaldada por inversiones identificables y una senda de reducción comunicada.
+  - El flujo de caja libre del ejercicio fiscal 2027 es igual o inferior a cero.
+  - La deuda neta al cierre del ejercicio fiscal 2027 supera 1,5 veces el EBITDA reportado.
+  - BHP aumenta su inversión de capital anual en más de un 15% frente al ejercicio
+    fiscal 2026 sin elevar su previsión de producción o capacidad futura.
   horizon: medio
   id: H2-OPP-20261023-024
   opportunity_id: OPP-20261023-024
@@ -126,78 +77,136 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-08-31'
-    expected: 1.0
+    expected: 1.5
     met: null
-    metric: Deuda neta/EBITDA ajustado al cierre del ejercicio fiscal 2027
-    prediction: En los resultados del ejercicio fiscal 2027, la deuda neta dividida
-      por EBITDA ajustado será igual o inferior a 1,0x.
-    unit: veces, máximo
+    metric: Deuda neta / EBITDA al cierre del ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre anual será positivo
+      y la deuda neta al cierre no superará 1,5 veces el EBITDA reportado para ese
+      ejercicio.
+    unit: veces como máximo, con flujo de caja libre anual positivo
   priority: critical
   probability: 0.5
-  rationale: La generación de caja de una cartera minera diversificada puede contribuir
-    a contener la deuda, pero el resultado depende de precios, costos, inversión,
-    distribuciones y obligaciones operativas. La tesis disponible no incluye cifras
-    verificadas de deuda ni de caja, por lo que el umbral debe comprobarse en los
-    estados financieros.
-  review_trigger: Dejar de creerla si un informe financiero antes del 2027-08-31 muestra
-    una razón deuda neta/EBITDA ajustado superior a 1,0x y BHP no presenta una trayectoria
-    verificable para volver por debajo del umbral.
+  rationale: La diversificación de activos y materias primas puede amortiguar caídas
+    de ingresos, mientras que la disciplina de inversión puede limitar el deterioro
+    del balance. Sin embargo, la tesis depende de que costos, inversión y distribuciones
+    a accionistas no absorban la caja; no hay evidencia recibida suficiente para dar
+    por demostrada esa capacidad.
+  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
+    2027 muestren flujo de caja libre no positivo o deuda neta superior a 1,5 veces
+    EBITDA; también si una guía oficial anticipa una desviación equivalente.
   secondary_hypotheses:
   - H1-OPP-20261023-024
-  statement: BHP mantendrá el apalancamiento neto en un nivel moderado durante el
-    ejercicio fiscal 2027, pese a la volatilidad de los precios de las materias primas
-    y a sus necesidades de inversión.
+  statement: BHP conservará disciplina de capital y mantendrá una generación de caja
+    libre positiva en un entorno de precios menos favorables que los de un ciclo alto.
   status: ACTIVE
   ticker: BHP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de BHP queda igual o por debajo de la del índice
-      en el periodo especificado.
+  - condition: El EV/EBITDA de BHP en la fecha objetivo no supera en al menos un 10%
+      su nivel del 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BHP obtiene un rendimiento superior únicamente por una diferencia de
-      moneda o tratamiento de dividendos que desaparece al armonizar ambas mediciones.
+  - condition: El múltiplo EV/EBITDA de BHP queda igual o por debajo del promedio
+      del conjunto de comparables definido al inicio de la medición.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La mejora del múltiplo coincide con una caída del EBITDA de los últimos
+      doce meses, sin evidencia de una mejora de producción o generación de caja.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de BHP queda igual o por debajo de la del índice en el periodo
-    especificado.
-  - BHP obtiene un rendimiento superior únicamente por una diferencia de moneda o
-    tratamiento de dividendos que desaparece al armonizar ambas mediciones.
-  horizon: medio
+  - El EV/EBITDA de BHP en la fecha objetivo no supera en al menos un 10% su nivel
+    del 2026-12-31.
+  - El múltiplo EV/EBITDA de BHP queda igual o por debajo del promedio del conjunto
+    de comparables definido al inicio de la medición.
+  - La mejora del múltiplo coincide con una caída del EBITDA de los últimos doce meses,
+    sin evidencia de una mejora de producción o generación de caja.
+  horizon: largo
   id: H3-OPP-20261023-024
   opportunity_id: OPP-20261023-024
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-08-31'
+    expected: 10.0
     met: null
-    metric: Rendimiento total relativo de BHP frente al MSCI World Materials Index
-    prediction: Entre el 2026-12-02 y el 2027-12-02, el rendimiento total de BHP,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
-      total del MSCI World Materials Index, medidos en una moneda común.
-    unit: puntos porcentuales de exceso, mínimo
+    metric: Aumento del EV/EBITDA de BHP desde 2026-12-31 y prima frente al promedio
+      de comparables
+    prediction: Para el 2028-08-31, el múltiplo EV/EBITDA de BHP basado en el EBITDA
+      de los últimos doce meses será al menos un 10% superior a su múltiplo del 2026-12-31
+      y al promedio del mismo conjunto de comparables en la fecha objetivo.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La cartera diversificada podría amortiguar la debilidad de un producto
-    individual y sostener los retornos si los resultados operativos y financieros
-    cumplen las hipótesis anteriores. Sin embargo, la cotización dentro del rango
-    de objetivos de analistas no demuestra infravaloración; la comparación de rendimiento
-    es una prueba de mercado, no una estimación de valor intrínseco.
-  review_trigger: Dejar de creerla si al 2027-06-30 BHP acumula un rendimiento total
-    inferior al del índice en más de 5 puntos porcentuales y sus resultados publicados
-    no muestran una mejora operativa o financiera que respalde una recuperación antes
-    de la fecha objetivo.
+  rationale: Una entrega verificable de crecimiento y caja puede reducir la percepción
+    de riesgo de ejecución y de dependencia de precios de ciclo alto. La información
+    disponible no incluye una valoración fundamental independiente y señala que el
+    consenso está cerca de la cotización, por lo que la hipótesis trata de una posible
+    mejora relativa condicionada a resultados, no de un valor intrínseco ya establecido.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2027 incumplen los umbrales de caja y apalancamiento de H2, o si al 2028-08-31
+    no se cumple el aumento relativo del múltiplo. Mantener constante el conjunto
+    de comparables y el método de cálculo.
   secondary_hypotheses:
   - H1-OPP-20261023-024
   - H2-OPP-20261023-024
-  statement: La cotización de BHP obtendrá un rendimiento total superior al de un
-    índice amplio de compañías de materiales durante los próximos doce meses, si la
-    cartera y la generación de caja resisten mejor de lo que descuenta el mercado.
+  statement: La valoración relativa de BHP mejorará si la compañía demuestra crecimiento
+    de cobre y disciplina de caja, aunque no se presupone que la acción esté infravalorada
+    a la fecha de corte.
+  status: ACTIVE
+  ticker: BHP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de flujo de caja operativo sobre ingresos de los doce meses
+      terminados el 2027-12-31 es inferior al 25%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BHP informa que la inflación de costos unitarios supera el crecimiento
+      de los ingresos por unidad comparable durante dos informes operativos consecutivos.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de flujo de caja operativo sobre ingresos de los doce meses terminados
+    el 2027-12-31 es inferior al 25%.
+  - BHP informa que la inflación de costos unitarios supera el crecimiento de los
+    ingresos por unidad comparable durante dos informes operativos consecutivos.
+  horizon: corto
+  id: H4-OPP-20261023-024
+  opportunity_id: OPP-20261023-024
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-28'
+    expected: 25.0
+    met: null
+    metric: Margen de flujo de caja operativo sobre ingresos en los doce meses terminados
+      el 2027-12-31
+    prediction: En los doce meses terminados el 2027-12-31, el margen de flujo de
+      caja operativo sobre ingresos será de al menos un 25%, calculado con cifras
+      consolidadas reportadas por BHP.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: Los costos laborales, energéticos, de insumos y de desarrollo de proyectos
+    pueden erosionar márgenes incluso cuando los precios de las materias primas se
+    mantienen firmes. La hipótesis pone a prueba si BHP puede contener ese riesgo
+    mediante productividad, compras y control de costos, sin asumir que las condiciones
+    actuales de precios sean sostenibles.
+  review_trigger: Dejar de creerla si un informe financiero con datos suficientes
+    para calcular el periodo de doce meses muestra un margen inferior al 25%, o si
+    BHP comunica dos trimestres consecutivos de inflación de costos unitarios superior
+    al crecimiento de ingresos unitarios.
+  secondary_hypotheses:
+  - H2-OPP-20261023-024
+  statement: La inflación de costos y la inversión necesaria no anularán la conversión
+    de ingresos en caja operativa durante los próximos doce meses.
   status: ACTIVE
   ticker: BHP
   version: 1
