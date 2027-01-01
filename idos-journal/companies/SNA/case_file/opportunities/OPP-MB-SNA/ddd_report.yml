@@ -1,108 +1,92 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La generación de FCF y el margen bruto reportados son señales operativas favorables,
-    pero no bastan para establecer retornos incrementales sobre capital ni durabilidad
-    de ventaja competitiva.
-  - El rango de analistas sirve como ancla observada para escenarios, no como validación
-    de valor intrínseco.
-  - 'Precio observado de USD 361.35 al 2026-12-01, fuente yfinance: https://finance.yahoo.com/quote/SNA/.'
-  - 'FCF TTM reportado de 1,074.0 y margen bruto de 51.87%, ambos con período terminado
-    el 2026-10-03, fuente stockanalysis.com: https://stockanalysis.com/stocks/sna/financials/.'
-  - 'El consenso de objetivos observado al 2026-12-02 presenta rango USD 340–485 y
-    media USD 404.11, fuente stockanalysis: https://stockanalysis.com/stocks/sna/forecast/.'
+  - La estabilidad del margen bruto en las observaciones suministradas es descriptiva
+    y no demuestra por sí sola una ventaja competitiva.
+  - El paquete no permite establecer si las expectativas de analistas están respaldadas
+    por crecimiento y reinversión.
+  - 'El precio observado fue USD 361,35 al 2026-12-01; fuente: Yahoo Finance, cotización.'
+  - 'El rango de objetivos de analistas fue USD 340–490 y la media USD 399,11 al 2026-12-31;
+    fuente: StockAnalysis, forecast.'
+  - 'El margen bruto reportado fue 51,87% TTM y el FCF 1.074,0 TTM al 2026-10-03;
+    fuente: StockAnalysis, financials.'
   preguntas_abiertas:
-  - ¿Cuál es la trayectoria comparable de ingresos y acciones diluidas a tres años,
-    con períodos fiscales y unidades verificables?
-  - ¿Qué mercado direccionable, penetración, retorno sobre capital y ventaja competitiva
-    sustentan la oportunidad?
-  - ¿Qué expectativas de consenso de ventas, beneficios y márgenes permiten medir
-    la brecha entre expectativas y evidencia?
+  - ¿Cuál es el crecimiento anual comparable de ingresos y cuánto aporta cada segmento?
+  - ¿Qué tamaño tienen los mercados atendidos y qué penetración o cuota posee Snap-on?
+  - ¿Qué retornos sobre capital obtiene la empresa y cómo asigna el capital?
+  - ¿Cuál es el gasto por intereses verificable y cuál es la serie de acciones diluidas?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-21T18:06:29.343443-03:00'
+  generated_at: '2026-12-02T12:30:18.054417-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-SNA
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-21T18:06:29.343443-03:00'
+  generated_at: '2026-12-02T12:30:18.054417-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-SNA
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; negocio industrial establecido con evidencia
-    financiera positiva, pero faltan datos para validar varios ratios y el potencial
-    de mercado.
-  justificacion: El paquete registra una puntuación de descubrimiento de 71.05 y crecimiento
-    de FCF TTM reportado de 4.58%; no proporciona evidencia suficiente sobre mercado
-    direccionable, penetración o retornos incrementales sobre capital.
+  categoria: Investigación requerida; evidencia fundamental incompleta
+  justificacion: El paquete aporta datos recientes de márgenes, flujo de caja y balance,
+    pero no permite validar todos los ratios solicitados ni establecer una valoración
+    intrínseca.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: El resumen describe ventas globales de herramientas, equipos, diagnósticos
-    e información para profesionales y cuatro segmentos. El margen bruto se mantuvo
-    entre 50.53% en FY 2022 y 51.87% en TTM terminado el 2026-10-03; la información
-    disponible no cuantifica mercado direccionable, penetración, ventaja competitiva,
-    retornos sobre capital ni erosión competitiva.
-  rating: Evidencia parcial; calidad operativa aparentemente sólida, con vacíos de
-    validación
+  analisis: El margen bruto reportado fue 51,87% TTM al 2026-10-03 y el FCF reportado
+    fue 1.074,0 en la unidad de la fuente para el mismo período. La estabilidad del
+    margen en los períodos mostrados es una señal descriptiva, no prueba de moat ni
+    de retornos sobre capital; faltan datos de mercado, competencia y reinversión.
+  rating: Mixto; evidencia parcial
 dominio_catalizadores:
-- catalizador: La expansión sostenida del FCF podría respaldar reinversión o retornos
-    de capital, pero el paquete no identifica iniciativas, montos de inversión ni
-    política futura.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/sna/financials/
-- catalizador: El margen bruto TTM reportado de 51.87% ofrece una referencia para
-    evaluar futuras variaciones operativas; no se proporcionan metas de gestión ni
-    guía.
-  fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SNA/statistics/
+- catalizador: Verificar si la generación de caja se mantiene y se convierte en utilidades.
+  hito: Publicación de FCF y utilidad neta comparables para períodos posteriores al
+    TTM terminado el 2026-10-03.
+- catalizador: Aclarar la trayectoria de ventas y la contribución de los segmentos.
+  hito: Obtener ingresos anuales y por segmento con períodos y unidades reconciliados.
+- catalizador: Evaluar reinversión y asignación de capital.
+  hito: Obtener datos verificables de gasto de capital, adquisiciones, dividendos,
+    recompras y retornos sobre capital.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/sna/financials/
-  riesgo: No se puede calcular el crecimiento de ingresos a tres años con las filas
-    fechadas disponibles; la historia de ingresos presenta observaciones TTM y FY
-    2025 duplicadas y no incluye FY 2023.
-- fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/sna/financials/
-  riesgo: El crecimiento del FCF reportado varía entre períodos; se observa -11.31%
-    en FY 2025 y 4.58% en TTM al 2026-10-03.
-- fuentes:
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/SNA/statistics/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/sna/financials/
-  riesgo: El paquete no aporta historial comparable de acciones diluidas ni datos
-    suficientes para validar deuda neta/EBITDA; por ello no permite concluir sobre
-    dilución o apalancamiento frente a los umbrales.
+- evidencia: StockAnalysis, financials, períodos TTM al 2026-10-03, FY 2025 al 2026-01-03
+    y FY 2024 al 2024-12-28.
+  riesgo: 'Crecimiento no demostrado con una serie anual comparable: las observaciones
+    de ingresos disponibles incluyen duplicados TTM/FY 2025 y no muestran una fila
+    FY 2023.'
+- evidencia: El resumen describe productos y segmentos, pero no aporta tamaño de mercado,
+    cuotas ni series de precios o volúmenes.
+  riesgo: Mercado direccionable, penetración, concentración de clientes y erosión
+    competitiva no están cuantificados en el paquete.
+- evidencia: StockAnalysis, statistics, TTM al 2026-10-03.
+  riesgo: La cobertura de intereses reportada como 0 no se puede reconciliar con EBIT
+    e interés del período usando los datos suministrados.
+- evidencia: No se suministran esas métricas ni sus series comparables.
+  riesgo: La ventaja competitiva y la sostenibilidad de los retornos sobre capital
+    no pueden evaluarse sin datos de retorno sobre capital, reinversión y competidores.
 error_mercado:
-  catalizador_cambio: Una actualización verificable de ventas, márgenes o flujo de
-    caja podría cambiar la lectura; el paquete no identifica fechas ni catalizadores
-    corporativos concretos.
-  conclusion_error_valoracion: 'No se valida un error de valoración: el consenso observado
-    supera la cotización en su media, pero no hay método ni inputs suficientes para
-    estimar valor intrínseco.'
-  consenso_actual: La cotización observada es USD 361.35 al 2026-12-01; el consenso
-    de analistas tiene objetivo medio y mediano de USD 404.11, y rango de USD 340
-    a USD 485 al 2026-12-02.
-  hipotesis_contraria: La cotización podría no reflejar una desaceleración del negocio
-    o presión sobre márgenes; el paquete no aporta estimaciones de consenso sobre
-    crecimiento, márgenes ni beneficios.
-  razonamiento: El precio y el rango de objetivos son observaciones de mercado, no
-    evidencia de valor intrínseco. La falta de datos detallados de expectativas limita
-    la comparación entre lo descontado y los fundamentos.
-generated_at: '2026-12-02T12:30:18.054417-03:00'
+  catalizador_cambio: Una serie comparable y fechada de ingresos, junto con datos
+    de penetración de productos y retornos sobre capital, permitiría comprobar si
+    el crecimiento y la reinversión respaldan las expectativas.
+  conclusion_error_valoracion: No puede validarse un error de valoración con este
+    paquete; los objetivos de analistas son referencias observadas, no valor intrínseco.
+  consenso_actual: El precio observado fue USD 361,35 el 2026-12-01; el consenso de
+    precio objetivo reportado fue USD 399,11, con rango USD 340–490, observado el
+    2026-12-31.
+  hipotesis_contraria: 'La evidencia disponible también es compatible con crecimiento
+    limitado: el FCF TTM reportado aumentó 4,58% y la utilidad neta TTM fue 1.011,0
+    en la unidad reportada.'
+  razonamiento: El precio, el consenso y los datos financieros disponibles tienen
+    fechas y fuentes identificables, pero faltan proyecciones operativas y una valoración
+    con método e inputs verificables.
+generated_at: '2026-12-31T22:15:02.637356-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-SNA
@@ -138,7 +122,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Snap-on Incorporated
   operating_margin: 25.07
-  pe_ratio: 18.69
+  pe_ratio: 17.85
   products: ''
   revenue: 5270000000.0
   revenue_growth: 2.93
@@ -148,27 +132,29 @@ prompt_inputs:
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: La historia entregada no contiene una observación FY 2023 fechada
-      y comparable; incluye filas duplicadas TTM y FY 2025.
-  limitations: Falta el ingreso de FY 2023 en la evidencia suministrada y las filas
-    duplicadas impiden seleccionar de forma verificable el ingreso t.
+    revenue: null
+    revenue_history: null
+    revenue_ttm: null
+  limitations: La serie visible contiene observaciones duplicadas TTM y FY 2025 y
+    FY 2024, pero no una fila FY 2023 fechada; no se puede formar un intervalo de
+    tres años compatible.
   metric: revenue_cagr_3y_pct
-  period_end: null
+  period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis, financials
     url: https://stockanalysis.com/stocks/sna/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: Crecimiento de FCF reportado por la fuente para TTM; no recalculado.
+- formula: (FCF_t / FCF_t-1) - 1; se usa el crecimiento TTM reportado por la fuente
   inputs:
     fcf_growth_history: 4.58
-  limitations: Valor TTM reportado por el proveedor; no se aporta definición detallada
-    del período comparativo subyacente.
+  limitations: La fuente reporta el crecimiento TTM; el paquete no proporciona los
+    FCF comparables subyacentes de ambos períodos para recalcularlo.
   metric: fcf_growth_pct
   period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis, financials
     url: https://stockanalysis.com/stocks/sna/financials/
   status: reported
   unit: percent
@@ -178,35 +164,42 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis, financials
     url: https://stockanalysis.com/stocks/sna/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_investments_history: 1670.0
-    total_debt_history: 1308.0
-  limitations: Falta una URL de trusted_source_urls que respalde EBITDA junto con
-    la deuda y el efectivo; los valores de deuda y efectivo por sí solos no permiten
-    completar el ratio.
+    net_cash_history: null
+    net_debt: null
+    total_debt: null
+    total_debt_history: null
+  limitations: Los campos de deuda neta y deuda total son series reportadas en unidades
+    no explicitadas, mientras EBITDA figura en otra observación; el paquete no valida
+    que unidades y definiciones sean compatibles para el cálculo.
   metric: net_debt_ebitda
   period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis, financials
     url: https://stockanalysis.com/stocks/sna/financials/
+  - name: StockAnalysis, statistics
+    url: https://stockanalysis.com/stocks/SNA/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
+    diluted_shares: null
+    diluted_shares_history: null
     shares_outstanding: 51580000.0
-  limitations: Falta una observación comparable de acciones diluidas o acciones en
-    circulación para el período anterior.
+    shares_outstanding_history: null
+  limitations: Sólo está disponible el número de acciones en circulación actual; falta
+    una observación comparable del período anterior y no hay serie de acciones diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: StockAnalysis, statistics
     url: https://stockanalysis.com/stocks/SNA/statistics/
   status: unavailable
   unit: percent
@@ -242,7 +235,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Snap-on Incorporated manufactures and markets tools, equipment,
     diagnostics, and repair information and systems solutions for professional users
     worldwide. It operates through Commercial & Industrial Group, Snap-on Tools Group,
@@ -279,341 +272,331 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    **Snap-on Incorporated (SNA)** diseña, fabrica, comercializa y da soporte a herramientas
-    profesionales, equipos de diagnóstico y reparación, software e información técnica.
-    Atiende principalmente a técnicos, talleres de reparación de vehículos y concesionarios
-    o redes de servicio de fabricantes de automóviles. La información suministrada
-    describe una operación global, aunque no aporta un desglose geográfico de ingresos.
+    **Snap-on Incorporated (SNA)** diseña, fabrica, comercializa y da soporte a herramientas,
+    equipos de taller, soluciones de diagnóstico e información y sistemas para profesionales.
+    Atiende principalmente a técnicos, talleres de reparación de vehículos, concesionarios
+    y redes de servicio de fabricantes de automóviles. Su actividad también está expuesta
+    a la demanda de clientes industriales.
 
 
-    Su modelo combina la venta de productos físicos —incluidas herramientas manuales,
-    eléctricas, neumáticas, hidráulicas y de torque, además de almacenamiento— con
-    equipos de diagnóstico, software, información y servicios relacionados. La oferta
-    se dirige a usuarios profesionales y a centros de servicio.
+    La compañía opera en una industria madura y fragmentada, vinculada a la reparación
+    y el mantenimiento de vehículos y a la inversión industrial. La información disponible
+    describe una operación global, pero no aporta un desglose geográfico verificable
+    de ingresos.
 
 
-    **Clasificación de la evidencia:** los datos financieros y operativos de esta
-    entrada proceden de los paquetes DDD y AOIF. Cuando no se proporcionó una fuente
-    primaria o una serie comparable, se indica expresamente; las cifras no deben interpretarse
-    como auditadas de forma independiente.
+    Su modelo combina el diseño y desarrollo de productos y software, la fabricación
+    de algunos productos y la gestión de proveedores. La información suministrada
+    identifica un catálogo que incluye herramientas manuales y de torque, además de
+    herramientas eléctricas, neumáticas, hidráulicas y con cable.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Drivers de ingresos identificados
+    Los principales impulsores de ingresos son la demanda de herramientas y equipos
+    por parte de profesionales y talleres, la inversión en servicio y mantenimiento,
+    y la venta de soluciones de diagnóstico e información. No se proporcionan cifras
+    que permitan medir la contribución de cada producto, segmento, canal o geografía.
 
 
-    - Demanda de herramientas y equipos de reposición por parte de técnicos y talleres.
-
-    - Inversión de talleres y concesionarios en equipos de diagnóstico y servicio.
-
-    - Venta de soluciones de software e información técnica asociadas a las actividades
-    de reparación y mantenimiento.
+    La evaluación de investigación caracteriza a Snap-on como líder y atribuye su
+    posición competitiva a:
 
 
-    El paquete de investigación no cuantifica la contribución de cada driver ni separa
-    el crecimiento por segmento, geografía, volumen o precio.
+    - Una marca reconocida entre profesionales.
+
+    - Un catálogo amplio y especializado.
+
+    - Conocimiento técnico y soluciones vinculadas al diagnóstico y al servicio automotriz.
+
+    - Distribución especializada.
 
 
-    ### Posición competitiva y moat
+    La amplitud del catálogo y la especialización pueden favorecer la retención de
+    clientes y la diferenciación, pero la evidencia suministrada no cuantifica la
+    cuota de mercado, la lealtad, los costos de cambio ni los retornos atribuibles
+    a estas ventajas. Por ello, la calificación de “moat amplio” de la evaluación
+    AOIF debe tratarse como una conclusión analítica, no como un hecho verificado
+    de forma independiente.
 
 
-    AOIF caracteriza a SNA como líder y atribuye su posible ventaja competitiva a
-    la reputación de marca, la amplitud del catálogo profesional y las relaciones
-    con clientes. También señala que la complejidad de las tareas de diagnóstico y
-    reparación puede favorecer soluciones especializadas. Estas características respaldan
-    una **hipótesis de moat**, no una demostración cuantitativa de su duración o magnitud.
-
-
-    La dinámica de la industria se describe como fragmentada y expuesta a los ciclos
-    económicos, a la actividad de talleres y a la producción industrial. Entre los
-    riesgos competitivos figuran la competencia de precios y la sustitución en herramientas,
-    diagnóstico y software.
-
-
-    Como referencias de compañías del universo industrial relacionadas por sector
-    o factores cíclicos, pueden consultarse [[CAT]], [[DE]] y [[MMM]]. La información
-    disponible no establece que sean competidores directos de SNA.
+    La industria es competitiva y fragmentada. Entre las compañías de la lista sectorial
+    de la wiki que podrían compartir exposición a actividad industrial o a ciclos
+    de inversión se encuentran [[CAT]], [[DE]], [[HON]] y [[MMM]]. No se aportan comparaciones
+    directas que permitan considerarlas competidores específicos de Snap-on.
 
 
     ## 3. Perfil Financiero
 
 
-    | Métrica | Valor reportado | Período / fecha | Contexto y limitaciones |
+    Las cifras siguientes proceden de los outputs de investigación proporcionados.
+    No se acompañan de estados financieros ni de enlaces fuente para la mayoría de
+    las métricas; su período, definición y comparabilidad deben verificarse antes
+    de utilizarlas en una valoración.
+
+
+    | Métrica | Valor reportado | Período o fecha | Observación |
 
     |---|---:|---|---|
 
-    | Ingresos | USD 5.270 millones | TTM al 2026-10-03 | Cifra reportada en DDD;
-    la serie disponible presenta filas duplicadas de TTM y FY2025 y no incluye FY2023.
-    |
+    | Crecimiento de ingresos | 2,93% | No especificado en el output AOIF | No se
+    indica período, base de comparación ni definición. |
 
-    | Margen bruto | 51,87% | TTM al 2026-10-03 | Reportado en DDD; no se aporta una
-    serie histórica comparable completa. |
+    | Margen operativo | 25,07% | No especificado en el output AOIF | Pendiente de
+    verificar fuente y período. |
 
-    | Flujo de caja libre (FCF) | USD 1.074 millones | TTM al 2026-10-03 | Reportado
-    en DDD. |
+    | ROIC | 18,18% | No especificado en el output AOIF | Pendiente de verificar definición,
+    período y cálculo. |
 
-    | FCF | USD 1.134 millones | FY2024 | Serie reportada en DDD. |
+    | Margen bruto | 51,87% | TTM al 2026-10-03 | Reportado por DDD; no se incluye
+    la serie histórica. |
 
-    | FCF | USD 1.006 millones | FY2025 | Serie reportada en DDD. |
+    | Crecimiento de FCF | 4,58% | TTM al 2026-10-03 | Valor reportado por el proveedor;
+    no se aporta la definición del período comparativo. |
 
-    | Crecimiento de FCF | 4,58% | TTM; al 2026-10-03 | Tasa reportada; el paquete
-    no especifica el período base exacto de comparación. |
+    | Crecimiento de FCF | −11,31% | FY 2025 | Variación reportada por DDD; su comparabilidad
+    con el dato TTM debe confirmarse. |
 
-    | Margen operativo | 25,07% | Período no especificado | Valor suministrado por
-    AOIF; no se aporta la serie ni la fecha de referencia. |
+    | Current ratio | 3,54x | Al 2026-10-03 | StockAnalysis lo reporta en su página
+    de estadísticas. |
 
-    | ROIC | 17,99% | Período no especificado | Valor suministrado por AOIF; metodología
-    y período no especificados. |
+    | PER | 18,69x | No especificado en el output AOIF | Fecha y procedencia pendientes
+    de verificación. |
 
-    | Crecimiento de ingresos | 2,93% | Período no especificado | Valor suministrado
-    por AOIF; no se especifica base temporal ni metodología. |
+    | EV/EBITDA | 12,92x | No especificado en el output AOIF | Fecha y procedencia
+    pendientes de verificación. |
 
-    | P/E | 18,12x | Fecha no especificada | Múltiplo suministrado por AOIF; no se
-    aporta precio ni base de beneficio. |
-
-    | EV/EBITDA | 12,51x | Fecha no especificada | Múltiplo suministrado por AOIF;
-    no se aporta cálculo ni período de EBITDA. |
-
-    | FCF yield | 0% | Fecha no especificada | Valor suministrado por AOIF; no se
-    define el cálculo. No debe interpretarse como una medida validada. |
-
-    | CAGR de ingresos a 3 años | No disponible | Al 2026-10-03 | No calculable con
-    la serie suministrada: falta una fila FY2023 verificable. |
+    | FCF yield | 0 | No especificado en el output AOIF | No se proporciona definición;
+    no debe interpretarse como un rendimiento validado. |
 
 
-    **Tendencia y calidad de la información.** El FCF reportado es positivo, pero
-    la secuencia FY2024–FY2025–TTM no presenta una trayectoria anual uniforme. DDD
-    informa que la serie de ingresos tiene duplicados y omite FY2023; por tanto, no
-    permite validar una tasa de crecimiento a tres años ni determinar cuánto del crecimiento
-    corresponde a volumen, precio u otros factores. La coexistencia de margen bruto
-    y FCF positivos es compatible con capacidad de generación de caja, pero no basta
-    para establecer por sí sola la calidad o sostenibilidad del negocio.
+    La evaluación AOIF califica la tendencia financiera como estable, pero el paquete
+    no incluye las series necesarias para confirmarlo. DDD no pudo calcular el crecimiento
+    anual compuesto de ingresos a tres años: falta una observación comparable de FY
+    2023 y las filas disponibles contienen duplicados de TTM y FY 2025.
 
 
-    **Estructura de capital.** No hay datos comparables suficientes para evaluar deuda
-    neta/EBITDA. DDD señala que las escalas reportadas para caja neta y EBITDA no
-    permiten validar esa razón. Tampoco se aporta una serie comparable de acciones
-    para medir dilución.
+    No hay información suficiente para describir de forma fiable la deuda, su calendario
+    de vencimientos, la evolución de las acciones diluidas o la conversión de beneficio
+    en flujo de caja libre. DDD indica que no es posible evaluar la dilución interanual
+    por falta de un conteo comparable del período anterior.
 
 
-    Fuente de los datos de caja y limitaciones de la serie financiera indicada por
-    DDD: [Stock Analysis — SNA Financials](https://stockanalysis.com/stocks/sna/financials/).
+    **Fuente puntual:** StockAnalysis, [estadísticas de SNA](https://stockanalysis.com/stocks/SNA/statistics/),
+    citado para el current ratio de 3,54x al 2026-10-03.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La información disponible no permite emitir una evaluación fundada de la calidad
-    del equipo directivo o del gobierno corporativo. AOIF asigna valoraciones de calidad
-    de management **regular**, alineamiento de insiders **débil** y asignación de
-    capital **neutral**, pero también señala que faltan el historial de ejecución,
-    datos de remuneración y registros de compras o ventas de insiders. Estas calificaciones
-    deben tratarse como evaluaciones preliminares, no como conclusiones verificadas.
+    La evaluación AOIF califica la calidad del management como buena, la asignación
+    de capital como creadora de valor y el alineamiento de insiders como moderado.
+    Estas son valoraciones del análisis recibido; no se adjuntan datos de compensación,
+    historial de decisiones de capital, participación accionaria ni votaciones que
+    permitan verificarlas.
 
 
-    No se proporcionan datos sobre composición, independencia, experiencia o estructura
-    de comités del board, ni sobre propiedad accionaria de insiders. La dilución interanual
-    tampoco es evaluable por falta de una serie comparable de acciones.
+    No hay información disponible sobre:
+
+
+    - La composición, independencia, experiencia o diversidad del consejo de administración.
+
+    - La remuneración ejecutiva y sus métricas de desempeño.
+
+    - La participación accionaria de directivos y consejeros.
+
+    - Compras o ventas recientes de insiders.
+
+    - La asignación de capital desglosada entre inversión, adquisiciones, dividendos
+    y recompras.
+
+
+    Por tanto, no es posible extraer una conclusión independiente sobre la calidad
+    del gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista — hipótesis sujeta a validación
+    La tesis favorable es que Snap-on combina una marca reconocida, un catálogo amplio
+    y especializado y una distribución orientada a profesionales. Estos atributos
+    podrían apoyar la diferenciación y la demanda recurrente de herramientas, equipos
+    y soluciones técnicas en talleres y redes de servicio.
 
 
-    - **Oferta especializada para usuarios profesionales.** SNA combina herramientas,
-    equipos de diagnóstico, software e información técnica para talleres, técnicos
-    y concesionarios. La amplitud de la oferta y las relaciones con clientes podrían
-    apoyar la diferenciación; el paquete no cuantifica retención, cuota de mercado
-    ni poder de fijación de precios.
-
-    - **Rentabilidad y caja reportadas.** DDD informa un margen bruto TTM de 51,87%
-    y FCF TTM de USD 1.074 millones al 2026-10-03. AOIF aporta un ROIC de 17,99% y
-    margen operativo de 25,07%, aunque sin período o metodología suficientemente detallados.
-
-    - **Posible resiliencia de la demanda de reposición y servicio.** La demanda de
-    herramientas y equipos de reposición y la inversión en diagnóstico son drivers
-    identificados por AOIF. No se aporta evidencia cuantitativa sobre su resiliencia
-    durante ciclos económicos adversos.
+    Como respaldo financiero preliminar, el paquete reporta un margen bruto TTM de
+    51,87% al 2026-10-03 y un crecimiento del FCF TTM de 4,58% para esa fecha. AOIF
+    también reporta margen operativo de 25,07% y ROIC de 18,18%, aunque sin período
+    ni procedencia verificables. Si estas métricas se confirman y se mantienen, serían
+    compatibles con una operación rentable; por sí solas no prueban la sostenibilidad
+    de los márgenes ni la fortaleza de la ventaja competitiva.
 
 
-    **Balance de la tesis:** los datos disponibles son compatibles con una operación
-    rentable y generadora de caja, pero la evidencia es parcial. No permiten confirmar
-    una tendencia de crecimiento de ingresos a largo plazo, la persistencia del ROIC
-    ni la sostenibilidad de una ventaja competitiva.
+    La expansión del FCF podría permitir reinversión o retornos de capital, pero los
+    inputs no identifican iniciativas concretas ni cuantifican la conversión de beneficios
+    en caja. La tesis requiere confirmar la evolución de ventas, márgenes y FCF con
+    datos comparables.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Riesgos clave
+    La tesis bajista es que una desaceleración económica o menor inversión en talleres
+    e industria reduzca la demanda, mientras la competencia presiona precios o participación.
+    La información recibida identifica estos riesgos como de impacto y probabilidad
+    medios, pero no aporta cuantificación ni análisis de sensibilidad.
 
 
-    - **Ciclicidad:** una desaceleración económica puede reducir compras de herramientas,
-    equipos y servicios por parte de talleres y clientes industriales.
-
-    - **Competencia y sustitución:** puede existir presión sobre precios o sustitución
-    en herramientas, diagnóstico y soluciones de software.
-
-    - **Visibilidad limitada del crecimiento:** la historia de ingresos disponible
-    contiene filas duplicadas y omite FY2023, impidiendo calcular un CAGR comparable
-    a tres años.
-
-    - **Variabilidad del FCF:** el FCF reportado pasó de USD 1.134 millones en FY2024
-    a USD 1.006 millones en FY2025 y USD 1.074 millones TTM al 2026-10-03; la serie
-    no demuestra una trayectoria anual uniforme. Fuente: [Stock Analysis — SNA Financials](https://stockanalysis.com/stocks/sna/financials/).
-
-    - **Riesgo de balance no cuantificado:** no se valida deuda neta/EBITDA con los
-    datos disponibles.
-
-    - **Incertidumbre de valoración:** no se aportan datos suficientes para estimar
-    responsablemente el valor intrínseco.
+    Riesgos y limitaciones principales:
 
 
-    ### Triggers de falsación señalados en DDD
+    - **Ciclo económico:** una contracción de la actividad o de la inversión de clientes
+    podría debilitar la demanda.
+
+    - **Competencia:** fabricantes de herramientas y proveedores de equipos podrían
+    intensificar la presión sobre precios o cuota.
+
+    - **Márgenes:** no hay una serie histórica que permita determinar si el margen
+    bruto TTM de 51,87% es sostenible.
+
+    - **Variabilidad del FCF:** DDD reporta crecimiento de FCF de −11,31% en FY 2025
+    y de 4,58% en TTM al 2026-10-03; falta contexto para reconciliar ambos datos.
+
+    - **Visibilidad financiera insuficiente:** la falta de una serie comparable de
+    ingresos impide validar el crecimiento a tres años.
+
+    - **Dilución:** no se puede evaluar su evolución interanual sin datos comparables
+    de acciones diluidas.
+
+    - **Valoración:** los múltiplos y métricas de valoración del output AOIF no tienen
+    fecha ni procedencia verificadas.
 
 
-    - Una serie posterior muestra deterioro persistente del margen bruto respecto
-    al 51,87% TTM reportado al 2026-10-03.
-
-    - El FCF se vuelve negativo o cae de forma persistente respecto a los USD 1.074
-    millones TTM reportados al 2026-10-03.
+    **Falsadores propuestos por DDD:**
 
 
-    Estos umbrales son señales de seguimiento propuestas en el análisis; no sustituyen
-    una evaluación de causas, comparabilidad contable o contexto económico.
+    1. Resultados futuros que muestren un deterioro persistente del margen bruto respecto
+    del 51,87% TTM reportado al 2026-10-03.
+
+    2. Datos financieros comparables que contradigan la generación de FCF observada
+    o revelen una trayectoria adversa no visible en la información actual.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Fecha / horizonte | Evento o dato a observar | Impacto potencial |
+    No se identifican eventos corporativos específicos con fecha confirmada. Los elementos
+    siguientes son variables de seguimiento, no catalizadores calendarizados.
 
-    |---|---|---|
 
-    | Próximos períodos de reporte; fecha no especificada | Publicación de nuevos
-    ingresos, márgenes y FCF, con bases comparables por período y segmento. | Permitiría
-    confirmar o debilitar la tesis de estabilidad operativa y generación de caja.
+    | Elemento a monitorear | Fecha esperada | Impacto potencial | Estado de evidencia
     |
 
-    | Próximos períodos de reporte; fecha no especificada | Desglose de inversión,
-    deuda y asignación de caja. | Ayudaría a evaluar reinversión, asignación de capital
-    y fortaleza del balance. |
+    |---|---|---|---|
 
-    | 2026-11-21 | Rango de objetivos de analistas observado: USD 340–485. | Referencia
-    de expectativas del mercado, no catalizador operativo ni estimación independiente
-    de valor intrínseco. |
+    | Actualizaciones de ventas, márgenes y FCF | Próximas divulgaciones financieras;
+    fecha no suministrada | Podrían confirmar o debilitar la tesis de crecimiento
+    rentable y generación de caja | DDD señala que una actualización verificable podría
+    cambiar la lectura; no identifica eventos concretos. |
 
-    | 2027-11-21 | Horizonte de los escenarios bajista y alcista recogidos por DDD.
-    | Los precios de USD 340 y USD 485 son anclas en los extremos del rango de objetivos
-    observado, no resultados de una valoración intrínseca. |
+    | Evolución del margen bruto | Próximos períodos reportados; sin fecha especificada
+    | La persistencia o deterioro frente al 51,87% TTM serviría para evaluar la estabilidad
+    operativa | Métrica de referencia reportada por DDD, pendiente de validación con
+    estados financieros. |
+
+    | Tendencia de FCF | Próximos períodos reportados; sin fecha especificada | Una
+    expansión sostenida podría respaldar reinversión o retornos de capital | Catalizador
+    condicional; no se identifican iniciativas específicas. |
 
 
-    El paquete DDD también registra una cotización de USD 355,66 al 2026-10-30 y un
-    objetivo consensuado de USD 404 al 2026-11-21. Las fechas de cotización y consenso
-    son distintas; estas cifras describen observaciones puntuales y no constituyen
-    por sí solas una señal de valor.
+    No debe interpretarse el calendario como una previsión de anuncios corporativos.
 
 
     ## 8. Marco de Valoración
 
 
-    **Estado de la valoración:** no hay base suficiente para estimar un valor intrínseco
-    o un margen de seguridad. AOIF califica el margen de seguridad como insuficiente
-    y declara que su estimación de valor intrínseco no es responsable con los datos
-    disponibles.
+    Con la información disponible no se puede estimar rigurosamente el valor intrínseco:
+    faltan el precio y la fecha de referencia verificables para los múltiplos del
+    análisis AOIF, una serie de FCF comparable, el desglose de deuda y efectivo, y
+    supuestos explícitos sobre crecimiento, márgenes y reinversión.
 
 
-    ### Metodología apropiada para una investigación posterior
+    **Marco apropiado para investigación posterior:**
 
 
-    1. **Flujo de caja descontado (DCF):** construir proyecciones explícitas de ingresos,
-    márgenes, impuestos, inversión y capital de trabajo a partir de series comparables;
-    contrastar el FCF con estados financieros y definir consistentemente su cálculo.
+    - Contrastar múltiplos de beneficios y EV/EBITDA con empresas comparables, cuidando
+    las diferencias de negocio, ciclo y crecimiento.
 
-    2. **Valoración relativa:** comparar múltiplos como P/E y EV/EBITDA solo después
-    de verificar fecha, precio, número de acciones, deuda y período de resultados,
-    y de seleccionar comparables pertinentes. Los múltiplos suministrados por AOIF
-    (P/E 18,12x y EV/EBITDA 12,51x) carecen de contexto suficiente para derivar una
-    conclusión.
+    - Construir una valoración por flujo de caja descontado solo cuando se disponga
+    de FCF histórico y normalizado, necesidades de inversión, capital de trabajo,
+    estructura de capital y supuestos transparentes.
 
-    3. **Rango de escenarios:** utilizar supuestos explícitos sobre crecimiento, margen
-    y generación de caja, con sensibilidad a cambios en cada variable. No usar el
-    rango de objetivos de analistas como sustituto de una estimación fundamental.
+    - Examinar sensibilidad a crecimiento de ingresos, margen operativo, conversión
+    a FCF y tasa de descuento.
 
-
-    | Referencia disponible | Valor | Interpretación limitada |
-
-    |---|---:|---|
-
-    | Cotización observada al 2026-10-30 | USD 355,66 | Precio puntual reportado en
-    DDD. |
-
-    | Consenso de precio objetivo al 2026-11-21 | USD 404 | Referencia de consenso;
-    la fuente específica no fue incluida. |
-
-    | Rango de objetivos observado al 2026-11-21 | USD 340–485 | Rango externo reportado
-    en DDD, no valoración propia. |
-
-    | Escenario bajista al horizonte 2027-11-21 | USD 340 | Anclado en el extremo
-    bajo del rango de objetivos; no es valor intrínseco. |
-
-    | Escenario alcista al horizonte 2027-11-21 | USD 485 | Anclado en el extremo
-    alto del rango de objetivos; no es valor intrínseco. |
+    - Comparar cualquier valor estimado con precios de mercado fechados, sin confundir
+    consenso de analistas con valor intrínseco.
 
 
-    Con la evidencia proporcionada no se confirma un error de valoración. El precio
-    observado está dentro del rango de objetivos informado, pero faltan múltiplos
-    comparables y estimaciones independientes de valor para juzgar si SNA está infravalorada
-    o sobrevalorada.
+    DDD registra una cotización de **USD 361,35 al 2026-12-01** y un objetivo medio
+    y mediano de analistas de **USD 404**. También presenta objetivos extremos de
+    **USD 340** para el escenario bajista y **USD 485** para el alcista, con horizonte
+    al **2027-12-02**. Son anclas observadas del mercado y no constituyen una valoración
+    independiente ni validan un error de precio. La propia investigación concluye
+    que no se valida un error de valoración.
+
+
+    AOIF informa PER de 18,69x, EV/EBITDA de 12,92x, FCF yield de 0 y un margen de
+    seguridad “insuficiente”, pero sin fechas ni procedencia verificables. Estos datos
+    no deben mezclarse con la cotización y los objetivos de DDD hasta aclarar sus
+    bases y períodos.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuál es la evolución comparable de ingresos por segmento, geografía y tipo
-    de producto? ¿Qué parte del crecimiento proviene de volumen, precio o adquisiciones?
+    1. ¿Cuál es la trayectoria comparable de ingresos durante al menos tres años fiscales,
+    con períodos y unidades claramente identificados?
 
-    2. ¿Puede reconstruirse una serie histórica de ingresos que incluya FY2023 y elimine
-    duplicados para calcular crecimiento a tres y cinco años?
+    2. ¿Cuál es la evolución de las acciones diluidas y existe dilución neta relevante?
 
-    3. ¿Cuál es la rentabilidad por segmento y cómo han evolucionado sus márgenes?
+    3. ¿Qué proporción de ingresos y beneficios procede de herramientas, equipos,
+    diagnóstico, software y otras soluciones?
 
-    4. ¿Qué metodología y período sustentan las cifras de ROIC de 17,99%, margen operativo
-    de 25,07% y crecimiento de ingresos de 2,93% suministradas por AOIF?
+    4. ¿Cómo se distribuyen ventas y crecimiento por geografía, segmento de cliente
+    y canal?
 
-    5. ¿Cómo se define el FCF reportado y cuál es su conversión respecto al beneficio
-    neto y al flujo operativo?
+    5. ¿Qué evidencia cuantitativa respalda la cuota de mercado, la posición de liderazgo
+    y la amplitud del moat?
 
-    6. ¿Cuál es el retorno sobre capital invertido a lo largo del tiempo y cómo se
-    distribuye la reinversión entre capacidad, producto, tecnología y adquisiciones?
+    6. ¿Cómo han evolucionado los márgenes brutos y operativos a través de distintos
+    ciclos?
 
-    7. ¿Cuál es la deuda neta, la cobertura de intereses y la evolución comparable
-    de caja y EBITDA?
+    7. ¿Cuál es la conversión de beneficio en FCF, y qué explican las variaciones
+    reportadas entre FY 2025 y TTM?
 
-    8. ¿Cómo se asigna el capital entre inversión, dividendos, recompras, adquisiciones
-    y reducción de deuda?
+    8. ¿Cuál es la estructura de capital, incluida la deuda, el efectivo y el calendario
+    de vencimientos?
 
-    9. ¿Cuál es la dilución o reducción neta de acciones y qué proporción de la compañía
-    poseen insiders?
+    9. ¿Qué fuente, período y metodología sustentan el crecimiento de ingresos de
+    2,93%, el margen operativo de 25,07%, el ROIC de 18,18% y los múltiplos de AOIF?
 
-    10. ¿Qué evidencia cuantifica la retención de clientes, la cuota de mercado, la
-    prima de precio y la duración del posible moat?
+    10. ¿Qué datos verificables respaldan las evaluaciones de management, asignación
+    de capital, alineamiento de insiders y gobierno corporativo?
 
-    11. ¿Cuáles son la remuneración, los incentivos, el historial de ejecución del
-    management y la composición e independencia del board?
+    11. ¿Qué supuestos de crecimiento, márgenes y retorno sobre capital fundamentarían
+    una valoración intrínseca?
 
-    12. ¿Qué supuestos y fuentes sustentan el consenso de USD 404 y el rango USD 340–485
-    observado al 2026-11-21?
+    12. ¿Qué iniciativas concretas de expansión del FCF, inversión o retorno de capital
+    podrían actuar como catalizadores?
 
 
-    **Estado de investigación:** evidencia financiera disponible parcial. Se requiere
-    completar la serie histórica, validar las métricas de rentabilidad y caja, analizar
-    la estructura de capital y establecer una valoración independiente antes de formular
-    una conclusión de inversión.
+    **Estado de investigación:** la evidencia disponible sugiere una operación industrial
+    estable y potencialmente rentable, pero es parcial. La oportunidad queda clasificada
+    como **investigación requerida**; la información aportada no basta para validar
+    el crecimiento de largo plazo, la sostenibilidad de la ventaja competitiva ni
+    el valor intrínseco.
 
 
     ---
@@ -625,10 +608,10 @@ research_input_snapshot:
     - **Same Sector**: [[ASR|Grupo Aeroportuario del Sureste, S. A. B. de C. V.]],
     [[CAAP|Corporación América Airports S.A.]], [[CAR|Avis Budget Group, Inc.]], [[CAT|Caterpillar
     Inc.]], [[DAL|Delta Air Lines, Inc.]], [[DE|Deere & Company]], [[EFX|Equifax Inc.]],
-    [[FDX|FedEx Corporation]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed
-    Martin Corporation]], [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney
-    Bowes Inc.]], [[RTX|RTX Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[UNP|Union
-    Pacific Corporation]]'
+    [[FDX|FedEx Corporation]], [[GE|GE Aerospace]], [[HON|Honeywell International
+    Inc.]], [[JCI|Johnson Controls International plc]], [[LMT|Lockheed Martin Corporation]],
+    [[MMM|3M Company]], [[PAM|Pampa Energía S.A.]], [[PBI|Pitney Bowes Inc.]], [[RTX|RTX
+    Corporation]], [[SIEGY|Siemens Aktiengesellschaft]], [[UNP|Union Pacific Corporation]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -663,7 +646,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T15:29:49.757676+00:00", "period_end": "2026-10-03",
+    "observed_at": "2027-01-01T01:14:28.003296+00:00", "period_end": "2026-10-03",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -824,12 +807,14 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    485.0, "low": 340.0, "mean": 404.11, "median": 404.11, "observed_at": "2026-12-02T12:29:52.768182-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T12:29:52.768182-03:00", "observed_date": "2026-12-02", "target_price":
-    404.11, "url": "https://stockanalysis.com/stocks/sna/forecast/"}]}, "current_quote":
-    {"as_of_date": "2026-12-01", "currency": "USD", "price": 361.3500061035156, "sources":
-    [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/SNA/"}]}}'
+    490.0, "low": 340.0, "mean": 399.11, "median": 399.11, "observed_at": "2026-12-31T22:14:30.953879-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T22:14:30.953879-03:00", "observed_date": "2026-12-31", "target_price":
+    399.11, "url": "https://stockanalysis.com/stocks/sna/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T22:14:30.953879-03:00",
+    "observed_date": "2026-12-31", "target_price": 399.1111, "url": "https://finance.yahoo.com/quote/SNA/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 361.3500061035156,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/SNA/"}]}}'
   sector: Industrials
   ticker: SNA
 research_trigger:
@@ -837,84 +822,94 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 07c48a7206fc938806b0eefecd15054c4e50d133402810aadbe554b6aef3b1cb
+    sha256: fbfa96420d5d4a1bcf9472329149d795c4234be347ea36079c6da3616f58ca42
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T12:30:18.054417-03:00'
+  triggered_at: '2026-12-31T22:15:02.637356-03:00'
 resumen_ejecutivo: ''
 risk_flags:
-- metric: current_ratio
-  observation: 3.54x reportado al 2026-10-03; no cruza el umbral configurado.
+- assessment_note: La observación reportada no está por debajo del umbral; no es una
+    decisión de inversión.
+  metric: current_ratio
+  observation: 3.54x, TTM al 2026-10-03
   source:
-    name: stockanalysis.com
+    name: StockAnalysis, statistics
     url: https://stockanalysis.com/stocks/SNA/statistics/
   threshold: below 0.5
-- metric: dilution_yoy_pct
-  observation: 'No evaluable: falta el conteo comparable del período anterior.'
+- assessment_note: No se puede evaluar el umbral con la evidencia suministrada.
+  metric: dilution_yoy_pct
+  observation: No disponible; falta una observación comparable de acciones.
   threshold: above 10%
-- metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-10-03; requiere validación porque el paquete
-    no incluye EBIT e interés con desglose compatible.
+- assessment_note: Tratar como dato no validado para Assessment; faltan gasto por
+    intereses y conciliación.
+  metric: interest_coverage
+  observation: 0 reportado por la fuente, TTM al 2026-10-03; no reconciliable con
+    los inputs disponibles.
   source:
-    name: stockanalysis.com
+    name: StockAnalysis, statistics
     url: https://stockanalysis.com/stocks/SNA/statistics/
   threshold: below 2.0x
-- metric: negative_fcf_runway_months
-  observation: No aplicable al FCF TTM reportado, que es positivo; no se calcula runway.
+- assessment_note: No se calcula runway para FCF positivo.
+  metric: negative_fcf_runway_months
+  observation: 'No aplica a la observación: FCF TTM reportado positivo de 1.074,0
+    al 2026-10-03.'
+  source:
+    name: StockAnalysis, statistics
+    url: https://stockanalysis.com/stocks/SNA/statistics/
   threshold: below 12 months
-- metric: net_debt_ebitda
-  observation: No evaluable bajo las fuentes admitidas para el ratio.
+- assessment_note: No se puede evaluar el umbral con rigor.
+  metric: net_debt_ebitda
+  observation: No disponible por incompatibilidad no resuelta de unidades y definición.
   threshold: above 4.0x
-- metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: no se entregó historial de acciones con observaciones
-    comparables a tres años.'
+- assessment_note: No se puede evaluar el umbral con la evidencia suministrada.
+  metric: share_count_cagr_3y_pct
+  observation: No disponible; falta una serie histórica fechada de acciones.
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Publicación de un método de valoración con inputs fechados que sustente una
-      ancla distinta.
-    - Nuevas expectativas corporativas verificables que permitan evaluar el supuesto
-      operativo.
+    - Una valoración identificable con inputs fechados que justifique un valor inferior
+      o superior.
+    - Datos operativos posteriores que permitan evaluar una trayectoria empresarial
+      distinta.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo observado del consenso es una ancla de escenario, no una valoración
-      intrínseca.
-    - No se dispone de supuestos fechados de ventas, márgenes o múltiplos para justificar
-      una desviación de esa ancla.
-    rationale: 'Ancla de consenso observada: extremo bajo del rango de objetivos de
-      analistas. Representa el resultado adverso relativo si los fundamentos o expectativas
-      quedan por debajo del caso implícito en los objetivos superiores; el paquete
-      no permite atribuirlo a un supuesto operativo específico.'
+    - Se usa el extremo bajo del consenso observado, no una valoración intrínseca
+      propia.
+    - La evidencia suministrada no permite modelar ventas, márgenes futuros ni retornos
+      sobre capital.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Representa el resultado adverso dentro del rango disponible; los datos operativos
+      del paquete no bastan para atribuirlo a una previsión empresarial concreta.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/sna/forecast/
     target_price: 340.0
   - falsifiers:
-    - Publicación de un método de valoración con inputs fechados que sustente una
-      ancla distinta.
-    - Nuevas expectativas corporativas verificables que permitan evaluar el supuesto
-      operativo.
+    - Una valoración identificable con inputs fechados que justifique un valor inferior
+      o superior.
+    - Datos operativos posteriores que permitan evaluar una trayectoria empresarial
+      distinta.
     id: BULL
     key_assumptions:
-    - El objetivo alto observado del consenso es una ancla de escenario, no una valoración
-      intrínseca.
-    - No se dispone de supuestos fechados de ventas, márgenes o múltiplos para justificar
-      una desviación de esa ancla.
-    rationale: 'Ancla de consenso observada: extremo alto del rango de objetivos de
-      analistas. Representa el resultado favorable relativo dentro del rango observado;
-      el paquete no proporciona supuestos operativos que permitan validar qué crecimiento
-      o márgenes lo respaldan.'
+    - Se usa el extremo alto del consenso observado, no una valoración intrínseca
+      propia.
+    - La evidencia suministrada no permite modelar ventas, márgenes futuros ni retornos
+      sobre capital.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Representa el resultado favorable dentro del rango disponible; el paquete no
+      aporta supuestos operativos que permitan derivar ese objetivo como valoración
+      propia.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: StockAnalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/sna/forecast/
-    target_price: 485.0
+    target_price: 490.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
@@ -922,26 +917,33 @@ scenario_validation:
 score_general: 58
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T12:29:52.768182-03:00'
+  calculado_at: '2026-12-31T22:14:30.953879-03:00'
   fuentes:
-    stockanalysis: 404.11
-  mediana: 404.11
-  n_fuentes: 1
-  promedio: 404.11
+    stockanalysis: 399.11
+    yfinance: 399.1111
+  mediana: 399.11
+  n_fuentes: 2
+  promedio: 399.11
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T12:29:52.768182-03:00'
-    observed_date: '2026-12-02'
-    target_price: 404.11
+    observed_at: '2026-12-31T22:14:30.953879-03:00'
+    observed_date: '2026-12-31'
+    target_price: 399.11
     url: https://stockanalysis.com/stocks/sna/forecast/
-  target_high: 485.0
+  - as_of_date: '2026-12-31'
+    name: yfinance
+    observed_at: '2026-12-31T22:14:30.953879-03:00'
+    observed_date: '2026-12-31'
+    target_price: 399.1111
+    url: https://finance.yahoo.com/quote/SNA/
+  target_high: 490.0
   target_low: 340.0
 tesis_inversion: Snap-on fabrica y comercializa herramientas, equipos, diagnósticos
-  y soluciones de información y sistemas para usuarios profesionales, con cuatro segmentos
-  descritos en el resumen financiero. La evidencia disponible muestra margen bruto
-  TTM reportado de 51.87% y FCF TTM de 1,074 millones en unidades reportadas por el
-  proveedor, pero no permite validar el CAGR de ingresos, la dilución ni el apalancamiento
-  sobre EBITDA con los inputs y fuentes disponibles.
+  y soluciones de información y sistemas para usuarios profesionales, y opera en cuatro
+  segmentos según el resumen financiero. La tesis a investigar es si la estabilidad
+  observada del margen bruto y la generación de FCF pueden sostener crecimiento y
+  reinversión; el paquete no aporta datos suficientes sobre mercado direccionable,
+  penetración, retornos sobre capital ni asignación de capital para confirmarla.
 ticker: SNA
 version: '3.0'

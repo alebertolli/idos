@@ -1,0 +1,7 @@
+- **ROIC**: 103.09
+- **Operating Margin**: 14.58
+- **Revenue Growth**: 11.32
+- **FCF Yield**: 0
+- **Debt/Equity**: 0.05
+- **PER**: 38.86
+- **EV/EBITDA**: 38.42

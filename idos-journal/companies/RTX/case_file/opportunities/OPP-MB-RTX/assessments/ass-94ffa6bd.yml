@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración. El rango de analistas sirve
+  únicamente como ancla observada para los escenarios.'
+- 'Thesis: RTX combina actividades aeroespaciales y de defensa en Collins Aerospace,
+  Pratt & Whitney y Raytheon, según el resumen financiero; la evidencia financiera
+  reporta ingresos TTM de USD 95.987 mil millon'
+generated_at: '2026-12-31T22:04:02.132279-03:00'
+id: ass-94ffa6bd
+recommendation: REVIEW
+risks:
+- evidencia: Campos y series presentes en la evidencia financiera por campo al 2026-09-30.
+  riesgo: La cobertura financiera disponible no incluye retornos sobre capital, inversión
+    de capital, pedidos ni datos por segmento; limita la validación de crecimiento
+    y reinversión.
+- evidencia: Stockanalysis, estadísticas TTM al 2026-09-30.
+  riesgo: La razón de cobertura de intereses aparece reportada como 0, pero el paquete
+    no explica su método ni aporta el gasto por intereses para validarla.
+- evidencia: Stockanalysis, estados financieros y estadísticas al 2026-09-30.
+  riesgo: La deuda total reportada excede el efectivo e inversiones reportados al
+    2026-09-30; la métrica neta deuda/EBITDA calculada no incorpora otros ajustes
+    de deuda o efectivo.
+- evidencia: No hay observaciones específicas de esos factores en el paquete.
+  riesgo: El resumen no aporta datos para evaluar exposición a programas, calidad,
+    ejecución, regulación o concentración de clientes.
+score: 74.09
+status: COMPLETED
+version: '3.0'

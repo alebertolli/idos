@@ -1,149 +1,137 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas orgánicas del ejercicio 2027 crecen menos del 5% frente
-      al ejercicio 2026.
+  - condition: Los ingresos TTM al 2027-12-31 son inferiores a USD 98.87 mil millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Las ventas orgánicas del ejercicio 2027 son inferiores a las del ejercicio
-      2026.
+  - condition: Los resultados publicados antes de la fecha objetivo muestran una caída
+      interanual de ingresos TTM en dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas orgánicas del ejercicio 2027 crecen menos del 5% frente al ejercicio
-    2026.
-  - Las ventas orgánicas del ejercicio 2027 son inferiores a las del ejercicio 2026.
+  - Los ingresos TTM al 2027-12-31 son inferiores a USD 98.87 mil millones.
+  - Los resultados publicados antes de la fecha objetivo muestran una caída interanual
+    de ingresos TTM en dos trimestres consecutivos.
   horizon: medio
   id: H1-OPP-MB-RTX
   opportunity_id: OPP-MB-RTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 98870.0
     met: null
-    metric: Crecimiento interanual de ventas orgánicas en el ejercicio 2027
-    prediction: En los resultados del ejercicio 2027, publicados a más tardar el 2028-03-31,
-      las ventas orgánicas de RTX habrán crecido al menos un 5% frente al ejercicio
-      2026, según la métrica comparable divulgada por la compañía.
-    unit: porcentaje mínimo
+    metric: Ingresos TTM consolidados
+    prediction: Al 2027-12-31, los ingresos TTM reportados serán al menos 3% superiores
+      a USD 95.987 mil millones, equivalentes a un mínimo aproximado de USD 98.87
+      mil millones.
+    unit: USD millones como mínimo al 2027-12-31
   priority: important
   probability: 0.5
-  rationale: La compañía combina Collins Aerospace, Pratt & Whitney y Raytheon, con
-    exposición tanto a la actividad aeroespacial comercial como a defensa. El contexto
-    disponible informa crecimiento de ingresos en períodos reportados, pero no demuestra
-    que vaya a persistir; esta hipótesis pone a prueba esa continuidad sin asumir
-    una ventaja competitiva duradera.
-  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio 2027
-    muestra crecimiento orgánico inferior al 5% frente al ejercicio 2026; si los resultados
-    no se publican antes del 2028-03-31, reevaluar con la primera publicación anual
-    disponible.
+  rationale: La evidencia disponible muestra ingresos TTM de USD 95.987 mil millones
+    al 2026-09-30 y operaciones en Collins Aerospace, Pratt & Whitney y Raytheon.
+    Esto acredita una escala significativa, pero no demuestra por sí solo crecimiento
+    futuro; la hipótesis se comprobará contra los ingresos reportados posteriormente.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
+    antes del 2027-12-31 registran ingresos TTM interanuales decrecientes, o si la
+    cifra TTM al 2027-12-31 queda por debajo del umbral indicado.
   secondary_hypotheses: []
-  statement: RTX aumentará sus ventas orgánicas en el ejercicio 2027, impulsada por
-    la demanda de servicios aeroespaciales comerciales y por la actividad de defensa.
+  statement: RTX aumentará sus ingresos TTM durante los próximos quince meses, apoyada
+    por la demanda de sus actividades aeroespaciales y de defensa.
   status: ACTIVE
   ticker: RTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF del ejercicio 2027 crece menos del 5% frente al ejercicio 2026.
+  - condition: El FCF TTM reportado al 2027-12-31 es inferior a USD 9.0 mil millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF del ejercicio 2027 es inferior al del ejercicio 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no proporciona cifras comparables y no puede calcularse
-      el cambio con información pública.
+  - condition: El FCF TTM cae por debajo de USD 9.0 mil millones en dos informes trimestrales
+      consecutivos publicados antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF del ejercicio 2027 crece menos del 5% frente al ejercicio 2026.
-  - El FCF del ejercicio 2027 es inferior al del ejercicio 2026.
-  - La compañía no proporciona cifras comparables y no puede calcularse el cambio
-    con información pública.
+  - El FCF TTM reportado al 2027-12-31 es inferior a USD 9.0 mil millones.
+  - El FCF TTM cae por debajo de USD 9.0 mil millones en dos informes trimestrales
+    consecutivos publicados antes de la fecha objetivo.
   horizon: medio
   id: H2-OPP-MB-RTX
   opportunity_id: OPP-MB-RTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 9000.0
     met: null
-    metric: Crecimiento interanual del FCF
-    prediction: El FCF del ejercicio 2027 será al menos un 5% superior al FCF del
-      ejercicio 2026, medido con la definición de FCF que RTX presente de forma comparable
-      en sus resultados anuales, publicados a más tardar el 2028-03-31.
-    unit: porcentaje mínimo
+    metric: FCF TTM
+    prediction: Al 2027-12-31, RTX reportará FCF TTM de al menos USD 9.0 mil millones.
+    unit: USD millones como mínimo al 2027-12-31
   priority: critical
   probability: 0.5
-  rationale: El contexto disponible señala FCF positivo y crecimiento en períodos
-    reportados, pero no permite concluir que la tendencia sea sostenible. La hipótesis
-    es que el crecimiento de la actividad se traduzca en una mejora de caja, sin dar
-    por probada la conversión de beneficios en efectivo ni los retornos incrementales
-    sobre capital.
-  review_trigger: Dejar de creerla cuando la publicación anual de RTX para 2027 muestre
-    un aumento del FCF inferior al 5% frente a 2026; si no hay cifras comparables
-    al 2028-03-31, suspender la hipótesis hasta contar con una conciliación verificable.
+  rationale: El paquete reporta FCF TTM de USD 9.501 mil millones al 2026-09-30. Ese
+    dato ofrece una referencia cuantitativa reciente, pero no aporta información sobre
+    capital de trabajo, necesidades de inversión o retornos sobre capital que permita
+    asegurar su continuidad.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos sitúan
+    el FCF TTM por debajo de USD 9.0 mil millones, o si la cifra reportada al 2027-12-31
+    no alcanza ese nivel.
   secondary_hypotheses:
   - H1-OPP-MB-RTX
-  statement: RTX incrementará su flujo de caja libre (FCF) en el ejercicio 2027 respecto
-    al ejercicio 2026.
+  statement: RTX conservará una generación de flujo de caja libre TTM cercana o superior
+    a USD 9 mil millones, pese a la incertidumbre sobre la conversión de ventas en
+    caja.
   status: ACTIVE
   ticker: RTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El exceso de rentabilidad total de RTX frente al S&P 500 es inferior
-      a 5 puntos porcentuales en el período definido.
+  - condition: El rendimiento total de RTX menos el rendimiento total del S&P 500
+      durante el período es inferior a 3 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de RTX es igual o inferior a la del S&P 500 en
-      el período definido.
+  - condition: RTX obtiene un rendimiento total inferior al del S&P 500 durante el
+      período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El exceso de rentabilidad total de RTX frente al S&P 500 es inferior a 5 puntos
-    porcentuales en el período definido.
-  - La rentabilidad total de RTX es igual o inferior a la del S&P 500 en el período
-    definido.
+  - El rendimiento total de RTX menos el rendimiento total del S&P 500 durante el
+    período es inferior a 3 puntos porcentuales.
+  - RTX obtiene un rendimiento total inferior al del S&P 500 durante el período.
   horizon: medio
   id: H3-OPP-MB-RTX
   opportunity_id: OPP-MB-RTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: Exceso de rentabilidad total de RTX frente al S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2028-12-02, la rentabilidad
-      total de RTX, incluidos dividendos reinvertidos, superará en al menos 5 puntos
-      porcentuales la rentabilidad total del S&P 500 en el mismo intervalo.
-    unit: puntos porcentuales mínimo
+    metric: Rendimiento total relativo de RTX frente al S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de RTX, incluidos dividendos, superará en al menos 3 puntos porcentuales
+      al rendimiento total del S&P 500.
+    unit: puntos porcentuales como mínimo entre 2026-12-31 y 2027-12-31
   priority: informational
   probability: 0.5
-  rationale: RTX reúne exposición a aeroespacial comercial y defensa y ha registrado
-    ingresos y FCF positivos en los períodos descritos en el contexto. Sin embargo,
-    no hay datos suficientes para afirmar que la acción esté infravalorada o que el
-    precio incorpore expectativas demasiado bajas; por ello, esta hipótesis evalúa
-    una diferencia futura de rentabilidad, no presupone una valoración atractiva.
-  review_trigger: Dejar de creerla el 2028-12-02 si el exceso de rentabilidad total,
-    con dividendos reinvertidos, es inferior a 5 puntos porcentuales; antes de esa
-    fecha no considerar la hipótesis confirmada solo por una evolución temporal favorable.
+  rationale: La escala de ingresos y el FCF TTM informado podrían respaldar el interés
+    del mercado si se mantienen, pero faltan expectativas financieras desglosadas,
+    valoración por segmentos y una estimación defendible del costo de capital. Por
+    ello, esta es una hipótesis de rendimiento relativo verificable, no una conclusión
+    de valor intrínseco.
+  review_trigger: Dejar de creerla al 2027-12-31 si el rendimiento total relativo
+    acumulado no alcanza 3 puntos porcentuales; no usar el desempeño previo al corte
+    para validar la predicción.
   secondary_hypotheses:
-  - H1-OPP-MB-RTX
   - H2-OPP-MB-RTX
-  statement: Desde la fecha de corte hasta el 2028-12-02, la acción de RTX obtendrá
-    una rentabilidad total superior a la del S&P 500, compatible con que el mercado
-    reconozca mejor sus perspectivas de negocio y generación de caja.
+  statement: La acción de RTX tendrá un rendimiento total superior al del S&P 500
+    en los doce meses posteriores al corte, aunque la información disponible no permite
+    afirmar que exista una infravaloración.
   status: ACTIVE
   ticker: RTX
   version: 1

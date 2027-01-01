@@ -1,133 +1,129 @@
 ## 1. Visión General de la Compañía
 
-**Snap-on Incorporated (SNA)** diseña, fabrica, comercializa y da soporte a herramientas, equipos de taller, soluciones de diagnóstico e información y sistemas para profesionales. Atiende principalmente a técnicos, talleres de reparación de vehículos, concesionarios y redes de servicio de fabricantes de automóviles. Su actividad también está expuesta a la demanda de clientes industriales.
+**Snap-on Incorporated (SNA)** diseña, fabrica, comercializa y da soporte a herramientas, equipos, soluciones de diagnóstico e información y sistemas dirigidos principalmente a usuarios profesionales. Sus clientes incluyen técnicos y talleres de reparación y servicio automotor, así como concesionarios y redes de servicio de fabricantes de vehículos. El paquete de investigación también describe una oferta para clientes industriales, aunque no detalla su peso en los ingresos.
 
-La compañía opera en una industria madura y fragmentada, vinculada a la reparación y el mantenimiento de vehículos y a la inversión industrial. La información disponible describe una operación global, pero no aporta un desglose geográfico verificable de ingresos.
+La cadena de valor comprende desarrollo de productos y contenido técnico, fabricación y coordinación de abastecimiento, y distribución mediante canales que facilitan el contacto frecuente con técnicos. Los materiales disponibles no especifican la contribución de cada geografía ni de cada segmento.
 
-Su modelo combina el diseño y desarrollo de productos y software, la fabricación de algunos productos y la gestión de proveedores. La información suministrada identifica un catálogo que incluye herramientas manuales y de torque, además de herramientas eléctricas, neumáticas, hidráulicas y con cable.
+**Sector y contexto:** combina herramientas y equipos físicos con software, información técnica y diagnóstico. La industria se describe como fragmentada y competitiva. Como referencias de compañías del mismo sector amplio, no necesariamente comparables directas, pueden consultarse [[DE]], [[CAT]], [[HON]] y [[MMM]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los principales impulsores de ingresos son la demanda de herramientas y equipos por parte de profesionales y talleres, la inversión en servicio y mantenimiento, y la venta de soluciones de diagnóstico e información. No se proporcionan cifras que permitan medir la contribución de cada producto, segmento, canal o geografía.
+### Fuentes de valor y drivers de ingresos
 
-La evaluación de investigación caracteriza a Snap-on como líder y atribuye su posición competitiva a:
+El catálogo descrito incluye:
 
-- Una marca reconocida entre profesionales.
-- Un catálogo amplio y especializado.
-- Conocimiento técnico y soluciones vinculadas al diagnóstico y al servicio automotriz.
-- Distribución especializada.
+- Herramientas manuales, de torque y eléctricas.
+- Gabinetes, carros y soluciones de almacenamiento y control de herramientas.
+- Equipos de diagnóstico, software, información técnica y sistemas.
 
-La amplitud del catálogo y la especialización pueden favorecer la retención de clientes y la diferenciación, pero la evidencia suministrada no cuantifica la cuota de mercado, la lealtad, los costos de cambio ni los retornos atribuibles a estas ventajas. Por ello, la calificación de “moat amplio” de la evaluación AOIF debe tratarse como una conclusión analítica, no como un hecho verificado de forma independiente.
+Los ingresos podrían depender de la demanda de herramientas y equipos, la actividad de talleres y concesionarios, la renovación del parque de herramientas y la adopción de soluciones de diagnóstico e información. Esta lista describe posibles drivers; el paquete no cuantifica su contribución ni permite separar crecimiento por precio, volumen, producto o segmento.
 
-La industria es competitiva y fragmentada. Entre las compañías de la lista sectorial de la wiki que podrían compartir exposición a actividad industrial o a ciclos de inversión se encuentran [[CAT]], [[DE]], [[HON]] y [[MMM]]. No se aportan comparaciones directas que permitan considerarlas competidores específicos de Snap-on.
+### Posición competitiva y moat
+
+El análisis suministrado caracteriza a Snap-on como líder competitivo y atribuye su posición a la marca, la amplitud del catálogo y una relación directa y frecuente con técnicos mediante su canal móvil. También señala la combinación de productos físicos con software e información técnica como parte de su propuesta.
+
+La amplitud del moat se califica como **estrecha** en AOIF. Esta valoración es una conclusión analítica, no una medición verificable en los datos aportados. No se proporcionan cuotas de mercado, datos de retención, primas de precio, penetración ni comparaciones cuantitativas frente a competidores. Por ello, la fortaleza y durabilidad de la ventaja competitiva requieren validación adicional.
+
+La competencia incluye proveedores de herramientas de menor precio y empresas de diagnóstico, software e información técnica. La lista de compañías del mismo sector incluye también [[ASR]], [[CAAP]] y [[CAR]], entre otras, pero los materiales no establecen que sean competidores directos de Snap-on.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los outputs de investigación proporcionados. No se acompañan de estados financieros ni de enlaces fuente para la mayoría de las métricas; su período, definición y comparabilidad deben verificarse antes de utilizarlas en una valoración.
-
-| Métrica | Valor reportado | Período o fecha | Observación |
+| Métrica | Observación disponible | Período / referencia | Limitaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 2,93% | No especificado en el output AOIF | No se indica período, base de comparación ni definición. |
-| Margen operativo | 25,07% | No especificado en el output AOIF | Pendiente de verificar fuente y período. |
-| ROIC | 18,18% | No especificado en el output AOIF | Pendiente de verificar definición, período y cálculo. |
-| Margen bruto | 51,87% | TTM al 2026-10-03 | Reportado por DDD; no se incluye la serie histórica. |
-| Crecimiento de FCF | 4,58% | TTM al 2026-10-03 | Valor reportado por el proveedor; no se aporta la definición del período comparativo. |
-| Crecimiento de FCF | −11,31% | FY 2025 | Variación reportada por DDD; su comparabilidad con el dato TTM debe confirmarse. |
-| Current ratio | 3,54x | Al 2026-10-03 | StockAnalysis lo reporta en su página de estadísticas. |
-| PER | 18,69x | No especificado en el output AOIF | Fecha y procedencia pendientes de verificación. |
-| EV/EBITDA | 12,92x | No especificado en el output AOIF | Fecha y procedencia pendientes de verificación. |
-| FCF yield | 0 | No especificado en el output AOIF | No se proporciona definición; no debe interpretarse como un rendimiento validado. |
+| Margen bruto | 51,87% | TTM terminado el 2026-10-03 | Observación aislada; no demuestra por sí sola una ventaja ni una tendencia. Fuente indicada: StockAnalysis, financials. |
+| Flujo de caja libre (FCF) | 1.074,0 | TTM terminado el 2026-10-03 | La unidad de la fuente no está especificada en el paquete. |
+| Crecimiento del FCF | 4,58% | TTM, al 2026-10-03 | Reportado por la fuente; no se incluyen los valores comparables subyacentes para reconciliar el cálculo. |
+| Crecimiento de ingresos | 2,93% | Período no precisado en AOIF | No se puede verificar el período, la base de comparación ni la contribución de segmentos con la información disponible. |
+| Margen operativo | 25,07% | Período no precisado en AOIF | Sin serie temporal comparable ni fuente detallada en el paquete. |
+| ROIC | 18,18% | Período no precisado en AOIF | Sin serie temporal ni cálculo subyacente disponible. |
+| Current ratio | 3,54x | TTM al 2026-10-03 | StockAnalysis, estadísticas. No se reporta por debajo del umbral de 0,5 citado en DDD. |
+| Deuda neta y estructura de capital | No disponible | — | No se aportan cifras suficientes para evaluar apalancamiento o vencimientos. |
+| Acciones y dilución | No disponible | — | Falta una observación comparable para calcular dilución interanual. |
 
-La evaluación AOIF califica la tendencia financiera como estable, pero el paquete no incluye las series necesarias para confirmarlo. DDD no pudo calcular el crecimiento anual compuesto de ingresos a tres años: falta una observación comparable de FY 2023 y las filas disponibles contienen duplicados de TTM y FY 2025.
+**Fuentes citadas en el paquete:** StockAnalysis, financials, con referencias a TTM al 2026-10-03, FY 2025 al 2026-01-03 y FY 2024 al 2024-12-28; no se aportó una serie completa y reconciliada. La página de estadísticas citada para el current ratio es [StockAnalysis: SNA statistics](https://stockanalysis.com/stocks/SNA/statistics/).
 
-No hay información suficiente para describir de forma fiable la deuda, su calendario de vencimientos, la evolución de las acciones diluidas o la conversión de beneficio en flujo de caja libre. DDD indica que no es posible evaluar la dilución interanual por falta de un conteo comparable del período anterior.
-
-**Fuente puntual:** StockAnalysis, [estadísticas de SNA](https://stockanalysis.com/stocks/SNA/statistics/), citado para el current ratio de 3,54x al 2026-10-03.
+La tendencia financiera se calificó como estable en AOIF, pero la evidencia proporcionada no permite reconstruir una serie histórica homogénea de ingresos, márgenes, ROIC o FCF. La conversión de utilidades a caja tampoco puede evaluarse con rigor porque faltan los datos de flujo de caja operativo y capex.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Estas son valoraciones del análisis recibido; no se adjuntan datos de compensación, historial de decisiones de capital, participación accionaria ni votaciones que permitan verificarlas.
+AOIF califica la calidad del management como **buena**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El paquete no identifica ejecutivos, transacciones de insiders, porcentajes de propiedad, remuneración, composición del board ni políticas de gobierno corporativo.
 
-No hay información disponible sobre:
-
-- La composición, independencia, experiencia o diversidad del consejo de administración.
-- La remuneración ejecutiva y sus métricas de desempeño.
-- La participación accionaria de directivos y consejeros.
-- Compras o ventas recientes de insiders.
-- La asignación de capital desglosada entre inversión, adquisiciones, dividendos y recompras.
-
-Por tanto, no es posible extraer una conclusión independiente sobre la calidad del gobierno corporativo.
+Estas valoraciones deben tratarse como conclusiones preliminares, no como hechos contrastados. Para evaluar la administración y la asignación de capital se necesitan datos sobre decisiones de inversión, adquisiciones, retornos a accionistas, compensación ligada a desempeño y evolución de la propiedad interna.
 
 ## 5. Tesis de Inversión
 
-La tesis favorable es que Snap-on combina una marca reconocida, un catálogo amplio y especializado y una distribución orientada a profesionales. Estos atributos podrían apoyar la diferenciación y la demanda recurrente de herramientas, equipos y soluciones técnicas en talleres y redes de servicio.
+**Caso alcista — hipótesis por validar**
 
-Como respaldo financiero preliminar, el paquete reporta un margen bruto TTM de 51,87% al 2026-10-03 y un crecimiento del FCF TTM de 4,58% para esa fecha. AOIF también reporta margen operativo de 25,07% y ROIC de 18,18%, aunque sin período ni procedencia verificables. Si estas métricas se confirman y se mantienen, serían compatibles con una operación rentable; por sí solas no prueban la sostenibilidad de los márgenes ni la fortaleza de la ventaja competitiva.
+- Snap-on ofrece un catálogo amplio para clientes profesionales y combina herramientas y equipos con diagnóstico, software e información técnica.
+- La marca, el canal de contacto frecuente con técnicos y la amplitud de la oferta podrían favorecer relaciones duraderas con clientes. El material de AOIF los identifica como fuentes potenciales de ventaja, aunque no aporta métricas de retención o poder de precios.
+- Las observaciones disponibles muestran un margen bruto de 51,87% y un FCF de 1.074,0 en la unidad de la fuente para el TTM terminado el 2026-10-03. Son datos descriptivos; por sí solos no prueban crecimiento sostenible, calidad superior ni ventaja competitiva.
+- AOIF reporta margen operativo de 25,07% y ROIC de 18,18%, pero no especifica período ni suministra datos subyacentes que permitan validar su evolución.
+- El paquete registra un current ratio de 3,54x al 2026-10-03, por encima del umbral de 0,5 evaluado en DDD. Este indicador aislado no basta para concluir que la estructura de capital sea sólida.
 
-La expansión del FCF podría permitir reinversión o retornos de capital, pero los inputs no identifican iniciativas concretas ni cuantifican la conversión de beneficios en caja. La tesis requiere confirmar la evolución de ventas, márgenes y FCF con datos comparables.
+**Conclusión provisional:** existe una compañía con una propuesta diversificada para usuarios profesionales y métricas reportadas que merecen seguimiento. Sin una serie comparable de crecimiento, reinversión y retornos, el caso alcista no está suficientemente demostrado.
 
 ## 6. Riesgos y Contra-Tesis
 
-La tesis bajista es que una desaceleración económica o menor inversión en talleres e industria reduzca la demanda, mientras la competencia presiona precios o participación. La información recibida identifica estos riesgos como de impacto y probabilidad medios, pero no aporta cuantificación ni análisis de sensibilidad.
+**Caso bajista — hipótesis por validar**
 
-Riesgos y limitaciones principales:
+- El crecimiento de ingresos no está demostrado con una serie anual comparable. DDD indica que los datos disponibles contienen observaciones duplicadas TTM y FY 2025/FY 2024, pero no una observación FY 2023 fechada que permita calcular el CAGR a tres años.
+- La demanda podría verse afectada por un debilitamiento de la actividad de talleres, concesionarios o clientes industriales.
+- La competencia de productos de menor precio y de proveedores de diagnóstico, software e información técnica podría presionar precios, márgenes o participación.
+- No se cuantifican el tamaño del mercado atendido, la cuota de Snap-on, su penetración, la concentración de clientes ni la erosión competitiva.
+- No hay una serie de FCF, utilidad neta y capex suficiente para comprobar si la generación de caja se mantiene y se convierte en utilidades.
+- No se puede evaluar la dilución interanual porque falta una observación comparable de acciones.
 
-- **Ciclo económico:** una contracción de la actividad o de la inversión de clientes podría debilitar la demanda.
-- **Competencia:** fabricantes de herramientas y proveedores de equipos podrían intensificar la presión sobre precios o cuota.
-- **Márgenes:** no hay una serie histórica que permita determinar si el margen bruto TTM de 51,87% es sostenible.
-- **Variabilidad del FCF:** DDD reporta crecimiento de FCF de −11,31% en FY 2025 y de 4,58% en TTM al 2026-10-03; falta contexto para reconciliar ambos datos.
-- **Visibilidad financiera insuficiente:** la falta de una serie comparable de ingresos impide validar el crecimiento a tres años.
-- **Dilución:** no se puede evaluar su evolución interanual sin datos comparables de acciones diluidas.
-- **Valoración:** los múltiplos y métricas de valoración del output AOIF no tienen fecha ni procedencia verificadas.
+**Falsadores a vigilar, según DDD:**
 
-**Falsadores propuestos por DDD:**
-
-1. Resultados futuros que muestren un deterioro persistente del margen bruto respecto del 51,87% TTM reportado al 2026-10-03.
-2. Datos financieros comparables que contradigan la generación de FCF observada o revelen una trayectoria adversa no visible en la información actual.
+1. Una serie comparable de ingresos que muestre una trayectoria persistentemente distinta de la hipótesis de crecimiento investigada.
+2. Un deterioro sostenido del margen bruto o del FCF en períodos comparables.
 
 ## 7. Catalizadores y Timeline
 
-No se identifican eventos corporativos específicos con fecha confirmada. Los elementos siguientes son variables de seguimiento, no catalizadores calendarizados.
-
-| Elemento a monitorear | Fecha esperada | Impacto potencial | Estado de evidencia |
+| Catalizador / hito | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Actualizaciones de ventas, márgenes y FCF | Próximas divulgaciones financieras; fecha no suministrada | Podrían confirmar o debilitar la tesis de crecimiento rentable y generación de caja | DDD señala que una actualización verificable podría cambiar la lectura; no identifica eventos concretos. |
-| Evolución del margen bruto | Próximos períodos reportados; sin fecha especificada | La persistencia o deterioro frente al 51,87% TTM serviría para evaluar la estabilidad operativa | Métrica de referencia reportada por DDD, pendiente de validación con estados financieros. |
-| Tendencia de FCF | Próximos períodos reportados; sin fecha especificada | Una expansión sostenida podría respaldar reinversión o retornos de capital | Catalizador condicional; no se identifican iniciativas específicas. |
+| Publicación de FCF y utilidad neta comparables para períodos posteriores al TTM terminado el 2026-10-03 | Próxima publicación que permita comparación; fecha no aportada | Confirmar o cuestionar la sostenibilidad de la generación de caja y su conversión en utilidades | Hito de seguimiento identificado en DDD; no se proporciona calendario. |
+| Obtención de ingresos anuales y por segmento con períodos y unidades reconciliados | Sin fecha disponible | Aclarar la trayectoria de ventas y el aporte de cada segmento | Investigación pendiente. |
+| Datos de penetración de productos, cuota de mercado y retornos sobre capital | Sin fecha disponible | Ayudar a evaluar la posición competitiva y la hipótesis de crecimiento | DDD los plantea como necesarios para valorar un posible error de valoración. |
 
-No debe interpretarse el calendario como una previsión de anuncios corporativos.
+No se aporta un calendario corporativo de resultados ni fechas confirmadas para estos hitos.
 
 ## 8. Marco de Valoración
 
-Con la información disponible no se puede estimar rigurosamente el valor intrínseco: faltan el precio y la fecha de referencia verificables para los múltiplos del análisis AOIF, una serie de FCF comparable, el desglose de deuda y efectivo, y supuestos explícitos sobre crecimiento, márgenes y reinversión.
+### Datos observados y referencias disponibles
 
-**Marco apropiado para investigación posterior:**
+- Precio observado: **USD 361,35** al **2026-12-01**, según DDD.
+- Consenso de precio objetivo reportado: **USD 399,11**; rango reportado de **USD 340 a USD 490**. El paquete no aporta una fuente enlazada ni detalles sobre analistas o fecha de actualización.
+- Escenarios para el horizonte **2027-12-31**, con fecha de referencia **2026-12-31**:
+  - **Bajista:** USD 340, anclado al extremo bajo del rango de objetivos de analistas.
+  - **Alcista:** USD 490, anclado al extremo alto del rango de objetivos de analistas.
 
-- Contrastar múltiplos de beneficios y EV/EBITDA con empresas comparables, cuidando las diferencias de negocio, ciclo y crecimiento.
-- Construir una valoración por flujo de caja descontado solo cuando se disponga de FCF histórico y normalizado, necesidades de inversión, capital de trabajo, estructura de capital y supuestos transparentes.
-- Examinar sensibilidad a crecimiento de ingresos, margen operativo, conversión a FCF y tasa de descuento.
-- Comparar cualquier valor estimado con precios de mercado fechados, sin confundir consenso de analistas con valor intrínseco.
+Estos escenarios son referencias observadas del rango de analistas, no valoraciones fundamentales independientes ni probabilidades estimadas. DDD advierte que el consenso y los objetivos no validan por sí solos la valoración.
 
-DDD registra una cotización de **USD 361,35 al 2026-12-01** y un objetivo medio y mediano de analistas de **USD 404**. También presenta objetivos extremos de **USD 340** para el escenario bajista y **USD 485** para el alcista, con horizonte al **2027-12-02**. Son anclas observadas del mercado y no constituyen una valoración independiente ni validan un error de precio. La propia investigación concluye que no se valida un error de valoración.
+AOIF reporta PER de 17,85x, EV/EBITDA de 12,3x y FCF yield de 0. No se proporcionan fecha, precio de referencia ni cálculos subyacentes para esos múltiplos; por ello, no deben tratarse como una valoración reconciliada. AOIF califica el margen de seguridad como insuficiente y señala que no puede estimar rigurosamente el valor intrínseco con la información disponible.
 
-AOIF informa PER de 18,69x, EV/EBITDA de 12,92x, FCF yield de 0 y un margen de seguridad “insuficiente”, pero sin fechas ni procedencia verificables. Estos datos no deben mezclarse con la cotización y los objetivos de DDD hasta aclarar sus bases y períodos.
+### Metodología apropiada y trabajo necesario
+
+La valoración debería contrastar una estimación de flujo de caja descontado con múltiplos comparables, una vez reconciliados precio, deuda neta, acciones, ingresos, márgenes, impuestos, capex y FCF. Para evaluar sensibilidad harían falta, como mínimo, supuestos explícitos sobre crecimiento por segmento, márgenes operativos, conversión de caja, reinversión, tasa de descuento y valor terminal.
+
+Con los datos suministrados no es posible presentar una sensibilidad fundamental cuantitativa fiable. El rango de USD 340–490 puede utilizarse únicamente como referencia de expectativas reportadas, no como rango de valor intrínseco.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es la trayectoria comparable de ingresos durante al menos tres años fiscales, con períodos y unidades claramente identificados?
-2. ¿Cuál es la evolución de las acciones diluidas y existe dilución neta relevante?
-3. ¿Qué proporción de ingresos y beneficios procede de herramientas, equipos, diagnóstico, software y otras soluciones?
-4. ¿Cómo se distribuyen ventas y crecimiento por geografía, segmento de cliente y canal?
-5. ¿Qué evidencia cuantitativa respalda la cuota de mercado, la posición de liderazgo y la amplitud del moat?
-6. ¿Cómo han evolucionado los márgenes brutos y operativos a través de distintos ciclos?
-7. ¿Cuál es la conversión de beneficio en FCF, y qué explican las variaciones reportadas entre FY 2025 y TTM?
-8. ¿Cuál es la estructura de capital, incluida la deuda, el efectivo y el calendario de vencimientos?
-9. ¿Qué fuente, período y metodología sustentan el crecimiento de ingresos de 2,93%, el margen operativo de 25,07%, el ROIC de 18,18% y los múltiplos de AOIF?
-10. ¿Qué datos verificables respaldan las evaluaciones de management, asignación de capital, alineamiento de insiders y gobierno corporativo?
-11. ¿Qué supuestos de crecimiento, márgenes y retorno sobre capital fundamentarían una valoración intrínseca?
-12. ¿Qué iniciativas concretas de expansión del FCF, inversión o retorno de capital podrían actuar como catalizadores?
+1. ¿Cuál es el crecimiento anual comparable de ingresos y cuánto aporta cada segmento?
+2. ¿Cuál es la evolución de ventas por geografía, producto, precio y volumen?
+3. ¿Qué tamaño tienen los mercados atendidos y qué penetración o cuota posee Snap-on?
+4. ¿Cómo evolucionan margen bruto, margen operativo, ROIC y FCF en períodos comparables?
+5. ¿Cuáles son el flujo de caja operativo, el capex y la conversión de utilidad neta a FCF?
+6. ¿Cuál es la deuda neta, cómo se distribuyen sus vencimientos y cuál es la estructura de capital?
+7. ¿Qué evolución tienen el número de acciones y la dilución?
+8. ¿Qué evidencia cuantitativa existe de retención de clientes, recurrencia, poder de precios y ventajas del canal móvil?
+9. ¿Cómo se comparan los productos y soluciones de Snap-on con las alternativas de menor precio y los proveedores de diagnóstico y software?
+10. ¿Quiénes integran el equipo directivo y el board, cuáles son los incentivos de largo plazo y qué nivel de propiedad mantienen los insiders?
+11. ¿Qué fuente, fecha y supuestos respaldan el PER, el EV/EBITDA, el FCF yield y los objetivos de analistas reportados?
+12. ¿Puede validarse el precio de referencia y reconciliarse con una estimación de valor intrínseco?
 
-**Estado de investigación:** la evidencia disponible sugiere una operación industrial estable y potencialmente rentable, pero es parcial. La oportunidad queda clasificada como **investigación requerida**; la información aportada no basta para validar el crecimiento de largo plazo, la sostenibilidad de la ventaja competitiva ni el valor intrínseco.
+**Estado de investigación:** evidencia fundamental incompleta. La recomendación registrada en AOIF es **PENDIENTE_DECISION_BOARD**; no constituye una decisión de inversión.
 
 ---
 

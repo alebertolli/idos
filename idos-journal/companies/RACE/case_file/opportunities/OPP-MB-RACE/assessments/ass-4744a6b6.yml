@@ -1,0 +1,29 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No es posible validar un error de valoración: el paquete no incluye
+  un método de valoración intrínseca ni expectativas operativas detalladas.'
+- 'Thesis: Ferrari combina ingresos crecientes, margen bruto en expansión y FCF positivo
+  en los datos proporcionados; esto es compatible con una franquicia de productos
+  de alto valor, pero el paquete no demuestr'
+generated_at: '2026-12-31T21:57:49.888285-03:00'
+id: ass-4744a6b6
+recommendation: REVIEW
+risks:
+- analisis: La trayectoria histórica disponible es favorable, pero no contiene previsiones
+    ni evidencia sobre su sostenibilidad. Una reversión de ingresos o margen bruto
+    debilitaría la tesis.
+  riesgo: Persistencia de márgenes y crecimiento
+- analisis: El historial reporta net_cash de -1,427.0 al 2026-09-30, pero no permite
+    calcular net debt/EBITDA con unidades y bases verificablemente comparables.
+  riesgo: Deuda y comparabilidad de métricas
+- analisis: La estadística de cobertura de intereses reporta 0 al 2026-09-30, dato
+    que no se puede interpretar sin validación de EBIT y gasto por intereses compatibles.
+  riesgo: Calidad de datos de cobertura de intereses
+- analisis: El consenso de analistas es una referencia observada, no una valoración
+    intrínseca; faltan supuestos explícitos de demanda, mezcla, precios y reinversión.
+  riesgo: Valuación y expectativas
+score: 67.94
+status: COMPLETED
+version: '3.0'

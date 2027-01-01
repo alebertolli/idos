@@ -1,151 +1,111 @@
 ## 1. Visión General de la Compañía
 
-RTX Corporation opera en los sectores aeroespacial y de defensa a través de tres segmentos: Collins Aerospace, Pratt & Whitney y Raytheon. Diseña, desarrolla, fabrica e integra sistemas, componentes y motores, y también ofrece servicios relacionados.
+RTX Corporation opera en los sectores aeroespacial y de defensa mediante tres segmentos: Collins Aerospace, Pratt & Whitney y Raytheon. Desarrolla, fabrica, integra y da servicio a equipos y sistemas para clientes comerciales, militares y gubernamentales.
 
-Sus productos abarcan sistemas para aeronaves —incluidos controles de vuelo, aviónica y sistemas eléctricos y ambientales— y motores para aviación comercial, militar, ejecutiva y general. Sus clientes incluyen fabricantes de aeronaves y motores, aerolíneas, operadores de aviación y organismos gubernamentales.
+Su actividad abarca el diseño e ingeniería, la fabricación e integración de sistemas, la venta de equipos originales y los servicios posventa. Entre sus clientes se encuentran fabricantes de aeronaves y motores, aerolíneas comerciales y operadores de aviación regional, ejecutiva y general. La información disponible no detalla el desglose geográfico de ingresos.
 
-La actividad combina ventas de equipos originales con servicios y soporte para productos instalados. La información disponible no detalla la distribución geográfica de ingresos o activos; por ello, no se presenta una caracterización geográfica más específica.
-
-Entre las compañías relacionadas por exposición sectorial o competitiva figuran [[GE]], [[HON]] y [[LMT]]. La lista de compañías del mismo sector disponible en la wiki también incluye [[ASR]], [[CAAP]], [[CAR]], [[CAT]], [[DAL]], [[DE]], [[EFX]], [[FDX]], [[JCI]], [[MMM]] y [[PA…]]; algunos nombres de esa lista pueden tener exposiciones distintas a las de RTX.
+La compañía comparte exposición a ciclos de aviación, gasto en defensa y cadenas de suministro con empresas como [[GE]], [[LMT]] y [[HON]]. También pertenece a un universo de compañías industriales y aeroespaciales que incluye [[CAT]], [[DE]] y [[MMM]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Fuentes de ingresos y actividades**
+- **Collins Aerospace:** sistemas aeroespaciales que incluyen controles de vuelo, aviónica, gestión de energía y otros equipos.
+- **Pratt & Whitney:** motores para aviación comercial, militar, ejecutiva y general; unidades de potencia auxiliar y servicios posventa.
+- **Raytheon:** actividades de defensa y sistemas relacionados; la información disponible no detalla sus productos ni la composición de sus ingresos.
 
-- Entregas y producción de aeronaves y motores.
-- Ciclos de gasto y contratación en defensa.
-- Ventas de sistemas, componentes y motores a fabricantes.
-- Servicios y soporte asociados a los productos instalados; la contribución de esta actividad no está cuantificada en la información disponible.
+La combinación de equipos originales y servicios posventa ofrece exposición tanto a la instalación de productos como a su mantenimiento y soporte durante el ciclo de vida. El paquete no cuantifica el peso de cada fuente de ingresos.
 
-### Posición competitiva y moat
+**Posición competitiva y moat**
+El análisis AOIF caracteriza la posición competitiva como líder y la amplitud potencial del moat como amplia. Las ventajas potenciales señaladas incluyen certificaciones y requisitos de seguridad, propiedad intelectual, escala industrial y requisitos técnicos de los productos. Estas características pueden favorecer a proveedores establecidos en una industria con ciclos largos de desarrollo y certificación.
 
-El análisis AOIF caracteriza la posición de RTX como líder y el moat como amplio. La justificación propuesta incluye certificaciones y requisitos de seguridad, relaciones de largo plazo con fabricantes y gobiernos, y barreras de entrada asociadas a ciclos extensos de desarrollo y certificación.
+Estas valoraciones son conclusiones del análisis aportado, no medidas verificadas con datos comparativos de cuota de mercado. La evidencia disponible no incluye participaciones por segmento, precios, renovaciones de contratos ni comparación detallada con competidores como [[GE]], [[LMT]] y [[HON]].
 
-Estas características pueden respaldar relaciones duraderas con clientes y elevar las dificultades de entrada para nuevos competidores. Sin embargo, los inputs no aportan medidas de cuota de mercado, mercado direccionable, penetración, retornos incrementales ni comparaciones cuantitativas con competidores. Por tanto, la evaluación del moat debe considerarse una valoración cualitativa del análisis, no una conclusión cuantificada independientemente.
-
-### Dinámica de la industria
-
-La industria descrita es estratégica y presenta ciclos largos de desarrollo y certificación. La demanda depende, entre otros factores, de la actividad de producción aeronáutica y de las decisiones de gasto y contratación en defensa. RTX comparte exposiciones industriales con [[GE]], [[HON]] y [[LMT]], aunque los inputs no incluyen comparaciones directas de productos, márgenes o posición competitiva.
+**Dinámica de la industria**
+Es una industria intensiva en capital, tecnología y regulación. La demanda comercial está relacionada con la actividad de fabricantes de aeronaves, aerolíneas y operadores; la demanda de defensa depende de clientes militares y gubernamentales. La información aportada no cuantifica estos factores ni ofrece previsiones de mercado.
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes proceden de los inputs de investigación. Los períodos, definiciones y fuentes no siempre están especificados de forma suficiente para confirmar comparabilidad entre métricas.
-
-| Métrica | Valor reportado | Período / fecha | Observación |
+| Métrica | Valor reportado | Fecha o período | Fuente / limitación |
 |---|---:|---|---|
-| Ingresos | 95.987 millones de USD | TTM al 2026-09-30 | Reportados por StockAnalysis según el paquete DDD |
-| Ingresos | 88.603 millones de USD | FY 2025 | Base anual reportada en DDD |
-| Margen bruto | 21,1% | TTM al 2026-09-30 | Reportado en DDD |
-| Flujo de caja libre (FCF) | 9.501 millones de USD | TTM al 2026-09-30 | Reportado en DDD |
-| Flujo de caja libre (FCF) | 7.940 millones de USD | FY 2025 | Base anual reportada en DDD |
-| Crecimiento de ingresos | 11,63% | Período no especificado | AOIF; falta verificar definición y comparabilidad |
-| Margen operativo | 13,11% | Período no especificado | AOIF; falta verificar definición y comparabilidad |
-| ROIC | 10,14% | Período no especificado | AOIF; falta verificar período, fuente y metodología |
-| ROIC, margen operativo y tendencias | — | — | AOIF los califica como estables, pero no aporta serie histórica comparable |
-| Ratio corriente | 1,05 | 2026-09-30 | DDD; observación de liquidez, no conclusión de solvencia |
-| Net cash | −29.701 millones de USD | 2026-09-30 | DDD; equivale a una observación de posición de caja neta negativa. No se valida el ratio deuda neta/EBITDA |
-| EV/EBITDA | 17,68x | Período no especificado | AOIF |
-| PER | 32,55x | Período no especificado | AOIF |
-| FCF yield | 0% | Período no especificado | AOIF; el fundamento advierte que los múltiplos disponibles no bastan para estimar valor intrínseco |
+| Crecimiento de ingresos | 11,63% | No especificado en AOIF | Métrica reportada por AOIF; no se aportan definición, período ni serie de cálculo |
+| Margen operativo | 13,11% | No especificado en AOIF | Métrica reportada por AOIF; faltan período y referencia financiera detallada |
+| ROIC | 10,14% | No especificado en AOIF | Métrica reportada por AOIF; faltan definición, período y reconciliación |
+| Ingresos | Hay series para FY 2022–FY 2025 y TTM | Hasta 2026-09-30 | DDD menciona las series, pero no incluye aquí sus importes |
+| Flujo de caja libre (FCF) | Hay un dato TTM reportado | 2026-09-30 | DDD lo atribuye a Stockanalysis; el importe no está incluido en el paquete |
+| Razón corriente | 1,05x | 2026-09-30 | Stockanalysis, [estadísticas de RTX](https://stockanalysis.com/stocks/RTX/statistics/); el umbral configurado de alerta era inferior a 0,5x |
+| Cobertura de intereses | 0 reportado | TTM al 2026-09-30 | Stockanalysis según DDD; el método y el gasto por intereses no están explicados |
+| Crecimiento de FCF | No disponible | FY 2025 | No calculado: el paquete no identificó referencias explícitas para sus inputs |
+| Dilución interanual | No calculable | No especificado | Faltan cifras comparables de acciones en dos períodos |
 
-El aumento observado de ingresos y FCF al comparar cifras TTM con FY 2025 es un indicio para monitorear, no una tasa de crecimiento anual validada: los períodos no son equivalentes. Los cálculos de CAGR de ingresos a tres años y de crecimiento de FCF fueron marcados como no disponibles por falta de referencias explícitas para sus inputs. Tampoco se proporcionó información comparable suficiente para calcular conversión de flujo de caja operativo a FCF.
-
-El paquete DDD señala que el ratio corriente de 1,05 no cruza el umbral de alerta configurado de 0,5. No se pudo calcular la dilución interanual por falta de un dato comparable de acciones del período anterior.
+AOIF califica la tendencia financiera como **estable**, pero no proporciona cifras fechadas suficientes para validar esa caracterización de forma independiente. Tampoco se incluyen ingresos por segmento, flujo de caja operativo, capex, deuda neta, vencimientos de deuda o una serie de acciones en circulación. Por ello, no es posible evaluar aquí la conversión de beneficios en caja ni la evolución de la estructura de capital.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de management como buena, la asignación de capital como neutral y el alineamiento de insiders como moderado. Sin embargo, los inputs no aportan evidencia específica para evaluar esas conclusiones: no se incluyen historial de desempeño de la dirección, compensación, compras o ventas de insiders, resultados de asignación de capital, participación accionaria de insiders ni composición del board.
+La evaluación AOIF califica la calidad de management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. El paquete no detalla los criterios, cifras de propiedad de insiders, transacciones de ejecutivos ni decisiones específicas de asignación de capital que permitan corroborar esas valoraciones.
 
-Estas valoraciones deben tratarse como conclusiones preliminares del análisis, pendientes de verificación. No hay base en el paquete para describir la composición, independencia, experiencia o estructura de comités del board.
+No se aportan nombres de directivos, remuneración, composición del board, independencia de sus integrantes ni estructura de comités. Estos aspectos requieren investigación adicional antes de formular conclusiones más firmes sobre gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La tesis potencial se apoya en la combinación de actividades aeroespaciales y de defensa, la presencia en equipos y sistemas críticos y la exposición a servicios posventa. La evaluación AOIF identifica certificaciones, requisitos de seguridad, propiedad intelectual, escala industrial y barreras técnicas como ventajas potenciales. La diversidad de clientes descrita —fabricantes, aerolíneas, operadores, entidades militares y gubernamentales— amplía las fuentes de demanda, aunque el paquete no cuantifica su contribución relativa.
 
-- RTX combina exposición a aeroespacial comercial y defensa mediante tres segmentos: Collins Aerospace, Pratt & Whitney y Raytheon.
-- El modelo incluye fabricación de equipos, sistemas y motores, junto con servicios asociados, lo que puede vincular ingresos tanto a nuevas entregas como a la base instalada. La contribución relativa de cada fuente no está cuantificada.
-- AOIF identifica certificaciones, requisitos de seguridad, relaciones de largo plazo con fabricantes y gobiernos, y ciclos prolongados de desarrollo como posibles barreras competitivas.
-- Las cifras reportadas muestran ingresos y FCF positivos en los períodos incluidos: 95.987 millones de USD de ingresos y 9.501 millones de USD de FCF TTM al 2026-09-30, frente a 88.603 millones y 7.940 millones, respectivamente, en FY 2025. La comparación requiere cautela porque TTM y ejercicio fiscal no son períodos equivalentes.
-- Los próximos reportes pueden aportar evidencia sobre la continuidad de los ingresos y del FCF observados.
+La evidencia financiera aportada ofrece indicadores de crecimiento de ingresos, margen operativo y ROIC, pero carece de fechas y definiciones suficientemente detalladas para evaluar su evolución o compararlos de manera rigurosa. DDD señala series de ingresos de FY 2022 a FY 2025 y TTM, y un FCF TTM al 2026-09-30, pero no incluye sus importes en el material suministrado.
 
-### Estado de la tesis
-
-El paquete clasifica la oportunidad como «Investigación requerida — perfil multibaggers» y reporta un discovery score de 74,09. Ese puntaje es una señal de descubrimiento del proceso, no una estimación de valor intrínseco ni una recomendación de inversión.
-
-La calidad del negocio se considera de evidencia incompleta. Las cifras disponibles no permiten establecer retornos sobre capital por segmento, calidad de los retornos incrementales, tamaño de mercado, penetración ni ventaja competitiva cuantificada. La recomendación AOIF queda como `PENDIENTE_DECISION_BOARD`.
+Por tanto, la tesis es de **investigación pendiente**: la escala, la combinación de segmentos y las barreras técnicas son elementos relevantes para estudiar, pero no bastan por sí solos para establecer la calidad económica del negocio ni el atractivo de su valoración.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos clave
+**Riesgos identificados**
+- **Calidad y ejecución:** fallos de calidad o fiabilidad en motores y otros sistemas críticos podrían generar costos de reparación, interrupciones o impactos en clientes. AOIF asigna a este riesgo impacto alto y probabilidad media.
+- **Cadena de suministro y costos:** cuellos de botella, inflación de costos o dependencia de proveedores especializados podrían retrasar producción y entregas. AOIF asigna impacto y probabilidad medios.
+- **Limitaciones de la evidencia financiera:** faltan datos por segmento, pedidos, capex, retornos sobre capital verificables y una explicación de la cobertura de intereses reportada como cero.
+- **Valoración no validada:** el material no demuestra que el mercado esté valorando incorrectamente RTX ni proporciona suficientes inputs para estimar valor intrínseco.
+- **Dilución:** no puede evaluarse el cambio interanual de acciones porque faltan cifras comparables.
 
-- **Calidad y fiabilidad de productos:** defectos, inspecciones, reparaciones o interrupciones en motores y otros sistemas críticos podrían afectar operaciones, costes y relaciones con clientes. AOIF lo califica con impacto alto y probabilidad media.
-- **Producción y suministro:** retrasos, dificultades de suministro y aumentos de costes en programas aeroespaciales y de defensa de largo plazo. AOIF lo califica con impacto alto y probabilidad media.
-- **Apalancamiento:** DDD reporta una posición de net cash de −29.701 millones de USD al 2026-09-30. No se valida deuda neta/EBITDA, por lo que no se debe inferir de ese dato una medida completa de capacidad de pago.
-- **Liquidez:** el ratio corriente reportado fue 1,05 al 2026-09-30. Es una observación puntual, no una conclusión de solvencia.
-- **Ejecución y ciclos:** los ingresos dependen de entregas de aeronaves y motores, así como de ciclos de contratación y gasto en defensa.
-- **Valoración:** el PER reportado de 32,55x y el EV/EBITDA de 17,68x no bastan por sí solos para determinar valor intrínseco ni margen de seguridad.
-
-### Contra-tesis
-
-Aunque las cifras incluidas muestran ingresos y FCF positivos, no prueban que el crecimiento sea sostenible ni que el negocio genere retornos atractivos sobre capital. Tampoco hay evidencia suficiente para concluir que la cotización implique un error de valoración. La evidencia disponible no permite determinar si las tendencias TTM persistirán, ni si el FCF observado es representativo de una capacidad normalizada de generación de caja.
-
-### Triggers de falsación
-
-- Reportes futuros que contradigan la continuidad de ingresos y FCF positivos observados en los períodos incluidos.
-- Deterioro sostenido del margen bruto frente al 21,1% TTM reportado al 2026-09-30.
-- Evidencia de que los riesgos de calidad, suministro o ejecución afectan de manera persistente la producción, los costes o las relaciones con clientes.
+**Contra-tesis y falsadores**
+La tesis se debilitaría si los resultados posteriores contradijeran la continuidad de ingresos y FCF reflejada en las series mencionadas por DDD, o si datos verificables de segmentos, pedidos o guía mostraran deterioro material o una trayectoria diferente de la esperada. La ausencia de datos suficientes sobre retornos de capital y conversión de caja también impide confirmar que el crecimiento se traduzca en creación de valor.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o catalizador | Fecha esperada | Impacto potencial | Evidencia / seguimiento |
+| Evento o catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Próximo reporte financiero | Fecha no especificada en los inputs | Confirmar o refutar la continuidad de la expansión de ingresos TTM frente a FY 2025 | Ingresos reportados de 95.987 millones de USD TTM al 2026-09-30 frente a 88.603 millones en FY 2025 |
-| Próximo reporte de flujo de caja | Fecha no especificada en los inputs | Confirmar o refutar la continuidad de la generación de FCF | FCF reportado de 9.501 millones de USD TTM al 2026-09-30 frente a 7.940 millones en FY 2025 |
-| Seguimiento de margen bruto | Próximos reportes; fechas no especificadas | Evaluar si el margen se mantiene o se deteriora | Referencia: margen bruto TTM de 21,1% al 2026-09-30 |
+| Actualizaciones de ingresos y FCF | Sin fecha específica en el paquete | Permitirían comprobar si continúa la generación de ingresos y caja observada en las series históricas | Catalizador general; no se aportan fechas de publicación ni previsiones |
+| Actualización de resultados, pedidos o perspectivas por segmento | Sin fecha específica | Podría cambiar la evaluación de demanda, ejecución y evolución de cada negocio | DDD identifica estos datos como posibles cambios de lectura, pero no proporciona hitos concretos |
+| Consenso de precio objetivo citado por DDD | Observado el 2026-12-31 | Ancla de referencia del rango de escenarios, no catalizador operativo ni valoración independiente | Consenso de USD 227,8; rango de USD 200–250 |
 
-La cotización observada en DDD fue de 200,41 USD al 2026-12-01. El paquete indica que el consenso de precio objetivo fue reportado el 2026-12-02, pero no incluye en el material una cifra media verificable. Los objetivos de escenario de la sección siguiente son extremos del rango de objetivos de analistas, no catalizadores operativos ni estimaciones independientes de valor.
+El paquete no incluye un calendario de resultados, hitos de contratos, entregas, certificaciones ni acontecimientos regulatorios fechados. No deben interpretarse los catalizadores generales como eventos confirmados en una fecha determinada.
 
 ## 8. Marco de Valoración
 
-### Metodología apropiada
+No se puede estimar con rigor el valor intrínseco a partir de la información aportada: faltan precio y fecha de referencia comparables, cifras financieras fechadas y supuestos de crecimiento, márgenes, inversión y descuento.
 
-La información disponible no permite estimar responsablemente un valor intrínseco. Para una valoración posterior sería necesario contrastar, como mínimo:
+AOIF reporta un PER de **33,76x**, un EV/EBITDA de **18,27x** y un FCF yield de **0**. Sin definiciones, fecha de referencia y datos subyacentes, estas métricas no permiten construir una valoración independiente. En particular, el FCF yield reportado no debe tratarse como una medida validada de rendimiento de caja.
 
-- Flujo de caja normalizado y su conversión desde el resultado operativo.
-- Inversión de capital, necesidades de capital de trabajo y compromisos financieros.
-- Deuda neta y su evolución, con definiciones y períodos consistentes.
-- Retornos sobre capital y retornos incrementales por segmento.
-- Supuestos de crecimiento, márgenes y riesgos de ejecución por negocio.
+DDD registra, al **2026-12-31**, un consenso de precio objetivo de **USD 227,8**, con rango de **USD 200–250**. Sus escenarios a 12 meses —fecha horizonte **2027-12-31**— usan los extremos de ese rango: USD 200 para el escenario bajista y USD 250 para el alcista. Son anclas observadas del consenso, no estimaciones propias de valor intrínseco.
 
-El PER y EV/EBITDA aportados por AOIF pueden servir como referencias descriptivas, pero carecen de fecha y metodología detalladas en los inputs. AOIF también reporta un FCF yield de 0%; el paquete no aporta información suficiente para reconciliar esa cifra con el FCF reportado por DDD. No debe interpretarse como evidencia concluyente de que el rendimiento económico del FCF sea nulo.
-
-### Escenarios de precio disponibles
-
-El análisis DDD presenta anclas basadas en los extremos del rango de objetivos de analistas, con horizonte al 2027-12-02. No son una valoración intrínseca.
-
-| Escenario | Precio objetivo | Interpretación declarada |
+| Referencia de escenario | Precio objetivo | Interpretación |
 |---|---:|---|
-| Bajista | 200 USD | Extremo inferior observado del rango de objetivos de analistas |
-| Alcista | 250 USD | Extremo superior observado del rango de objetivos de analistas |
+| Bajista | USD 200 | Extremo inferior del rango de analistas observado el 2026-12-31 |
+| Alcista | USD 250 | Extremo superior del rango de analistas observado el 2026-12-31 |
+| Consenso citado | USD 227,8 | Referencia observada; no valida que exista error de valoración |
 
-La comparación con la cotización observada de 200,41 USD al 2026-12-01 no demuestra por sí misma que exista un error de valoración: los objetivos son referencias de analistas, no evidencia independiente de valor razonable. Los inputs no presentan análisis de sensibilidad de supuestos financieros, margen de seguridad calculado ni valor intrínseco estimado.
+El paquete menciona momentum de precio positivo a 12 meses y un drawdown reportado, pero no incluye las cifras de esas métricas. No demuestran infravaloración. Para una sensibilidad útil harían falta, como mínimo, escenarios explícitos de crecimiento por segmento, márgenes, FCF, capex, capital de trabajo, deuda y tasa de descuento. La conclusión disponible es que **no se valida un error de valoración**.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué ROIC y retornos incrementales obtiene RTX por segmento, y cómo han evolucionado en varios ejercicios comparables?
-2. ¿Cuál es el mercado direccionable, la penetración y la cuota de mercado de cada segmento?
-3. ¿Qué proporción de ingresos y FCF proviene de equipos originales frente a servicios y soporte de la base instalada?
-4. ¿Cuál es la serie histórica comparable de ingresos, margen operativo, margen bruto y FCF?
-5. ¿Cómo se reconcilian los valores de crecimiento de ingresos de AOIF con los períodos y cifras reportados por DDD?
-6. ¿Cuál es la conversión de flujo de caja operativo a FCF y qué inversión recurrente requiere el negocio?
-7. ¿Cuál es la deuda neta definida de forma consistente, su vencimiento y la relación deuda neta/EBITDA?
-8. ¿Qué información reciente hay sobre calidad de productos, reparaciones, inspecciones, retrasos de producción y costes de suministro?
-9. ¿Qué evidencia respalda la evaluación de management, alineamiento de insiders y asignación de capital? ¿Cómo se compone el board?
-10. ¿Cuáles son los supuestos, período y fuente de los múltiplos PER, EV/EBITDA y FCF yield reportados por AOIF?
-11. ¿Cuál es la media exacta del consenso de precio objetivo mencionado por DDD al 2026-12-02 y cuál es su rango completo?
-12. ¿Qué datos comparables de acciones en circulación permiten evaluar dilución interanual?
+- ¿Cuáles son los retornos sobre capital invertido, cómo han evolucionado y cómo se comparan con la reinversión y el gasto de capital?
+- ¿Cuál es el mercado direccionable y la penetración por segmento, producto y geografía?
+- ¿Qué proporción de ingresos y beneficios corresponde a equipos originales, servicios posventa y contratos de defensa?
+- ¿Cuáles son los ingresos, márgenes, pedidos y tendencias de cada segmento, y qué guía ofrece la compañía?
+- ¿Cuáles son los importes y la metodología de las series de ingresos y FCF citadas para FY 2022–FY 2025 y TTM al 2026-09-30?
+- ¿Cuál es la conversión de beneficios en caja, considerando flujo operativo, capex y capital de trabajo?
+- ¿Cómo se explican la cobertura de intereses reportada como cero y la razón corriente de 1,05x al 2026-09-30?
+- ¿Cómo han cambiado la deuda, las acciones en circulación y la propiedad de insiders?
+- ¿Qué evidencia sustenta las evaluaciones de liderazgo, alineamiento de insiders, asignación de capital y posición competitiva?
+- ¿Qué datos comparables permiten evaluar a RTX frente a [[GE]], [[LMT]] y [[HON]]?
+- ¿Qué supuestos financieros sustentan una valoración propia y cómo cambia esta bajo escenarios de crecimiento, márgenes y flujo de caja?
 
-**Fuentes disponibles en los inputs:** StockAnalysis, estados financieros al 2026-09-30 y estadísticas al 2026-09-30 (`https://stockanalysis.com/stocks/RTX/statistics/`); análisis DDD y AOIF aportados en el paquete de investigación. No se añadieron datos externos.
+**Estado de la investigación:** DDD clasifica la oportunidad como **RESEARCH_REQUIRED**. AOIF deja la recomendación como **PENDIENTE_DECISION_BOARD**. Ambas evaluaciones son coherentes con las lagunas de evidencia financiera, competitiva y de valoración señaladas en esta entrada.
 
 ---
 

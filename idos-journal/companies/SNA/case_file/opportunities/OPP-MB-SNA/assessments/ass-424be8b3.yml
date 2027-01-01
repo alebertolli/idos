@@ -1,0 +1,31 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental incompleta'
+- 'Market error: No puede validarse un error de valoración con este paquete; los objetivos
+  de analistas son referencias observadas, no valor intrínseco.'
+- 'Thesis: Snap-on fabrica y comercializa herramientas, equipos, diagnósticos y soluciones
+  de información y sistemas para usuarios profesionales, y opera en cuatro segmentos
+  según el resumen financiero. La tesis'
+generated_at: '2026-12-31T22:16:31.785237-03:00'
+id: ass-424be8b3
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, financials, períodos TTM al 2026-10-03, FY 2025 al 2026-01-03
+    y FY 2024 al 2024-12-28.
+  riesgo: 'Crecimiento no demostrado con una serie anual comparable: las observaciones
+    de ingresos disponibles incluyen duplicados TTM/FY 2025 y no muestran una fila
+    FY 2023.'
+- evidencia: El resumen describe productos y segmentos, pero no aporta tamaño de mercado,
+    cuotas ni series de precios o volúmenes.
+  riesgo: Mercado direccionable, penetración, concentración de clientes y erosión
+    competitiva no están cuantificados en el paquete.
+- evidencia: StockAnalysis, statistics, TTM al 2026-10-03.
+  riesgo: La cobertura de intereses reportada como 0 no se puede reconciliar con EBIT
+    e interés del período usando los datos suministrados.
+- evidencia: No se suministran esas métricas ni sus series comparables.
+  riesgo: La ventaja competitiva y la sostenibilidad de los retornos sobre capital
+    no pueden evaluarse sin datos de retorno sobre capital, reinversión y competidores.
+score: 58
+status: COMPLETED
+version: '3.0'

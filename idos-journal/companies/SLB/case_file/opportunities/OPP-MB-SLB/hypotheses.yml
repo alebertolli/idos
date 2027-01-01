@@ -1,189 +1,185 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ingresos de 2027 es inferior al 4%.
+  - condition: Los ingresos reportados de 2027 crecen menos de un 3% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta una contracción de ingresos orgánicos en moneda
-      constante en dos trimestres consecutivos de 2027.
+  - condition: Una o más divisiones principales registran una caída anual de ingresos
+      que impide alcanzar el crecimiento consolidado previsto.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ingresos de 2027 es inferior al 4%.
-  - La compañía reporta una contracción de ingresos orgánicos en moneda constante
-    en dos trimestres consecutivos de 2027.
+  - Los ingresos reportados de 2027 crecen menos de un 3% frente a 2026.
+  - Una o más divisiones principales registran una caída anual de ingresos que impide
+    alcanzar el crecimiento consolidado previsto.
   horizon: medio
   id: H1-OPP-MB-SLB
   opportunity_id: OPP-MB-SLB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 4.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: crecimiento orgánico anual de ingresos en moneda constante
-    prediction: En el ejercicio terminado el 2027-12-31, los ingresos anuales de SLB
-      crecerán al menos 4% en moneda constante frente a 2026, según la definición
-      de crecimiento orgánico que reporte la compañía.
-    unit: '% mínimo en 2027 frente a 2026'
+    metric: crecimiento anual de ingresos reportados
+    prediction: Los ingresos reportados del ejercicio 2027 serán al menos un 3% superiores
+      a los de 2026.
+    unit: porcentaje mínimo frente a 2026
   priority: important
   probability: 0.5
-  rationale: La demanda de tecnología y servicios necesarios para desarrollar y producir
-    hidrocarburos puede sostener los ingresos si los clientes mantienen sus programas
-    de actividad. El contexto disponible no confirma la solidez de esa demanda ni
-    la posición competitiva de SLB, por lo que esta hipótesis requiere verificación
-    con resultados publicados.
-  review_trigger: Dejar de creerla si el informe de resultados del cuarto trimestre
-    de 2027, o el informe anual publicado antes del 2028-03-31, muestra crecimiento
-    orgánico anual inferior al 4%.
+  rationale: La compañía opera en varias etapas de la cadena energética mediante Digital
+    & Integration, Reservoir Performance, Well Construction y Production Systems.
+    Esa diversificación puede sostener el crecimiento si la demanda de servicios y
+    soluciones tecnológicas compensa la debilidad en alguna división; sin embargo,
+    el contexto disponible no permite verificar la demanda, la cuota de mercado ni
+    la ventaja competitiva.
+  review_trigger: Dejar de creerla si los resultados acumulados de los primeros nueve
+    meses de 2027 muestran una caída interanual de ingresos reportados, o si la empresa
+    reduce su perspectiva anual por menor actividad o cancelaciones de proyectos.
   secondary_hypotheses: []
-  statement: La actividad de desarrollo y producción sostendrá el crecimiento operativo
-    de SLB y la compañía aumentará sus ingresos orgánicos en moneda constante durante
-    2027.
+  statement: SLB aumentará sus ingresos reportados en 2027, apoyada por la demanda
+    de servicios y tecnología para proyectos energéticos y por la actividad de sus
+    divisiones principales.
   status: ACTIVE
   ticker: SLB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen EBITDA ajustado del cuarto trimestre de 2027 mejora menos
-      de 100 puntos básicos frente al tercer trimestre de 2026.
+  - condition: El margen bruto de 2027 mejora menos de 0,5 puntos porcentuales frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen EBITDA ajustado del cuarto trimestre de 2027 queda por debajo
-      del nivel del tercer trimestre de 2026.
+  - condition: El margen bruto de 2027 cae frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen EBITDA ajustado del cuarto trimestre de 2027 mejora menos de 100 puntos
-    básicos frente al tercer trimestre de 2026.
-  - El margen EBITDA ajustado del cuarto trimestre de 2027 queda por debajo del nivel
-    del tercer trimestre de 2026.
+  - El margen bruto de 2027 mejora menos de 0,5 puntos porcentuales frente a 2026.
+  - El margen bruto de 2027 cae frente a 2026.
   horizon: medio
   id: H2-OPP-MB-SLB
   opportunity_id: OPP-MB-SLB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-01-31'
-    expected: 100.0
+    deadline: '2027-12-31'
+    expected: 0.5
     met: null
-    metric: variación del margen EBITDA ajustado consolidado
-    prediction: En el cuarto trimestre de 2027, el margen EBITDA ajustado consolidado
-      será al menos 100 puntos básicos superior al margen reportado para el tercer
-      trimestre de 2026.
-    unit: puntos básicos o más frente a 2026-09-30
+    metric: variación del margen bruto anual
+    prediction: El margen bruto de 2027 será al menos 0,5 puntos porcentuales superior
+      al margen bruto de 2026.
+    unit: puntos porcentuales frente a 2026
   priority: critical
   probability: 0.5
-  rationale: La mejora de actividad puede elevar la utilización de equipos y servicios
-    y repartir los costes fijos sobre mayores ingresos; una recuperación de márgenes
-    también podría reflejar disciplina de costes. El contexto señala debilidad reciente,
-    pero no aporta cifras ni prueba que esos mecanismos estén operando.
-  review_trigger: Dejar de creerla cuando SLB publique los resultados del cuarto trimestre
-    de 2027 si la mejora frente al tercer trimestre de 2026 es inferior a 100 puntos
-    básicos.
+  rationale: El contexto identifica una contracción del margen bruto TTM frente a
+    FY 2025 y un descenso de la utilidad neta TTM frente a FY 2025. Si el crecimiento
+    de ingresos viene acompañado de una combinación de servicios más rentable, disciplina
+    de costes y utilización adecuada de activos, podría revertirse parte de esa presión.
+    No hay datos disponibles para confirmar todavía esos mecanismos.
+  review_trigger: Dejar de creerla si el margen bruto interanual empeora durante dos
+    trimestres consecutivos de 2027 y la dirección atribuye el deterioro a presión
+    persistente de precios, costes o mezcla de servicios.
   secondary_hypotheses:
   - H1-OPP-MB-SLB
-  statement: 'La debilidad reciente de márgenes y beneficio neto será parcialmente
-    reversible: el margen EBITDA ajustado consolidado de SLB mejorará frente al nivel
-    del tercer trimestre de 2026.'
+  statement: La compresión reciente de márgenes no se profundizará en 2027 y el margen
+    bruto anual de SLB mejorará frente a 2026.
   status: ACTIVE
   ticker: SLB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027, calculado como flujo operativo menos
-      inversiones de capital, es inferior a 3.500 millones de dólares.
+  - condition: El flujo de caja libre de 2027 crece menos de un 5% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica datos suficientes para conciliar el flujo operativo
-      y las inversiones de capital de 2027.
+  - condition: El flujo de caja libre de 2027 disminuye frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027, calculado como flujo operativo menos inversiones
-    de capital, es inferior a 3.500 millones de dólares.
-  - La compañía no publica datos suficientes para conciliar el flujo operativo y las
-    inversiones de capital de 2027.
+  - El flujo de caja libre de 2027 crece menos de un 5% frente a 2026.
+  - El flujo de caja libre de 2027 disminuye frente a 2026.
   horizon: medio
   id: H3-OPP-MB-SLB
   opportunity_id: OPP-MB-SLB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 3500.0
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: flujo de caja libre anual
-    prediction: SLB reportará flujo de caja libre acumulado de al menos 3.500 millones
-      de dólares en el ejercicio terminado el 2027-12-31, calculado como flujo de
-      caja operativo menos inversiones de capital.
-    unit: millones de dólares en 2027
+    metric: crecimiento anual del flujo de caja libre
+    prediction: El flujo de caja libre de 2027 será al menos un 5% superior al de
+      2026, usando la misma definición de flujo de caja operativo menos inversiones
+      de capital.
+    unit: porcentaje mínimo frente a 2026
   priority: critical
   probability: 0.5
-  rationale: La capacidad de generar FCF es central para la tesis de inversión, pero
-    el contexto no incluye datos de conversión de caja, necesidades de capital ni
-    reinversión. Un FCF anual elevado sería una prueba observable de que los beneficios
-    operativos se traducen en caja después de inversiones de capital.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
-    del 2028-03-31 muestran FCF inferior a 3.500 millones de dólares.
+  rationale: La tesis propone que el crecimiento de ingresos y las soluciones tecnológicas
+    pueden sostener retornos pese a la compresión de márgenes. El flujo de caja libre
+    permite comprobar si ese crecimiento produce caja después de inversiones, aunque
+    el contexto no aporta cifras de conversión de caja ni necesidades de capital.
+  review_trigger: Dejar de creerla si el flujo de caja libre acumulado de los primeros
+    nueve meses de 2027 está por debajo del mismo periodo de 2026 y la diferencia
+    no se explica por factores estacionales identificados y cuantificados por la empresa.
   secondary_hypotheses:
   - H1-OPP-MB-SLB
   - H2-OPP-MB-SLB
-  statement: SLB convertirá la actividad y los resultados operativos en flujo de caja
-    libre suficiente para financiar inversión y sostener su flexibilidad financiera
-    durante 2027.
+  statement: SLB aumentará su generación anual de flujo de caja libre en 2027, de
+    modo que el crecimiento del negocio se traduzca en mayor capacidad de caja.
   status: ACTIVE
   ticker: SLB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de SLB menos el rendimiento total de XLE en el
-      período es inferior a 5 puntos porcentuales.
+  - condition: El retorno total de SLB menos el retorno total de IYE es inferior a
+      5 puntos porcentuales durante el periodo indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de SLB durante el período es negativo.
+  - condition: SLB obtiene un retorno total inferior al de IYE durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de SLB menos el rendimiento total de XLE en el período es
-    inferior a 5 puntos porcentuales.
-  - El rendimiento total de SLB durante el período es negativo.
+  - El retorno total de SLB menos el retorno total de IYE es inferior a 5 puntos porcentuales
+    durante el periodo indicado.
+  - SLB obtiene un retorno total inferior al de IYE durante el periodo.
   horizon: medio
   id: H4-OPP-MB-SLB
   opportunity_id: OPP-MB-SLB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: rendimiento total relativo de SLB frente a XLE
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de SLB, incluidos dividendos, superará el rendimiento total de XLE en
-      al menos 5 puntos porcentuales.
-    unit: puntos porcentuales de exceso de rendimiento en 12 meses
+    metric: retorno total relativo de SLB frente a IYE
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, el retorno total de SLB, incluidos dividendos, superará en
+      al menos 5 puntos porcentuales el retorno total del ETF iShares U.S. Energy
+      (IYE) durante el mismo intervalo.
+    unit: puntos porcentuales de exceso de rentabilidad
   priority: informational
   probability: 0.5
-  rationale: Si el crecimiento operativo y la recuperación de márgenes se materializan,
-    el mercado podría reconocer una mejora en la capacidad de generar caja. Esta predicción
-    evalúa directamente el desempeño relativo de la acción; no presupone que la mejora
-    de precio observada en los 12 meses previos vaya a continuar.
-  review_trigger: Dejar de creerla el 2027-12-02 si el rendimiento total acumulado
-    de SLB no supera al de XLE en al menos 5 puntos porcentuales.
+  rationale: Un aumento de ingresos y flujo de caja, junto con una recuperación del
+    margen bruto, podría mejorar la percepción del mercado sobre la capacidad de SLB
+    para sostener retornos. La evidencia proporcionada no incluye valoración, retornos
+    sobre capital ni comparación con competidores, por lo que esta hipótesis es una
+    prueba de mercado y no una afirmación de infravaloración.
+  review_trigger: Dejar de creerla si, al cierre del 30 de junio de 2027, SLB acumula
+    un retorno total inferior al de IYE en al menos 10 puntos porcentuales y no hay
+    evidencia de mejora en las perspectivas de ingresos, márgenes o flujo de caja.
   secondary_hypotheses:
   - H1-OPP-MB-SLB
   - H2-OPP-MB-SLB
   - H3-OPP-MB-SLB
-  statement: La acción de SLB tendrá un rendimiento total superior al del ETF Energy
-    Select Sector SPDR (XLE) durante los 12 meses siguientes a la fecha de corte.
+  statement: La rentabilidad bursátil total de SLB superará la del mercado amplio
+    de acciones energéticas durante 2027, si el crecimiento y la estabilización operativa
+    previstos se reflejan en las expectativas de beneficios.
   status: ACTIVE
   ticker: SLB
   version: 1

@@ -1,190 +1,187 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ROST es igual o inferior a la del S&P 500
-      en el periodo.
+  - condition: La compañía informa crecimiento de ventas comparables inferior a 2,0%
+      para los doce meses terminados el 2027-10-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de ROST supera a la del índice por menos de 5
-      puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de ROST es igual o inferior a la del S&P 500 en el periodo.
-  - La rentabilidad total de ROST supera a la del índice por menos de 5 puntos porcentuales.
-  horizon: medio
-  id: H4-OPP-MB-ROST
-  opportunity_id: OPP-MB-ROST
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: Rentabilidad total relativa de ROST frente al S&P 500
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de ROST,
-      incluidos dividendos, superará la rentabilidad total del S&P 500 en al menos
-      5 puntos porcentuales.
-    unit: puntos porcentuales de exceso de rentabilidad
-  priority: informational
-  probability: 0.5
-  rationale: Un crecimiento comparable positivo y márgenes estables podrían respaldar
-    las expectativas de beneficios y el apetito por la acción. Sin datos de valoración
-    al corte no se puede afirmar que el título esté barato; esta hipótesis pone a
-    prueba el resultado de mercado, no presupone una infravaloración.
-  review_trigger: Dejar de creerla al 2027-11-20 si la rentabilidad total acumulada
-    de ROST no supera al S&P 500 por al menos 5 puntos porcentuales, o antes si un
-    deterioro operativo sostenido invalida H1 y H2.
-  secondary_hypotheses:
-  - H1-OPP-MB-ROST
-  - H2-OPP-MB-ROST
-  statement: La acción de ROST generará una rentabilidad total superior a la del S&P
-    500 durante los 12 meses posteriores al corte, si los inversores reconocen la
-    resiliencia operativa del formato.
-  status: ACTIVE
-  ticker: ROST
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Las ventas comparables del ejercicio fiscal 2028 son iguales o inferiores
-      a las del ejercicio fiscal anterior.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía deja de divulgar ventas comparables y no proporciona una
-      métrica equivalente que permita evaluar el crecimiento de tiendas existentes.
+  - condition: La compañía informa ventas comparables acumuladas iguales o inferiores
+      a cero para ese período.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Las ventas comparables del ejercicio fiscal 2028 son iguales o inferiores a las
-    del ejercicio fiscal anterior.
-  - La compañía deja de divulgar ventas comparables y no proporciona una métrica equivalente
-    que permita evaluar el crecimiento de tiendas existentes.
+  - La compañía informa crecimiento de ventas comparables inferior a 2,0% para los
+    doce meses terminados el 2027-10-31.
+  - La compañía informa ventas comparables acumuladas iguales o inferiores a cero
+    para ese período.
   horizon: medio
   id: H1-OPP-MB-ROST
   opportunity_id: OPP-MB-ROST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
+    deadline: '2027-12-31'
     expected: 2.0
     met: null
-    metric: Crecimiento de ventas comparables del ejercicio fiscal 2028
-    prediction: En el ejercicio fiscal que termine en 2028, las ventas comparables
-      aumentarán al menos un 2% frente al ejercicio fiscal anterior.
-    unit: porcentaje interanual mínimo
-  priority: important
+    metric: Crecimiento de ventas comparables acumulado en doce meses
+    prediction: Las ventas comparables acumuladas de Ross Dress for Less y dd’s DISCOUNTS
+      crecerán al menos 2,0% en los doce meses terminados el 2027-10-31, según el
+      dato que la compañía publique antes del 2027-12-31.
+    unit: '%'
+  priority: critical
   probability: 0.5
-  rationale: El contexto informa expansión de ingresos, compatible con una demanda
-    creciente, pero no aporta datos de ventas comparables ni de tiendas. Por ello,
-    la hipótesis se plantea como una prueba prospectiva de si el crecimiento alcanza
-    también a las tiendas existentes, y no solo a la expansión de la red.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2028-04-30
-    muestra ventas comparables negativas durante dos trimestres consecutivos, o si
-    el resultado anual del ejercicio fiscal 2028 es igual o inferior a cero.
+  rationale: El historial de crecimiento de ingresos y el modelo off-price, que ofrece
+    mercancía a precios reducidos, pueden sostener el tráfico y las ventas en sus
+    tiendas. La información disponible respalda crecimiento histórico, pero no demuestra
+    que vaya a continuar; esta hipótesis lo somete a prueba.
+  review_trigger: Dejar de creerla si la compañía informa ventas comparables acumuladas
+    inferiores a 2,0% para los doce meses terminados el 2027-10-31, o si una actualización
+    pública anterior revisa a la baja de manera que haga inalcanzable ese umbral.
   secondary_hypotheses: []
-  statement: Ross Stores mantendrá crecimiento de ventas comparables positivo durante
-    el próximo ejercicio fiscal completo, apoyado por la demanda de productos de descuento.
+  statement: Ross Stores mantendrá crecimiento positivo de ventas comparables durante
+    los doce meses terminados el 2027-10-31.
   status: ACTIVE
   ticker: ROST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF del ejercicio fiscal 2027 es inferior al 4%.
+  - condition: El margen bruto TTM terminado el 2027-10-31 aumenta menos de 0,2 puntos
+      porcentuales frente al TTM terminado el 2026-10-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF anual del ejercicio fiscal 2027 es igual o inferior al del ejercicio
-      fiscal anterior.
+  - condition: El margen bruto TTM terminado el 2027-10-31 es igual o inferior al
+      TTM terminado el 2026-10-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF del ejercicio fiscal 2027 es inferior al 4%.
-  - El FCF anual del ejercicio fiscal 2027 es igual o inferior al del ejercicio fiscal
-    anterior.
+  - El margen bruto TTM terminado el 2027-10-31 aumenta menos de 0,2 puntos porcentuales
+    frente al TTM terminado el 2026-10-31.
+  - El margen bruto TTM terminado el 2027-10-31 es igual o inferior al TTM terminado
+    el 2026-10-31.
   horizon: medio
   id: H2-OPP-MB-ROST
   opportunity_id: OPP-MB-ROST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 4.0
+    deadline: '2027-12-31'
+    expected: 0.2
     met: null
-    metric: Margen de FCF anual
-    prediction: El margen de FCF —FCF dividido por ingresos— será de al menos 4% en
-      el ejercicio fiscal 2027, calculado con las cifras anuales reportadas por la
-      compañía.
-    unit: porcentaje mínimo de los ingresos
-  priority: critical
+    metric: Cambio del margen bruto TTM frente al TTM terminado el 2026-10-31
+    prediction: El margen bruto TTM terminado el 2027-10-31 será al menos 0,2 puntos
+      porcentuales superior al margen bruto TTM terminado el 2026-10-31, usando la
+      misma definición contable y cifras publicadas antes del 2027-12-31.
+    unit: puntos porcentuales
+  priority: important
   probability: 0.5
-  rationale: El contexto señala expansión de ingresos y FCF, pero no incluye cifras
-    de inversión, conversión de caja ni ROIC. La hipótesis evalúa si el crecimiento
-    observado se sostiene en generación de caja proporcional y no depende de una mejora
-    temporal o de factores no recurrentes.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
-    ejercicio fiscal 2027 si el margen de FCF es inferior al 4%, o antes si la compañía
-    revisa sus cifras y el FCF acumulado de los últimos doce meses cae por debajo
-    del nivel del ejercicio fiscal anterior.
-  secondary_hypotheses:
-  - H1-OPP-MB-ROST
-  statement: La expansión de ingresos y del flujo de caja libre (FCF) se traducirá
-    en una generación de FCF que represente al menos el 4% de los ingresos en el ejercicio
-    fiscal 2027.
+  rationale: El margen bruto TTM reportado al 2026-10-31 superaba el del FY 2023,
+    lo que es compatible con una mejora operativa histórica. Sin datos suficientes
+    para proyectar su persistencia, se plantea una prueba relativa a la base TTM disponible,
+    no una extrapolación de aquella comparación anual.
+  review_trigger: Dejar de creerla cuando Ross publique el margen bruto TTM terminado
+    el 2027-10-31 si el aumento frente al TTM de 2026-10-31 es inferior a 0,2 puntos
+    porcentuales.
+  secondary_hypotheses: []
+  statement: Ross Stores conservará una mejora de margen bruto respecto del dato TTM
+    terminado el 2026-10-31.
   status: ACTIVE
   ticker: ROST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ROST menos la del S&P 500 es inferior a 5
-      puntos porcentuales al 2027-12-02.
+  - condition: El FCF TTM terminado el 2027-10-31 crece menos de 5,0% frente al período
+      comparable terminado el 2026-10-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede realizarse con precios ajustados por dividendos
-      y desdoblamientos de acciones de forma consistente.
+  - condition: El FCF TTM terminado el 2027-10-31 es inferior al del período comparable
+      de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ROST menos la del S&P 500 es inferior a 5 puntos porcentuales
-    al 2027-12-02.
-  - La comparación no puede realizarse con precios ajustados por dividendos y desdoblamientos
-    de acciones de forma consistente.
+  - El FCF TTM terminado el 2027-10-31 crece menos de 5,0% frente al período comparable
+    terminado el 2026-10-31.
+  - El FCF TTM terminado el 2027-10-31 es inferior al del período comparable de 2026.
   horizon: medio
   id: H3-OPP-MB-ROST
   opportunity_id: OPP-MB-ROST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total relativa de ROST frente al S&P 500
-    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de ROST,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500.
-    unit: puntos porcentuales de exceso mínimo
+    metric: Crecimiento interanual del FCF TTM
+    prediction: El FCF TTM terminado el 2027-10-31 será al menos 5,0% superior al
+      FCF TTM terminado el 2026-10-31. FCF se define como flujo de caja operativo
+      menos inversiones de capital, con cifras publicadas antes del 2027-12-31.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: El crecimiento histórico del FCF reportado es una señal favorable sobre
+    la generación de caja, pero no prueba que se sostenga. La hipótesis exige crecimiento
+    futuro medible y compara períodos de igual duración para reducir el efecto de
+    la estacionalidad.
+  review_trigger: Dejar de creerla cuando se publique el flujo de caja correspondiente
+    al período terminado el 2027-10-31 si el crecimiento interanual del FCF TTM es
+    inferior a 5,0%, o si el FCF resulta negativo.
+  secondary_hypotheses: []
+  statement: Ross Stores aumentará su flujo de caja libre TTM frente al período comparable
+    terminado el 2026-10-31.
+  status: ACTIVE
+  ticker: ROST
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La diferencia entre el rendimiento total de ROST y el de XRT durante
+      el período es inferior a 5,0 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: ROST obtiene un rendimiento total igual o inferior al de XRT durante
+      el período.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La diferencia entre el rendimiento total de ROST y el de XRT durante el período
+    es inferior a 5,0 puntos porcentuales.
+  - ROST obtiene un rendimiento total igual o inferior al de XRT durante el período.
+  horizon: medio
+  id: H4-OPP-MB-ROST
+  opportunity_id: OPP-MB-ROST
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Ventaja de rendimiento total de ROST frente a XRT
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de ROST, incluidos dividendos, superará al de XRT por al menos 5,0 puntos
+      porcentuales, calculado en dólares y con dividendos reinvertidos.
+    unit: puntos porcentuales
   priority: informational
   probability: 0.5
-  rationale: La expansión de ingresos y FCF y un margen bruto TTM superior al de los
-    ejercicios anuales mencionados pueden respaldar las expectativas del mercado,
-    pero no bastan para establecer valor intrínseco ni infravaloración. La hipótesis
-    convierte esa posibilidad en una comparación de rendimiento observable, sin atribuir
-    un precio objetivo ni supuestos de valoración no disponibles.
-  review_trigger: Dejar de creerla al 2027-12-02 si la rentabilidad total relativa
-    a ROST es inferior a 5 puntos porcentuales; no interpretar un rendimiento absoluto
-    positivo como confirmación si el S&P 500 obtiene un resultado igual o superior.
+  rationale: 'Si el crecimiento operativo y la generación de caja se mantienen, podrían
+    favorecer el rendimiento relativo de la acción. Sin datos suficientes sobre valoración,
+    precio objetivo o prima de mercado, la hipótesis no presupone que la cotización
+    esté barata: pone a prueba directamente si la acción ofrece mejor rendimiento
+    que un referente sectorial.'
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la ventaja de rendimiento
+    total de ROST frente a XRT es inferior a 5,0 puntos porcentuales; no cambiar la
+    fecha por fluctuaciones intermedias.
   secondary_hypotheses:
   - H1-OPP-MB-ROST
   - H2-OPP-MB-ROST
-  statement: ROST superará al S&P 500 en rentabilidad total durante los doce meses
-    posteriores a la fecha de corte, aunque el contexto disponible no permite afirmar
-    que la acción esté infravalorada.
+  - H3-OPP-MB-ROST
+  statement: La acción de Ross Stores superará al ETF SPDR S&P Retail ETF (XRT) en
+    rendimiento total durante 2027.
   status: ACTIVE
   ticker: ROST
   version: 1

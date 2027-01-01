@@ -1,0 +1,32 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido'
+- 'Market error: No se valida un error de valoración: el paquete contiene cotización
+  y objetivos de analistas, pero no inputs suficientes para una valoración intrínseca
+  o una expectativa fundamental cuantificada.'
+- 'Thesis: La tesis a investigar es si la cartera de negocios de Sony puede sostener
+  crecimiento y conversión de caja mientras mejora sus resultados netos. El paquete
+  describe actividades en videojuegos y servic'
+generated_at: '2026-12-31T22:18:45.405033-03:00'
+id: ass-279cf4cf
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis reporta net income de -133,978 para TTM terminado el 2026-09-30
+    y -326,865 para FY 2026 terminado el 2026-03-31; la unidad monetaria no está especificada
+    en el paquete.
+  riesgo: Resultados netos débiles en los períodos reportados.
+- evidencia: El paquete presenta campos con unidades no homologadas, observaciones
+    duplicadas de FY 2025 en ingresos y un valor de cobertura de intereses igual a
+    cero, cuya interpretación no puede validarse.
+  riesgo: Comparabilidad y calidad de datos financieros limitadas.
+- evidencia: YFinance reporta momentum de precio a 12 meses de -6.0111% y volatilidad
+    a 90 días de 27.9345%, ambos al 2026-12-01.
+  riesgo: El impulso de precio observado fue negativo en el período reportado.
+- evidencia: El resumen enumera segmentos y geografías generales, pero no aporta ingresos,
+    márgenes, penetración de mercado ni retornos de capital por segmento.
+  riesgo: No puede comprobarse la resiliencia de cada segmento ni la concentración
+    económica.
+score: 58
+status: COMPLETED
+version: '3.0'

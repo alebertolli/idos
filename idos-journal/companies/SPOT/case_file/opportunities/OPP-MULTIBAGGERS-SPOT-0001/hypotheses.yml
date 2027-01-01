@@ -1,137 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de suscriptores Premium es inferior al 8%
-      en el trimestre terminado el 2027-09-30.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa una disminución interanual de suscriptores Premium
-      en ese trimestre.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento interanual de suscriptores Premium es inferior al 8% en el trimestre
-    terminado el 2027-09-30.
-  - La empresa informa una disminución interanual de suscriptores Premium en ese trimestre.
-  horizon: medio
-  id: H1-OPP-MULTIBAGGERS-SPOT-0001
-  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 8.0
-    met: null
-    metric: Crecimiento interanual de suscriptores Premium
-    prediction: En los resultados correspondientes al trimestre terminado el 2027-09-30,
-      los suscriptores Premium serán al menos un 8% superiores interanualmente.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: Una base amplia de usuarios gratuitos ofrece oportunidades de conversión,
-    mientras que el valor percibido del catálogo y las funciones Premium puede sostener
-    la renovación. La hipótesis depende de que los aumentos de precio y la competencia
-    no provoquen una pérdida significativa de suscriptores.
-  review_trigger: Dejar de creerla si el crecimiento interanual de suscriptores Premium
-    queda por debajo del 8% en el trimestre terminado el 2027-09-30.
-  secondary_hypotheses: []
-  statement: Spotify seguirá ampliando su base de suscriptores Premium, aunque a un
-    ritmo moderado, impulsada por la conversión de usuarios gratuitos y la retención
-    de clientes.
-  status: ACTIVE
-  ticker: SPOT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen operativo interanual mejora menos de 1 punto porcentual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen operativo del trimestre es inferior al del trimestre comparable
-      del año anterior.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen operativo interanual mejora menos de 1 punto porcentual.
-  - El margen operativo del trimestre es inferior al del trimestre comparable del
-    año anterior.
-  horizon: medio
-  id: H2-OPP-MULTIBAGGERS-SPOT-0001
-  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 1.0
-    met: null
-    metric: Variación interanual del margen operativo
-    prediction: El margen operativo del trimestre terminado el 2027-09-30 será al
-      menos 1 punto porcentual superior al del trimestre comparable del año anterior.
-    unit: puntos porcentuales
-  priority: critical
-  probability: 0.5
-  rationale: 'El crecimiento de suscripciones, la monetización de publicidad y la
-    escala de la plataforma pueden mejorar la absorción de costes. La mejora no está
-    garantizada: regalías, inversión en contenido y gastos de personal pueden absorber
-    los ingresos adicionales.'
-  review_trigger: Dejar de creerla si el margen operativo del trimestre terminado
-    el 2027-09-30 no supera en al menos 1 punto porcentual el del trimestre comparable
-    del año anterior.
-  secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-SPOT-0001
-  statement: La mejora de la mezcla de ingresos y el control de costes permitirán
-    que Spotify eleve su margen operativo interanual.
-  status: ACTIVE
-  ticker: SPOT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos publicitarios reportados para el trimestre crecen menos
-      del 10% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los ingresos publicitarios disminuyen interanualmente en ese trimestre.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos publicitarios reportados para el trimestre crecen menos del 10% interanual.
-  - Los ingresos publicitarios disminuyen interanualmente en ese trimestre.
-  horizon: medio
-  id: H3-OPP-MULTIBAGGERS-SPOT-0001
-  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-09-30'
-    expected: 10.0
-    met: null
-    metric: Crecimiento interanual de ingresos publicitarios
-    prediction: Los ingresos publicitarios del trimestre terminado el 2027-09-30 crecerán
-      al menos un 10% interanual, en la moneda de reporte y según la definición de
-      la empresa.
-    unit: '%'
-  priority: important
-  probability: 0.5
-  rationale: El inventario de audio, podcasts y video puede ampliar las oportunidades
-    de venta publicitaria y mejorar la segmentación. El resultado depende de la demanda
-    de anunciantes, las tasas de ocupación y la capacidad de convertir el aumento
-    de consumo en ingresos.
-  review_trigger: Dejar de creerla si el crecimiento interanual de ingresos publicitarios
-    es inferior al 10% en el trimestre terminado el 2027-09-30.
-  secondary_hypotheses: []
-  statement: La monetización publicitaria de Spotify crecerá, pero no lo suficiente
-    como para que la tesis dependa exclusivamente de una aceleración de podcasts y
-    video.
-  status: ACTIVE
-  ticker: SPOT
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de SPOT desde 628.59 iguala o supera el rendimiento
       total del S&P 500 menos 10 puntos porcentuales.
     metric: ''
@@ -177,6 +46,147 @@ hypotheses:
   statement: Desde el precio de referencia de 628.59, la acción tendrá un rendimiento
     inferior al del mercado si las expectativas de crecimiento y monetización se moderan
     antes de que se materialicen plenamente.
+  status: ACTIVE
+  ticker: SPOT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los usuarios activos mensuales promedio del ejercicio fiscal 2027 crecen
+      menos de un 5% frente al ejercicio fiscal 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de reportar una métrica comparable de usuarios activos
+      mensuales y no proporciona una serie que permita verificar la predicción.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los usuarios activos mensuales promedio del ejercicio fiscal 2027 crecen menos
+    de un 5% frente al ejercicio fiscal 2026.
+  - La empresa deja de reportar una métrica comparable de usuarios activos mensuales
+    y no proporciona una serie que permita verificar la predicción.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-SPOT-0001
+  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-28'
+    expected: 5.0
+    met: null
+    metric: Crecimiento interanual de usuarios activos mensuales promedio
+    prediction: En el ejercicio fiscal 2027, los usuarios activos mensuales promedio
+      aumentarán al menos un 5% frente al promedio del ejercicio fiscal 2026.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: La oferta global de música, pódcasts y otros formatos de audio puede
+    atraer nuevos usuarios y ampliar el uso de la plataforma. El contexto confirma
+    crecimiento de ingresos, pero no aporta datos de penetración ni de usuarios; por
+    ello, el crecimiento de usuarios debe verificarse directamente.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    interanual inferior al 5% en usuarios activos mensuales promedio.
+  secondary_hypotheses: []
+  statement: La base de usuarios de Spotify seguirá creciendo, sosteniendo la expansión
+    del negocio de audio.
+  status: ACTIVE
+  ticker: SPOT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen de FCF de 2027 aumenta menos de 0,5 puntos porcentuales frente
+      a 2026 o es negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen bruto anual de 2027 cae más de 1 punto porcentual frente
+      a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen de FCF de 2027 aumenta menos de 0,5 puntos porcentuales frente a 2026
+    o es negativo.
+  - El margen bruto anual de 2027 cae más de 1 punto porcentual frente a 2026.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-SPOT-0001
+  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-28'
+    expected: 0.5
+    met: null
+    metric: Cambio del margen de FCF frente a 2026
+    prediction: En el ejercicio fiscal 2027, el margen de FCF será al menos 0,5 puntos
+      porcentuales superior al de 2026 y el margen bruto anual no caerá más de 1 punto
+      porcentual frente a 2026.
+    unit: puntos porcentuales como mínimo
+  priority: critical
+  probability: 0.5
+  rationale: La evidencia disponible indica mejora del margen bruto y FCF positivo.
+    Si la escala y la disciplina de costes siguen traduciéndose en apalancamiento
+    operativo, la empresa debería elevar el margen de FCF; la tesis quedaría debilitada
+    si ese avance se logra a costa de una contracción sustancial del margen bruto.
+  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
+    falla cualquiera de los dos umbrales; una guía de la empresa que anticipe explícitamente
+    su incumplimiento también sería motivo para suspender la hipótesis.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-SPOT-0001
+  statement: Spotify mejorará su rentabilidad operativa sin sacrificar materialmente
+    el margen bruto ni la generación de caja.
+  status: ACTIVE
+  ticker: SPOT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total acumulada de SPOT supera a la del índice de referencia
+      en más de 5 puntos porcentuales al 2028-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se pueden obtener precios ajustados y datos de distribuciones para
+      comparar de forma consistente la rentabilidad total en el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total acumulada de SPOT supera a la del índice de referencia en
+    más de 5 puntos porcentuales al 2028-12-31.
+  - No se pueden obtener precios ajustados y datos de distribuciones para comparar
+    de forma consistente la rentabilidad total en el periodo.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-SPOT-0001
+  opportunity_id: OPP-MULTIBAGGERS-SPOT-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total acumulada de SPOT frente al índice de referencia
+    prediction: Entre el 2026-12-31 y el 2028-12-31, la rentabilidad total de SPOT,
+      incluidos dividendos si los hubiera, no superará en más de 5 puntos porcentuales
+      la rentabilidad total del índice S&P 500 Communication Services Select Sector
+      Index.
+    unit: puntos porcentuales de rendimiento superior como umbral de falsación
+  priority: informational
+  probability: 0.5
+  rationale: 'El contexto no permite determinar si el precio refleja incorrectamente
+    el crecimiento observado: faltan datos aportados sobre valoración, retornos sobre
+    capital, dilución y economía unitaria. Sin una sorpresa fundamental verificable,
+    no hay base suficiente para anticipar una revalorización relativa; la predicción
+    es una hipótesis de mercado contrastable, no una conclusión sobre valor intrínseco.'
+  review_trigger: Dejar de creerla si SPOT supera al índice en más de 5 puntos porcentuales
+    al cierre del 2028-12-31; revisar antes si la empresa publica evidencia cuantitativa
+    nueva sobre retornos sobre capital o economía unitaria que invalide el mecanismo
+    propuesto.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-SPOT-0001
+  statement: La acción de Spotify no superará de forma significativa al sector en
+    los próximos dos años si la mejora operativa no viene acompañada de evidencia
+    verificable sobre retornos sobre capital y economía unitaria.
   status: ACTIVE
   ticker: SPOT
   version: 1
