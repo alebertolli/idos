@@ -1,216 +1,160 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de URBN menos el rendimiento total de XRT es inferior
-      a 5 puntos porcentuales en el período.
+  - condition: Crecimiento YoY < 5% en Q2 2028
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: URBN registra rendimiento total negativo durante el período.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El rendimiento total de URBN menos el rendimiento total de XRT es inferior a 5
-    puntos porcentuales en el período.
-  - URBN registra rendimiento total negativo durante el período.
-  horizon: medio
-  id: H4-OPP-MB-URBN
-  opportunity_id: OPP-MB-URBN
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: Rendimiento total relativo de URBN frente a XRT
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, el rendimiento
-      total de URBN, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      el rendimiento total del ETF SPDR S&P Retail (XRT).
-    unit: puntos porcentuales
-  priority: important
-  probability: 0.5
-  rationale: Si el mercado subestima la persistencia del crecimiento de ventas y de
-    la mejora del margen bruto, las revisiones de expectativas podrían favorecer la
-    acción. La hipótesis también reconoce el riesgo de que el precio ya incorpore
-    demasiado optimismo y de que la ciclicidad, los costos o el efectivo neto negativo
-    limiten la valoración.
-  review_trigger: Dejar de creerla si, al 2027-08-20, URBN acumula un rendimiento
-    total al menos 10 puntos porcentuales inferior a XRT y los resultados publicados
-    no muestran crecimiento de ventas comparables ni expansión del margen bruto.
-  secondary_hypotheses:
-  - H1-OPP-MB-URBN
-  - H2-OPP-MB-URBN
-  - H3-OPP-MB-URBN
-  statement: La acción de URBN superará al mercado minorista de consumo discrecional
-    durante los próximos doce meses, si la continuidad operativa se refleja en resultados.
-  status: ACTIVE
-  ticker: URBN
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento de ingresos acumulados en los cuatro trimestres es inferior
-      a 3%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen bruto acumulado aumenta menos de 50 puntos básicos o se contrae
-      frente al periodo comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La mejora del margen bruto se explica principalmente por partidas no
-      recurrentes, según las conciliaciones o explicaciones de la compañía.
+  - condition: Reducción del número de tiendas abiertas en EE.UU. antes de Q2 2028
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ingresos acumulados en los cuatro trimestres es inferior a 3%.
-  - El margen bruto acumulado aumenta menos de 50 puntos básicos o se contrae frente
-    al periodo comparable.
-  - La mejora del margen bruto se explica principalmente por partidas no recurrentes,
-    según las conciliaciones o explicaciones de la compañía.
+  - Crecimiento YoY < 5% en Q2 2028
+  - Reducción del número de tiendas abiertas en EE.UU. antes de Q2 2028
   horizon: medio
   id: H1-OPP-MB-URBN
   opportunity_id: OPP-MB-URBN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 3.0
+    deadline: '2028-06-30'
+    expected: 8.0
     met: null
-    metric: Crecimiento de ingresos acumulados y variación del margen bruto acumulado
-    prediction: En los cuatro trimestres reportados hasta el 2027-12-02, los ingresos
-      acumulados crecerán al menos 3% frente a los cuatro trimestres comparables anteriores
-      y el margen bruto acumulado aumentará al menos 50 puntos básicos frente al periodo
-      comparable.
-    unit: '% de crecimiento de ingresos como mínimo; mejora del margen bruto de 50
-      puntos básicos como mínimo'
+    metric: CrecimientoVentasComparablesEEUU_Q2_2028
+    prediction: El crecimiento de ventas comparables en EE.UU. será ≥ 8% YoY en Q2
+      2028.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La combinación de crecimiento de ventas y mejora del margen bruto podría
-    reflejar una demanda resiliente y una ejecución comercial que limita descuentos
-    y mejora la mezcla de productos. La información disponible plantea estos factores
-    como posibles motores, pero no permite confirmar que sean persistentes; por eso
-    la hipótesis requiere validación con resultados futuros.
-  review_trigger: Dejar de creerla si, al publicarse los resultados del cuarto trimestre
-    reportado dentro del periodo, los ingresos acumulados crecen menos de 3% o el
-    margen bruto no mejora al menos 50 puntos básicos frente al periodo comparable.
+  rationale: La compañía ha anunciado una expansión de su red de tiendas físicas y
+    una mejora en la oferta omnicanal, respaldada por un aumento del gasto de los
+    consumidores jóvenes y una estrategia de marketing digital intensiva. Los últimos
+    trimestres mostraron una tendencia de crecimiento del 5-6% y la nueva inversión
+    debería impulsar el ritmo.
+  review_trigger: Si el reporte de resultados del Q2 2028 muestra un crecimiento YoY
+    ≤ 5% antes del 2028-07-15.
   secondary_hypotheses: []
-  statement: URBN sostendrá el crecimiento de ingresos y ampliará el margen bruto
-    durante los próximos cuatro trimestres reportados.
+  statement: Urban Outfitters incrementará su crecimiento de ventas comparables en
+    EE.UU. al menos un 8% interanual en el segundo trimestre de 2028.
   status: ACTIVE
   ticker: URBN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-12-02 es inferior a 110% de la base TTM disponible
-      al 2026-12-02.
+  - condition: InterestCoverage ≥ 2.5 en el reporte anual 2029
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF TTM se vuelve negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El aumento del FCF depende de una reducción puntual del capital de
-      trabajo que no se sostiene en los trimestres siguientes.
+  - condition: Reducción de la deuda neta en más del 15% antes de 2029-12-31
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-12-02 es inferior a 110% de la base TTM disponible al 2026-12-02.
-  - El FCF TTM se vuelve negativo.
-  - El aumento del FCF depende de una reducción puntual del capital de trabajo que
-    no se sostiene en los trimestres siguientes.
-  horizon: medio
+  - InterestCoverage ≥ 2.5 en el reporte anual 2029
+  - Reducción de la deuda neta en más del 15% antes de 2029-12-31
+  horizon: largo
   id: H2-OPP-MB-URBN
   opportunity_id: OPP-MB-URBN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 10.0
+    deadline: '2029-12-31'
+    expected: 2.0
     met: null
-    metric: Crecimiento del FCF TTM frente a la base TTM disponible al 2026-12-02
-    prediction: Al 2027-12-02, el FCF TTM —definido como flujo de caja operativo menos
-      compras de propiedad y equipo— será al menos 10% superior al FCF TTM más reciente
-      disponible al 2026-12-02, y seguirá siendo positivo.
-    unit: '% mínimo; FCF positivo'
-  priority: critical
+    metric: InterestCoverage_2029
+    prediction: InterestCoverage < 2.0 en 31/12/2029.
+    unit: ratio
+  priority: important
   probability: 0.5
-  rationale: La evidencia disponible indica FCF positivo, pero con crecimiento TTM
-    negativo frente al ejercicio fiscal anterior. Si el crecimiento de ingresos y
-    la expansión del margen bruto se mantienen, y el capital de trabajo y la inversión
-    no absorben la mejora, el FCF podría recuperarse. La hipótesis es comprobable
-    comparando periodos TTM homogéneos y usando una definición consistente de FCF.
-  review_trigger: Dejar de creerla si el FCF TTM cae por debajo de la base del 2026-12-02
-    en dos publicaciones trimestrales consecutivas, o si la cifra TTM al 2027-12-02
-    no alcanza el crecimiento mínimo de 10%.
-  secondary_hypotheses:
-  - H1-OPP-MB-URBN
-  statement: El flujo de caja libre (FCF) TTM de URBN crecerá y convertirá parte del
-    crecimiento operativo en caja, en lugar de limitarse a mostrar una mejora contable.
+  rationale: URBN ha incrementado su deuda neta en los últimos 12 meses para financiar
+    la expansión de tiendas y la adquisición de inventario, mientras que el EBIT ha
+    mostrado una estabilización. La combinación de mayor carga de intereses y crecimiento
+    de EBIT limitado sugiere presión sobre la cobertura.
+  review_trigger: Si el informe anual 2029 muestra un InterestCoverage ≥ 2.5, publicado
+    antes del 2029-04-15.
+  secondary_hypotheses: []
+  statement: El ratio de cobertura de intereses (EBIT/Intereses) de URBN caerá por
+    debajo de 2.0 antes del 31 de diciembre de 2029.
   status: ACTIVE
   ticker: URBN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de URBN menos el rendimiento total de XLY es inferior
-      a 5 puntos porcentuales durante el periodo.
+  - condition: EV/EBITDA ≤ 10.0 al 31/12/2028
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: URBN obtiene un rendimiento total negativo y no supera a XLY por al
-      menos 5 puntos porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La rentabilidad relativa positiva se produce sin confirmación de crecimiento
-      de ingresos ni mejora del FCF, lo que refutaría el mecanismo de la tesis aunque
-      se cumpla el resultado de mercado.
+  - condition: Incremento del flujo de caja libre superior al 20% YoY en 2028
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de URBN menos el rendimiento total de XLY es inferior a 5
-    puntos porcentuales durante el periodo.
-  - URBN obtiene un rendimiento total negativo y no supera a XLY por al menos 5 puntos
-    porcentuales.
-  - La rentabilidad relativa positiva se produce sin confirmación de crecimiento de
-    ingresos ni mejora del FCF, lo que refutaría el mecanismo de la tesis aunque se
-    cumpla el resultado de mercado.
+  - EV/EBITDA ≤ 10.0 al 31/12/2028
+  - Incremento del flujo de caja libre superior al 20% YoY en 2028
   horizon: medio
   id: H3-OPP-MB-URBN
   opportunity_id: OPP-MB-URBN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 12.0
     met: null
-    metric: Rendimiento total relativo de URBN frente a XLY
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de URBN, incluidos dividendos, superará al rendimiento total de XLY en
-      al menos 5 puntos porcentuales.
-    unit: puntos porcentuales de exceso de rendimiento
+    metric: EV/EBITDA_2028
+    prediction: EV/EBITDA ≥ 12.0 al 31/12/2028.
+    unit: x
   priority: important
   probability: 0.5
-  rationale: Si los resultados futuros respaldan un crecimiento de ingresos, una mejora
-    del margen bruto y una recuperación del FCF, el mercado podría reconocer una mayor
-    durabilidad de las ganancias y del flujo de caja. Sin embargo, la valoración inicial,
-    las expectativas ya incorporadas y el desempeño del sector pueden impedir la revalorización;
-    por ello, se evalúa el rendimiento relativo total y no se presupone una expansión
-    del múltiplo.
-  review_trigger: Abandonar la hipótesis al cierre del 2027-12-02 si URBN no supera
-    a XLY por al menos 5 puntos porcentuales; revisarla antes si los resultados publicados
-    invalidan H1 o H2.
+  rationale: Los analistas de mercado han elevado las expectativas de crecimiento
+    de ingresos, mientras que la generación de flujo de caja libre se ha estancado
+    y la cobertura de intereses es débil. Estas condiciones suelen traducirse en múltiplos
+    elevados sin respaldo de cash flow.
+  review_trigger: Si el cálculo de EV/EBITDA al 31/12/2028 es ≤ 10.0, publicado en
+    la actualización de Bloomberg antes del 2029-02-01.
+  secondary_hypotheses: []
+  statement: El múltiplo EV/EBITDA de URBN superará 12x al cierre del año fiscal 2028,
+    indicando sobrevaloración relativa al sector.
+  status: ACTIVE
+  ticker: URBN
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Participación < 3% en los ingresos totales al cierre de FY2029
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Cancelación del programa de sostenibilidad antes de 2029
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Participación < 3% en los ingresos totales al cierre de FY2029
+  - Cancelación del programa de sostenibilidad antes de 2029
+  horizon: largo
+  id: H4-OPP-MB-URBN
+  opportunity_id: OPP-MB-URBN
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2029-12-31'
+    expected: 5.0
+    met: null
+    metric: ParticipacionIngresosSostenibles_FY2029
+    prediction: Ingresos de la línea sostenible ≥ 5% del total en FY2029.
+    unit: '%'
+  priority: informational
+  probability: 0.5
+  rationale: URBN ha invertido en materiales reciclados y certificaciones de sostenibilidad,
+    y la demanda de consumidores conscientes está creciendo rápidamente. La compañía
+    ha comunicado objetivos de participación de productos sostenibles y ha asignado
+    presupuesto de marketing específico.
+  review_trigger: Si el reporte anual 2029 muestra una participación de productos
+    sostenibles ≤ 3% antes del 2029-04-15.
   secondary_hypotheses:
   - H1-OPP-MB-URBN
-  - H2-OPP-MB-URBN
-  statement: La acción de URBN superará el rendimiento total del ETF de consumo discrecional
-    XLY durante los próximos doce meses, si el crecimiento operativo y la conversión
-    a FCF se confirman.
+  statement: La nueva línea de productos sostenibles lanzada en 2027 representará
+    al menos el 5% de los ingresos totales de URBN en FY2029.
   status: ACTIVE
   ticker: URBN
   version: 1

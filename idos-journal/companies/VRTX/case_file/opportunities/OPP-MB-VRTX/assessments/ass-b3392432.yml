@@ -1,0 +1,39 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida — crecimiento biotecnológico'
+- 'Market error: No se puede validar un error de valoración: el rango de analistas
+  es una referencia observada, no una estimación intrínseca ni prueba de infravaloración.'
+- 'Thesis: Vertex comercializa medicamentos para fibrosis quística y otras enfermedades
+  graves, incluidos anemia falciforme, beta talasemia dependiente de transfusión y
+  dolor agudo, según el resumen financiero. '
+generated_at: '2026-12-31T23:15:29.380177-03:00'
+id: ass-b3392432
+recommendation: REVIEW
+risks:
+- fuentes:
+  - as_of_date: '2026-09-30'
+    name: Resumen financiero de contexto
+    url: https://stockanalysis.com/stocks/vrtx/financials/
+  riesgo: 'Concentración de producto o franquicia: el resumen describe una cartera
+    enfocada en mercados especializados, pero no entrega ventas desglosadas para medir
+    concentración.'
+- fuentes:
+  - as_of_date: '2025-12-31'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/vrtx/financials/
+  riesgo: El FCF reportado varió significativamente entre FY 2022 y FY 2025, incluyendo
+    un valor negativo en FY 2024; no se aporta explicación causal.
+- fuentes:
+  - as_of_date: '2026-09-30'
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/vrtx/financials/
+  riesgo: La deuda total reportada aumentó de USD 2,036 millones en FY 2025 a USD
+    6,478 millones al 2026-09-30; el paquete no desglosa su origen ni vencimientos.
+- fuentes: []
+  riesgo: La evidencia no incluye datos de penetración, precios, expiraciones, competencia,
+    resultados clínicos detallados ni asignación de capital; limita la evaluación
+    de erosión y ventaja competitiva.
+score: 61
+status: COMPLETED
+version: '3.0'

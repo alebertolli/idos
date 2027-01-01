@@ -1,142 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento acumulado de ingresos de los cuatro trimestres comparables
-      es inferior al 4%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Los ingresos acumulados de los cuatro trimestres son inferiores a los
-      del período comparable anterior.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El crecimiento acumulado de ingresos de los cuatro trimestres comparables es inferior
-    al 4%.
-  - Los ingresos acumulados de los cuatro trimestres son inferiores a los del período
-    comparable anterior.
-  horizon: medio
-  id: H1-OPP-MB-WMT
-  opportunity_id: OPP-MB-WMT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-11'
-    expected: 4.0
-    met: null
-    metric: crecimiento interanual de ingresos acumulados en cuatro trimestres
-    prediction: Al cierre de los cuatro trimestres consecutivos más recientes reportados
-      hasta el 2027-12-11, los ingresos acumulados de esos trimestres serán al menos
-      un 4% superiores a los de los cuatro trimestres comparables anteriores.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La tesis plantea crecimiento moderado y el modelo de Walmart combina
-    ventas recurrentes de alimentación y productos de consumo básico con ventas digitales.
-    Esa combinación puede sostener el crecimiento, aunque no elimina la sensibilidad
-    a la competencia, los precios y el gasto del consumidor.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-11
-    muestra que los ingresos de los últimos cuatro trimestres crecieron menos del
-    2% interanual.
-  secondary_hypotheses: []
-  statement: Walmart mantendrá un crecimiento positivo y moderado de sus ingresos
-    durante los próximos cuatro trimestres reportados.
-  status: ACTIVE
-  ticker: WMT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La razón entre beneficio operativo y gasto por intereses de los últimos
-      cuatro trimestres es inferior a 8 veces.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La razón cae por debajo de 8 veces en dos informes trimestrales consecutivos
-      publicados antes de la fecha objetivo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La razón entre beneficio operativo y gasto por intereses de los últimos cuatro
-    trimestres es inferior a 8 veces.
-  - La razón cae por debajo de 8 veces en dos informes trimestrales consecutivos publicados
-    antes de la fecha objetivo.
-  horizon: medio
-  id: H2-OPP-MB-WMT
-  opportunity_id: OPP-MB-WMT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-11'
-    expected: 8.0
-    met: null
-    metric: beneficio operativo dividido por gasto por intereses
-    prediction: En los últimos cuatro trimestres reportados hasta el 2027-12-11, el
-      beneficio operativo dividido por el gasto por intereses será al menos 8 veces.
-    unit: veces como mínimo
-  priority: critical
-  probability: 0.5
-  rationale: La tesis identifica la cobertura de intereses como un riesgo. La hipótesis
-    es que el beneficio operativo continuará superando ampliamente los gastos por
-    intereses; se evalúa mediante una razón observable y no mediante una valoración
-    subjetiva del riesgo.
-  review_trigger: Dejar de creerla al publicarse un informe que sitúe la cobertura
-    de intereses de los últimos cuatro trimestres por debajo de 8 veces.
-  secondary_hypotheses: []
-  statement: Walmart conservará una cobertura de intereses suficiente para que los
-    gastos financieros no erosionen materialmente su capacidad de generar beneficios
-    operativos.
-  status: ACTIVE
-  ticker: WMT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El promedio ponderado de acciones diluidas aumenta más del 1% interanual
-      en el período comparable de cuatro trimestres.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Dos informes trimestrales consecutivos muestran un crecimiento interanual
-      superior al 1% en el promedio ponderado de acciones diluidas.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El promedio ponderado de acciones diluidas aumenta más del 1% interanual en el
-    período comparable de cuatro trimestres.
-  - Dos informes trimestrales consecutivos muestran un crecimiento interanual superior
-    al 1% en el promedio ponderado de acciones diluidas.
-  horizon: medio
-  id: H3-OPP-MB-WMT
-  opportunity_id: OPP-MB-WMT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-11'
-    expected: 1.0
-    met: null
-    metric: crecimiento interanual del promedio ponderado de acciones diluidas
-    prediction: El promedio ponderado de acciones diluidas de los cuatro trimestres
-      reportados más recientes hasta el 2027-12-11 será como máximo un 1% superior
-      al promedio de los cuatro trimestres comparables anteriores.
-    unit: porcentaje máximo
-  priority: important
-  probability: 0.5
-  rationale: La tesis señala la posible dilución como riesgo. Si la emisión neta de
-    acciones se mantiene contenida, el aumento de acciones diluidas no debería absorber
-    una parte significativa del crecimiento económico de la empresa.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-11
-    muestra un aumento interanual superior al 1% en el promedio ponderado de acciones
-    diluidas de los últimos cuatro trimestres.
-  secondary_hypotheses: []
-  statement: El crecimiento del número de acciones diluidas de Walmart será limitado
-    y no neutralizará materialmente el crecimiento del negocio por acción.
-  status: ACTIVE
-  ticker: WMT
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El precio de cierre de WMT el 2027-12-11 es igual o inferior a 140,04
       USD.
     metric: ''
@@ -180,6 +44,146 @@ hypotheses:
   - H2-OPP-MB-WMT
   statement: La cotización de WMT superará los 140,04 USD antes del 2027-12-11, reflejando
     una revaloración positiva desde el precio de referencia de 127,31 USD.
+  status: ACTIVE
+  ticker: WMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Las ventas globales de comercio electrónico crecen menos del 10% interanual
+      en dos o más de esos cuatro trimestres.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de divulgar una métrica comparable y no proporciona
+      una medida sustituta que permita verificar el crecimiento.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Las ventas globales de comercio electrónico crecen menos del 10% interanual en
+    dos o más de esos cuatro trimestres.
+  - La compañía deja de divulgar una métrica comparable y no proporciona una medida
+    sustituta que permita verificar el crecimiento.
+  horizon: medio
+  id: H1-OPP-MB-WMT
+  opportunity_id: OPP-MB-WMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: Crecimiento interanual trimestral de ventas globales de comercio electrónico
+    prediction: En los cuatro trimestres consecutivos más recientes divulgados hasta
+      el 2027-12-31, las ventas globales de comercio electrónico de Walmart crecerán
+      al menos un 10% interanual en cada trimestre, según la definición reportada
+      por la compañía.
+    unit: '% mínimo en cada uno de cuatro trimestres'
+  priority: important
+  probability: 0.5
+  rationale: Walmart opera sitios de comercio electrónico y aplicaciones además de
+    sus tiendas y clubes. El crecimiento de ingresos observado respalda la posibilidad
+    de expansión, aunque la información disponible no permite medir la penetración
+    alcanzada ni la rentabilidad de ese canal.
+  review_trigger: Si dos informes trimestrales consecutivos muestran crecimiento inferior
+    al 10% interanual, dejar de creerla al publicarse el segundo informe.
+  secondary_hypotheses: []
+  statement: El crecimiento de las ventas de comercio electrónico de Walmart se mantendrá
+    en dos dígitos durante los próximos cuatro trimestres.
+  status: ACTIVE
+  ticker: WMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF TTM al 2027-12-31 es inferior al nivel del último periodo divulgado
+      disponible al 2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El FCF TTM aumenta, pero menos del 10% frente a ese nivel de referencia.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF TTM al 2027-12-31 es inferior al nivel del último periodo divulgado disponible
+    al 2026-12-31.
+  - El FCF TTM aumenta, pero menos del 10% frente a ese nivel de referencia.
+  horizon: medio
+  id: H2-OPP-MB-WMT
+  opportunity_id: OPP-MB-WMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 10.0
+    met: null
+    metric: Variación del FCF TTM frente al último dato divulgado disponible al 2026-12-31
+    prediction: El FCF TTM del periodo más reciente divulgado hasta el 2027-12-31
+      será al menos un 10% superior al FCF TTM del último periodo divulgado disponible
+      al 2026-12-31.
+    unit: '% mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: La información disponible señala FCF positivo, pero también una caída
+    del FCF TTM. Una recuperación de ingresos y una mejor conversión de efectivo podrían
+    revertir esa caída; no hay datos suficientes para afirmar que el descenso sea
+    transitorio ni para cuantificar su causa.
+  review_trigger: Dejar de creerla cuando un informe anual o trimestral divulgado
+    antes del 2027-12-31 muestre que el FCF TTM es inferior al nivel de referencia
+    de la fecha de corte; si no se publican datos comparables para esa fecha, la hipótesis
+    quedará sin verificar.
+  secondary_hypotheses:
+  - H1-OPP-MB-WMT
+  statement: El flujo de caja libre (FCF) TTM de Walmart se recuperará frente al nivel
+    disponible en la fecha de corte.
+  status: ACTIVE
+  ticker: WMT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de WMT iguala o supera el del S&P 500 durante
+      el intervalo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: WMT queda rezagada frente al S&P 500, pero por menos de 5 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de WMT iguala o supera el del S&P 500 durante el intervalo.
+  - WMT queda rezagada frente al S&P 500, pero por menos de 5 puntos porcentuales.
+  horizon: medio
+  id: H3-OPP-MB-WMT
+  opportunity_id: OPP-MB-WMT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: -5.0
+    met: null
+    metric: Rendimiento total de WMT menos rendimiento total del S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de WMT, incluidos dividendos, será al menos 5 puntos porcentuales inferior
+      al rendimiento total del S&P 500 en el mismo intervalo.
+    unit: puntos porcentuales o menos
+  priority: informational
+  probability: 0.5
+  rationale: La tesis indica que la cotización podría reflejar expectativas de continuidad
+    del crecimiento y de márgenes estables, pero no hay estimaciones de consenso ni
+    múltiplos para determinar si esas expectativas ya están incorporadas en el precio.
+    La hipótesis plantea que, si las expectativas son exigentes, la acción podría
+    quedar rezagada aun cuando el negocio siga creciendo; es una conjetura de mercado,
+    no una conclusión respaldada por una valoración disponible.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la diferencia de rendimiento
+    total de WMT frente al S&P 500 es igual o superior a cero; si la diferencia es
+    negativa pero mayor que -5 puntos porcentuales, la predicción cuantitativa también
+    se considerará fallida.
+  secondary_hypotheses:
+  - H1-OPP-MB-WMT
+  - H2-OPP-MB-WMT
+  statement: La acción de Walmart tendrá un rendimiento total inferior al del S&P
+    500 durante los doce meses posteriores a la fecha de corte.
   status: ACTIVE
   ticker: WMT
   version: 1

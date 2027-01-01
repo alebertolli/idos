@@ -1,21 +1,23 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos de productos para fibrosis quística en 2027 crecen menos
-      de 5% frente a 2026.
+  - condition: Los ingresos de la franquicia de fibrosis quística en 2027 son inferiores
+      al 95% de los de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no divulga información suficiente para separar o estimar
-      razonablemente los ingresos de fibrosis quística.
+  - condition: La compañía atribuye una caída de ingresos de la franquicia a pérdida
+      sostenida de pacientes, presión competitiva o menor demanda, y no únicamente
+      a efectos temporales de calendario o divisa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de productos para fibrosis quística en 2027 crecen menos de 5% frente
-    a 2026.
-  - La compañía no divulga información suficiente para separar o estimar razonablemente
-    los ingresos de fibrosis quística.
+  - Los ingresos de la franquicia de fibrosis quística en 2027 son inferiores al 95%
+    de los de 2026.
+  - La compañía atribuye una caída de ingresos de la franquicia a pérdida sostenida
+    de pacientes, presión competitiva o menor demanda, y no únicamente a efectos temporales
+    de calendario o divisa.
   horizon: medio
   id: H1-OPP-MB-VRTX
   opportunity_id: OPP-MB-VRTX
@@ -23,107 +25,94 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 5.0
+    expected: 95.0
     met: null
-    metric: Crecimiento interanual de ingresos de productos para fibrosis quística
-      en FY2027
-    prediction: En el ejercicio fiscal 2027, los ingresos de productos para fibrosis
-      quística crecerán al menos 5% frente a 2026, según las ventas por producto o
-      segmento que divulgue la compañía.
+    metric: Ingresos de productos para fibrosis quística en 2027 frente a 2026
+    prediction: Los ingresos anuales de los productos para fibrosis quística de 2027
+      serán al menos el 95% de los ingresos de esa franquicia en 2026, según la información
+      anual publicada por Vertex.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La fibrosis quística es el negocio establecido que sustenta la tesis
-    y los datos aportados muestran crecimiento de ingresos. Sin embargo, no se dispone
-    de cifras por producto ni de evidencia suficiente sobre penetración futura; por
-    eso, la continuidad del crecimiento debe verificarse con ventas reportadas, no
-    inferirse del crecimiento histórico.
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
-    inferior a 5% en los ingresos de fibrosis quística, o si la empresa informa una
-    contracción de esos ingresos durante dos trimestres consecutivos antes de esa
-    fecha.
+  rationale: La tesis identifica los medicamentos para fibrosis quística como parte
+    central del negocio existente. Si mantienen su capacidad de generar ingresos,
+    la compañía tendrá una base para financiar la expansión a nuevas enfermedades.
+    No se proporcionan cifras de ventas, tendencias de pacientes ni datos de penetración,
+    por lo que esta hipótesis debe validarse con resultados publicados.
+  review_trigger: Dejar de creerla si los resultados anuales publicados antes del
+    2028-03-31 muestran una contracción superior al 5% frente a 2026, o si Vertex
+    anuncia antes de esa fecha una revisión que implique esa magnitud de descenso.
   secondary_hypotheses: []
-  statement: Vertex mantendrá el crecimiento de su negocio de fibrosis quística, aunque
-    el crecimiento total de la compañía dependerá cada vez más de productos para otras
-    enfermedades.
+  statement: El negocio de fibrosis quística de Vertex conservará su escala y no sufrirá
+    una contracción material durante 2027.
   status: ACTIVE
   ticker: VRTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La proporción de ingresos de productos no relacionados con fibrosis
-      quística es inferior a 10% en FY2028.
+  - condition: El crecimiento de ingresos reportado para 2027 frente a 2026 es inferior
+      al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no reporta datos que permitan calcular esa proporción de
-      forma verificable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La contribución de esos productos cae en términos absolutos frente
-      a FY2027.
+  - condition: La dirección atribuye el incumplimiento a una adopción de los productos
+      fuera de fibrosis quística menor de la prevista, sin que el efecto se compense
+      con el negocio existente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La proporción de ingresos de productos no relacionados con fibrosis quística es
-    inferior a 10% en FY2028.
-  - La compañía no reporta datos que permitan calcular esa proporción de forma verificable.
-  - La contribución de esos productos cae en términos absolutos frente a FY2027.
-  horizon: largo
+  - El crecimiento de ingresos reportado para 2027 frente a 2026 es inferior al 10%.
+  - La dirección atribuye el incumplimiento a una adopción de los productos fuera
+    de fibrosis quística menor de la prevista, sin que el efecto se compense con el
+    negocio existente.
+  horizon: medio
   id: H2-OPP-MB-VRTX
   opportunity_id: OPP-MB-VRTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2029-03-31'
+    deadline: '2028-03-31'
     expected: 10.0
     met: null
-    metric: Ingresos de productos no relacionados con fibrosis quística como proporción
-      de los ingresos totales de productos en FY2028
-    prediction: Para el ejercicio fiscal 2028, los ingresos de productos distintos
-      de los destinados a fibrosis quística representarán al menos 10% de los ingresos
-      totales de productos, utilizando las categorías y cifras divulgadas por Vertex.
+    metric: Crecimiento de ingresos consolidados en 2027 frente a 2026
+    prediction: Los ingresos totales de Vertex en 2027 crecerán al menos un 10% frente
+      a 2026, en términos reportados.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La tesis contempla ampliar ingresos con medicamentos para otras enfermedades
-    graves, pero la información disponible no cuantifica ventas por producto ni demuestra
-    la velocidad de adopción. La hipótesis se confirma únicamente si los informes
-    financieros muestran una contribución agregada medible y suficiente.
-  review_trigger: Dejar de creerla si los resultados de FY2028 muestran una proporción
-    inferior a 10%, o si Vertex retira o aplaza de forma sustancial la comercialización
-    de productos clave para esta expansión.
+  rationale: Vertex comercializa tratamientos para anemia falciforme, beta talasemia
+    dependiente de transfusión y dolor agudo, además de su franquicia de fibrosis
+    quística. La ampliación de productos y mercados puede aumentar las ventas consolidadas,
+    pero la información proporcionada no permite cuantificar penetración, tamaño de
+    mercado ni ritmo de adopción; por ello, la prueba debe ser el crecimiento observado
+    en los resultados.
+  review_trigger: Dejar de creerla si Vertex reduce su previsión pública de crecimiento
+    de ingresos para 2027 por debajo del 10%, o si los resultados anuales publicados
+    antes del 2028-03-31 muestran un crecimiento inferior a ese umbral.
   secondary_hypotheses:
   - H1-OPP-MB-VRTX
-  statement: Los productos de Vertex para enfermedades distintas de la fibrosis quística
-    alcanzarán una contribución material a los ingresos y reducirán la dependencia
-    del negocio de fibrosis quística.
+  statement: La expansión a productos y mercados fuera de fibrosis quística contribuirá
+    a un crecimiento medible de los ingresos consolidados de Vertex en 2027.
   status: ACTIVE
   ticker: VRTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre acumulado de FY2026-FY2027 es inferior
-      a 20%.
+  - condition: El margen operativo GAAP de 2027 aumenta menos de 1 punto porcentual
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre acumulado del periodo es negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía cambia la presentación de flujo de caja de manera que no
-      sea posible reconciliar el indicador con los estados financieros.
+  - condition: El margen operativo GAAP de 2027 disminuye frente a 2026, aunque crezcan
+      los ingresos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre acumulado de FY2026-FY2027 es inferior a 20%.
-  - El flujo de caja libre acumulado del periodo es negativo.
-  - La compañía cambia la presentación de flujo de caja de manera que no sea posible
-    reconciliar el indicador con los estados financieros.
+  - El margen operativo GAAP de 2027 aumenta menos de 1 punto porcentual frente a
+    2026.
+  - El margen operativo GAAP de 2027 disminuye frente a 2026, aunque crezcan los ingresos.
   horizon: medio
   id: H3-OPP-MB-VRTX
   opportunity_id: OPP-MB-VRTX
@@ -131,80 +120,80 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 20.0
+    expected: 1.0
     met: null
-    metric: Margen de flujo de caja libre acumulado de FY2026-FY2027
-    prediction: El margen de flujo de caja libre acumulado de FY2026-FY2027 será de
-      al menos 20%, calculado como flujo de caja libre acumulado dividido por ingresos
-      acumulados de esos dos ejercicios.
-    unit: porcentaje mínimo
+    metric: Cambio del margen operativo GAAP en 2027 frente a 2026
+    prediction: El margen operativo GAAP de 2027 será al menos 1 punto porcentual
+      superior al margen operativo GAAP de 2026.
+    unit: punto porcentual mínimo
   priority: important
   probability: 0.5
-  rationale: La evidencia disponible indica flujo de caja libre positivo en los últimos
-    doce meses, pero no demuestra la sostenibilidad de los márgenes ni los retornos
-    sobre capital. Una medición plurianual permite evaluar si el crecimiento y la
-    inversión en nuevos productos erosionan materialmente la generación de caja.
-  review_trigger: Dejar de creerla al publicarse los resultados de FY2027 si el margen
-    acumulado resulta inferior a 20%; también si Vertex comunica antes de esa fecha
-    una reducción estructural de sus expectativas de generación de caja.
+  rationale: La tesis exige crecimiento rentable, no solo expansión de ventas. La
+    comercialización de nuevos tratamientos puede aportar ingresos, pero también exige
+    inversión comercial, médica y de desarrollo. Sin datos de márgenes o retornos
+    incrementales en el contexto disponible, la prueba observable será la evolución
+    del margen operativo reportado.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    mejora del margen inferior a 1 punto porcentual o si Vertex comunica antes del
+    2028-03-31 que los gastos previstos impedirán alcanzar esa mejora.
   secondary_hypotheses:
   - H1-OPP-MB-VRTX
   - H2-OPP-MB-VRTX
-  statement: Vertex conservará una conversión elevada de ingresos en flujo de caja
-    libre mientras financia la expansión de su cartera.
+  statement: El crecimiento de Vertex en 2027 se traducirá en una mejora de la rentabilidad
+    operativa, en lugar de depender de gastos crecientes que absorban el incremento
+    de ingresos.
   status: ACTIVE
   ticker: VRTX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de VRTX menos la de IBB es inferior a 5 puntos
-      porcentuales durante el periodo definido.
+  - condition: La rentabilidad total de VRTX menos la rentabilidad total del S&P 500
+      durante el periodo es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: VRTX registra una rentabilidad total negativa durante el periodo, aunque
-      supere a IBB.
+  - condition: VRTX registra una rentabilidad total negativa durante el periodo y
+      el S&P 500 obtiene una rentabilidad positiva.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de VRTX menos la de IBB es inferior a 5 puntos porcentuales
-    durante el periodo definido.
-  - VRTX registra una rentabilidad total negativa durante el periodo, aunque supere
-    a IBB.
+  - La rentabilidad total de VRTX menos la rentabilidad total del S&P 500 durante
+    el periodo es inferior a 5 puntos porcentuales.
+  - VRTX registra una rentabilidad total negativa durante el periodo y el S&P 500
+    obtiene una rentabilidad positiva.
   horizon: medio
   id: H4-OPP-MB-VRTX
   opportunity_id: OPP-MB-VRTX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de VRTX menos rentabilidad total de IBB entre 2026-12-02
-      y 2027-12-02
-    prediction: Desde el cierre del 2 de diciembre de 2026 hasta el cierre del 2 de
-      diciembre de 2027, la rentabilidad total de VRTX, incluidos dividendos, superará
-      en al menos 5 puntos porcentuales la del ETF iShares Biotechnology (IBB), también
-      medida con dividendos reinvertidos.
+    metric: Rentabilidad total relativa de VRTX frente al S&P 500
+    prediction: La rentabilidad total de VRTX, incluidos dividendos, superará en al
+      menos 5 puntos porcentuales la rentabilidad total del S&P 500 entre 2026-12-31
+      y 2027-12-31.
     unit: puntos porcentuales mínimos
   priority: informational
   probability: 0.5
-  rationale: La tesis de inversión requiere que el mercado reconozca la durabilidad
-    del negocio y valore la diversificación de ingresos. El contexto disponible no
-    aporta valoración, expectativas del consenso ni precio objetivo; por ello, la
-    hipótesis se formula como una prueba relativa de rentabilidad, no como una afirmación
-    sobre valor intrínseco.
-  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2027 si la rentabilidad
-    relativa frente a IBB es inferior a 5 puntos porcentuales; no extender el plazo
-    retrospectivamente.
+  rationale: La tesis señala un posible riesgo de que el consenso subestime la concentración
+    y la ejecución. Si los ingresos existentes se sostienen y la expansión de productos
+    contribuye al crecimiento, podría reducirse la percepción de ese riesgo. La evidencia
+    proporcionada no incluye valoración, precio objetivo ni expectativas de consenso;
+    por eso la hipótesis se plantea como rendimiento relativo verificable, no como
+    afirmación sobre infravaloración absoluta.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la rentabilidad relativa
+    acumulada de VRTX frente al S&P 500 es inferior a 5 puntos porcentuales; revisar
+    también si un anuncio de Vertex invalida H1 o H2.
   secondary_hypotheses:
   - H1-OPP-MB-VRTX
   - H2-OPP-MB-VRTX
   - H3-OPP-MB-VRTX
-  statement: La acción de Vertex ofrecerá una rentabilidad total superior a la del
-    sector biotecnológico si el crecimiento del negocio establecido y la expansión
-    fuera de fibrosis quística se traducen en resultados verificables.
+  statement: Durante los doce meses siguientes al corte, las acciones de Vertex obtendrán
+    una rentabilidad total superior a la del índice S&P 500, al reflejar el mercado
+    la resiliencia del negocio y el avance de la diversificación.
   status: ACTIVE
   ticker: VRTX
   version: 1

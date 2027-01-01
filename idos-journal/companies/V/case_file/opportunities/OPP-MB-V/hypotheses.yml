@@ -1,20 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual del volumen de pagos es inferior a 5% en
-      el trimestre terminado el 2027-09-30.
+  - condition: El crecimiento interanual del volumen global de pagos con credenciales
+      Visa en FY 2027 es inferior al 7%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El volumen de transacciones transfronterizas cae interanualmente en
-      ese trimestre.
+  - condition: La compañía no publica una cifra comparable de volumen que permita
+      evaluar la predicción.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual del volumen de pagos es inferior a 5% en el trimestre
-    terminado el 2027-09-30.
-  - El volumen de transacciones transfronterizas cae interanualmente en ese trimestre.
+  - El crecimiento interanual del volumen global de pagos con credenciales Visa en
+    FY 2027 es inferior al 7%.
+  - La compañía no publica una cifra comparable de volumen que permita evaluar la
+    predicción.
   horizon: medio
   id: H1-OPP-MB-V
   opportunity_id: OPP-MB-V
@@ -22,43 +23,47 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-11-30'
-    expected: 5.0
+    expected: 7.0
     met: null
-    metric: Crecimiento interanual del volumen de pagos en el trimestre terminado
-      el 2027-09-30
-    prediction: En los resultados correspondientes al trimestre terminado el 2027-09-30,
-      el crecimiento interanual del volumen de pagos será de al menos 5% y el de las
-      transacciones transfronterizas será positivo.
+    metric: Crecimiento interanual del volumen global de pagos con credenciales en
+      FY 2027
+    prediction: En los resultados de FY 2027, el volumen global de pagos con credenciales
+      Visa, medido en dólares nominales y en base comparable, habrá crecido al menos
+      un 7% interanual.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La evidencia disponible indica crecimiento de ingresos y FCF hasta 2026-09-30.
-    Si la actividad de pagos sigue expandiéndose, el volumen procesado y las transacciones
-    transfronterizas deberían sostener el crecimiento del negocio; el paquete no permite
-    confirmar la magnitud ni la persistencia de ese efecto.
-  review_trigger: Dejaremos de creerla si Visa reporta crecimiento del volumen de
-    pagos inferior a 5% en dos trimestres consecutivos antes del 2027-11-30.
+  rationale: La información disponible señala crecimiento de ingresos y FCF entre
+    FY 2023 y FY 2026, pero no aporta series de volumen ni datos suficientes para
+    medir la presión competitiva. La hipótesis plantea que la expansión de la actividad
+    de pagos seguirá siendo observable y debe comprobarse con métricas publicadas
+    por Visa.
+  review_trigger: Dejar de creerla si la cifra comparable de FY 2027 muestra crecimiento
+    inferior al 7%, o si Visa deja de divulgar una métrica que permita medir el volumen
+    antes del 2027-11-30.
   secondary_hypotheses: []
-  statement: El crecimiento de la actividad de la red de Visa se mantendrá positivo
-    y suficientemente amplio durante los próximos doce meses.
+  statement: Visa mantendrá crecimiento de actividad de pagos durante FY 2027, sin
+    que una desaceleración material del volumen procesado indique erosión operativa
+    generalizada.
   status: ACTIVE
   ticker: V
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos para los doce meses terminados
-      el 2027-09-30 es inferior a 8%.
+  - condition: El FCF calculado con esa definición crece menos del 5% interanual o
+      disminuye.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos de ese periodo disminuyen interanualmente.
+  - condition: Un cambio de definición o presentación impide una comparación razonable
+      con FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos para los doce meses terminados el 2027-09-30
-    es inferior a 8%.
-  - Los ingresos de ese periodo disminuyen interanualmente.
+  - El FCF calculado con esa definición crece menos del 5% interanual o disminuye.
+  - Un cambio de definición o presentación impide una comparación razonable con FY
+    2026.
   horizon: medio
   id: H2-OPP-MB-V
   opportunity_id: OPP-MB-V
@@ -66,41 +71,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-11-30'
-    expected: 8.0
+    expected: 5.0
     met: null
-    metric: Crecimiento interanual de ingresos en los últimos doce meses
-    prediction: Los ingresos de los doce meses terminados el 2027-09-30 crecerán al
-      menos 8% frente a los doce meses anteriores.
+    metric: Crecimiento interanual del FCF en FY 2027
+    prediction: El FCF de FY 2027, definido como flujo de caja operativo menos inversiones
+      en propiedades y equipo, será al menos un 5% superior al de FY 2026, usando
+      cifras reportadas en dólares y el mismo criterio contable.
     unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El contexto reporta crecimiento de ingresos hasta 2026-09-30. La continuidad
-    de la actividad de pagos y la generación de ingresos por servicios de red podrían
-    prolongar esa tendencia, aunque la información disponible no permite estimar cuánto
-    crecimiento está incorporado en las expectativas del mercado.
-  review_trigger: Dejaremos de creerla si el crecimiento interanual de ingresos cae
-    por debajo de 8% en dos informes trimestrales consecutivos antes del 2027-11-30.
+  rationale: La evidencia disponible indica que tanto los ingresos como el FCF crecieron
+    entre FY 2023 y FY 2026. La hipótesis prueba si esa conversión de actividad en
+    caja se sostiene un ejercicio más, sin asumir que los datos disponibles revelen
+    por sí solos su nivel o calidad.
+  review_trigger: Dejar de creerla cuando se publiquen las cifras auditadas de FY
+    2027 si el crecimiento comparable del FCF es inferior al 5%, o si una revisión
+    de FY 2026 elimina la comparabilidad.
   secondary_hypotheses:
   - H1-OPP-MB-V
-  statement: Visa mantendrá crecimiento de ingresos de un dígito alto o superior durante
-    el periodo de doce meses hasta el 2027-09-30.
+  statement: Visa convertirá el crecimiento de su negocio en crecimiento de caja libre
+    durante FY 2027, manteniendo una expansión positiva del FCF frente a FY 2026.
   status: ACTIVE
   ticker: V
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF de los doce meses terminados el 2027-09-30 es inferior
-      a 40%.
+  - condition: El crecimiento interanual de ingresos netos reportados en FY 2027 es
+      inferior al 7%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF acumulado de esos doce meses es cero o negativo.
+  - condition: La compañía no ofrece datos suficientes para establecer una comparación
+      homogénea con FY 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF de los doce meses terminados el 2027-09-30 es inferior a 40%.
-  - El FCF acumulado de esos doce meses es cero o negativo.
+  - El crecimiento interanual de ingresos netos reportados en FY 2027 es inferior
+    al 7%.
+  - La compañía no ofrece datos suficientes para establecer una comparación homogénea
+    con FY 2026.
   horizon: medio
   id: H3-OPP-MB-V
   opportunity_id: OPP-MB-V
@@ -108,71 +118,79 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2027-11-30'
-    expected: 40.0
+    expected: 7.0
     met: null
-    metric: Margen de FCF en los doce meses terminados el 2027-09-30
-    prediction: El margen de FCF de los doce meses terminados el 2027-09-30 será de
-      al menos 40%, calculado como FCF dividido por ingresos del mismo periodo.
+    metric: Crecimiento interanual de ingresos netos reportados en FY 2027
+    prediction: Los ingresos netos reportados de FY 2027 crecerán al menos un 7% interanual
+      frente a FY 2026, en dólares y con una base comparable.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: El contexto reporta FCF positivo hasta 2026-09-30. Si los ingresos continúan
-    creciendo y la conversión de caja no se deteriora sustancialmente, Visa debería
-    conservar un margen de FCF robusto; la evidencia proporcionada no permite validar
-    su nivel histórico ni la sostenibilidad de ese margen.
-  review_trigger: Dejaremos de creerla si el margen de FCF cae por debajo de 40% en
-    dos periodos consecutivos de doce meses antes del 2027-11-30.
+  rationale: El contexto confirma crecimiento de ingresos durante FY 2023-FY 2026,
+    pero no proporciona tasas, composición ni datos de cuota de mercado. La predicción
+    fija un umbral prospectivo para comprobar si el crecimiento nominal de ingresos
+    continúa, sin atribuirlo de antemano a volumen, precios o servicios de valor añadido.
+  review_trigger: Dejar de creerla al publicarse los resultados de FY 2027 si el crecimiento
+    comparable de ingresos netos es inferior al 7%, o si no existe una base de comparación
+    verificable para esa fecha.
   secondary_hypotheses:
-  - H2-OPP-MB-V
-  statement: La expansión de ingresos de Visa seguirá convirtiéndose en flujo de caja
-    libre positivo, con un margen de FCF elevado.
+  - H1-OPP-MB-V
+  statement: El crecimiento de ingresos netos de Visa en FY 2027 seguirá siendo compatible
+    con una expansión comercial positiva y no mostrará una desaceleración que contradiga
+    la continuidad del crecimiento observada entre FY 2023 y FY 2026.
   status: ACTIVE
   ticker: V
   version: 1
 - confidence: 0.0
   falsification:
   - condition: La rentabilidad total de Visa menos la del S&P 500 es inferior a 5
-      puntos porcentuales en el periodo indicado.
+      puntos porcentuales durante el periodo indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Visa registra una rentabilidad total negativa durante el periodo indicado.
+  - condition: Visa no alcanza el umbral de crecimiento de FCF de H2 o el de ingresos
+      netos de H3 en FY 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
   - La rentabilidad total de Visa menos la del S&P 500 es inferior a 5 puntos porcentuales
-    en el periodo indicado.
-  - Visa registra una rentabilidad total negativa durante el periodo indicado.
+    durante el periodo indicado.
+  - Visa no alcanza el umbral de crecimiento de FCF de H2 o el de ingresos netos de
+    H3 en FY 2027.
   horizon: medio
   id: H4-OPP-MB-V
   opportunity_id: OPP-MB-V
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rentabilidad total de Visa menos rentabilidad total del S&P 500
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de Visa, incluidos dividendos, superará el rendimiento total del S&P 500
-      en al menos 5 puntos porcentuales.
-    unit: puntos porcentuales mínimos
+    metric: Rentabilidad total relativa de Visa frente al S&P 500
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de la acción de Visa, incluidos dividendos, superará en al menos 5 puntos
+      porcentuales el rendimiento total del S&P 500. La comparación se evaluará junto
+      con los resultados de FY 2027; si Visa no alcanza los umbrales de H2 y H3, la
+      premisa fundamental de esta hipótesis no se habrá cumplido.
+    unit: puntos porcentuales de exceso mínimo
   priority: informational
   probability: 0.5
-  rationale: El crecimiento de ingresos y el FCF positivo reportados hasta 2026-09-30
-    podrían respaldar una rentabilidad superior si se mantienen. Sin datos de valoración,
-    precio de mercado ni expectativas de consenso en el paquete, no se puede afirmar
-    que la acción esté infravalorada; esta hipótesis prueba directamente el resultado
-    relativo en el mercado.
-  review_trigger: Dejaremos de creerla el 2027-12-02 si la diferencia de rentabilidad
-    total frente al S&P 500 es inferior a 5 puntos porcentuales.
+  rationale: Una trayectoria de crecimiento de ingresos y generación de caja sostenida
+    podría respaldar la valoración relativa de Visa. Sin embargo, la evidencia disponible
+    no permite determinar si el mercado ya descuenta esa trayectoria; por ello, esta
+    hipótesis vincula la tesis fundamental a un resultado de mercado observable y
+    no presume que la valoración sea atractiva.
+  review_trigger: Dejar de creerla el 2027-12-31 si Visa no supera al S&P 500 por
+    al menos 5 puntos porcentuales; si H2 o H3 fallan al publicarse FY 2027, abandonar
+    antes la premisa de que la rentabilidad relativa se apoyará en el cumplimiento
+    de la tesis fundamental.
   secondary_hypotheses:
   - H2-OPP-MB-V
   - H3-OPP-MB-V
-  statement: La rentabilidad total de Visa superará a la del S&P 500 durante los doce
-    meses posteriores a la fecha de corte, señal de que el mercado reconocerá suficientemente
-    la continuidad del crecimiento y la generación de caja.
+  statement: Si Visa cumple los umbrales de crecimiento de ingresos y FCF planteados
+    para FY 2027, su acción obtendrá un rendimiento total superior al del S&P 500
+    durante los doce meses siguientes al cierre del 2026-12-31.
   status: ACTIVE
   ticker: V
   version: 1

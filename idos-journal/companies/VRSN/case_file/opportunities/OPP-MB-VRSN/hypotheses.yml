@@ -1,22 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El total de dominios .com y .net bajo gestión en el trimestre terminado
-      en 2027-12-31 es inferior al nivel del último trimestre reportado disponible
-      al 2026-12-02.
+  - condition: El total combinado de dominios bajo gestión al 2027-12-31 es igual
+      o inferior al del 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La variación interanual del total de dominios bajo gestión es negativa
-      en dos trimestres consecutivos antes de la fecha objetivo.
+  - condition: La empresa informa una contracción interanual del total combinado en
+      dos trimestres consecutivos de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El total de dominios .com y .net bajo gestión en el trimestre terminado en 2027-12-31
-    es inferior al nivel del último trimestre reportado disponible al 2026-12-02.
-  - La variación interanual del total de dominios bajo gestión es negativa en dos
-    trimestres consecutivos antes de la fecha objetivo.
+  - El total combinado de dominios bajo gestión al 2027-12-31 es igual o inferior
+    al del 2026-12-31.
+  - La empresa informa una contracción interanual del total combinado en dos trimestres
+    consecutivos de 2027.
   horizon: medio
   id: H1-OPP-MB-VRSN
   opportunity_id: OPP-MB-VRSN
@@ -26,173 +25,167 @@ hypotheses:
     deadline: '2027-12-31'
     expected: 1.0
     met: null
-    metric: Crecimiento acumulado de dominios .com y .net bajo gestión frente al último
-      trimestre reportado al 2026-12-02
-    prediction: Al 2027-12-31, el total de dominios .com y .net bajo gestión será
-      al menos 1,0% superior al total del último trimestre reportado disponible al
-      2026-12-02.
-    unit: '%'
-  priority: important
+    metric: Variación porcentual interanual de dominios .com y .net bajo gestión,
+      en conjunto
+    prediction: Al 2027-12-31, los dominios .com y .net bajo gestión, sumados, serán
+      al menos un 1,0% superiores a los del 2026-12-31.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La tesis atribuye valor a la continuidad de los servicios de registro
-    y resolución autoritativa de .com y .net. El crecimiento histórico de ingresos
-    es compatible con una base de dominios resiliente, pero el material disponible
-    no permite confirmar tendencias recientes de altas, renovaciones o cancelaciones;
-    por eso esta hipótesis debe comprobarse directamente con datos operativos.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes de 2027-12-31 muestran una contracción interanual de la base .com y .net
-    bajo gestión.
+  rationale: La escala de .com y .net y su uso extendido pueden sostener la demanda
+    recurrente, pero la evidencia disponible no permite confirmar la tendencia de
+    registros ni la tasa de renovación. La hipótesis exige crecimiento neto verificable
+    y no presupone que la posición competitiva elimine la sensibilidad a precios o
+    a la demanda.
+  review_trigger: Dejar de creerla si los datos trimestrales publicados muestran dos
+    trimestres consecutivos de contracción interanual en el total combinado de dominios
+    .com y .net, o si al 2027-12-31 el crecimiento acumulado es inferior al 1,0%.
   secondary_hypotheses: []
-  statement: La base de dominios .com y .net bajo gestión de VeriSign se mantendrá
-    en crecimiento moderado durante los próximos doce meses.
+  statement: La base combinada de dominios .com y .net de VeriSign crecerá moderadamente
+    durante 2027, sin que las renovaciones compensen por completo las nuevas altas.
   status: ACTIVE
   ticker: VRSN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre de los doce meses terminados en 2027-09-30
-      es inferior a 50%.
+  - condition: El margen de flujo de caja libre del ejercicio 2027 es inferior a 55%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de flujo de caja libre cae por debajo de 45% en dos trimestres
-      consecutivos, usando cifras de los últimos doce meses.
+  - condition: El flujo de caja libre cae interanualmente en 2027 mientras los ingresos
+      crecen, debido a un aumento de inversión o de necesidades de capital de trabajo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre de los doce meses terminados en 2027-09-30 es
-    inferior a 50%.
-  - El margen de flujo de caja libre cae por debajo de 45% en dos trimestres consecutivos,
-    usando cifras de los últimos doce meses.
+  - El margen de flujo de caja libre del ejercicio 2027 es inferior a 55%.
+  - El flujo de caja libre cae interanualmente en 2027 mientras los ingresos crecen,
+    debido a un aumento de inversión o de necesidades de capital de trabajo.
   horizon: medio
   id: H2-OPP-MB-VRSN
   opportunity_id: OPP-MB-VRSN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 50.0
+    deadline: '2027-12-31'
+    expected: 55.0
     met: null
-    metric: Margen de flujo de caja libre de los últimos doce meses
-    prediction: Para los doce meses terminados en 2027-09-30, el margen de flujo de
-      caja libre —flujo de caja libre dividido por ingresos— será de al menos 50%.
-    unit: '%'
+    metric: Margen de flujo de caja libre
+    prediction: Para el ejercicio terminado el 2027-12-31, el margen de flujo de caja
+      libre será de al menos 55%, calculado como flujo de caja operativo menos compras
+      de propiedad y equipo, dividido por ingresos.
+    unit: porcentaje mínimo de ingresos
   priority: critical
   probability: 0.5
-  rationale: La evidencia proporcionada señala márgenes brutos altos y crecimiento
-    histórico del flujo de caja libre. La continuidad de los servicios de registro
-    y resolución podría sostener una estructura de costes eficiente; sin embargo,
-    los datos disponibles no cuantifican la conversión futura ni la inversión necesaria.
-  review_trigger: Dejar de creerla si un informe financiero publicado antes o en 2027-09-30
-    muestra un margen de flujo de caja libre inferior a 45% en los últimos doce meses,
-    salvo que la empresa identifique un gasto extraordinario claramente no recurrente.
-  secondary_hypotheses: []
+  rationale: La operación de registros y resolución autoritativa puede requerir menos
+    inversión física incremental que negocios tecnológicos intensivos en activos,
+    lo que podría sostener la conversión de caja. Sin embargo, la tesis no queda confirmada
+    hasta observar el flujo de caja operativo y las inversiones efectivamente realizadas.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un margen
+    de flujo de caja libre inferior al 55%, usando la definición indicada y cifras
+    reportadas por la empresa.
+  secondary_hypotheses:
+  - H1-OPP-MB-VRSN
   statement: VeriSign conservará una elevada conversión de ingresos en flujo de caja
-    libre, aunque el crecimiento de ingresos no se acelere.
+    libre durante 2027, aun si el crecimiento de ingresos sigue siendo moderado.
   status: ACTIVE
   ticker: VRSN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de ingresos para los doce meses terminados
-      en 2027-09-30 es inferior a 2,0%.
+  - condition: Los ingresos reportados para 2027 crecen menos de 3,0% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento interanual de ingresos para los doce meses terminados
-      en 2027-09-30 supera 8,0%, lo que falsaría la predicción de crecimiento moderado
-      dentro del rango especificado.
+  - condition: La empresa reporta que los aumentos de precio aplicados no compensan
+      una caída de registros o renovaciones durante 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de ingresos para los doce meses terminados en 2027-09-30
-    es inferior a 2,0%.
-  - El crecimiento interanual de ingresos para los doce meses terminados en 2027-09-30
-    supera 8,0%, lo que falsaría la predicción de crecimiento moderado dentro del
-    rango especificado.
+  - Los ingresos reportados para 2027 crecen menos de 3,0% frente a 2026.
+  - La empresa reporta que los aumentos de precio aplicados no compensan una caída
+    de registros o renovaciones durante 2027.
   horizon: medio
   id: H3-OPP-MB-VRSN
   opportunity_id: OPP-MB-VRSN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.0
+    deadline: '2027-12-31'
+    expected: 3.0
     met: null
-    metric: Crecimiento interanual de ingresos de los últimos doce meses
-    prediction: Los ingresos de los doce meses terminados en 2027-09-30 serán al menos
-      2,0% y no más de 8,0% superiores a los ingresos de los doce meses terminados
-      en 2026-09-30.
-    unit: '% como mínimo; rango previsto de 2,0% a 8,0%'
+    metric: Crecimiento interanual de ingresos del ejercicio 2027
+    prediction: Los ingresos del ejercicio 2027 serán al menos un 3,0% superiores
+      a los del ejercicio 2026.
+    unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: El paquete de evidencia indica crecimiento de ingresos y describe servicios
-    de infraestructura de registro y resolución. La recurrencia potencial de esos
-    servicios podría sostener el crecimiento, pero no se dispone de detalle suficiente
-    sobre precios, volumen, renovaciones o términos contractuales para justificar
-    una aceleración.
-  review_trigger: Dejar de creerla si un informe financiero publicado antes o en 2027-09-30
-    muestra una caída interanual de ingresos en los últimos doce meses, o si la dirección
-    anuncia un cambio contractual o regulatorio que reduzca materialmente los ingresos
-    esperados.
+  rationale: La capacidad de ajustar precios en ciertos contratos podría sostener
+    los ingresos incluso con crecimiento limitado de la base registrada. La magnitud
+    efectiva depende de los precios autorizados y aplicados, del calendario de cambios,
+    de las renovaciones y de la respuesta de clientes y registradores; esos elementos
+    deben contrastarse con divulgaciones y contratos vigentes.
+  review_trigger: Dejar de creerla si los ingresos acumulados reportados para 2027
+    no alcanzan un crecimiento interanual del 3,0%, o si la empresa comunica que los
+    cambios de precio relevantes no fueron autorizados o no se implementaron.
   secondary_hypotheses:
   - H1-OPP-MB-VRSN
-  statement: Los ingresos de VeriSign seguirán creciendo, pero a un ritmo moderado,
-    durante los doce meses posteriores al último trimestre disponible al corte.
+  statement: Los ingresos de VeriSign crecerán en 2027, apoyados por la combinación
+    de precios contractualmente permitidos y la evolución de los registros, sin que
+    el crecimiento dependa exclusivamente de un aumento de dominios.
   status: ACTIVE
   ticker: VRSN
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total acumulada de VRSN desde 2026-12-02 hasta 2028-12-02
-      no supera la del S&P 500.
+  - condition: El rendimiento total de VRSN supera al del Nasdaq Composite durante
+      el período indicado.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total relativa de VRSN frente al S&P 500 es inferior
-      a 5 puntos porcentuales al 2028-12-02.
+  - condition: La diferencia de rendimiento total de VRSN frente al Nasdaq Composite
+      es superior a -10 puntos porcentuales al 2028-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total acumulada de VRSN desde 2026-12-02 hasta 2028-12-02 no supera
-    la del S&P 500.
-  - La rentabilidad total relativa de VRSN frente al S&P 500 es inferior a 5 puntos
-    porcentuales al 2028-12-02.
+  - El rendimiento total de VRSN supera al del Nasdaq Composite durante el período
+    indicado.
+  - La diferencia de rendimiento total de VRSN frente al Nasdaq Composite es superior
+    a -10 puntos porcentuales al 2028-12-31.
   horizon: largo
   id: H4-OPP-MB-VRSN
   opportunity_id: OPP-MB-VRSN
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: -10.0
     met: null
-    metric: Rentabilidad total acumulada de VRSN menos rentabilidad total acumulada
-      del S&P 500
-    prediction: Entre 2026-12-02 y 2028-12-02, la rentabilidad total de VRSN, incluidos
-      dividendos y ajustada por distribuciones, superará en al menos 5 puntos porcentuales
-      la rentabilidad total del S&P 500.
-    unit: puntos porcentuales como mínimo
-  priority: informational
+    metric: Rendimiento total de VRSN menos rendimiento total del Nasdaq Composite
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2028-12-31, el rendimiento
+      total de VRSN, incluidos dividendos, será al menos 10 puntos porcentuales inferior
+      al rendimiento total del Nasdaq Composite.
+    unit: puntos porcentuales como máximo
+  priority: important
   probability: 0.5
-  rationale: La tesis destaca altos márgenes brutos y crecimiento histórico del flujo
-    de caja libre, factores que podrían favorecer la rentabilidad para el accionista
-    si se mantienen. No obstante, el material disponible no incluye valoración intrínseca
-    ni expectativas de mercado; por tanto, esta es una hipótesis de resultado bursátil,
-    no una afirmación de que la acción esté infravalorada.
-  review_trigger: Dejar de creerla si, al 2027-12-02, VRSN acumula una rentabilidad
-    total inferior al S&P 500 por más de 10 puntos porcentuales y, además, los informes
-    financieros muestran deterioro del flujo de caja libre o contracción de la base
-    de dominios.
+  rationale: La elevada rentabilidad y generación de caja pueden estar reflejadas
+    en las expectativas del mercado, mientras que la evolución de registros, los precios
+    permitidos, la competencia y los riesgos regulatorios siguen sin estar suficientemente
+    confirmados. La hipótesis es una prueba relativa de valoración y no presupone
+    un descenso absoluto de la cotización.
+  review_trigger: Dejar de creerla si al 2028-12-31 VRSN no ha quedado rezagada frente
+    al Nasdaq Composite por al menos 10 puntos porcentuales, calculando rendimientos
+    totales desde los cierres de ambas fechas.
   secondary_hypotheses:
+  - H1-OPP-MB-VRSN
   - H2-OPP-MB-VRSN
   - H3-OPP-MB-VRSN
-  statement: La continuidad operativa y la generación de caja de VeriSign se traducirán
-    en una rentabilidad bursátil superior a la del mercado amplio en un horizonte
-    de dos años.
+  statement: La acción de VeriSign tendrá un rendimiento total inferior al del Nasdaq
+    Composite en los dos años posteriores a la fecha de corte, si la valoración inicial
+    descuenta una durabilidad de crecimiento y de ventaja competitiva superior a la
+    que muestran los resultados observados.
   status: ACTIVE
   ticker: VRSN
   version: 1

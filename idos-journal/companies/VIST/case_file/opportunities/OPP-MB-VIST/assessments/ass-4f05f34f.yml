@@ -1,0 +1,33 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: el rango de analistas es una
+  referencia observada, no una valoración intrínseca, y faltan datos para contrastarlo
+  con retornos sobre capital y flujos futuros.'
+- 'Thesis: La tesis a investigar es si Vista puede convertir el crecimiento de sus
+  activos en Vaca Muerta y otros activos de Argentina y México en FCF duradero, manteniendo
+  márgenes y disciplina de capital frent'
+generated_at: '2026-12-31T23:09:09.301193-03:00'
+id: ass-4f05f34f
+recommendation: REVIEW
+risks:
+- fuente: 'Stockanalysis, estados financieros: https://stockanalysis.com/stocks/vist/financials/'
+  riesgo: La deuda reportada subió de 686.52 en FY2023 a 3,725.0 al 2026-09-30; las
+    unidades monetarias comparables no están especificadas en la evidencia.
+- fuente: 'Stockanalysis, estados financieros: https://stockanalysis.com/stocks/vist/financials/'
+  riesgo: El FCF reportado fue negativo en FY2025 (-659.22) y FY2024 (-93.5), antes
+    de un TTM positivo de 674.38 al 2026-09-30; no se dispone de explicación de la
+    variación.
+- fuente: 'Stockanalysis, estadísticas: https://stockanalysis.com/stocks/VIST/statistics/'
+  riesgo: La cobertura de intereses reportada como 0 para TTM al 2026-09-30 no es
+    interpretable sin definición y componentes; requiere verificación antes de usarla
+    como medida económica.
+- fuente: 'Stockanalysis, estadísticas y estados financieros: https://stockanalysis.com/stocks/VIST/statistics/
+    ; https://stockanalysis.com/stocks/vist/financials/'
+  riesgo: La evidencia no permite medir dilución ni calcular de forma comparable deuda
+    neta/EBITDA; estos vacíos limitan la evaluación de financiación y asignación de
+    capital.
+score: 62
+status: COMPLETED
+version: '3.0'

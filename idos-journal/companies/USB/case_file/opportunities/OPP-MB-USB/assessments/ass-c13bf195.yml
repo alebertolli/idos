@@ -1,0 +1,35 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No validado: el paquete no aporta valoración intrínseca ni expectativas
+  de mercado sobre variables operativas.'
+- 'Thesis: USB es un holding de servicios financieros con varias líneas de negocio
+  y datos reportados de ingresos y utilidad neta hasta el TTM finalizado el 2026-09-30.
+  La evidencia del paquete no permite valida'
+generated_at: '2026-12-31T23:04:52.179106-03:00'
+id: ass-c13bf195
+recommendation: REVIEW
+risks:
+- implicacion: No es posible evaluar el umbral de deuda/EBITDA configurado con los
+    datos disponibles.
+  observacion: El apalancamiento neto reportado es negativo en efectivo neto al 2026-09-30,
+    pero no puede calcularse net_debt_ebitda porque EBITDA aparece como n/a. [stockanalysis.com,
+    2026-09-30]
+- implicacion: La variación requiere validación de definición y comparabilidad antes
+    de interpretarse como riesgo operativo.
+  observacion: La serie de FCF reporta USD 7,970 millones en FY 2025, frente a USD
+    11,350 millones en FY 2024; la métrica de flujo de caja puede no ser directamente
+    informativa para evaluar un banco. [stockanalysis.com, 2025-12-31 y 2024-12-31]
+- implicacion: No se puede determinar dilución interanual ni crecimiento compuesto
+    de acciones.
+  observacion: No hay serie de acciones diluidas u outstanding fechada para dos períodos;
+    la observación disponible de acciones outstanding es un único dato. [stockanalysis.com,
+    2026-09-30]
+- implicacion: Son medidas históricas de mercado y no determinan por sí mismas la
+    pérdida futura.
+  observacion: La volatilidad a 90 días observada fue 20.4981% y el drawdown del período
+    anual fue 10.9599%. [yfinance, 2025-12-01/2026-12-01; observado 2026-12-01]
+score: 74.67
+status: COMPLETED
+version: '3.0'

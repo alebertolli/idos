@@ -1,152 +1,146 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual del beneficio bruto consolidado es inferior
-      al 10% para el período de doce meses terminado el 2027-12-31.
+  - condition: El beneficio bruto de Square en el cuarto trimestre de 2027 crece menos
+      del 10% interanual.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos trimestres consecutivos hasta esa fecha registran una caída interanual
-      del beneficio bruto consolidado.
+  - condition: Block deja de divulgar una métrica segmentada comparable que permita
+      verificar el crecimiento.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual del beneficio bruto consolidado es inferior al 10% para
-    el período de doce meses terminado el 2027-12-31.
-  - Dos trimestres consecutivos hasta esa fecha registran una caída interanual del
-    beneficio bruto consolidado.
+  - El beneficio bruto de Square en el cuarto trimestre de 2027 crece menos del 10%
+    interanual.
+  - Block deja de divulgar una métrica segmentada comparable que permita verificar
+    el crecimiento.
   horizon: medio
   id: H1-OPP-MULTIBAGGERS-XYZ-0001
   opportunity_id: OPP-MULTIBAGGERS-XYZ-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
+    deadline: '2028-03-31'
     expected: 10.0
     met: null
-    metric: Crecimiento interanual del beneficio bruto consolidado en doce meses
-    prediction: En el período de doce meses que termine el 2027-12-31, el beneficio
-      bruto consolidado será al menos un 10% superior al del período de doce meses
-      terminado el 2026-12-31, según cifras comparables de la empresa.
+    metric: Crecimiento interanual del beneficio bruto de Square en el cuarto trimestre
+      de 2027
+    prediction: En los resultados del cuarto trimestre de 2027, Block informará que
+      el beneficio bruto de Square creció al menos un 10% interanual.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La evidencia proporcionada señala crecimiento del beneficio bruto en
-    períodos reportados. Una mayor actividad y monetización en Square y Cash App podría
-    sostener ese avance, pero no se aportan previsiones, tasas por segmento ni evidencia
-    suficiente sobre penetración o ventaja competitiva.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-12-31 muestran una caída interanual del beneficio bruto consolidado,
-    o si el resultado del período objetivo queda por debajo del umbral del 10%.
+  rationale: Square combina pagos, software, hardware y servicios financieros para
+    comercios. Esa oferta integrada podría elevar el gasto por comercio y los ingresos
+    asociados por cliente. El contexto disponible, sin embargo, no cuantifica esa
+    conversión; la hipótesis requiere validación con resultados segmentados.
+  review_trigger: Dejar de creerla si los resultados publicados hasta 2028-03-31 muestran
+    crecimiento interanual del beneficio bruto de Square inferior al 10% en el cuarto
+    trimestre de 2027.
   secondary_hypotheses: []
-  statement: El crecimiento del beneficio bruto de Block se mantendrá en los próximos
-    cuatro trimestres, aunque el material disponible no permite verificar todavía
-    su sostenibilidad a largo plazo.
+  statement: Square aumentará su beneficio bruto interanual, señal de que el ecosistema
+    puede convertir actividad comercial en crecimiento de negocio.
   status: ACTIVE
   ticker: XYZ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Con una base positiva, el beneficio neto GAAP TTM al 2027-12-31 crece
-      menos del 20% interanual.
+  - condition: El FCF TTM al 2027-12-31 es inferior al 110% del FCF TTM al 2026-09-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El beneficio neto GAAP TTM al 2027-12-31 es cero o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento del beneficio bruto no se traduce en mejora del beneficio
-      neto, según las cuentas publicadas.
+  - condition: El FCF TTM al 2026-09-30 es cero o negativo, por lo que el crecimiento
+      porcentual no resulta interpretable; en ese caso, la predicción se considera
+      no confirmada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Con una base positiva, el beneficio neto GAAP TTM al 2027-12-31 crece menos del
-    20% interanual.
-  - El beneficio neto GAAP TTM al 2027-12-31 es cero o negativo.
-  - El crecimiento del beneficio bruto no se traduce en mejora del beneficio neto,
-    según las cuentas publicadas.
+  - El FCF TTM al 2027-12-31 es inferior al 110% del FCF TTM al 2026-09-30.
+  - El FCF TTM al 2026-09-30 es cero o negativo, por lo que el crecimiento porcentual
+    no resulta interpretable; en ese caso, la predicción se considera no confirmada.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-XYZ-0001
   opportunity_id: OPP-MULTIBAGGERS-XYZ-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 20.0
+    deadline: '2028-03-31'
+    expected: 10.0
     met: null
-    metric: Crecimiento interanual del beneficio neto GAAP TTM
-    prediction: El beneficio neto GAAP de los doce meses terminados el 2027-12-31
-      será al menos un 20% mayor que el beneficio neto GAAP de los doce meses terminados
-      el 2026-12-31, siempre que la base de comparación sea positiva; si la base es
-      cero o negativa, la hipótesis no se considerará confirmada por crecimiento porcentual.
-    unit: porcentaje mínimo si la base es positiva
+    metric: Cambio del FCF TTM entre 2026-09-30 y 2027-12-31
+    prediction: 'El flujo de caja libre TTM terminado el 2027-12-31 será al menos
+      un 10% superior al TTM terminado el 2026-09-30, usando en ambos periodos la
+      misma fórmula: flujo de caja neto de operaciones menos compras de propiedad
+      y equipo.'
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La divergencia señalada entre el beneficio neto TTM y el resultado del
-    FY 2025 podría reducirse si el negocio convierte el crecimiento del beneficio
-    bruto en beneficio neto. Sin datos sobre partidas extraordinarias, gastos, impuestos
-    o márgenes, esta mejora es una hipótesis que requiere comprobación, no una tendencia
-    confirmada.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-12-31 muestran una caída interanual del beneficio neto GAAP TTM,
-    o si el dato del período objetivo incumple el umbral.
-  secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-XYZ-0001
-  statement: La rentabilidad contable de Block mejorará desde el nivel implícito en
-    el beneficio neto TTM descrito como muy inferior al FY 2025.
+  rationale: El contexto reporta expansión del FCF TTM hasta el 2026-09-30, pero no
+    demuestra su sostenibilidad ni el nivel de reinversión requerido. Un crecimiento
+    posterior de caja operativa que supere el gasto de capital permitiría comprobar
+    si esa mejora se mantiene.
+  review_trigger: Dejar de creerla si la información financiera publicada hasta 2028-03-31
+    permite calcular que el FCF TTM al 2027-12-31 no alcanza el 110% de la base comparable,
+    o si la base de comparación no permite calcular un crecimiento porcentual interpretable.
+  secondary_hypotheses: []
+  statement: Block aumentará el flujo de caja libre calculado como flujo de caja operativo
+    menos inversiones de capital, lo que indicaría que el crecimiento puede traducirse
+    en caja después de la reinversión.
   status: ACTIVE
   ticker: XYZ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La diferencia entre el rendimiento total de XYZ y el del Nasdaq-100
-      es inferior a 5 puntos porcentuales al 2027-12-02.
+  - condition: La rentabilidad total de Block menos la rentabilidad total del S&P
+      500 entre las fechas indicadas es inferior a 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: XYZ registra un rendimiento total inferior al del Nasdaq-100 durante
-      el intervalo.
+  - condition: La comparación no puede realizarse con precios de cierre ajustados
+      por dividendos y acciones corporativas en ambas fechas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La diferencia entre el rendimiento total de XYZ y el del Nasdaq-100 es inferior
-    a 5 puntos porcentuales al 2027-12-02.
-  - XYZ registra un rendimiento total inferior al del Nasdaq-100 durante el intervalo.
-  horizon: medio
+  - La rentabilidad total de Block menos la rentabilidad total del S&P 500 entre las
+    fechas indicadas es inferior a 10 puntos porcentuales.
+  - La comparación no puede realizarse con precios de cierre ajustados por dividendos
+    y acciones corporativas en ambas fechas.
+  horizon: largo
   id: H3-OPP-MULTIBAGGERS-XYZ-0001
   opportunity_id: OPP-MULTIBAGGERS-XYZ-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 10.0
     met: null
-    metric: Rendimiento total relativo de XYZ frente al Nasdaq-100
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de XYZ, incluidos dividendos y ajustado por desdoblamientos, superará
-      en al menos 5 puntos porcentuales el rendimiento total del Nasdaq-100 en el
-      mismo intervalo.
-    unit: puntos porcentuales de exceso mínimo
+    metric: Exceso de rentabilidad total de Block frente al S&P 500
+    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2028-12-31, la
+      rentabilidad total de las acciones de Block superará la del S&P 500 en al menos
+      10 puntos porcentuales, con dividendos reinvertidos y ambas rentabilidades medidas
+      en dólares.
+    unit: puntos porcentuales mínimos
   priority: informational
   probability: 0.5
-  rationale: El crecimiento reportado de ingresos y beneficio bruto podría respaldar
-    el rendimiento de la acción si se sostiene y mejora la conversión a beneficio.
-    Sin expectativas incorporadas en el precio, valoración fundamental ni precio de
-    referencia aportados, no es posible concluir que el mercado esté equivocado; la
-    hipótesis se limita a una comparación de rendimiento futura.
-  review_trigger: Dejar de creerla al 2027-12-02 si la rentabilidad relativa acumulada
-    es inferior a 5 puntos porcentuales; revisar antes únicamente si XYZ deja de cotizar
-    o se produce una operación que impida una comparación ajustada consistente.
+  rationale: Una mejora sostenida en la conversión de actividad de Square y Cash App
+    en beneficio bruto y caja podría reducir la incertidumbre sobre la durabilidad
+    del negocio y respaldar una mejor valoración relativa. El paquete no aporta una
+    valoración ni evidencia suficiente para afirmar que la acción esté infravalorada;
+    por ello, esta hipótesis pone a prueba el resultado de mercado, no una valoración
+    intrínseca.
+  review_trigger: Dejar de creerla el 2028-12-31 si la rentabilidad total acumulada
+    de Block no supera en al menos 10 puntos porcentuales la del S&P 500 desde el
+    cierre del 2026-12-31.
   secondary_hypotheses:
   - H1-OPP-MULTIBAGGERS-XYZ-0001
   - H2-OPP-MULTIBAGGERS-XYZ-0001
-  statement: La acción de Block tendrá un rendimiento total superior al del Nasdaq-100
-    durante el siguiente año, pero esa eventual rentabilidad relativa no bastará por
-    sí sola para demostrar que existe infravaloración.
+  statement: Si Block sostiene el crecimiento operativo y la generación de caja, sus
+    acciones superarán al S&P 500 en rentabilidad total durante los dos años posteriores
+    al corte.
   status: ACTIVE
   ticker: XYZ
   version: 1

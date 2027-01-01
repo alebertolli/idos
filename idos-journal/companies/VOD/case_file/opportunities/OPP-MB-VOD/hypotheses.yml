@@ -1,202 +1,209 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico anual de los ingresos por servicios de FY2027
-      es inferior a 2,0%.
+  - condition: El crecimiento orgánico de los ingresos por servicios del ejercicio
+      fiscal terminado el 31 de marzo de 2028 es inferior al 2,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una contracción orgánica anual de los ingresos
-      por servicios.
+  - condition: La compañía deja de publicar una medida comparable y no ofrece una
+      conciliación que permita calcularla.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico anual de los ingresos por servicios de FY2027 es inferior
-    a 2,0%.
-  - La compañía informa una contracción orgánica anual de los ingresos por servicios.
-  horizon: corto
+  - El crecimiento orgánico de los ingresos por servicios del ejercicio fiscal terminado
+    el 31 de marzo de 2028 es inferior al 2,0%.
+  - La compañía deja de publicar una medida comparable y no ofrece una conciliación
+    que permita calcularla.
+  horizon: medio
   id: H1-OPP-MB-VOD
   opportunity_id: OPP-MB-VOD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
+    deadline: '2028-05-31'
     expected: 2.0
     met: null
-    metric: Crecimiento orgánico anual de los ingresos por servicios en FY2027
-    prediction: En los resultados de FY2027, publicados como máximo el 2027-06-30,
-      el crecimiento orgánico anual de los ingresos por servicios será de al menos
-      2,0%, según la definición de la compañía.
-    unit: porcentaje mínimo
+    metric: Crecimiento orgánico de ingresos por servicios en el ejercicio fiscal
+      terminado el 31 de marzo de 2028
+    prediction: En el ejercicio fiscal que termine el 31 de marzo de 2028, el crecimiento
+      orgánico de los ingresos por servicios será de al menos el 2,0% frente al ejercicio
+      fiscal anterior, según la definición publicada por Vodafone.
+    unit: porcentaje interanual mínimo
   priority: important
   probability: 0.5
-  rationale: La combinación de servicios móviles y fijos, soluciones empresariales,
-    IoT y M-PESA diversifica las fuentes de ingresos y puede sostener el crecimiento
-    de servicios recurrentes. Sin embargo, el crecimiento reportado entre FY2024 y
-    FY2026 no demuestra por sí solo crecimiento orgánico ni rentabilidad.
-  review_trigger: Dejar de creerla si los resultados de FY2027 publicados antes del
-    2027-06-30 muestran crecimiento orgánico de ingresos por servicios inferior a
-    2,0%.
+  rationale: La compañía opera en varias líneas de telecomunicaciones y servicios
+    digitales y ya reporta ingresos positivos. La diversificación puede sostener el
+    crecimiento, aunque la información disponible no confirma la penetración de sus
+    mercados ni una ventaja competitiva duradera.
+  review_trigger: Dejar de creerla si los resultados anuales publicados hasta el 31
+    de mayo de 2028 muestran crecimiento orgánico inferior al 2,0% o si no permiten
+    verificar una medida comparable.
   secondary_hypotheses: []
-  statement: Vodafone mantendrá crecimiento orgánico de los ingresos por servicios
-    durante el ejercicio fiscal 2027, impulsado por la demanda recurrente de conectividad
-    móvil y fija y de servicios empresariales.
+  statement: Vodafone mantendrá un crecimiento orgánico de los ingresos por servicios,
+    señal de que la demanda de conectividad, servicios empresariales, IoT y M-PESA
+    compensa la presión competitiva y de precios.
   status: ACTIVE
   ticker: VOD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF anual de FY2027 es inferior al de FY2026.
+  - condition: La deuda neta a 31 de marzo de 2028 es igual o superior a la deuda
+      neta a 31 de marzo de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF anual de FY2027 aumenta menos de 10% frente a FY2026.
+  - condition: La reducción es inferior a 1.000 millones de euros en base comparable.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía modifica la definición o el perímetro del FCF y no publica
-      una conciliación comparable.
+  - condition: El FCF del ejercicio fiscal terminado el 31 de marzo de 2028 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF anual de FY2027 es inferior al de FY2026.
-  - El FCF anual de FY2027 aumenta menos de 10% frente a FY2026.
-  - La compañía modifica la definición o el perímetro del FCF y no publica una conciliación
-    comparable.
-  horizon: corto
+  - La deuda neta a 31 de marzo de 2028 es igual o superior a la deuda neta a 31 de
+    marzo de 2027.
+  - La reducción es inferior a 1.000 millones de euros en base comparable.
+  - El FCF del ejercicio fiscal terminado el 31 de marzo de 2028 es negativo.
+  horizon: medio
   id: H2-OPP-MB-VOD
   opportunity_id: OPP-MB-VOD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 10.0
+    deadline: '2028-05-31'
+    expected: 1000.0
     met: null
-    metric: Variación interanual del FCF anual de FY2027 frente a FY2026
-    prediction: El FCF anual de FY2027, calculado con la misma definición y perímetro
-      que el FCF anual de FY2026, será al menos 10% superior al de FY2026.
-    unit: porcentaje mínimo
+    metric: Reducción interanual de deuda neta reportada a 31 de marzo de 2028
+    prediction: A 31 de marzo de 2028, la deuda neta reportada será al menos 1.000
+      millones de euros menor que la reportada a 31 de marzo de 2027, usando la definición
+      de deuda neta de la compañía y considerando cambios de perímetro conforme a
+      sus conciliaciones.
+    unit: millones de euros como mínimo
   priority: critical
   probability: 0.5
-  rationale: Los ingresos reportados crecieron entre FY2024 y FY2026, mientras que
-    el FCF anual disminuyó. Si Vodafone contiene inversiones y costes operativos y
-    convierte el crecimiento de servicios en caja, el FCF debería recuperarse; la
-    información disponible no permite dar por probada esa conversión.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados de FY2027, o
-    antes si Vodafone revisa explícitamente a la baja su previsión de FCF para FY2027.
+  rationale: Vodafone reporta FCF positivo, pero la deuda neta es sustancial y el
+    beneficio neto TTM es negativo. La conversión de FCF en menor deuda depende de
+    que el flujo disponible supere las necesidades de inversión, pagos a accionistas
+    y otros desembolsos.
+  review_trigger: Dejar de creerla cuando los resultados anuales publicados hasta
+    el 31 de mayo de 2028 muestren que la deuda neta no cayó al menos 1.000 millones
+    de euros en base comparable, o que el FCF anual fue negativo.
   secondary_hypotheses:
   - H1-OPP-MB-VOD
-  statement: La conversión de ingresos en caja mejorará en FY2027 y detendrá la trayectoria
-    descendente del flujo de caja libre anual.
+  statement: El flujo de caja libre positivo de Vodafone se traducirá en una reducción
+    verificable de la deuda neta, en vez de quedar absorbido por inversiones, distribuciones,
+    costes de reestructuración u otros usos de efectivo.
   status: ACTIVE
   ticker: VOD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta/EBITDA ajustado de FY2027 es igual o superior a
-      la de FY2026.
+  - condition: El beneficio neto atribuible a los accionistas ordinarios del ejercicio
+      fiscal terminado el 31 de marzo de 2028 es igual o superior a cero, según los
+      estados financieros auditados.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La reducción es inferior a 0,2 veces.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Vodafone no proporciona datos suficientes para reconciliar deuda neta
-      y EBITDA ajustado entre ambos ejercicios.
+  - condition: La compañía no publica una cifra anual comparable ni una conciliación
+      suficiente para determinar el resultado atribuible.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta/EBITDA ajustado de FY2027 es igual o superior a la de FY2026.
-  - La reducción es inferior a 0,2 veces.
-  - Vodafone no proporciona datos suficientes para reconciliar deuda neta y EBITDA
-    ajustado entre ambos ejercicios.
-  horizon: corto
+  - El beneficio neto atribuible a los accionistas ordinarios del ejercicio fiscal
+    terminado el 31 de marzo de 2028 es igual o superior a cero, según los estados
+    financieros auditados.
+  - La compañía no publica una cifra anual comparable ni una conciliación suficiente
+    para determinar el resultado atribuible.
+  horizon: medio
   id: H3-OPP-MB-VOD
   opportunity_id: OPP-MB-VOD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 0.2
+    deadline: '2028-05-31'
+    expected: -1.0
     met: null
-    metric: Reducción de deuda neta/EBITDA ajustado frente al cierre de FY2026
-    prediction: La razón deuda neta/EBITDA ajustado al cierre de FY2027 será al menos
-      0,2 veces menor que la razón comparable informada al cierre de FY2026, usando
-      definiciones consistentes.
-    unit: veces mínimo
+    metric: Beneficio neto atribuible a los accionistas ordinarios del ejercicio fiscal
+      terminado el 31 de marzo de 2028
+    prediction: El beneficio neto atribuible a los accionistas ordinarios para el
+      ejercicio fiscal terminado el 31 de marzo de 2028 será inferior a cero.
+    unit: millones de euros, inferior a cero
   priority: important
   probability: 0.5
-  rationale: Las pérdidas netas reportadas en FY2025, FY2026 y el periodo TTM terminado
-    el 2026-09-30, junto con la preocupación por el endeudamiento, pueden limitar
-    la flexibilidad financiera. Una mejora de FCF, si se destina parcialmente a reducir
-    deuda, debería reflejarse en un menor apalancamiento.
-  review_trigger: Dejar de creerla al publicarse los resultados de FY2027 si no se
-    alcanza una reducción de al menos 0,2 veces, o antes si una actualización de la
-    compañía confirma un aumento del apalancamiento comparable.
+  rationale: El beneficio neto TTM es negativo pese a que Vodafone reporta ingresos
+    y FCF positivos. Cargos no monetarios, costes financieros, impuestos o resultados
+    de operaciones discontinuadas pueden impedir que el efectivo se traduzca en beneficio
+    atribuible a los accionistas.
+  review_trigger: Dejar de creerla si los resultados anuales publicados hasta el 31
+    de mayo de 2028 muestran un beneficio neto atribuible a los accionistas ordinarios
+    igual o superior a cero.
   secondary_hypotheses:
   - H2-OPP-MB-VOD
-  statement: Vodafone reducirá su apalancamiento neto en FY2027, manteniendo capacidad
-    financiera para sostener la inversión y atender sus obligaciones.
+  statement: La mejora del flujo de caja y la reducción de deuda no bastarán, en el
+    horizonte previsto, para producir un beneficio neto anual positivo; la rentabilidad
+    contable seguirá siendo un riesgo distinto de la generación de efectivo.
   status: ACTIVE
   ticker: VOD
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La diferencia entre el rendimiento total de Vodafone y el del índice
-      sectorial es inferior a 5 puntos porcentuales.
+  - condition: La rentabilidad total de Vodafone queda menos de 5 puntos porcentuales
+      por debajo de la del índice en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Vodafone obtiene un rendimiento total inferior al del índice sectorial.
+  - condition: Vodafone iguala o supera la rentabilidad total del índice en el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se pueden obtener precios y dividendos comparables para calcular
-      el rendimiento total de ambos.
+  - condition: No es posible obtener precios ajustados por dividendos y una serie
+      comparable del índice para las fechas establecidas.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La diferencia entre el rendimiento total de Vodafone y el del índice sectorial
-    es inferior a 5 puntos porcentuales.
-  - Vodafone obtiene un rendimiento total inferior al del índice sectorial.
-  - No se pueden obtener precios y dividendos comparables para calcular el rendimiento
-    total de ambos.
-  horizon: medio
+  - La rentabilidad total de Vodafone queda menos de 5 puntos porcentuales por debajo
+    de la del índice en el periodo.
+  - Vodafone iguala o supera la rentabilidad total del índice en el periodo.
+  - No es posible obtener precios ajustados por dividendos y una serie comparable
+    del índice para las fechas establecidas.
+  horizon: largo
   id: H4-OPP-MB-VOD
   opportunity_id: OPP-MB-VOD
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: -5.0
     met: null
-    metric: Rendimiento total de Vodafone menos rendimiento total del índice sectorial
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de la acción de Vodafone en GBP superará en al menos 5 puntos porcentuales
-      el rendimiento total, expresado en GBP, del STOXX Europe 600 Telecommunications,
-      incluyendo dividendos en ambos casos.
-    unit: puntos porcentuales mínimo
+    metric: Rentabilidad total acumulada de Vodafone menos rentabilidad total acumulada
+      del STOXX Europe 600 Telecommunications
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2028, la rentabilidad total de la acción de Vodafone, en euros
+      e incluyendo dividendos reinvertidos, quedará al menos 5 puntos porcentuales
+      por debajo de la rentabilidad total del índice STOXX Europe 600 Telecommunications,
+      calculadas en la misma moneda y periodo.
+    unit: puntos porcentuales como máximo
   priority: informational
   probability: 0.5
-  rationale: 'Una recuperación verificable del FCF y una reducción del apalancamiento
-    podrían disminuir la percepción de riesgo financiero y favorecer una revaloración
-    relativa. Esta hipótesis es condicional: la evidencia disponible sobre crecimiento
-    de ingresos, pérdidas y FCF no basta para afirmar que el mercado ya esté infravalorando
-    la acción.'
-  review_trigger: Dejar de creerla el 2027-12-02 si la ventaja de rendimiento total
-    frente al índice es inferior a 5 puntos porcentuales; también revisar antes si
-    se confirma que el FCF de FY2027 no supera el de FY2026.
+  rationale: La combinación de beneficio neto TTM negativo, deuda neta sustancial
+    y falta de evidencia concluyente sobre retornos sobre capital puede limitar la
+    revalorización y mantener una prima de riesgo. La comparación relativa permite
+    evaluar el resultado de mercado sin asumir un precio objetivo no sustentado por
+    los datos disponibles.
+  review_trigger: Dejar de creerla el 31 de diciembre de 2028 si la rentabilidad total
+    relativa es de -5 puntos porcentuales o mejor; si es inferior a -5 puntos porcentuales,
+    la hipótesis queda respaldada para este periodo, sin inferir que persistirá.
   secondary_hypotheses:
   - H2-OPP-MB-VOD
   - H3-OPP-MB-VOD
-  statement: La acción de Vodafone tendrá un rendimiento total superior al del índice
-    sectorial europeo de telecomunicaciones durante los 12 meses posteriores a la
-    fecha de corte, si se confirma la mejora de caja.
+  statement: La acción de Vodafone ofrecerá una rentabilidad total inferior a la de
+    las telecomunicaciones europeas, al menos hasta que los resultados demuestren
+    una conversión sostenida de ingresos y FCF en beneficios y menor apalancamiento.
   status: ACTIVE
   ticker: VOD
   version: 1
