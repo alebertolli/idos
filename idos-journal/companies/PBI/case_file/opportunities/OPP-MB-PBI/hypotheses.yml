@@ -1,201 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos acumulados de los cuatro trimestres más recientes publicados
-      al 2027-12-31 caen más de 2% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa una reducción de ingresos superior a 2% interanual
-      en dos trimestres consecutivos durante el horizonte.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos acumulados de los cuatro trimestres más recientes publicados al 2027-12-31
-    caen más de 2% interanual.
-  - La empresa informa una reducción de ingresos superior a 2% interanual en dos trimestres
-    consecutivos durante el horizonte.
-  horizon: medio
-  id: H1-OPP-MB-PBI
-  opportunity_id: OPP-MB-PBI
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: -2.0
-    met: null
-    metric: Variación interanual de ingresos acumulados de los cuatro trimestres más
-      recientes
-    prediction: En los cuatro trimestres consecutivos más recientes publicados al
-      2027-12-31, los ingresos acumulados disminuirán no más de 2% interanual, calculados
-      con el mismo perímetro de consolidación.
-    unit: porcentaje mínimo; la caída no excede este valor
-  priority: critical
-  probability: 0.5
-  rationale: La estabilización de ingresos es necesaria para que la mejora de caja
-    y margen bruto sea sostenible. La tesis disponible señala una caída de ingresos,
-    pero no aporta evidencia suficiente para confirmar un cambio estructural; por
-    ello, esta hipótesis exige comprobar una desaceleración de la caída en los resultados
-    publicados.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
-    una caída interanual de ingresos superior a 2%, o si la compañía anuncia una pérdida
-    material de clientes o contratos que haga inviable la estabilización antes del
-    2027-12-31.
-  secondary_hypotheses: []
-  statement: Pitney Bowes estabilizará sus ingresos en los próximos cuatro trimestres,
-    aunque no necesariamente volverá a crecer.
-  status: ACTIVE
-  ticker: PBI
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF acumulado de los cuatro trimestres más recientes publicados
-      al 2027-12-31 es inferior a 50 millones de dólares.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF acumulado resulta negativo en dos trimestres consecutivos, sin
-      que la empresa identifique y cuantifique una causa temporal reversible.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF acumulado de los cuatro trimestres más recientes publicados al 2027-12-31
-    es inferior a 50 millones de dólares.
-  - El FCF acumulado resulta negativo en dos trimestres consecutivos, sin que la empresa
-    identifique y cuantifique una causa temporal reversible.
-  horizon: medio
-  id: H2-OPP-MB-PBI
-  opportunity_id: OPP-MB-PBI
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 50.0
-    met: null
-    metric: FCF acumulado de cuatro trimestres
-    prediction: El flujo de caja libre acumulado de los cuatro trimestres más recientes
-      publicados al 2027-12-31 será de al menos 50 millones de dólares, calculado
-      como flujo de caja operativo menos inversiones de capital.
-    unit: millones de dólares
-  priority: critical
-  probability: 0.5
-  rationale: Una mejora de FCF puede reflejar mejor ejecución, pero también movimientos
-    temporales de capital de trabajo o menor inversión. La persistencia solo quedará
-    respaldada si el efectivo generado supera las inversiones de capital a lo largo
-    de varios trimestres y no depende de medidas puntuales.
-  review_trigger: Dejar de creerla cuando un informe publicado antes o en 2027-12-31
-    muestre FCF acumulado de cuatro trimestres inferior a 50 millones de dólares,
-    o cuando la dirección atribuya la mejora principalmente a factores no recurrentes
-    que no puedan repetirse.
-  secondary_hypotheses:
-  - H1-OPP-MB-PBI
-  statement: La mejora de generación de caja será suficientemente persistente para
-    que Pitney Bowes mantenga flujo de caja libre positivo durante los próximos cuatro
-    trimestres.
-  status: ACTIVE
-  ticker: PBI
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen bruto acumulado de los cuatro trimestres más recientes publicados
-      al 2027-12-31 no supera en al menos 0,5 puntos porcentuales el margen bruto
-      del ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía reporta deterioro del margen en dos trimestres consecutivos
-      y lo atribuye a costos estructurales, descuentos o pérdida de escala.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen bruto acumulado de los cuatro trimestres más recientes publicados al
-    2027-12-31 no supera en al menos 0,5 puntos porcentuales el margen bruto del ejercicio
-    fiscal 2026.
-  - La compañía reporta deterioro del margen en dos trimestres consecutivos y lo atribuye
-    a costos estructurales, descuentos o pérdida de escala.
-  horizon: medio
-  id: H3-OPP-MB-PBI
-  opportunity_id: OPP-MB-PBI
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 0.5
-    met: null
-    metric: Cambio del margen bruto frente al ejercicio fiscal 2026
-    prediction: El margen bruto acumulado de los cuatro trimestres más recientes publicados
-      al 2027-12-31 será al menos 0,5 puntos porcentuales superior al margen bruto
-      del ejercicio fiscal 2026, usando ingresos y costo de ingresos reportados bajo
-      criterios contables comparables.
-    unit: puntos porcentuales de mejora mínima
-  priority: important
-  probability: 0.5
-  rationale: La mejora reciente de margen bruto podría provenir de una combinación
-    más favorable de servicios, disciplina de costos o mayor eficiencia. Si es sostenible,
-    debería mantenerse en los resultados comparables aunque los ingresos se estabilicen;
-    una caída del margen sugeriría que la mejora fue transitoria o dependiente de
-    partidas específicas.
-  review_trigger: Dejar de creerla si, al cierre del horizonte, el margen bruto comparable
-    no supera el nivel del ejercicio fiscal 2026 en 0,5 puntos porcentuales, o si
-    dos informes consecutivos confirman deterioro estructural del margen.
-  secondary_hypotheses:
-  - H1-OPP-MB-PBI
-  statement: Pitney Bowes conservará la mejora de margen bruto sin recurrir a una
-    contracción de ingresos más pronunciada.
-  status: ACTIVE
-  ticker: PBI
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La deuda neta al 2027-12-31 es igual o superior a la cifra comparable
-      del 2026-12-02.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta disminuye menos de 5% y la empresa ha incurrido en nueva
-      deuda neta para financiar operaciones o vencimientos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La deuda neta al 2027-12-31 es igual o superior a la cifra comparable del 2026-12-02.
-  - La deuda neta disminuye menos de 5% y la empresa ha incurrido en nueva deuda neta
-    para financiar operaciones o vencimientos.
-  horizon: medio
-  id: H4-OPP-MB-PBI
-  opportunity_id: OPP-MB-PBI
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
-    met: null
-    metric: Reducción de deuda neta respecto a la referencia del 2026-12-02
-    prediction: Al 2027-12-31, la deuda neta reportada será al menos 5% inferior a
-      la deuda neta reportada al 2026-12-02, ajustada por efectivo y equivalentes
-      y usando una definición consistente.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: El FCF puede permitir amortizar deuda y reducir la exposición financiera,
-    pero una deuda elevada limita la flexibilidad y puede absorber el efectivo generado.
-    La hipótesis requiere que la deuda neta disminuya y que la reducción no dependa
-    únicamente de cambios contables o de una refinanciación que traslade el riesgo.
-  review_trigger: Dejar de creerla si un informe publicado al 2027-12-31 muestra que
-    la deuda neta no ha caído al menos 5% frente a la referencia del 2026-12-02, o
-    si se anuncia una operación de financiación que eleve la deuda neta.
-  secondary_hypotheses:
-  - H2-OPP-MB-PBI
-  statement: La generación de caja y la estabilización operativa reducirán el apalancamiento
-    neto, aunque no necesariamente eliminarán el riesgo de deuda.
-  status: ACTIVE
-  ticker: PBI
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El rendimiento total de PBI hasta el 2027-12-02 no supera al del S&P
       500 en al menos 5 puntos porcentuales.
     metric: ''
@@ -241,6 +46,204 @@ hypotheses:
   statement: Si se confirman la estabilización de ingresos, el FCF positivo y la reducción
     de deuda neta, la acción de Pitney Bowes superará al mercado amplio durante los
     siguientes doce meses.
+  status: ACTIVE
+  ticker: PBI
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos de los cuatro trimestres terminados el 2027-12-31 son
+      iguales o superiores a los de los cuatro trimestres precedentes.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa un crecimiento interanual de ingresos en al menos
+      dos trimestres consecutivos antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos de los cuatro trimestres terminados el 2027-12-31 son iguales o superiores
+    a los de los cuatro trimestres precedentes.
+  - La compañía informa un crecimiento interanual de ingresos en al menos dos trimestres
+    consecutivos antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-PBI
+  opportunity_id: OPP-MB-PBI
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: -3.0
+    met: null
+    metric: Variación porcentual interanual de ingresos en los últimos cuatro trimestres
+    prediction: Los ingresos de los cuatro trimestres terminados el 2027-12-31 serán
+      al menos un 3% inferiores a los de los cuatro trimestres inmediatamente anteriores,
+      calculados con la misma definición contable.
+    unit: '%'
+  priority: important
+  probability: 0.5
+  rationale: El contexto de investigación identifica una caída de ingresos y no aporta
+    evidencia que permita validar una recuperación de la demanda o una penetración
+    de mercado mayor. Por ello, la persistencia de la contracción es una hipótesis
+    que debe comprobarse, no un hecho proyectado con certeza.
+  review_trigger: Dejar de creer esta hipótesis si la compañía informa dos trimestres
+    consecutivos de crecimiento interanual de ingresos antes del 2027-12-31, o si
+    los ingresos acumulados de cuatro trimestres alcanzan o superan la base comparable.
+  secondary_hypotheses: []
+  statement: La contracción de ingresos de Pitney Bowes continuará durante los próximos
+    doce meses, aunque la mejora del margen bruto podría moderar su efecto sobre la
+    rentabilidad.
+  status: ACTIVE
+  ticker: PBI
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre acumulado de los cuatro trimestres terminados
+      el 2027-12-31 es superior a cero.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa mantiene flujo de caja libre positivo durante cuatro trimestres
+      consecutivos antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre acumulado de los cuatro trimestres terminados el 2027-12-31
+    es superior a cero.
+  - La empresa mantiene flujo de caja libre positivo durante cuatro trimestres consecutivos
+    antes de la fecha objetivo.
+  horizon: medio
+  id: H2-OPP-MB-PBI
+  opportunity_id: OPP-MB-PBI
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 0.0
+    met: null
+    metric: Flujo de caja libre acumulado de cuatro trimestres
+    prediction: El flujo de caja libre acumulado de los cuatro trimestres terminados
+      el 2027-12-31 será igual o inferior a cero, usando la definición de flujo de
+      caja operativo menos inversiones de capital.
+    unit: USD, igual o inferior a
+  priority: critical
+  probability: 0.5
+  rationale: La tesis plantea que la mejora del flujo de caja libre y del margen bruto
+    podría compensar la caída de ingresos, pero el material disponible no aporta cifras
+    operativas que demuestren esa compensación. La conversión del margen en caja también
+    depende de gastos operativos, capital de trabajo, inversión y pagos financieros.
+  review_trigger: Dejar de creer esta hipótesis cuando los informes publicados acrediten
+    flujo de caja libre positivo durante cuatro trimestres consecutivos o, como máximo,
+    al cierre del 2027-12-31.
+  secondary_hypotheses:
+  - H1-OPP-MB-PBI
+  statement: La mejora del margen bruto no bastará por sí sola para asegurar un flujo
+    de caja libre positivo y sostenido mientras persistan la contracción de ingresos
+    y las obligaciones de deuda.
+  status: ACTIVE
+  ticker: PBI
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La deuda neta al 2027-12-31 es inferior al 95% de la deuda neta al
+      2026-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía informa una reducción de deuda neta superior al 5% y la
+      atribuye principalmente a caja generada por operaciones, no a ventas de activos,
+      aportes de capital o cambios de perímetro.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La deuda neta al 2027-12-31 es inferior al 95% de la deuda neta al 2026-12-31.
+  - La compañía informa una reducción de deuda neta superior al 5% y la atribuye principalmente
+    a caja generada por operaciones, no a ventas de activos, aportes de capital o
+    cambios de perímetro.
+  horizon: medio
+  id: H3-OPP-MB-PBI
+  opportunity_id: OPP-MB-PBI
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 95.0
+    met: null
+    metric: Deuda neta al cierre de 2027 como porcentaje de la deuda neta al cierre
+      de 2026
+    prediction: La deuda neta reportada al 2027-12-31 será al menos el 95% de la deuda
+      neta reportada al 2026-12-31, calculada consistentemente como deuda financiera
+      menos efectivo y equivalentes.
+    unit: '% o más'
+  priority: critical
+  probability: 0.5
+  rationale: El contexto identifica deuda neta como una restricción para sostener
+    la generación de caja, pero no ofrece saldos, vencimientos ni estimaciones que
+    permitan cuantificar la capacidad de desapalancamiento. La hipótesis es que, sin
+    flujo de caja libre positivo y recurrente, el descenso de deuda neta será limitado.
+  review_trigger: Dejar de creer esta hipótesis si la deuda neta cae más de un 5%
+    frente al saldo de 2026-12-31 por generación de caja recurrente, o cuando se publique
+    el saldo correspondiente al 2027-12-31.
+  secondary_hypotheses:
+  - H2-OPP-MB-PBI
+  statement: La deuda neta no disminuirá de forma material en los próximos doce meses
+    si la generación de caja no supera las necesidades de servicio de deuda, inversión
+    y capital de trabajo.
+  status: ACTIVE
+  ticker: PBI
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de PBI iguala o supera al del índice de comparación
+      durante el periodo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La diferencia de rendimiento total entre PBI y el índice es superior
+      a -10 puntos porcentuales al 2027-12-31.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de PBI iguala o supera al del índice de comparación durante
+    el periodo.
+  - La diferencia de rendimiento total entre PBI y el índice es superior a -10 puntos
+    porcentuales al 2027-12-31.
+  horizon: medio
+  id: H4-OPP-MB-PBI
+  opportunity_id: OPP-MB-PBI
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: -10.0
+    met: null
+    metric: Rendimiento total de PBI menos rendimiento total del índice industrial
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de la acción de PBI, incluidos dividendos, será al menos 10 puntos porcentuales
+      inferior al rendimiento total de un índice amplio de Industrials, medido en
+      la misma moneda y fechas.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: Una caída persistente de ingresos y un desapalancamiento limitado pueden
+    reducir la confianza en la capacidad de sostener la caja y limitar la valoración.
+    El contexto también señala que el paquete no aporta valoración intrínseca ni estimaciones
+    operativas suficientes para verificar si el precio objetivo de consenso incorpora
+    esos riesgos.
+  review_trigger: Dejar de creer esta hipótesis si, al 2027-06-30, PBI supera al índice
+    en al menos 10 puntos porcentuales desde el cierre de 2026, o si la compañía publica
+    resultados que revierten la contracción de ingresos y reducen materialmente la
+    deuda neta.
+  secondary_hypotheses:
+  - H1-OPP-MB-PBI
+  - H2-OPP-MB-PBI
+  - H3-OPP-MB-PBI
+  statement: La acción de Pitney Bowes tendrá un rendimiento inferior al del mercado
+    industrial amplio durante 2027 si la contracción de ingresos persiste y la deuda
+    neta no disminuye materialmente.
   status: ACTIVE
   ticker: PBI
   version: 1

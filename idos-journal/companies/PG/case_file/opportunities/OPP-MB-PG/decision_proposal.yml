@@ -7,8 +7,8 @@ assessments:
     findings:
     - detail: 'Exceptional ROIC: 22.03%'
       type: POSITIVE
-    generated_at: '2026-12-02T12:02:51.162819-03:00'
-    id: BusinessAssessmentEngine-20261202120251
+    generated_at: '2026-12-31T21:47:00.001900-03:00'
+    id: BusinessAssessmentEngine-20261231214700
     recommendation: NEUTRAL
     risks: []
     score: 64
@@ -23,8 +23,8 @@ assessments:
     - detail: Private family portfolio source is not connected; portfolio fit is not
         assessed
       type: PENDING
-    generated_at: '2026-12-02T12:02:51.162870-03:00'
-    id: PortfolioAssessmentEngine-20261202120251
+    generated_at: '2026-12-31T21:47:00.001953-03:00'
+    id: PortfolioAssessmentEngine-20261231214700
     recommendation: NOT_ASSESSED
     risks:
     - detail: Do not infer capacity, diversification, or position count from missing
@@ -63,8 +63,8 @@ assessments:
       level: MEDIUM
       score: 50
       type: DIMENSION
-    generated_at: '2026-12-02T12:02:51.162855-03:00'
-    id: RecoveryAssessmentEngine-20261202120251
+    generated_at: '2026-12-31T21:47:00.001938-03:00'
+    id: RecoveryAssessmentEngine-20261231214700
     recommendation: MODERATE
     risks: []
     score: 52
@@ -76,8 +76,8 @@ assessments:
     engine: RiskAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-12-02T12:02:51.162865-03:00'
-    id: RiskAssessmentEngine-20261202120251
+    generated_at: '2026-12-31T21:47:00.001948-03:00'
+    id: RiskAssessmentEngine-20261231214700
     recommendation: MODERATE_RISK
     risks:
     - detail: 'Current ratio below 1: 0.7x'
@@ -91,15 +91,15 @@ assessments:
     engine: ValuationAssessmentEngine
     evidence_ids: []
     findings: []
-    generated_at: '2026-12-02T12:02:51.162831-03:00'
-    id: ValuationAssessmentEngine-20261202120251
+    generated_at: '2026-12-31T21:47:00.001913-03:00'
+    id: ValuationAssessmentEngine-20261231214700
     recommendation: FAIR
     risks: []
     score: 50
     status: COMPLETED
     version: '1.1'
 conviction_score: 56
-created_at: '2026-12-02T12:02:51.162933-03:00'
+created_at: '2026-12-31T21:47:00.002025-03:00'
 financial_data_quality:
   as_of_basis: period_end_date
   as_of_date: '2026-09-30'
@@ -111,7 +111,7 @@ financial_data_quality:
   source: stockanalysis.com
   status: good
   unreconciled_core_metrics: []
-generated_at: '2026-12-02T12:02:51.163037-03:00'
+generated_at: '2026-12-31T21:47:00.002129-03:00'
 opportunity_id: OPP-MB-PG
 reasoning: 'Rules blocked: RULE-001, RULE-005, RULE-008'
 recommendation: BLOCKED
@@ -120,7 +120,7 @@ rules_details:
   RULE-003: 'Rerating: 52/50'
   RULE-004: 'Risk: 60/50'
   RULE-005: 'Conviction: 56/65'
-  RULE-008: B/R 1.1:1 ❌ (Bull +14.1% / Bear -12.6%)
+  RULE-008: B/R 1.5:1 ❌ (Bull +18.8% / Bear -12.5%)
   RULE-010: Fuente y fecha de corte verificadas; cobertura 5/5
 rules_failed:
 - RULE-001
@@ -130,6 +130,6 @@ rules_passed:
 - RULE-003
 - RULE-004
 - RULE-010
-scenario_hash: ef0ef58e268158b042b72134114981c6d071bf662276cc7f7f0d4310c076d817
+scenario_hash: f60f9b6420704009d52b7b543662217e235c6ed0a81356c131468d3600c53e66
 status: BLOCKED
 type: opportunity:transitioned

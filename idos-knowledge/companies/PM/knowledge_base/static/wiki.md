@@ -1,123 +1,113 @@
 ## 1. Visión General de la Compañía
 
-Philip Morris International Inc. (PM) es una compañía global de tabaco y nicotina. Su negocio comprende cigarrillos y productos sin humo, entre ellos productos de tabaco calentado IQOS y, según el resumen de investigación, VEEV y ZYN. La compañía abastece, desarrolla, fabrica y comercializa estos productos para consumidores adultos.
+Philip Morris International Inc. (PM) es una compañía global de tabaco y nicotina. Su negocio comprende cigarrillos y productos de nicotina sin humo, incluidas las marcas IQOS, VEEV y ZYN. La información disponible describe una cadena de valor que abarca la obtención y procesamiento de insumos, investigación y desarrollo, fabricación, gestión de marcas y distribución.
 
-La información disponible no detalla la distribución de ingresos, activos o rentabilidad por geografía. Tampoco permite precisar qué mercados o categorías explican el crecimiento reciente.
+Sus clientes incluyen consumidores adultos de productos de tabaco y nicotina, así como distribuidores y mayoristas. La compañía opera en una industria madura y altamente regulada, donde el cigarrillo combustible enfrenta presión estructural y las alternativas sin humo son una fuente potencial de crecimiento.
 
-**Fuentes y alcance:** los resúmenes DDD y AOIF suministrados para esta investigación; varios datos financieros citados en DDD se atribuyen a StockAnalysis, pero el paquete no incluye enlaces para la mayoría de esas observaciones.
+Compañías relacionadas del sector o con riesgos de consumo y regulación comparables: [[MO]], [[ABEV]], [[CL]], [[DEO]], [[KMB]], [[KO]], [[MDLZ]] y [[PG]]. La relación sectorial no implica que sus modelos de negocio sean equivalentes.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos identificados
+**Fuentes de ingresos descritas:** venta de cigarrillos y productos de nicotina sin humo. Entre los productos mencionados en los materiales figuran los productos de tabaco calentado IQOS y las marcas IQOS, VEEV y ZYN. No se proporcionan datos desglosados de ingresos, márgenes o volúmenes por producto, categoría o geografía.
 
-- Volumen vendido y precio/mix de productos.
-- Adopción y expansión geográfica de productos sin humo.
-- Evolución de las categorías de cigarrillos y productos sin humo, cuya contribución relativa no está cuantificada en la evidencia disponible.
+**Posición competitiva según el análisis AOIF:** el análisis caracteriza a PM como líder, con un moat amplio sustentado en marcas reconocidas, escala de distribución, capacidad de innovación y barreras regulatorias y de cumplimiento. Estas valoraciones son conclusiones del análisis suministrado; no vienen acompañadas de métricas comparativas ni referencias operativas detalladas para verificarlas de forma independiente.
 
-### Posición competitiva
-
-AOIF caracteriza a PM como líder con un moat amplio. Como posibles fuentes de ventaja menciona marcas reconocidas, escala internacional, distribución y capacidades de desarrollo y comercialización. Es una evaluación cualitativa del análisis suministrado; no se acompaña de datos comparativos que permitan medir esas ventajas frente a competidores.
-
-La industria se describe como madura y altamente regulada. El descenso estructural del consumo de cigarrillos en algunos mercados y la transición hacia alternativas sin humo pueden alterar la mezcla de productos y la dinámica competitiva. Entre las compañías relacionadas por exposición sectorial se encuentran [[MO]] y [[BTI]]; la evidencia proporcionada no incluye una comparación de desempeño o cuota de mercado entre ellas y PM.
+**Dinámica competitiva e industrial:** el negocio combina categorías de cigarrillos, sometidas a presión estructural, y alternativas sin humo. La capacidad de estas últimas para sustituir ingresos y sostener la rentabilidad del negocio tradicional es una cuestión central de la tesis, pero los materiales no incluyen datos de penetración, cuota, volúmenes o márgenes por categoría.
 
 ## 3. Perfil Financiero
 
-Las métricas siguientes se reproducen tal como aparecen en los resúmenes de investigación. No todas incluyen período, metodología o una fuente verificable con enlace.
+Las cifras siguientes proceden de los paquetes de investigación proporcionados. Salvo donde se identifica una fuente explícita, no se incluye una referencia primaria que permita comprobarlas de forma independiente. Las cifras en millones no especifican de manera consistente la base contable o la composición de cada métrica.
 
-| Métrica | Valor reportado | Período / fecha | Comentario |
+| Métrica | Valor reportado | Fecha o período | Observación |
 |---|---:|---|---|
-| Ingresos | USD 43.138 millones | TTM al 2026-09-30 | DDD; no se proporciona enlace a la fuente de esta observación |
-| Flujo de caja libre (FCF) | USD 13.595 millones | TTM al 2026-09-30 | DDD; cifra reportada, sin enlace disponible en el paquete |
-| FCF | USD 10.664 millones | FY 2025 | DDD; base de comparación indicada para el FCF TTM |
-| Crecimiento del FCF | −1,01 % | FY 2025 | Reportado en DDD; la fórmula indicada compara FCF con el período anterior |
-| Margen operativo | 41,87 % | Período no especificado | AOIF; dato suministrado sin referencia explícita |
-| ROIC | 34,2 % | Período no especificado | AOIF; dato suministrado sin referencia explícita |
-| Crecimiento de ingresos | 7,87 % | Período no especificado | AOIF; no debe interpretarse como CAGR sin confirmar período y metodología |
-| PER | 26,24 | Período y precio de referencia no especificados | AOIF |
-| EV/EBITDA | 15,97 | Período y fecha de referencia no especificados | AOIF |
-| FCF yield | 0 | Período y metodología no especificados | AOIF; requiere validación |
-| Current ratio | 1,02 | 2026-09-30 | StockAnalysis, según DDD; [estadísticas de PM](https://stockanalysis.com/stocks/PM/statistics/) |
-| Deuda total frente a efectivo e inversiones | Deuda superior | 2026-09-30 | DDD; no se incluyen importes ni EBITDA para evaluar apalancamiento |
-| Cobertura de intereses | 0 reportado | TTM al 2026-09-30 | DDD señala que el dato requiere verificación |
+| Ingresos | USD 31.762 millones | FY 2022 | Dato del paquete DDD. |
+| Ingresos | USD 40.648 millones | FY 2025 | Dato del paquete DDD. El aumento entre ambos extremos no prueba por sí solo causalidad ni crecimiento sostenible. |
+| Crecimiento de ingresos | 7,87% | Período no especificado | Métrica reportada por AOIF; el material no define período ni fórmula. |
+| Margen operativo | 41,87% | Período no especificado | Reportado por AOIF; faltan período y referencia de origen. |
+| ROIC | 34,2% | Período no especificado | Reportado por AOIF; faltan período y metodología. |
+| Margen EBITDA | No disponible | — | No incluido en los datos suministrados. |
+| FCF | USD 10.664 millones | FY 2025 | Dato del paquete DDD. |
+| FCF | USD 13.595 millones | TTM al 30-09-2026 | Período no directamente comparable con FY 2025; no permite concluir crecimiento comparable. |
+| FCF yield | 0 | Período no especificado | Reportado por AOIF; no se detallan cálculo ni inputs. |
+| Deuda total | USD 47.731 millones | 30-09-2026 | Dato del paquete DDD. |
+| Net cash | USD −41.038 millones | 30-09-2026 | Dato del paquete DDD; indica posición neta de caja negativa según la métrica reportada. |
+| Current ratio | 1,02 | 30-09-2026 | Stock Analysis indica que no queda por debajo del umbral de 0,5. [Stock Analysis, estadísticas de PM](https://stockanalysis.com/stocks/PM/statistics/). |
+| P/E | 26,82 | Período no especificado | Reportado por AOIF, sin fecha ni metodología. |
+| EV/EBITDA | 16,28 | Período no especificado | Reportado por AOIF, sin fecha ni metodología. |
 
-**Lectura financiera:** DDD identifica ingresos y FCF TTM superiores a las cifras FY 2025 citadas, pero esas cifras no son períodos equivalentes y no bastan para establecer una tendencia anual comparable. AOIF califica la tendencia como estable, aunque advierte que los períodos de varias métricas no están especificados. No hay información suficiente para analizar conversión de beneficios en caja, vencimientos de deuda, apalancamiento neto o dilución accionaria. El crecimiento de ingresos a tres años no está disponible en DDD porque no se identificaron referencias explícitas para sus inputs.
+DDD considera **no disponibles** el CAGR de ingresos FY 2022–FY 2025 y el crecimiento del FCF, por falta de referencias explícitas y de períodos comparables, respectivamente. Por tanto, no se presentan esas tasas como métricas verificadas.
+
+La cifra de FCF TTM positiva indica generación de caja en el período reportado, no su sostenibilidad. Tampoco se proporcionan cifras suficientes de flujo de caja operativo e inversiones de capital para analizar la conversión de beneficios a caja o las necesidades de reinversión.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad del management como buena, la alineación de insiders como moderada y la asignación de capital como neutral. Estas son evaluaciones cualitativas del análisis suministrado. El mismo resumen indica que no dispone de datos específicos sobre incentivos, propiedad accionaria de insiders ni decisiones recientes de asignación de capital.
+El análisis AOIF califica la calidad del management como **buena** y la asignación de capital como **creadora de valor**. También señala un alineamiento de insiders **débil**. Son evaluaciones del paquete de investigación y no se acompañan de nombres, datos de propiedad accionaria, historial cuantificado de asignación de capital ni criterios de evaluación.
 
-No se proporcionaron datos sobre composición, independencia, experiencia o comités del board. Por tanto, no es posible evaluar en esta entrada la gobernanza ni contrastar las calificaciones cualitativas con indicadores verificables.
+La información proporcionada no permite evaluar la composición del board, la independencia de sus miembros, los incentivos ejecutivos ni la evolución de la propiedad de insiders. La dilución interanual tampoco es evaluable por falta de un dato comparable del período anterior.
 
 ## 5. Tesis de Inversión
 
-La tesis a investigar es si la expansión de los productos sin humo puede sostener el crecimiento de ingresos y FCF de PM mientras la compañía conserva la rentabilidad asociada a su escala, marcas y distribución.
+**Caso alcista — hipótesis apoyadas parcialmente por la información disponible:**
 
-**Elementos favorables reportados:**
+- PM combina marcas y escala globales con una oferta que incluye productos de tabaco calentado y otras categorías sin humo. El análisis AOIF considera que esas capacidades y las barreras regulatorias y de cumplimiento contribuyen a un moat amplio; la evidencia suministrada no incluye comparaciones competitivas que cuantifiquen esa ventaja.
+- Los ingresos reportados aumentaron de USD 31.762 millones en FY 2022 a USD 40.648 millones en FY 2025 (paquete DDD). Esta serie respalda un aumento nominal entre los períodos indicados, pero no demuestra la causa del crecimiento ni su continuidad.
+- Se reportó FCF positivo de USD 13.595 millones TTM al 30-09-2026 (paquete DDD). Es una señal de generación de caja durante ese período, no prueba de que sea recurrente o comparable con FY 2025.
+- El AOIF reporta margen operativo de 41,87% y ROIC de 34,2%; como no se indican períodos, fuentes ni metodologías, deben tratarse como datos pendientes de verificación.
 
-- DDD recoge ingresos TTM de USD 43.138 millones al 2026-09-30 y FCF TTM de USD 13.595 millones. Son cifras reportadas, pero deben contrastarse con períodos comparables y fuentes primarias.
-- AOIF reporta un margen operativo de 41,87 % y ROIC de 34,2 %, sin especificar períodos ni referencias de evidencia.
-- La cartera descrita incluye cigarrillos y productos sin humo, como IQOS, VEEV y ZYN. La adopción y expansión geográfica de estos últimos constituyen un posible motor de crecimiento, todavía pendiente de validación por categoría y región.
-- AOIF atribuye a PM marcas reconocidas, escala internacional, distribución y capacidades de desarrollo y comercialización. La evidencia proporcionada no cuantifica el aporte de cada ventaja.
-
-**Conclusión provisional:** existe una hipótesis de crecimiento y resiliencia basada en la transición hacia productos sin humo, pero los datos disponibles no permiten determinar cuánto crecimiento proviene de esa transición, si es rentable de forma sostenible ni cuál sería su valor intrínseco. DDD clasifica la oportunidad como **«Investigación requerida»**.
+La tesis depende de que la transición hacia productos sin humo pueda sostener el crecimiento y la rentabilidad a medida que el cigarrillo combustible enfrenta presión estructural. Los materiales disponibles no bastan para concluir que esa sustitución esté ocurriendo con una economía atractiva.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+1. **Transición de productos y competencia:** no hay datos de ventas, cuota, penetración, volúmenes ni márgenes por categoría o geografía. Por tanto, no puede determinarse si los productos sin humo compensan el deterioro potencial de los cigarrillos combustibles.
+2. **Regulación y litigios:** AOIF identifica como riesgo de alto impacto y alta probabilidad las restricciones regulatorias, los litigios, los impuestos especiales y las limitaciones de comercialización. No se detallan eventos concretos ni estimaciones de impacto.
+3. **Deterioro estructural del negocio tradicional:** AOIF señala como riesgo de alto impacto y alta probabilidad el descenso del consumo de cigarrillos combustibles y la dificultad de sustituir sus ingresos con productos sin humo.
+4. **Apalancamiento y cobertura financiera:** el paquete DDD reporta deuda total de USD 47.731 millones y net cash de USD −41.038 millones al 30-09-2026. No se proporcionan aquí métricas de vencimientos, costo de deuda o cobertura que permitan evaluar la capacidad de servicio.
+5. **Durabilidad del flujo de caja:** el FCF TTM positivo no establece por sí solo la sostenibilidad de la generación de caja; faltan períodos comparables y datos de inversión y conversión.
+6. **Valoración:** AOIF califica el margen de seguridad como insuficiente. DDD no valida un error de valoración y señala que la información disponible no permite una valoración intrínseca rigurosa.
 
-- **Regulación y litigios:** AOIF considera altos tanto el impacto como la probabilidad de cambios regulatorios, restricciones de comercialización, impuestos especiales, litigios o prohibiciones que afecten a los productos.
-- **Transición de categorías:** la caída del consumo de cigarrillos o una sustitución más rápida de lo previsto podría no ser compensada suficientemente por los productos sin humo. AOIF clasifica este riesgo de negocio como de alto impacto y probabilidad media.
-- **Sostenibilidad del crecimiento:** la mejora observada en ingresos y FCF podría no mantenerse si se debilita el desempeño de los productos sin humo. Esta es la hipótesis contraria planteada por DDD, no un hecho confirmado.
-- **Deuda y liquidez:** DDD informa que la deuda total supera el efectivo y las inversiones al 2026-09-30, pero no proporciona cifras suficientes para evaluar el apalancamiento. El current ratio reportado fue 1,02, por encima del umbral de alerta de 0,5 utilizado en el análisis.
-- **Calidad de datos financieros:** la cobertura de intereses figura como cero al 2026-09-30 y debe verificarse antes de extraer conclusiones. La dilución interanual no está disponible por falta de recuentos comparables.
+**Falsadores planteados en DDD:**
 
-### Triggers de falsación
+- Resultados futuros que no confirmen un crecimiento de ingresos o FCF comparable y sostenible.
+- Datos verificables de producto que muestren que la transición hacia productos sin humo no compensa el deterioro de las categorías tradicionales.
 
-- Ingresos o FCF de períodos futuros comparables que contradigan la continuidad de las tendencias históricas reportadas.
-- Datos por categoría que indiquen que los productos sin humo no sostienen crecimiento, penetración o rentabilidad.
-- Evidencia de que la disminución de cigarrillos supera la capacidad de compensación de las categorías sin humo.
-- Verificación de que las métricas de rentabilidad, caja o cobertura de intereses difieren materialmente de las cifras reportadas en los resúmenes.
+Estos son criterios de seguimiento, no resultados observados.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito de seguimiento | Fecha esperada disponible | Impacto potencial | Evidencia y limitación |
+| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de la evidencia |
 |---|---|---|---|
-| Publicación de ingresos de períodos futuros comparables | No especificada | Confirmaría o debilitaría la hipótesis de continuidad del crecimiento | DDD propone vigilar los ingresos TTM reportados al 2026-09-30; no incluye fecha de publicación futura |
-| Seguimiento del FCF en períodos anuales equivalentes | No especificada | Ayudaría a evaluar sostenibilidad y generación de caja | DDD propone comparar períodos equivalentes; no proporciona un hito calendario |
-| Evolución de adopción y rentabilidad por categoría y geografía | No especificada | Determinaría si los productos sin humo compensan cambios en cigarrillos | Pregunta abierta en DDD y punto de monitoreo en AOIF; no se aportan cifras segmentadas |
+| Actualización verificable de resultados | Sin fecha indicada | Podría confirmar o debilitar la continuidad del crecimiento de ingresos y la generación de caja. | DDD identifica resultados futuros como punto de evaluación, pero no aporta calendario de publicaciones. |
+| Datos de penetración, cuota o rentabilidad de productos sin humo | Sin fecha indicada | Podrían aclarar si la transición de producto compensa la presión sobre cigarrillos combustibles. | DDD identifica estas métricas como preguntas abiertas. |
+| Actualización de guía de la compañía | Sin fecha indicada | Podría cambiar las expectativas sobre crecimiento, transición de producto y generación de caja. | Catalizador condicionado señalado por DDD; no se incluye una guía concreta. |
+| Escenarios de precio de analistas | Horizonte: 31-12-2027; análisis fechado 31-12-2026 | Referencia de expectativas de mercado, no valoración intrínseca. | DDD reporta escenarios de USD 175 (bear) y USD 240 (bull), anclados en extremos del rango de objetivos de analistas. |
 
-No se identifican catalizadores corporativos fechados en la evidencia disponible. Las fechas de escenario del análisis no son fechas de eventos de la compañía.
+DDD informa una cotización observada de USD 180,45 al 01-12-2026 y menciona objetivos de analistas con fecha 31-12-2026, pero no aporta en el material los objetivos individuales ni la media numérica. La cotización y los escenarios corresponden a fechas distintas y no deben interpretarse como una valoración comparable sin revisar sus bases.
 
 ## 8. Marco de Valoración
 
-No es posible establecer una valoración intrínseca con la información disponible. AOIF indica que no puede estimarla de forma independiente por falta de datos verificables sobre FCF, deuda, crecimiento y una fecha de referencia consistente. Los múltiplos PER de 26,24 y EV/EBITDA de 15,97 carecen de período y fecha de referencia especificados; el FCF yield reportado como cero también requiere verificación.
+El material no permite establecer un valor intrínseco con rigor: AOIF señala que faltan un precio y fecha de referencia verificables y datos financieros suficientes. El paquete tampoco documenta un modelo de flujos de caja, supuestos de crecimiento, costo de capital o valor terminal. DDD concluye que no se valida un error de valoración.
 
-DDD incluye anclas de precio objetivo de analistas, que sirven como referencias de mercado y no como una valoración propia:
+**Referencias disponibles, con limitaciones:**
 
-| Escenario relativo | Precio objetivo | Interpretación |
-|---|---:|---|
-| Bajista (BEAR) | USD 175 | Extremo inferior del rango de objetivos de analistas según DDD |
-| Alcista (BULL) | USD 240 | Extremo superior del rango de objetivos de analistas según DDD |
+- AOIF reporta P/E de 26,82 y EV/EBITDA de 16,28, sin especificar período, fecha o inputs.
+- AOIF reporta FCF yield de 0; no se detalla el cálculo, por lo que no es posible usarlo como una referencia validada.
+- DDD presenta escenarios de precio a 31-12-2027 de USD 175 (bear) y USD 240 (bull), fechados al 31-12-2026. El propio análisis los describe como anclas en extremos observados de objetivos de analistas, no como estimaciones de valor intrínseco.
 
-En DDD, la fecha de análisis es 2026-12-02 y el horizonte de escenario es 2027-12-02. El mismo resumen informa una cotización observada de USD 180,45 al 2026-12-01 y un consenso de USD 212,69, pero no especifica en el texto disponible el rango completo del consenso. Estas referencias no demuestran por sí solas que exista un error de valoración.
-
-**Metodología pendiente:** contrastar valoración por flujo de caja descontado con escenarios de crecimiento, márgenes, inversión y riesgo regulatorio; complementar con múltiplos comparables y una reconciliación entre FCF, deuda y valor de empresa. Los supuestos clave —en especial crecimiento por categoría, rentabilidad incremental y coste de capital— aún no están sustentados por la evidencia disponible.
+**Marco de trabajo para una valoración futura:** sería necesario construir escenarios con ingresos, márgenes, FCF, reinversión y costo de capital, diferenciando productos combustibles y sin humo, y contrastarlos con múltiplos comparables. La sensibilidad debería centrarse, como mínimo, en la velocidad de sustitución entre categorías, la rentabilidad de los productos sin humo, la evolución del FCF, el costo de deuda y los riesgos regulatorios. Los datos suministrados no permiten cuantificar esos supuestos ni un rango de valor resultante.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento, penetración, cuota de mercado y rentabilidad de cada categoría por geografía?
-2. ¿Qué proporción de los ingresos y del FCF corresponde a cigarrillos frente a productos sin humo?
-3. ¿Qué inversiones sostienen la expansión de IQOS, VEEV y ZYN, y qué retornos incrementales generan?
-4. ¿Los ingresos y el FCF TTM al 2026-09-30 son comparables con las cifras FY 2025 citadas? ¿Qué explica sus diferencias?
-5. ¿Cuáles son el EBITDA, la deuda neta, los vencimientos de deuda y el gasto por intereses? ¿Por qué la cobertura de intereses aparece como cero?
-6. ¿Cuál es el período y la metodología de los datos de crecimiento de ingresos, margen operativo, ROIC, PER y EV/EBITDA de AOIF?
-7. ¿Cómo han evolucionado volúmenes, precios, mezcla de productos y márgenes por categoría y región?
-8. ¿Qué información verificable existe sobre propiedad e incentivos de insiders, asignación de capital y composición del board?
-9. ¿Cuál es el recuento de acciones comparable para medir dilución y evolución de las recompras o emisiones?
-10. ¿Qué cambios regulatorios, fiscales o judiciales podrían afectar materialmente las categorías y geografías relevantes?
-11. ¿Se sostienen las tendencias de ingresos y FCF en períodos anuales comparables y con datos de fuente primaria?
+1. ¿Cuál es la penetración, cuota, volumen y rentabilidad de los productos sin humo por categoría y geografía?
+2. ¿En qué medida las ventas y los márgenes de esos productos compensan la presión sobre los cigarrillos combustibles?
+3. ¿Cuáles son los retornos sobre capital por segmento y la reinversión necesaria para sostener el crecimiento?
+4. ¿Qué período, fórmula y fuentes respaldan las métricas de crecimiento de ingresos, margen operativo y ROIC reportadas por AOIF?
+5. ¿Cuál es la trayectoria comparable de FCF, flujo de caja operativo e inversiones de capital, y qué explica la diferencia entre FY 2025 y TTM al 30-09-2026?
+6. ¿Cuáles son los vencimientos, costos y coberturas de deuda, y cómo evolucionan las obligaciones financieras?
+7. ¿Qué datos respaldan las evaluaciones de calidad del management, asignación de capital y alineamiento de insiders? ¿Qué composición y estructura de independencia tiene el board?
+8. ¿Cuál es la base temporal y metodológica de los múltiplos reportados por AOIF, y cuál es el rango completo de objetivos de analistas citado por DDD?
+9. ¿Qué hitos regulatorios, comerciales o de guía corporativa tienen fecha definida y podrían cambiar materialmente la tesis?
 
-**Prioridad de investigación:** obtener datos por categoría y geografía, reconciliar las métricas de caja y deuda y verificar los períodos y fuentes de las cifras antes de emitir una conclusión de valoración o recomendación.
+**Clasificación actual:** `RESEARCH_REQUIRED`. La calificación de calidad operativa se considera incompleta por falta de evidencia desglosada sobre penetración, cuota, rentabilidad por categoría y geografía, retornos sobre capital y reinversión. La recomendación del AOIF queda pendiente de decisión del board.
 
 ---
 

@@ -1,136 +1,190 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ventas orgánicas del ejercicio fiscal 2027 es inferior
-      a 2,0%.
+  - condition: Crecimiento de ventas orgánicas inferior a 3,0% en el ejercicio fiscal
+      2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El volumen orgánico acumulado del ejercicio fiscal 2027 es negativo.
+  - condition: Contribución de volumen nula o negativa en el ejercicio fiscal 2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ventas orgánicas del ejercicio fiscal 2027 es inferior a 2,0%.
-  - El volumen orgánico acumulado del ejercicio fiscal 2027 es negativo.
+  - Crecimiento de ventas orgánicas inferior a 3,0% en el ejercicio fiscal 2028.
+  - Contribución de volumen nula o negativa en el ejercicio fiscal 2028.
   horizon: medio
   id: H1-OPP-MB-PG
   opportunity_id: OPP-MB-PG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
+    deadline: '2028-08-31'
     expected: 3.0
     met: null
-    metric: Crecimiento de ventas orgánicas en el ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal que termina el 2027-06-30, las ventas orgánicas
-      crecerán al menos 3,0% frente al ejercicio fiscal 2026 y el volumen orgánico
-      no será negativo.
-    unit: '% interanual como mínimo'
-  priority: important
+    metric: crecimiento de ventas orgánicas en el ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal 2028, las ventas orgánicas crecerán al menos
+      3,0% interanual y el volumen contribuirá positivamente al crecimiento orgánico.
+    unit: porcentaje interanual mínimo
+  priority: critical
   probability: 0.5
-  rationale: La tesis plantea que la cartera de marcas y la escala de distribución
-    pueden sostener la demanda. El paquete disponible no cuantifica penetración ni
-    crecimiento futuro, por lo que el crecimiento orgánico y sus componentes deben
-    verificarse en los resultados publicados.
-  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos publicados
-    antes del 2027-06-30 muestran volumen orgánico negativo, o si PG reduce su previsión
-    de crecimiento orgánico para el ejercicio fiscal 2027 por debajo de 2,0%.
+  rationale: La compra recurrente de productos de consumo y la diversidad de marcas
+    y segmentos podrían sostener la demanda. La hipótesis requiere comprobar que la
+    contribución de volumen no se debilite; el contexto disponible no aporta cifras
+    para confirmar la tendencia actual.
+  review_trigger: Dejar de creerla si los resultados publicados del ejercicio fiscal
+    2028 muestran ventas orgánicas inferiores a 3,0% o volumen no positivo.
   secondary_hypotheses: []
-  statement: PG mantendrá crecimiento orgánico de ventas durante el ejercicio fiscal
-    2027, apoyado en la capacidad de sus marcas y su escala para sostener precios
-    y volumen.
+  statement: PG mantendrá crecimiento orgánico de ventas positivo y respaldado por
+    volumen, en lugar de depender exclusivamente de aumentos de precios.
   status: ACTIVE
   ticker: PG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF del ejercicio fiscal 2027 crece menos de 2,0% interanual.
+  - condition: Conversión de flujo de caja libre inferior al 90% de la utilidad neta
+      en el ejercicio fiscal 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF del ejercicio fiscal 2027 es inferior al del ejercicio fiscal
-      2026.
+  - condition: La conversión supera el umbral solo por una reducción extraordinaria
+      del gasto de capital que no sea sostenible según la información publicada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF del ejercicio fiscal 2027 crece menos de 2,0% interanual.
-  - El FCF del ejercicio fiscal 2027 es inferior al del ejercicio fiscal 2026.
+  - Conversión de flujo de caja libre inferior al 90% de la utilidad neta en el ejercicio
+    fiscal 2028.
+  - La conversión supera el umbral solo por una reducción extraordinaria del gasto
+    de capital que no sea sostenible según la información publicada.
   horizon: medio
   id: H2-OPP-MB-PG
   opportunity_id: OPP-MB-PG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 5.0
+    deadline: '2028-08-31'
+    expected: 90.0
     met: null
-    metric: Crecimiento interanual del FCF del ejercicio fiscal 2027
-    prediction: El flujo de caja libre del ejercicio fiscal que termina el 2027-06-30,
-      definido como flujo de caja operativo menos inversiones de capital, será al
-      menos 5,0% superior al del ejercicio fiscal 2026.
-    unit: '% como mínimo'
+    metric: flujo de caja libre dividido por utilidad neta atribuible a PG
+    prediction: En el ejercicio fiscal 2028, el flujo de caja libre será al menos
+      el 90% de la utilidad neta atribuible a PG.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: La evidencia disponible señala crecimiento moderado del FCF TTM, pero
-    no permite determinar si es sostenible. Si las ventas se mantienen y la disciplina
-    operativa limita el consumo de efectivo, el FCF debería crecer frente al ejercicio
-    fiscal 2026; la comparación anual permitirá comprobarlo.
-  review_trigger: Dejar de creerla si PG reduce su previsión de FCF para el ejercicio
-    fiscal 2027 por debajo del FCF reportado en el ejercicio fiscal 2026, o si dos
-    informes trimestrales consecutivos muestran una caída interanual del FCF acumulado.
+  rationale: La generación de flujo de caja libre es central para la tesis de inversión,
+    pero el contexto no incluye cifras de conversión ni de inversión incremental.
+    La hipótesis evalúa directamente si los beneficios se traducen en caja después
+    del gasto de capital.
+  review_trigger: Dejar de creerla cuando los resultados del ejercicio fiscal 2028
+    indiquen conversión inferior al 90%, o expliquen que el cumplimiento depende de
+    un recorte de inversión no sostenible.
   secondary_hypotheses:
   - H1-OPP-MB-PG
-  statement: PG convertirá el crecimiento de ventas en mayor flujo de caja libre durante
-    el ejercicio fiscal 2027.
+  statement: PG convertirá una proporción elevada de sus beneficios contables en flujo
+    de caja libre, sosteniendo la capacidad de financiar retornos al accionista y
+    necesidades del negocio.
   status: ACTIVE
   ticker: PG
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de PG no supera la de XLP en el periodo.
+  - condition: El múltiplo precio/utilidad de los próximos doce meses de PG es inferior
+      a 1,10 veces la mediana del grupo comparable en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de PG queda al menos 3 puntos porcentuales por
-      debajo de la de XLP.
+  - condition: No puede calcularse una comparación homogénea por falta de estimaciones
+      de utilidad o por cambios no documentados en la composición del grupo comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de PG no supera la de XLP en el periodo.
-  - La rentabilidad total de PG queda al menos 3 puntos porcentuales por debajo de
-    la de XLP.
-  horizon: medio
+  - El múltiplo precio/utilidad de los próximos doce meses de PG es inferior a 1,10
+    veces la mediana del grupo comparable en la fecha objetivo.
+  - No puede calcularse una comparación homogénea por falta de estimaciones de utilidad
+    o por cambios no documentados en la composición del grupo comparable.
+  horizon: corto
   id: H3-OPP-MB-PG
   opportunity_id: OPP-MB-PG
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 3.0
+    deadline: '2027-12-31'
+    expected: 1.1
     met: null
-    metric: Rentabilidad total de PG menos rentabilidad total de XLP
-    prediction: Desde el cierre del 2026-12-02 hasta el cierre del 2027-12-02, la
-      rentabilidad total de PG, con dividendos reinvertidos, superará la rentabilidad
-      total de XLP en al menos 3 puntos porcentuales.
-    unit: puntos porcentuales en 12 meses como mínimo
-  priority: informational
+    metric: múltiplo precio/utilidad de próximos doce meses de PG dividido por la
+      mediana comparable
+    prediction: Al 31 de diciembre de 2027, el múltiplo precio/utilidad de los próximos
+      doce meses de PG será al menos 1,10 veces la mediana del mismo múltiplo de un
+      grupo comparable de empresas de productos de consumo básico, definido antes
+      del cálculo.
+    unit: veces como mínimo
+  priority: important
   probability: 0.5
-  rationale: 'Si la capacidad de las marcas y la generación de caja se mantienen,
-    la acción podría atraer demanda relativa frente a una referencia sectorial defensiva.
-    Esta hipótesis no presupone que la valoración actual sea atractiva: contrasta
-    directamente el desempeño de mercado de PG con el de XLP.'
-  review_trigger: Dejar de creerla si, antes del 2027-12-02, la rentabilidad total
-    acumulada de PG queda 8 puntos porcentuales o más por debajo de la de XLP, medida
-    desde el cierre del 2026-12-02.
+  rationale: Una cartera de productos de compra recurrente y marcas globales puede
+    ser valorada con una prima frente a empresas menos percibidas como estables. Sin
+    datos de cotización ni múltiplos comparables en el contexto, esta hipótesis se
+    plantea como una prueba futura de valoración relativa, no como una afirmación
+    sobre la prima actual.
+  review_trigger: Dejar de creerla al cierre del 31 de diciembre de 2027 si la prima
+    frente a la mediana comparable es inferior al 10%; revisar antes si se deteriora
+    materialmente la guía de ventas o márgenes.
   secondary_hypotheses:
   - H1-OPP-MB-PG
   - H2-OPP-MB-PG
-  statement: La acción de PG ofrecerá una rentabilidad total superior a la del ETF
-    Consumer Staples Select Sector SPDR (XLP) durante los 12 meses posteriores a la
-    fecha de corte.
+  - H4-OPP-MB-PG
+  statement: La valoración de PG conservará una prima frente a compañías comparables
+    de productos de consumo básico si los inversores siguen asignando valor a la estabilidad
+    percibida de su negocio y sus flujos de caja.
+  status: ACTIVE
+  ticker: PG
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen operativo básico del ejercicio fiscal 2028 queda más de 100
+      puntos básicos por debajo del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de reportar una métrica comparable y no publica una
+      conciliación que permita reconstruirla.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen operativo básico del ejercicio fiscal 2028 queda más de 100 puntos básicos
+    por debajo del ejercicio fiscal 2027.
+  - La empresa deja de reportar una métrica comparable y no publica una conciliación
+    que permita reconstruirla.
+  horizon: medio
+  id: H4-OPP-MB-PG
+  opportunity_id: OPP-MB-PG
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-08-31'
+    expected: -100.0
+    met: null
+    metric: variación interanual del margen operativo básico
+    prediction: El margen operativo básico del ejercicio fiscal 2028 no caerá más
+      de 100 puntos básicos frente al margen operativo básico del ejercicio fiscal
+      2027.
+    unit: puntos básicos como caída máxima
+  priority: critical
+  probability: 0.5
+  rationale: 'La estabilidad de márgenes es una condición central de la tesis: una
+    caída persistente podría reducir la generación de caja y debilitar la justificación
+    de una valoración elevada. El contexto no proporciona un nivel de margen de referencia,
+    por lo que la prueba compara el ejercicio fiscal 2028 con el ejercicio fiscal
+    2027 reportado.'
+  review_trigger: Dejar de creerla cuando los resultados del ejercicio fiscal 2028
+    confirmen una caída superior a 100 puntos básicos frente al ejercicio fiscal 2027,
+    usando la misma definición de margen.
+  secondary_hypotheses:
+  - H1-OPP-MB-PG
+  statement: PG limitará el deterioro de su margen operativo básico, mostrando que
+    el crecimiento de caja no depende de sacrificar rentabilidad operativa.
   status: ACTIVE
   ticker: PG
   version: 1

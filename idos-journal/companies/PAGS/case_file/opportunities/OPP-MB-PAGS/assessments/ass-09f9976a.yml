@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se valida un error de valoración: el rango de analistas es evidencia
+  de expectativas observadas, no una valoración intrínseca, y el precio observado
+  es posterior a la fecha del precio objetivo de la acción.'
+- 'Thesis: PagSeguro ofrece soluciones de pagos y servicios financieros digitales
+  a consumidores, emprendedores y empresas pequeñas y medianas, según el resumen financiero
+  sin fecha de período. La evidencia disp'
+generated_at: '2026-12-31T21:28:12.864855-03:00'
+id: ass-09f9976a
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, Financials y Statistics; período reportado al 2026-09-30.
+  riesgo: La evidencia de FCF combina cifras con unidades y períodos no reconciliados;
+    no es posible verificar conversión de beneficios ni crecimiento comparable.
+- fuente: StockAnalysis, Statistics; TTM terminado el 2026-09-30.
+  riesgo: La métrica de cobertura de intereses reportada es 0x, pero no se aportan
+    EBIT e interés como inputs reconciliables para verificarla.
+- fuente: StockAnalysis, Financials; ejercicios FY 2022–FY 2025 y período actual al
+    2026-09-30.
+  riesgo: La serie de efectivo, deuda y caja neta presenta variaciones entre ejercicios;
+    el paquete no explica sus componentes ni permite reconciliar unidades con EBITDA.
+- fuente: Yahoo Finance, historial de PAGS; período 2025-10-23/2026-10-23.
+  riesgo: La volatilidad de precio a 90 días fue 48.3103% al 2026-10-23; es una medida
+    de mercado, no de riesgo fundamental.
+score: 66.01
+status: COMPLETED
+version: '3.0'

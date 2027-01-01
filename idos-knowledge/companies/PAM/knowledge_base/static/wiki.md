@@ -1,137 +1,127 @@
 ## 1. Visión General de la Compañía
 
-Pampa Energía S.A. (PAM) es una compañía energética integrada con operaciones en Argentina. Sus actividades incluyen exploración y producción de petróleo y gas, generación eléctrica térmica, hidroeléctrica y eólica, petroquímica y participación en infraestructura vinculada al sector energético.
+Pampa Energía S.A. (PAM) es una compañía energética integrada con operaciones en Argentina. Sus actividades abarcan generación de electricidad, exploración y producción de petróleo y gas, y petroquímica. La cadena de valor descrita en la investigación incluye también procesamiento y transporte de hidrocarburos.
 
-La empresa participa en distintas etapas de la cadena de valor: desde la producción de hidrocarburos y la generación de electricidad hasta la fabricación de productos petroquímicos. La información disponible menciona una capacidad instalada de generación de **5.472 MW**; no especifica la fecha de referencia de esa cifra.
+La compañía genera electricidad mediante centrales térmicas, hidroeléctricas y parques eólicos. Sus clientes y contrapartes incluyen empresas distribuidoras y otros participantes del sistema eléctrico, además de usuarios y compradores de energía en el mercado argentino.
 
-Sus clientes y contrapartes incluyen usuarios y distribuidores del sistema eléctrico, así como clientes industriales y comerciales. La actividad está expuesta a regulación y a condiciones macroeconómicas y de mercado propias de Argentina.
-
-**Estado de la evidencia:** la descripción del negocio está respaldada por los materiales de investigación proporcionados. No se incluyeron fuentes primarias ni enlaces para verificar independientemente los datos operativos.
+La información disponible no incluye un desglose verificable de ingresos, EBITDA, inversiones o flujo de caja libre (FCF) por segmento. Las cifras y observaciones financieras de esta entrada proceden de los resúmenes de investigación aportados; estos no contienen referencias a documentos fuente ni enlaces verificables.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Drivers de ingresos identificados**
+- Venta de electricidad generada por activos térmicos, hidroeléctricos y eólicos.
+- Producción y venta de petróleo y gas natural.
+- Actividades petroquímicas e infraestructura asociada, mencionadas en la descripción general, sin desglose financiero disponible.
 
-Los ingresos dependen de la actividad y los precios en sus negocios de generación eléctrica, petróleo y gas y petroquímica. Para evaluar qué segmentos explican el crecimiento, se necesitan datos comparables de producción, ventas, precios, utilización de activos e inversiones por segmento; no están incluidos en la información disponible.
+La integración entre actividades podría diversificar las fuentes de ingresos, pero la evidencia suministrada no permite medir cuánto contribuye cada segmento ni comprobar si la integración mejora los resultados consolidados.
 
-La compañía presenta integración entre negocios y una cartera de activos de generación y energía. Esto **podría** aportar diversificación y escala, pero los materiales no cuantifican el efecto de esas características sobre márgenes, resiliencia o retornos.
+**Posición competitiva y moat**
+- La evaluación AOIF describe a PAM como líder, con ventajas potenciales asociadas a sus activos, integración vertical, experiencia operativa y escala.
+- La amplitud del moat se califica como **estrecha**. La evaluación no presenta evidencia cuantitativa suficiente para verificar la durabilidad de esas ventajas.
+- La industria es intensiva en capital y está expuesta a regulación, tarifas, precios de energía e hidrocarburos y condiciones macroeconómicas.
 
-### Posición competitiva y moat
-
-La evaluación AOIF caracteriza a PAM como un líder competitivo con un moat estrecho, asociado a la integración de activos y a infraestructura de gran escala. Son evaluaciones cualitativas, no acompañadas de métricas comparativas de participación de mercado, costos o retornos que permitan verificarlas.
-
-La industria es intensiva en capital y está expuesta a ciclos de precios de hidrocarburos, demanda eléctrica, disponibilidad de activos y regulación. La integración no elimina esos riesgos.
-
-**Compañías relacionadas:** los materiales disponibles no identifican competidores directos ni permiten establecer comparaciones verificables con las compañías sectoriales enumeradas en la wiki existente.
+No se proporcionó una lista verificable de competidores directos. Las compañías del listado sectorial disponible no se incorporan como pares operativos porque la información aportada no confirma comparabilidad con PAM.
 
 ## 3. Perfil Financiero
 
-| Métrica | Dato reportado | Fecha o período | Observaciones |
+Las cifras siguientes se reproducen tal como aparecen en los inputs. **No se especifican unidades monetarias** para los valores de ingresos, deuda, FCF y utilidad neta; por tanto, no deben interpretarse como cifras en una moneda concreta. Los períodos TTM y FY no son equivalentes.
+
+| Métrica | Valor reportado | Período / fecha | Limitación |
 |---|---:|---|---|
-| Ingresos | 1.998 | FY 2025 | Moneda y escala no especificadas en el material recibido. |
-| Ingresos | 2.616 | TTM terminado el 2026-09-30 | No es directamente comparable con FY 2025 por diferencia de período. |
-| Crecimiento de ingresos | 35,83% | Período no aclarado | Valor informado en AOIF; no se proporcionan serie, fórmula aplicada ni período comparable. |
-| Margen operativo | 18,03% | Período no aclarado | Valor informado en AOIF; no se adjunta fuente ni conciliación. |
-| ROIC | 4,85% | Período no aclarado | Valor informado en AOIF; faltan definición, período y metodología. |
-| FCF | Negativo | FY 2023, FY 2024, FY 2025 y TTM al 2026-09-30 | No se incluyen importes ni conciliación entre flujo operativo e inversiones. |
-| Deuda total | 1.928 | FY 2025 | Moneda y escala no especificadas. |
-| Deuda total | 2.788 | Al 2026-09-30 | Aumento frente al dato de FY 2025 reportado; no se incluye deuda neta ni vencimientos. |
-| Current ratio | 2,79 | Al 2026-09-30 | Reportado por StockAnalysis; no está por debajo del umbral de 0,5 usado en el análisis. |
-| P/E | 5,39 | Sin fecha detallada en AOIF | Valor informado; base de cálculo no especificada. |
-| EV/EBITDA | 5,54 | Sin fecha detallada en AOIF | Valor informado; moneda, fecha y componentes del EV no especificados. |
-| FCF yield | 0 | Sin fecha detallada en AOIF | Valor reportado; no se proporciona cálculo. |
+| Ingresos | 2.616,0 | TTM al 30-09-2026 | Unidad no especificada |
+| Ingresos | 1.998,0 | FY 2025 | Unidad no especificada; período no comparable directamente con TTM |
+| FCF | -863,0 | TTM al 30-09-2026 | Unidad no especificada; metodología no detallada |
+| Utilidad neta | 676,0 | TTM al 30-09-2026 | Unidad no especificada |
+| Deuda total | 2.788,0 | Al 30-09-2026 | Unidad no especificada |
+| Deuda total | 1.928,0 | FY 2025 | Unidad no especificada; base temporal distinta |
+| Current ratio | 2,79 | Al 30-09-2026 | Superior al umbral de alerta configurado de 0,5 |
+| Crecimiento de ingresos | 35,83% | Período no especificado en AOIF | No se aporta definición ni base de cálculo |
+| Margen operativo | 18,03% | Período no especificado en AOIF | No se aporta definición ni base de cálculo |
+| ROIC | 4,85% | Período no especificado en AOIF | No se aporta definición ni base de cálculo |
+| EV/EBITDA | 5,94x | Período no especificado en AOIF | Inputs y fecha de cálculo no detallados |
+| P/E | 6,11x | Período no especificado en AOIF | Inputs y fecha de cálculo no detallados |
+| FCF yield | 0% | Período no especificado en AOIF | No conciliado con el FCF TTM negativo reportado por DDD |
 
-**Fuente identificada para el current ratio:** [StockAnalysis, estadísticas de PAM](https://stockanalysis.com/stocks/PAM/statistics/), dato citado con fecha 2026-09-30.
+**Lectura financiera:** DDD informa FCF TTM negativo pese a utilidad neta positiva y un aumento de deuda entre FY 2025 y septiembre de 2026. La comparación de deuda requiere confirmar que ambas observaciones usan la misma moneda, definición y base contable. AOIF califica la tendencia como estable, pero señala que faltan datos detallados de flujo de caja, inversión y capital de trabajo para evaluar la conversión a caja de manera independiente.
 
-Los demás valores de la tabla proceden de los materiales DDD/AOIF suministrados; no se proporcionaron enlaces ni detalles suficientes para verificar sus unidades o metodología. Por esa limitación, no deben combinarse como si compartieran necesariamente moneda, escala o período.
-
-El análisis DDD no pudo calcular el CAGR de ingresos a tres años por falta de períodos comparables y tampoco pudo calcular crecimiento de FCF: la serie citada presenta FCF negativo en los períodos disponibles. La deuda total reportada aumentó, pero sin una base comparable de EBITDA, deuda neta y unidades no es posible evaluar con rigor su carga relativa.
+No se pudo calcular un crecimiento compuesto de ingresos a tres años: el indicador se marcó como no disponible por falta de referencias explícitas a los datos de entrada. Tampoco se calculó crecimiento del FCF, pues no hay dos períodos comparables y positivos.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible es insuficiente para evaluar la calidad del equipo directivo, su historial de asignación de capital, la remuneración, la propiedad de insiders o la composición del consejo de administración.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No se incluyen nombres, historial de desempeño, estructura de remuneración ni evidencia que permita corroborar esas evaluaciones.
 
-AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El propio análisis señala que faltan datos sobre desempeño directivo, incentivos y propiedad. Estas calificaciones deben considerarse provisionales y no verificadas.
+La información disponible no especifica:
+- Porcentaje de propiedad de insiders ni transacciones recientes.
+- Composición, independencia, experiencia o comités del directorio.
+- Métricas de compensación ejecutiva o vinculación con creación de valor.
+- Historial detallado de decisiones de inversión y retornos sobre capital incremental.
 
-Para completar esta sección se requieren, entre otros elementos, composición e independencia del consejo, estructura de remuneración, tenencia accionaria de ejecutivos y directores, y resultados de inversiones o desinversiones relevantes.
+Estas dimensiones requieren revisión de documentación corporativa y financiera antes de extraer conclusiones sobre gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis por validar
+**Caso potencialmente alcista, sujeto a validación:**
+- La combinación de generación eléctrica, hidrocarburos, petroquímica e infraestructura ofrece exposición a varias actividades energéticas. La posible diversificación es una hipótesis, no un efecto demostrado con los datos disponibles.
+- El resumen DDD reporta ingresos de 2.616,0 para TTM al 30-09-2026, frente a 1.998,0 para FY 2025. Son períodos distintos, por lo que la diferencia no constituye por sí sola una tasa de crecimiento comparable.
+- AOIF identifica escala, activos e integración vertical como fuentes potenciales de ventaja competitiva y describe la posición como líder, aunque califica el moat como estrecho.
+- AOIF reporta múltiplos de 5,94x EV/EBITDA y 6,11x P/E. Sin fechas, definiciones e inputs verificables, esos múltiplos no bastan para concluir que la acción está infravalorada.
+- El consenso de analistas reportado al 31-12-2026 tiene media y mediana de USD 117,55 y un rango de USD 90 a USD 165. La divergencia entre cotización y objetivos, cuya cotización no se especifica en el input, refleja expectativas distintas; no demuestra por sí sola un error de valoración.
 
-- **Integración energética:** PAM opera en generación, hidrocarburos y petroquímica. La diversificación de actividades podría moderar la dependencia de un único negocio, aunque no se dispone de datos segmentados para confirmar ese efecto.
-- **Crecimiento reportado de ingresos:** los ingresos TTM al 2026-09-30 fueron reportados en 2.616 frente a 1.998 en FY 2025. La comparación no permite inferir por sí sola una tasa de crecimiento porque los períodos no son equivalentes.
-- **Activos de generación y escala operativa:** la capacidad instalada informada de 5.472 MW ofrece una base para la actividad eléctrica. La contribución económica de esa capacidad requiere datos de utilización, producción, precios e inversiones.
-- **Posible mejora de la lectura financiera:** una recuperación sostenida del FCF y estabilización de la deuda podrían fortalecer el caso de inversión. Esto es una condición potencial, no un resultado demostrado.
-
-El material clasifica la oportunidad como **«Investigación requerida; perfil multibaggers»**, con discovery score de **72,45** al 2026-10-23. Esa clasificación no constituye evidencia de potencial de rendimiento ni una recomendación de inversión. El score general reportado es **52**.
-
-No puede afirmarse que exista un error de valoración comprobado: los objetivos de analistas son referencias de mercado y no incluyen, en el material recibido, sus supuestos de valoración.
+**Estado de la tesis:** investigación requerida; evidencia mixta. La puntuación general DDD es 58, pero el input no especifica la escala ni la metodología, por lo que no se interpreta como una señal independiente de inversión.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+- **Conversión a caja:** el FCF reportado fue -863,0 para TTM al 30-09-2026, mientras la utilidad neta fue 676,0. Sin conciliación de capital de trabajo, inversión y otros componentes, no se puede establecer la causa ni la persistencia.
+- **Apalancamiento:** la deuda total reportada pasó de 1.928,0 en FY 2025 a 2.788,0 al 30-09-2026. Las unidades y bases de comparación no están documentadas en los inputs.
+- **Regulación y políticas energéticas:** AOIF asigna impacto alto y probabilidad alta al riesgo de cambios en tarifas, concesiones, regulación y políticas energéticas en Argentina.
+- **Riesgo macroeconómico y financiación:** AOIF asigna impacto alto y probabilidad alta a la volatilidad macroeconómica, inflación, tipo de cambio y acceso al financiamiento.
+- **Intensidad de capital:** la industria requiere inversiones relevantes; no se aportan cifras de inversión ni retornos sobre capital incremental.
+- **Valoración:** los objetivos de analistas son anclas de consenso, no una estimación independiente de valor intrínseco. AOIF indica que el valor intrínseco no puede estimarse con rigor a partir de la información disponible y califica el margen de seguridad como insuficiente.
+- **Dilución:** no evaluable; falta una observación comparable de acciones del período anterior.
 
-- **Conversión a caja:** el FCF reportado fue negativo en FY 2023, FY 2024, FY 2025 y TTM al 2026-09-30. Sin descomposición de inversiones y flujo operativo, no se puede determinar si el déficit responde a inversión temporal, debilidad operativa u otros factores.
-- **Aumento de deuda:** la deuda total reportada pasó de 1.928 en FY 2025 a 2.788 al 2026-09-30. La falta de unidades compatibles, deuda neta, vencimientos y EBITDA impide medir con precisión la carga financiera.
-- **Riesgo regulatorio:** AOIF identifica como riesgo de alto impacto y alta probabilidad posibles cambios en tarifas, concesiones, precios regulados o condiciones de acceso a los mercados energéticos.
-- **Riesgo macroeconómico:** AOIF también señala exposición a volatilidad macroeconómica, inflación, devaluación, restricciones de capital y deterioro de las condiciones de financiamiento.
-- **Riesgo de intensidad de capital y ciclo:** la inversión requerida en activos y la exposición a precios de hidrocarburos, demanda eléctrica y disponibilidad operativa pueden afectar retornos y caja.
-- **Riesgo de interpretación de métricas:** las cifras financieras recibidas no especifican consistentemente moneda, escala, período y fuente. Las comparaciones derivadas pueden ser erróneas.
-
-### Triggers de falsación
-
-1. Los ingresos comparables dejan de crecer o revierten la tendencia observada una vez que se disponga de períodos homogéneos.
-2. El FCF permanece negativo sin evidencia de mejora que permita financiar reinversiones y atender obligaciones.
-3. La deuda continúa aumentando y no aparece evidencia de estabilización o de capacidad adecuada de servicio.
-4. Los resultados por segmento muestran que la capacidad instalada y la integración no se traducen en retornos adecuados sobre el capital.
+**Falsadores de la tesis**
+1. La tesis de crecimiento se debilitaría si los ingresos comparables dejan de crecer o si el crecimiento no se traduce en generación de caja y retornos adecuados.
+2. La tesis de resiliencia financiera se debilitaría si el FCF continúa negativo y la deuda sigue aumentando en períodos comparables.
+3. La tesis de ventaja competitiva perdería respaldo si no se confirma que los activos, la integración y la posición en el mercado generan retornos sostenibles sobre el capital.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador o hito | Fecha esperada | Impacto potencial | Qué verificar |
+| Catalizador o hito | Fecha esperada | Impacto potencial | Evidencia disponible |
 |---|---|---|---|
-| Publicación de resultados de un período comparable | No especificada | Podría confirmar o refutar la tendencia de ingresos | Ingresos, márgenes, producción y contribución por segmento en períodos homogéneos. |
-| Evidencia de mejora del FCF | No especificada | Podría reducir la preocupación por conversión a caja y necesidades de financiamiento | Flujo operativo, inversiones, adquisiciones y distribución de efectivo. |
-| Estabilización o reducción de deuda | No especificada | Podría mejorar la evaluación del riesgo financiero | Deuda bruta y neta, moneda, vencimientos y conciliación con EBITDA y caja. |
-| Evolución de los negocios de generación, hidrocarburos y petroquímica | No especificada | Podría confirmar el valor económico de la integración | Utilización, producción, precios, inversiones y retornos por segmento. |
+| Próximos resultados financieros comparables | Sin fecha especificada | Permitirían evaluar si los ingresos mantienen una trayectoria de crecimiento y aclarar la contribución de cada segmento | DDD identifica la evolución de ingresos como catalizador; no aporta calendario |
+| Evolución del FCF y la deuda | Próximos reportes; fecha no especificada | Una mejora sostenida del FCF y estabilización de la deuda apoyarían la tesis de resiliencia; lo contrario la debilitaría | DDD señala ambos indicadores como focos de seguimiento |
+| Consenso de analistas | Dato al 31-12-2026; actualización futura no especificada | Cambios en objetivos podrían reflejar revisiones de expectativas, pero no prueban por sí mismos un cambio en el valor intrínseco | Media y mediana reportadas: USD 117,55; rango: USD 90–165 |
 
-Los materiales no proporcionan fechas de eventos corporativos concretos ni resultados futuros confirmados. Por lo tanto, estos puntos son hitos de seguimiento, no catalizadores calendarizados.
+No hay fechas corporativas, regulatorias, de proyectos ni de resultados confirmadas en los inputs.
 
 ## 8. Marco de Valoración
 
-No es posible estimar un valor intrínseco independiente con la información recibida. AOIF también concluye que faltan flujo de caja normalizado, deuda neta y otros datos necesarios.
+La información disponible no permite producir una estimación robusta de valor intrínseco ni concluir que exista una oportunidad de valoración. El análisis debería priorizar:
 
-### Enfoque apropiado para una investigación posterior
+1. **Valoración por segmentos:** estimar generación eléctrica, hidrocarburos, petroquímica e infraestructura con resultados e inversión comparables.
+2. **Flujo de caja descontado:** utilizar FCF normalizado y explícito, separando inversión de mantenimiento y de crecimiento; incorporar un costo de capital y escenarios coherentes con riesgos regulatorios y macroeconómicos.
+3. **Retornos sobre capital:** contrastar ROIC con costo de capital y evaluar los retornos de las inversiones incrementales.
+4. **Múltiplos comparables:** validar período, moneda, definición de EBITDA, deuda neta y estructura de capital antes de usar EV/EBITDA o P/E.
 
-- **Suma de partes:** estimar por separado generación eléctrica, petróleo y gas, y petroquímica, con supuestos de producción, precios, utilización, márgenes e inversión para cada segmento.
-- **Flujos de caja descontados:** utilizar flujo de caja normalizado y escenarios de inversión, capital de trabajo, impuestos y costo de capital. La serie de FCF disponible es negativa y no está cuantificada, por lo que hoy no sustenta una estimación fiable.
-- **Múltiplos comparables:** considerar P/E y EV/EBITDA solo después de verificar fecha, moneda, escala, deuda neta y definición de EBITDA, además de seleccionar comparables pertinentes.
+**Datos de valoración reportados por AOIF:** EV/EBITDA de 5,94x, P/E de 6,11x, FCF yield de 0% y margen de seguridad “insuficiente”. No se proporcionan inputs ni fechas suficientes para verificar o conciliar estas métricas; en particular, el FCF yield reportado no está conciliado con el FCF TTM negativo de DDD.
 
-### Referencias de mercado y escenarios recibidos
-
-| Referencia | Precio por acción | Fecha / horizonte | Interpretación |
-|---|---:|---|---|
-| Cotización observada | USD 78,36 | 2026-10-23 | Precio observado en el material DDD. |
-| Objetivo medio de analistas | USD 118 | Reportado al 2026-12-02 | Referencia de consenso; no equivale a valor intrínseco. |
-| Escenario bajista | USD 92 | Horizonte 2027-12-02 | Ancla baja del rango de objetivos de analistas, no valoración propia. |
-| Escenario alcista | USD 165 | Horizonte 2027-12-02 | Ancla alta del rango de objetivos de analistas, no valoración propia. |
-
-AOIF reporta P/E de **5,39**, EV/EBITDA de **5,54**, FCF yield de **0** y margen de seguridad **insuficiente**. No se aportan fecha detallada, supuestos ni metodología de cálculo para validar esos indicadores. Los objetivos y escenarios de analistas no deben interpretarse como estimaciones independientes del valor justo.
+**Escenarios disponibles:** DDD reporta, al 31-12-2026 y con horizonte al 31-12-2027, un escenario bajista de USD 90 y uno alcista de USD 165, anclados respectivamente en los extremos bajo y alto del rango de analistas. No son estimaciones independientes de valor intrínseco ni incluyen supuestos financieros detallados.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los flujos de caja, inversiones y retornos sobre capital por segmento en períodos comparables?
-2. ¿Qué moneda y escala utiliza cada serie financiera, y cómo se reconcilia con las estadísticas publicadas?
-3. ¿Qué explica el FCF negativo en FY 2023–FY 2025 y en el TTM al 2026-09-30? ¿Qué parte corresponde a inversión de crecimiento, mantenimiento u otros conceptos?
-4. ¿Cuál es la evolución de la deuda neta, sus monedas, tasas, vencimientos y compromisos de servicio?
-5. ¿Qué período y metodología sustentan el crecimiento de ingresos del 35,83%, el margen operativo del 18,03% y el ROIC del 4,85%?
-6. ¿Cómo se distribuyen los ingresos, EBITDA, inversiones y necesidades de capital entre generación, petróleo y gas, y petroquímica?
-7. ¿Cuál es la utilización efectiva de los 5.472 MW de capacidad instalada y qué retornos generan los activos eléctricos?
-8. ¿Qué riesgos regulatorios concretos afectan las tarifas, concesiones y condiciones de venta en cada segmento?
-9. ¿Cuáles son la composición e independencia del consejo, los incentivos ejecutivos y la participación accionaria de insiders?
-10. ¿Qué comparables son adecuados para valorar cada negocio y qué supuestos respaldan los objetivos de analistas de USD 92 a USD 165?
+- ¿Qué proporción de ingresos, EBITDA, inversión y FCF aporta cada segmento?
+- ¿Son comparables y están expresados en la misma moneda los datos de ingresos, deuda, FCF y utilidad neta?
+- ¿Qué explica el FCF negativo frente a utilidad neta positiva: inversión, capital de trabajo u otros factores?
+- ¿Cuál es el costo de capital de PAM y qué retornos obtiene sobre el capital incremental?
+- ¿La deuda aumentó sobre una base homogénea entre FY 2025 y el 30-09-2026? ¿Cómo se distribuye por moneda, vencimiento y costo?
+- ¿Cuál es la evolución de ingresos, márgenes, ROIC y FCF usando períodos financieros comparables?
+- ¿Qué sustenta la calificación de posición competitiva de “líder” y qué evidencia demuestra la durabilidad del moat?
+- ¿Qué historial tienen management y directorio en asignación de capital, inversiones y cumplimiento de objetivos?
+- ¿Cómo se calculan los múltiplos reportados y el FCF yield de 0%? ¿Qué cotización y fecha se utilizaron?
+- ¿Qué supuestos respaldan los objetivos de analistas y los escenarios de USD 90 y USD 165?
+- ¿Cuál es la evolución comparable del número de acciones y existe riesgo de dilución?
 
-**Conclusión de investigación:** la evidencia disponible permite describir un negocio energético integrado y señalar tensiones de FCF y deuda, pero no basta para establecer crecimiento comparable, retornos por segmento ni valor intrínseco. La tesis permanece sujeta a verificación financiera y operativa.
+**Agenda prioritaria:** obtener estados financieros comparables y desgloses por segmento; reconciliar deuda y flujo de caja; validar retornos sobre capital y supuestos de valoración; y documentar fuentes primarias para las cifras y evaluaciones citadas.
 
 ---
 

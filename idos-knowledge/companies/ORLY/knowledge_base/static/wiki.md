@@ -1,128 +1,115 @@
 ## 1. Visión General de la Compañía
 
-O’Reilly Automotive, Inc. (ORLY) es una minorista y distribuidora de repuestos, herramientas, suministros y accesorios para vehículos nacionales e importados. Atiende tanto a clientes particulares que realizan reparaciones por cuenta propia (DIY) como a talleres y otros clientes profesionales.
+O’Reilly Automotive, Inc. ([[ORLY]]) es una minorista y distribuidora de repuestos, herramientas, suministros y equipos para el mercado de posventa automotriz. Atiende a consumidores que reparan sus propios vehículos (DIY) y a talleres y otros proveedores profesionales de servicios (DIFM).
 
-La compañía opera en Estados Unidos, Puerto Rico, México y Canadá. Su modelo combina tiendas, compras a fabricantes y proveedores, gestión de inventario y una red de distribución para acercar productos a los clientes. La demanda está ligada al mantenimiento y la reparación del parque vehicular.
+Su modelo combina abastecimiento de fabricantes y proveedores, gestión de centros de distribución y una red de tiendas que mantiene inventario cerca de los clientes. Entre los productos descritos en la investigación se incluyen piezas nuevas y remanufacturadas, baterías, filtros, fluidos, lubricantes y limpiaparabrisas. La información disponible menciona Canadá y México como posibles mercados de expansión, pero no aporta datos de presencia actual ni planes fechados.
 
-Entre las compañías relacionadas por exposición a venta minorista, comercio electrónico, distribución o demanda del sector automotor figuran [[AMZN]], [[EBAY]], [[GM]] y [[HMC]]. La pertenencia a la lista de compañías del mismo sector proporcionada no implica que todas sean competidores directos de ORLY.
+La demanda del sector depende, entre otros factores, del tamaño y antigüedad del parque vehicular, el kilometraje y la decisión de reparar frente a reemplazar un vehículo.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Drivers de ingresos**
+- Venta de repuestos y productos de mantenimiento a clientes DIY y DIFM.
+- Disponibilidad local de inventario, amplitud de surtido y nivel de servicio.
+- Potencial expansión geográfica, sujeto a que se confirmen los planes y resultados en nuevos mercados.
 
-- Número de tiendas y expansión geográfica.
-- Ventas comparables y tráfico de clientes.
-- Demanda de repuestos y productos de mantenimiento por parte de clientes DIY y profesionales.
-- Disponibilidad y amplitud del inventario, junto con la capacidad de distribución.
+**Posición competitiva y moat**
+La evaluación AOIF caracteriza a ORLY como líder y atribuye un moat potencial a su escala, densidad de tiendas, disponibilidad de inventario, amplitud de surtido, relaciones con talleres y marcas propias. Estos factores podrían favorecer rapidez y conveniencia, aunque la evidencia recibida no cuantifica su contribución ni permite medir la sostenibilidad de la ventaja.
 
-La cadena de valor comprende la adquisición de productos a fabricantes y proveedores, la gestión de compras e inventario y la distribución mediante su red logística.
-
-### Moat y competencia
-
-La evaluación suministrada considera que ORLY tiene ventajas potenciales derivadas de la escala de compras, la amplitud del inventario, la distribución y la proximidad de sus tiendas. La misma evaluación clasifica el moat como **estrecho** y la posición competitiva como **líder**, pero no aporta evidencia cuantitativa que permita medir la durabilidad de esas ventajas o compararlas directamente con sus competidores.
-
-La dinámica competitiva incluye otros minoristas, distribuidores y plataformas de comercio electrónico. [[AMZN]] y [[EBAY]] son referencias relevantes para analizar la presión potencial del comercio electrónico, aunque la información disponible no establece que sean sustitutos completos de la oferta y el servicio de ORLY.
+Compite con cadenas tradicionales, distribuidores y plataformas de comercio electrónico. La presión de precios o la pérdida de participación frente a esas alternativas son riesgos identificados en la investigación. [[AMZN]] es relevante como competidor potencial en comercio electrónico; [[GM]] puede servir como referencia relacionada con el sector automotriz, aunque los materiales no detallan una relación competitiva directa.
 
 ## 3. Perfil Financiero
 
-Las métricas de AOIF se entregaron sin período, fecha de referencia ni definición detallada de la base de comparación. Los datos de StockAnalysis sí identifican algunas fechas, pero el paquete no incluye enlaces específicos para todas las cifras.
+Las cifras de esta tabla proceden de los outputs de investigación suministrados. No todas incluyen período, método de cálculo o fuente primaria, por lo que deben tratarse como datos reportados por dichos análisis y no como verificación independiente.
 
-| Métrica | Valor reportado | Fecha o período | Fuente / limitación |
-|---|---:|---|---|
-| Ingresos TTM | USD 18.988 millones | 2026-09-30 | StockAnalysis, estados financieros; la URL específica de esa cifra no se proporcionó |
-| Ingresos FY | USD 17.782 millones | FY 2025 | StockAnalysis, estados financieros; la URL específica de esa cifra no se proporcionó |
-| FCF reportado | USD 2.102 millones | TTM al 2026-09-30 | StockAnalysis, estados financieros; comparación con FY 2025 de distinta duración |
-| FCF reportado | USD 1.593 millones | FY 2025 | StockAnalysis, estados financieros |
-| Crecimiento de FCF reportado | 34,53% | TTM al 2026-09-30 | Dato reportado por la fuente; no se reconstruye su comparación subyacente |
-| Margen operativo | 19,57% | No especificado | AOIF; período y metodología no indicados |
-| ROIC | 36,38% | No especificado | AOIF; período y metodología no indicados |
-| Crecimiento de ingresos | 8,73% | No especificado | AOIF; período y base de comparación no indicados |
-| Ratio corriente | 0,77x | 2026-09-30 | StockAnalysis, [estadísticas de ORLY](https://stockanalysis.com/stocks/ORLY/statistics/); por encima del umbral configurado de 0,5x |
-| Net cash reportado | USD −10.032 millones | 2026-09-30 | StockAnalysis; el paquete no explica las causas ni las condiciones del endeudamiento |
-| Cobertura de intereses reportada | 0 | 2026-09-30 | StockAnalysis; definición y cálculo no especificados |
+| Métrica | Valor reportado | Estado y observaciones |
+|---|---:|---|
+| Crecimiento de ingresos | 8,73% | AOIF; no se especifican período ni metodología. |
+| CAGR de ingresos a 3 años | ~6,3% | Supuesto utilizado en DDD y en el escenario base; el ratio investigado figura como no disponible por falta de referencias explícitas a los inputs. |
+| Margen operativo | 19,57% | AOIF; sin serie histórica para confirmar tendencia o comparabilidad. |
+| ROIC | 36,38% | AOIF; sin serie histórica ni metodología detallada. |
+| Margen bruto | ~51,6% | DDD lo describe como estable; no se incluye aquí una serie que permita comprobarlo. |
+| Crecimiento de FCF | 34,53% | Reportado para TTM en DDD; no se aportan cifras subyacentes para validarlo. |
+| Conversión de FCF | No determinada | AOIF indica que faltan datos verificables de flujo operativo, capex y FCF. DDD también usa supuestos de conversión en escenarios, no mediciones confirmadas. |
+| Current ratio | 0,77 | Reportado por DDD; falta detalle de período y componentes. |
+| Deuda neta / EBITDA | 2,36x | Reportado por DDD; falta detalle de período y cálculo. |
+| Cobertura de intereses | 0 | DDD lo señala como riesgo; faltan el gasto por intereses y la metodología para validar el ratio. |
+| P/E | 27,22x | AOIF; fecha y precio de referencia no especificados. |
+| EV/EBITDA | 19,03x | AOIF; fecha y componentes no especificados. |
+| FCF yield | 0 | Dato de entrada de AOIF, pero su definición y período no están confirmados; no debe interpretarse como rendimiento económico. |
 
-El paquete también califica la tendencia financiera como **estable**, pero no aporta una serie suficiente para verificarla de forma independiente. La comparación de FCF entre TTM y FY no es homogénea por duración. Tampoco se proporcionan series de flujo de caja operativo, inversión de capital y capital de trabajo para evaluar la conversión de beneficios en caja.
+La calidad de conversión de beneficios en caja y la evolución de la estructura de capital siguen sin poder evaluarse con rigor. DDD destaca generación positiva de flujo de caja libre, mientras que AOIF señala que los datos necesarios para verificarla no están disponibles en su análisis.
 
-El dato de deuda neta sobre EBITDA no puede validarse frente al umbral de 4,0x, porque las unidades reportadas para net cash y EBITDA no están suficientemente claras. La cobertura de intereses de cero también requiere verificación antes de extraer conclusiones sobre solvencia.
+**Fuentes proporcionadas:** [Stock Analysis — Financials](https://stockanalysis.com/stocks/orly/financials/) y [Stock Analysis — Statistics](https://stockanalysis.com/stocks/ORLY/statistics/), ambas indicadas en DDD con fecha de consulta o referencia **2026-12-31**. DDD señala que no pudo calcular el CAGR de ingresos a tres años por falta de referencias explícitas a sus inputs. El crecimiento de FCF de 34,53% figura como reportado para TTM en la misma fuente de estados financieros. No se proporcionaron enlaces específicos para las cifras de AOIF.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación cualitativa de AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y la alineación de insiders como **moderada**. Estas valoraciones no vienen acompañadas de datos actuales sobre incentivos, remuneración, tenencia accionaria de insiders, recompras, dividendos, adquisiciones o composición del consejo.
+La evaluación AOIF califica la calidad del management como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. Es una evaluación provisional: el material no incluye datos sobre incentivos, tenencia accionaria, remuneración, adquisiciones, decisiones recientes de capital ni composición del consejo.
 
-Por tanto, son valoraciones preliminares, no conclusiones verificadas. No hay información suficiente para evaluar la independencia, experiencia o composición del board ni para comparar las prácticas de gobierno corporativo con otras compañías.
+No hay información suficiente para valorar de forma independiente el desempeño del liderazgo o el alineamiento entre dirección y accionistas. La dilución de acciones también aparece como pregunta abierta en DDD.
 
 ## 5. Tesis de Inversión
 
-**Tesis preliminar:** ORLY podría beneficiarse de su escala de compras y distribución, de una red de tiendas cercana a los clientes y de la demanda recurrente de mantenimiento y reparación de vehículos. El modelo atiende tanto al mercado DIY como al profesional, lo que diversifica los canales de demanda.
+**Caso alcista, condicionado a la verificación de los datos:**
 
-### Evidencia favorable disponible
+- ORLY atiende tanto a clientes DIY como a talleres profesionales, con una propuesta centrada en surtido, disponibilidad local e inventario próximo al cliente.
+- La escala y densidad de tiendas podrían respaldar disponibilidad y servicio frente a otros canales. La investigación considera que estos factores forman un moat potencial, pero no aporta métricas para cuantificarlo.
+- Los indicadores reportados por AOIF —ROIC de 36,38% y margen operativo de 19,57%— serían compatibles con una operación rentable si se confirman su período, definición y comparabilidad.
+- DDD reporta crecimiento de FCF de 34,53% para TTM y describe un margen bruto cercano a 51,6%. Ambos datos requieren validación con estados financieros y series históricas.
+- La expansión de tiendas en Canadá y México podría ampliar el mercado atendible, aunque el material no establece un calendario ni cifras de inversión o retorno.
 
-- Los ingresos TTM reportados aumentaron a USD 18.988 millones al 2026-09-30, frente a USD 17.782 millones en FY 2025. Las fechas y duraciones son distintas, por lo que la comparación indica contexto, no una tasa de crecimiento anual homogénea.
-- El FCF reportado fue de USD 2.102 millones en TTM al 2026-09-30, frente a USD 1.593 millones en FY 2025. La diferencia de duración impide interpretarlo como una comparación directa de crecimiento.
-- AOIF reporta un margen operativo de 19,57% y un ROIC de 36,38%, pero no especifica período, metodología o base de comparación.
-- La evaluación competitiva considera a ORLY un líder de la categoría, con un moat estrecho asociado potencialmente a escala, inventario, logística y proximidad de tiendas.
-
-La evidencia permite plantear una hipótesis de calidad operativa, pero no acredita por sí sola la sostenibilidad de los retornos, la ventaja competitiva a largo plazo ni el potencial de rentabilidad de la acción. La clasificación del paquete es **“Investigación requerida; calidad operativa aparente sólida, pero el paquete no acredita el potencial multibagger”**. El score general reportado es 67/100 y la puntuación de descubrimiento es 66,71; no se proporciona una metodología que permita interpretarlos como estimaciones de valor.
+DDD plantea una posible brecha de valoración: con un precio de referencia de **US$93,04**, el valor estaría por debajo del consenso medio reportado de **US$106,41**, pero por encima del mínimo de **US$91**. Ese contraste no basta para concluir que la acción está infravalorada: el input no identifica fecha o metodología del consenso ni ofrece una valoración independiente verificable.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
+- **Liquidez y deuda:** DDD reporta un current ratio de 0,77 y deuda neta/EBITDA de 2,36x. El primer dato podría señalar menor holgura de corto plazo; el segundo requiere contexto sobre vencimientos y generación de caja.
+- **Cobertura de intereses:** el ratio reportado de 0 no está respaldado por el detalle de gasto por intereses ni por una explicación del cálculo. Debe investigarse antes de inferir incapacidad de pago.
+- **Desaceleración o presión de márgenes:** menor crecimiento de ingresos, compresión del margen bruto o una conversión de caja inferior a la esperada debilitarían la tesis. El escenario bajista de DDD supone crecimiento de ingresos inferior a 2% y conversión de FCF inferior a 70%; son supuestos de escenario, no resultados observados.
+- **Competencia:** cadenas tradicionales, distribuidores y comercio electrónico pueden presionar precios o reducir participación.
+- **Inventario y suministro:** errores de previsión o interrupciones de suministro podrían perjudicar disponibilidad, capital de trabajo y nivel de servicio.
+- **Costos y regulación:** DDD identifica como falsadores un aumento inesperado de costos operativos y cambios regulatorios que afecten al mercado de repuestos.
+- **Riesgo de valoración:** los múltiplos informados por AOIF carecen de fecha y contexto suficientes; el FCF yield de 0 no es interpretable sin aclarar su definición.
 
-- **Competencia y presión de precios:** otros minoristas, distribuidores y plataformas de comercio electrónico podrían presionar márgenes o participación de mercado. La evaluación de AOIF asigna impacto y probabilidad medios.
-- **Gestión de inventario:** errores de pronóstico o exceso de inventario podrían reducir rotación y rentabilidad. AOIF asigna impacto y probabilidad medios.
-- **Endeudamiento y cobertura:** StockAnalysis reporta net cash de USD −10.032 millones y cobertura de intereses de cero al 2026-09-30. El paquete no explica las causas, condiciones ni metodología de estos datos, por lo que requieren verificación.
-- **Liquidez corriente:** el ratio corriente fue de 0,77x al 2026-09-30. Está por encima del umbral configurado de 0,5x, pero debe interpretarse junto con el ciclo de inventario y las obligaciones de corto plazo.
-- **Conversión de caja no establecida:** no se aportan series completas de flujo operativo, inversión de capital y capital de trabajo para comprobar la conversión de beneficios en FCF.
-- **Riesgo de valoración:** los objetivos de analistas no sustituyen una estimación independiente de valor intrínseco.
-- **Momentum bursátil:** el momentum de precio reportado fue de −8,10% entre 2025-12-01 y 2026-12-01. Es un dato de mercado y no demuestra por sí mismo deterioro fundamental.
-
-### Contra-tesis
-
-La escala y la amplitud del inventario podrían no bastar para proteger márgenes frente a competidores, canales digitales o cambios en la estructura de la demanda. Si el crecimiento de ingresos se debilita, el inventario pierde rotación o el FCF se deteriora persistentemente, la calidad operativa aparente podría no traducirse en creación de valor para el accionista.
-
-### Triggers de falsación
-
-- Deterioro persistente de ingresos o FCF frente a las tendencias reportadas.
-- Contracción sostenida del margen bruto respecto de los niveles reportados.
-- Evidencia de que la posición competitiva o las ventajas de distribución no sostienen ventas, márgenes o retornos sobre capital.
+La contra-tesis principal es que el crecimiento y la generación de caja no compensen presiones competitivas, operativas o financieras, o que los datos disponibles no permitan sostener la valoración.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia / estado |
+| Catalizador | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Próximos resultados financieros que permitan evaluar la continuidad o el deterioro del crecimiento de ingresos y del FCF | No especificada | Podrían confirmar o debilitar la tesis operativa | Catalizador identificado en el análisis; no se proporcionó calendario |
-| Evolución de ventas comparables, tráfico y expansión de tiendas | No especificada | Podría aclarar los principales motores del crecimiento | Drivers de ingresos identificados por AOIF; faltan estimaciones y fechas |
-| Evolución de márgenes, inventario y conversión de caja | No especificada | Podría validar la eficiencia operativa o revelar deterioro | Punto de monitoreo de AOIF; faltan series históricas comparables |
-
-El paquete identifica crecimiento reciente de ingresos y recuperación del FCF TTM frente al FY 2025 como catalizadores observados. No aporta fechas de próximos anuncios ni permite atribuirles una probabilidad cuantificada.
+| Expansión de tiendas en Canadá y México | No especificada | Podría ampliar la presencia geográfica y las ventas. | Hipótesis de DDD; no se proporcionan planes, fechas ni metas. |
+| Mejora de cobertura de intereses y reducción de deuda | Sin fecha | Podría reducir la percepción de riesgo financiero. | Catalizador propuesto por DDD; requiere validar primero el ratio de cobertura. |
+| Mantenimiento o mejora del margen bruto | Sin fecha | Podría respaldar rentabilidad si se controlan costos y descuentos. | DDD reporta un margen cercano a 51,6%, pero no aporta serie histórica ni plan de mejora. |
+| Resultados de ingresos, márgenes y FCF | Próximas publicaciones financieras; fecha no incluida | Permitirían confirmar o refutar crecimiento, rentabilidad y conversión de caja. | AOIF recomienda monitorear estas métricas; no se suministró calendario. |
 
 ## 8. Marco de Valoración
 
-No hay información suficiente para estimar con rigor el valor intrínseco. AOIF reporta PER de 28,44x, EV/EBITDA de 19,78x y FCF yield de 0, pero no especifica fecha, precio de referencia, definición del FCF yield ni estimaciones independientes de beneficios o flujo de caja. La misma evaluación concluye que el margen de seguridad es **insuficiente** y que el valor intrínseco no es estimable con los datos disponibles.
+La información recibida no permite estimar un valor intrínseco con rigor. AOIF indica que faltan un precio de mercado de referencia, FCF verificable, número de acciones y supuestos explícitos de crecimiento y tasa de descuento.
 
-Como referencias de mercado, al 2026-12-01 la cotización observada fue de USD 93,04 y el consenso de precio objetivo fue de USD 106,41. El rango de objetivos observado fue de USD 91 a USD 122. Estas cifras son anclas de analistas, no una valoración intrínseca ni una validación de que la acción esté infravalorada.
+Como referencias parciales, AOIF reporta P/E de 27,22x y EV/EBITDA de 19,03x, sin fecha o metodología. DDD aporta un precio de referencia de US$93,04 y un rango de consenso de US$91–122, con media de US$106,41. Estas cifras deben considerarse datos de entrada sin validación independiente, no objetivos de valor.
 
-El análisis de escenarios suministrado utiliza esos extremos como referencias para un horizonte al 2027-12-02:
+DDD incluye dos escenarios para el horizonte **2027-12-01**, con base de análisis **2026-12-31**:
 
-| Escenario | Precio de referencia | Interpretación |
+| Escenario | Precio objetivo reportado | Supuestos o racional |
 |---|---:|---|
-| Bajista | USD 91 | Extremo bajo observado de objetivos de analistas |
-| Alcista | USD 122 | Extremo alto observado de objetivos de analistas |
+| Bajista | US$91,00 | Crecimiento de ingresos inferior a 2%, conversión de FCF inferior a 70%, desaceleración, compresión de margen y falta de mejora de cobertura. |
+| Base | US$106,41 | Crecimiento de ingresos cercano a 6,3%, conversión de FCF cercana a 75%, margen y flujo de caja estables y deuda bajo control. |
 
-La cotización observada estaba dentro del rango de objetivos. No se proporcionan supuestos de ingresos, márgenes, múltiplos terminales, coste de capital o valor de caja que permitan reconstruir esos escenarios. Un marco de valoración posterior debería contrastar métodos basados en beneficios normalizados y flujo de caja libre, con sensibilidad a ventas comparables, márgenes, inversión de capital, capital de trabajo, deuda y múltiplos de salida.
+Los escenarios no incluyen fuentes específicas (`sources` figura como nulo) y sus supuestos no están validados por las cifras disponibles. No se proporciona un escenario alcista independiente. La sensibilidad más importante es a crecimiento de ingresos, margen bruto, conversión de FCF, necesidades de capital de trabajo y costo de la deuda. Hasta contar con datos verificables, el margen de seguridad no puede determinarse; AOIF lo califica como insuficiente.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuáles son los retornos sobre capital verificables, su evolución histórica y el rendimiento de la reinversión?
-2. ¿Cuáles son las necesidades de capital de trabajo, la rotación de inventario y la conversión de beneficios en FCF a través de un ciclo completo?
-3. ¿Cuál es el mercado direccionable, la penetración de ORLY y la dinámica competitiva por geografía y canal?
-4. ¿Qué proporción de los ingresos y el crecimiento procede de ventas comparables, nuevas tiendas, expansión geográfica y clientes profesionales?
-5. ¿Cómo se calcula la deuda neta, cuáles son sus vencimientos y condiciones, y por qué la fuente reporta cobertura de intereses de cero?
-6. ¿Cuál es la evolución histórica comparable del margen bruto, el margen operativo y el FCF, con períodos y definiciones homogéneos?
-7. ¿Qué datos respaldan las cifras de ROIC, crecimiento de ingresos y PER reportadas por AOIF, y a qué períodos corresponden?
-8. ¿Qué incentivos, tenencia accionaria e historial de asignación de capital tiene el management? ¿Cómo está compuesto el consejo?
-9. ¿Cómo se comparan la disponibilidad, el servicio, los precios y la velocidad de distribución de ORLY con minoristas, distribuidores y plataformas como [[AMZN]] y [[EBAY]]?
-10. ¿Qué estimaciones de beneficios y FCF sustentan los objetivos de analistas, y cómo varían sus supuestos entre los extremos del rango?
+1. ¿Cuál es el crecimiento de ingresos de ORLY en una serie comparable de tres años y cuál es su metodología? Resolver la discrepancia entre el 6,3% usado por DDD y el 8,73% reportado por AOIF.
+2. ¿Cuál es el FCF de los últimos doce meses, cómo se calcula y qué explica el crecimiento de 34,53% reportado por DDD?
+3. ¿Qué períodos, definiciones y fuentes sustentan el margen bruto de ~51,6%, el margen operativo de 19,57% y el ROIC de 36,38%?
+4. ¿Cómo se calcula la cobertura de intereses reportada como 0? Obtener EBIT, gasto por intereses y vencimientos de deuda para evaluar la capacidad de servicio.
+5. ¿Qué componentes explican el current ratio de 0,77 y cómo evolucionan inventario, cuentas por pagar y otras necesidades de capital de trabajo?
+6. ¿Cuál es la dilución neta de acciones, incluida la compensación basada en acciones y las recompras?
+7. ¿Qué sustenta la evaluación de management, asignación de capital e insider alignment? Investigar remuneración, propiedad de insiders, consejo y decisiones recientes.
+8. ¿Existen planes confirmados de expansión en Canadá o México? En caso afirmativo, ¿cuál es su calendario, inversión y retorno esperado?
+9. ¿Qué fecha, universo de analistas y metodología sustentan el consenso de US$91–122 y la media de US$106,41?
+10. ¿Cuál es la fecha de referencia de los múltiplos P/E y EV/EBITDA de AOIF, y qué definición produjo el FCF yield reportado como 0?
+
+**Registro de evidencia:** la mayoría de las métricas financieras y escenarios se recibieron como outputs de DDD o AOIF, no como documentos primarios. Los enlaces de Stock Analysis proporcionados en DDD tienen fecha **2026-12-31**; deben contrastarse con estados financieros y materiales corporativos antes de elevar las cifras a hechos verificados.
 
 ---
 

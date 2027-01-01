@@ -51,20 +51,18 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos consolidados reportados de 2027 crecen menos del 3% frente
-      a 2026.
+  - condition: El crecimiento operacional de ingresos de 2027 es inferior a 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una caída interanual de ingresos en dos trimestres
-      consecutivos de 2027.
+  - condition: Pfizer reporta una caída de ingresos operacionales en 2027 frente a
+      2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos consolidados reportados de 2027 crecen menos del 3% frente a 2026.
-  - La compañía informa una caída interanual de ingresos en dos trimestres consecutivos
-    de 2027.
+  - El crecimiento operacional de ingresos de 2027 es inferior a 3%.
+  - Pfizer reporta una caída de ingresos operacionales en 2027 frente a 2026.
   horizon: medio
   id: H1-OPP-MB-PFE
   opportunity_id: OPP-MB-PFE
@@ -74,39 +72,42 @@ hypotheses:
     deadline: '2028-02-29'
     expected: 3.0
     met: null
-    metric: Crecimiento interanual de ingresos consolidados reportados
-    prediction: En los resultados anuales de 2027, los ingresos consolidados reportados
-      serán al menos un 3% superiores a los de 2026.
-    unit: porcentaje mínimo en 2027 frente a 2026
+    metric: Crecimiento operacional de ingresos en 2027 frente a 2026
+    prediction: En sus resultados del ejercicio 2027, Pfizer reportará crecimiento
+      operacional de ingresos de al menos 3% frente a 2026. Se medirá con la definición
+      de crecimiento operacional utilizada por la compañía para esos ejercicios.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: La tesis supone que la cartera de productos puede compensar la volatilidad
-    de ingresos y sostener el crecimiento. Sin datos de ventas por producto, vencimientos
-    de patentes o penetración, este mecanismo aún no está demostrado; por eso la hipótesis
-    se contrasta con el crecimiento anual reportado.
-  review_trigger: Dejar de creerla si Pfizer informa ingresos de 2027 con crecimiento
-    inferior al 3% frente a 2026; revisar antes si dos informes trimestrales consecutivos
-    de 2027 muestran descenso interanual.
+  rationale: El margen bruto TTM de 74,9% indica que la compañía conserva una base
+    de productos con margen elevado, pero por sí solo no demuestra crecimiento. La
+    hipótesis se comprobará mediante el crecimiento operacional que Pfizer reporte
+    para el ejercicio, sin asumir de antemano qué productos o mercados lo impulsarán.
+  review_trigger: Dejar de creerla si Pfizer informa crecimiento operacional inferior
+    a 3% para 2027 o revisa a la baja su previsión anual de ingresos operacionales
+    por debajo de ese umbral antes de publicar los resultados del ejercicio.
   secondary_hypotheses: []
-  statement: Pfizer estabilizará y volverá a hacer crecer sus ingresos consolidados
-    en 2027, pese a la variabilidad reciente y a la presión potencial de productos
-    maduros.
+  statement: Pfizer logrará crecimiento operacional de ingresos en 2027, señal de
+    que sus productos comercializados y lanzamientos compensan las presiones sobre
+    el portafolio.
   status: ACTIVE
   ticker: PFE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre de 2027 es inferior al 15%.
+  - condition: El flujo de caja libre de 2027 es inferior a 12.000 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre anual de 2027 es negativo.
+  - condition: La deuda neta al cierre de 2027 es igual o superior a 49.129 millones
+      de dólares, usando una definición consistente de deuda neta.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre de 2027 es inferior al 15%.
-  - El flujo de caja libre anual de 2027 es negativo.
+  - El flujo de caja libre de 2027 es inferior a 12.000 millones de dólares.
+  - La deuda neta al cierre de 2027 es igual o superior a 49.129 millones de dólares,
+    usando una definición consistente de deuda neta.
   horizon: medio
   id: H2-OPP-MB-PFE
   opportunity_id: OPP-MB-PFE
@@ -114,75 +115,80 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-29'
-    expected: 15.0
+    expected: 12.0
     met: null
-    metric: Margen de flujo de caja libre
-    prediction: En 2027, el flujo de caja libre anual, definido como flujo de caja
-      de operaciones menos inversiones en propiedad, planta y equipo, será al menos
-      el 15% de los ingresos consolidados reportados.
-    unit: porcentaje mínimo de ingresos consolidados de 2027
+    metric: Flujo de caja libre de 2027
+    prediction: Para el ejercicio 2027, el flujo de caja libre calculado como flujo
+      de efectivo de operaciones menos inversiones de capital será de al menos 12.000
+      millones de dólares y la deuda neta al cierre será inferior a 49.129 millones
+      de dólares.
+    unit: miles de millones de dólares
   priority: critical
   probability: 0.5
-  rationale: La capacidad de convertir ingresos en caja es central para sostener inversión
-    y retornos sobre capital. El contexto señala variabilidad reciente del FCF, pero
-    no aporta cifras ni evidencia sobre necesidades de reinversión; la predicción
-    evalúa directamente el margen de caja observado.
-  review_trigger: Dejar de creerla al publicarse el informe anual de 2027 si el margen
-    de flujo de caja libre es inferior al 15%; revisar antes si un informe trimestral
-    actualizado lleva a la empresa a proyectar FCF anual negativo.
+  rationale: El flujo de caja libre TTM reportado de 11.786 millones de dólares proporciona
+    un punto de partida cercano al umbral propuesto. Sin embargo, la utilidad neta
+    TTM de 4.033 millones y la deuda neta reportada de 49.129 millones hacen necesario
+    comprobar tanto la conversión de caja como el efecto de esa caja sobre el balance.
+  review_trigger: Dejar de creerla si los resultados publicados para 2027 incumplen
+    cualquiera de los dos umbrales, o si Pfizer reduce su previsión de flujo de caja
+    libre para 2027 por debajo de 12.000 millones de dólares.
   secondary_hypotheses:
   - H1-OPP-MB-PFE
-  statement: Pfizer conservará una generación de caja operativa suficiente para financiar
-    inversiones y retornos al accionista sin que el flujo de caja libre se deteriore
-    de forma marcada.
+  statement: Pfizer sostendrá una generación anual de flujo de caja libre de al menos
+    12.000 millones de dólares en 2027 y reducirá su deuda neta respecto del dato
+    reportado de 49.129 millones.
   status: ACTIVE
   ticker: PFE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de PFE menos el rendimiento total del S&P 500
-      es inferior a 10 puntos porcentuales al cierre de la fecha objetivo.
+  - condition: La rentabilidad total acumulada de PFE es igual o inferior a la del
+      índice.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El rendimiento total de PFE es inferior al del S&P 500 en la fecha
-      objetivo.
+  - condition: La ventaja de rentabilidad total de PFE frente al índice es inferior
+      a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de PFE menos el rendimiento total del S&P 500 es inferior
-    a 10 puntos porcentuales al cierre de la fecha objetivo.
-  - El rendimiento total de PFE es inferior al del S&P 500 en la fecha objetivo.
-  horizon: medio
+  - La rentabilidad total acumulada de PFE es igual o inferior a la del índice.
+  - La ventaja de rentabilidad total de PFE frente al índice es inferior a 5 puntos
+    porcentuales.
+  horizon: largo
   id: H3-OPP-MB-PFE
   opportunity_id: OPP-MB-PFE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-01'
-    expected: 10.0
+    deadline: '2028-12-31'
+    expected: 5.0
     met: null
-    metric: Rendimiento total acumulado relativo frente al S&P 500
-    prediction: Entre el cierre del mercado del 2026-12-02 y el del 2028-12-01, el
-      rendimiento total de PFE, incluidos dividendos reinvertidos, superará al del
-      S&P 500 en al menos 10 puntos porcentuales.
-    unit: puntos porcentuales de exceso mínimo
+    metric: Ventaja de rentabilidad total acumulada de PFE frente al S&P 500 Health
+      Care
+    prediction: La rentabilidad total acumulada de PFE, con dividendos reinvertidos,
+      excederá en al menos 5 puntos porcentuales la del S&P 500 Health Care en el
+      periodo indicado. Para los extremos se usarán los últimos cierres bursátiles
+      disponibles en o antes de cada fecha límite.
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: La tesis plantea que el mercado podría estar infravalorando la durabilidad
-    de la cartera y la capacidad de generar caja, pero el rango de objetivos de analistas
-    no demuestra una valoración errónea. El rendimiento relativo futuro permite contrastar
-    si esa posible reevaluación se traduce en un resultado observable para el accionista.
-  review_trigger: Dejar de creerla en la fecha objetivo si PFE no supera al S&P 500
-    por al menos 10 puntos porcentuales; abandonar antes si la compañía reduce o suspende
-    el dividendo por motivos que reflejen un deterioro estructural de caja.
+  rationale: 'La información disponible no basta para concluir que el mercado está
+    equivocado ni para estimar un valor fundamental. Esta hipótesis convierte esa
+    posibilidad en una prueba relativa y observable: PFE deberá superar a un índice
+    sectorial amplio, incluyendo dividendos, en vez de depender de una afirmación
+    no verificable sobre infravaloración.'
+  review_trigger: Dejar de creerla al evaluar el cierre bursátil correspondiente al
+    31 de diciembre de 2028 si la ventaja acumulada de PFE frente al índice es inferior
+    a 5 puntos porcentuales; antes de esa fecha, no tratar un rendimiento transitorio
+    como confirmación definitiva.
   secondary_hypotheses:
   - H1-OPP-MB-PFE
   - H2-OPP-MB-PFE
-  statement: La acción de Pfizer ofrecerá un rendimiento total superior al del S&P
-    500 durante los dos años posteriores a la fecha de corte, consistente con una
-    mejora de las expectativas del mercado sobre crecimiento y caja.
+  statement: La rentabilidad total de PFE superará la del índice S&P 500 Health Care
+    entre el cierre bursátil correspondiente al 31 de diciembre de 2026 y el cierre
+    bursátil correspondiente al 31 de diciembre de 2028.
   status: ACTIVE
   ticker: PFE
   version: 1

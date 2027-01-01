@@ -1,92 +1,98 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El aumento del FCF TTM frente a FY 2025 no establece una tendencia anual sostenible
-    porque los períodos no son equivalentes.
-  - Los datos aportados no bastan para establecer ventaja competitiva, penetración
-    de mercado ni retornos incrementales sobre capital.
-  - FCF reportado de 11,786 para TTM terminado 2026-09-27 y 9,075 para FY 2025; StockAnalysis,
-    estados financieros.
-  - Margen bruto reportado de 74.9% para TTM terminado 2026-09-27; StockAnalysis,
-    estadísticas.
-  - Cotización de USD 28.2801 al 2026-12-01; Yahoo Finance, cotización incluida en
-    el resumen financiero.
-  - Rango de objetivos de analistas de USD 25 a USD 37 y media de USD 30.26 al 2026-12-02;
-    StockAnalysis, forecast.
+  - Las cifras disponibles no bastan para validar crecimiento multianual, retornos
+    sobre capital ni ventaja competitiva sostenible.
+  - Los extremos del consenso se usan únicamente como anclas observadas para escenarios;
+    no son estimaciones propias de valor intrínseco.
+  - 'Al 2026-09-27, Stockanalysis reporta ingresos TTM de 63.624bn, FCF TTM de 11.786bn
+    y margen bruto TTM de 74.9%. Fuente: https://stockanalysis.com/stocks/pfe/financials/.'
+  - 'Al 2026-09-27, Stockanalysis reporta current ratio de 1.42 y EBITDA TTM de 24.94bn.
+    Fuente: https://stockanalysis.com/stocks/PFE/statistics/.'
+  - 'Yfinance reporta momentum de precio a 12 meses de 11.9118%, volatilidad a 90
+    días de 21.3036% y drawdown de 8.1517%, para el período 2025-12-01/2026-12-01.
+    Fuente: https://finance.yahoo.com/quote/PFE/history/.'
   preguntas_abiertas:
-  - ¿Qué productos, mercados y vencimientos explican las perspectivas de ingresos
-    y la evolución de márgenes?
-  - ¿Cuáles son las ventas, penetración y tamaño direccionable por producto y geografía?
-  - ¿Qué inversión incremental y retorno sobre capital genera la cartera de proyectos?
-  - ¿Cuál es la serie comparable de acciones diluidas y el gasto por intereses correspondiente?
+  - ¿Qué crecimiento, margen y duración comercial se esperan por producto y área terapéutica?
+  - ¿Qué gasto de I+D y adquisiciones se requiere para sostener el portafolio y qué
+    retornos produce?
+  - ¿Cuál es el gasto por intereses verificable y por qué la cobertura reportada aparece
+    como cero?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-21T17:48:43.984227-03:00'
+  generated_at: '2026-12-02T11:53:27.458162-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-PFE
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-21T17:48:43.984227-03:00'
+  generated_at: '2026-12-02T11:53:27.458162-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-PFE
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; perfil multibaggers
-  justificacion: El paquete asigna discovery_score 73.9 y research_priority 73.9,
-    pero la evidencia disponible no basta para validar una tesis de crecimiento multibagger.
+  categoria: Investigación requerida; oportunidad de crecimiento no validada con la
+    evidencia disponible
+  justificacion: El paquete contiene métricas de mercado y cifras financieras recientes,
+    pero no datos sobre mercado direccionable, penetración, retornos sobre capital,
+    pipeline, vencimientos de patentes ni asignación de capital suficientes para validar
+    una tesis multibagger.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: Se reporta margen bruto TTM de 74.9% y FCF TTM de 11,786, pero la evidencia
-    no permite medir retornos sobre capital, reinversión, ventaja competitiva o erosión.
-    La descripción del modelo y los nombres de productos no incluyen datos de ventas,
-    mercado direccionable ni penetración.
-  rating: No concluyente
+  analisis: 'El resumen describe una farmacéutica biofarmacéutica con segmentos Biopharma,
+    PC1 y Pfizer Ignite, y menciona productos en varias áreas terapéuticas. Margen
+    bruto TTM reportado de 74.9% y FCF positivo son hechos favorables, pero no hay
+    datos para evaluar crecimiento por producto, penetración, reinversión, retornos
+    sobre capital, moat o calidad de la asignación de capital. Fuentes: resumen financiero;
+    stockanalysis, https://stockanalysis.com/stocks/pfe/financials/.'
+  rating: Inconcluso
 dominio_catalizadores:
-- catalizador: El paquete no contiene hitos clínicos, regulatorios o comerciales futuros
-    con fecha verificable.
-  fuente: Paquete de investigación proporcionado; sin período aplicable.
-- catalizador: La evolución del FCF TTM frente a FY 2025 es un indicador observable,
-    no un catalizador futuro confirmado.
-  fuente: StockAnalysis, estados financieros, TTM terminado 2026-09-27 y FY 2025.
+- catalizador: No se proporcionan hitos clínicos, regulatorios, lanzamientos ni fechas
+    de vencimientos que puedan tratarse como catalizadores verificados.
+  fuente: Evidencia financiera por campo y resumen financiero proporcionados.
+- catalizador: El FCF reportado es 11.786bn TTM al 2026-09-27; su sostenibilidad y
+    conversión futura dependen de datos operativos y de caja comparables no incluidos.
+  fuente: stockanalysis, https://stockanalysis.com/stocks/pfe/financials/
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuente: StockAnalysis, estados financieros, período reportado hasta 2026-09-27.
-  riesgo: La serie de ingresos presenta valores TTM y anuales, con puntos omitidos
-    y dos observaciones TTM para la misma fecha; esto limita la comparación de períodos.
-- fuente: StockAnalysis, estados financieros, TTM terminado 2026-09-27 y FY 2025.
-  riesgo: El beneficio neto reportado para TTM terminado 2026-09-27 es 4,033, frente
-    a 7,771 en FY 2025; los períodos no tienen igual duración.
-- fuente: StockAnalysis, estados financieros, período actual terminado 2026-09-27
-    y FY 2025.
-  riesgo: La deuda neta reportada permanece positiva en los períodos mostrados, aunque
-    disminuye de 54,051 en FY 2025 a 49,129 al 2026-09-27.
-- fuente: Paquete de investigación y resumen financiero proporcionados; sin período
-    aplicable.
-  riesgo: No hay evidencia aportada para evaluar expiraciones de patentes, competencia
-    por producto, concentración de ventas o resultados de ensayos.
+- fuente: stockanalysis, https://stockanalysis.com/stocks/pfe/financials/
+  riesgo: 'Apalancamiento: net cash reportado de -49.129bn al 2026-09-27 implica deuda
+    neta reportada, pero no se calcula net_debt_ebitda por incompatibilidad de escala/unidad
+    explícita entre inputs.'
+- fuente: stockanalysis, https://stockanalysis.com/stocks/pfe/financials/
+  riesgo: La utilidad neta TTM de 4.033bn al 2026-09-27 es inferior a los valores
+    reportados para FY 2024 y FY 2025; la serie no demuestra por sí sola una tendencia
+    comparable.
+- fuente: Evidencia financiera por campo y resumen financiero proporcionados.
+  riesgo: No hay datos en el paquete sobre concentración de productos, expiraciones
+    de patentes, resultados clínicos o competencia por producto; la erosión comercial
+    y del portafolio no puede evaluarse.
+- fuente: stockanalysis, https://stockanalysis.com/stocks/PFE/statistics/
+  riesgo: La cobertura de intereses reportada es 0 al 2026-09-27; requiere verificación
+    porque el paquete no incluye EBIT ni gasto por intereses desglosado que permita
+    contrastarla.
 error_mercado:
-  catalizador_cambio: La evidencia aportada no identifica eventos corporativos futuros
-    fechados que permitan especificar un catalizador fundamental.
-  conclusion_error_valoracion: 'No se valida un error de valoración: no se proporcionan
-    estimaciones de ingresos, márgenes, flujos futuros ni un método de valoración
-    con inputs fechados.'
-  consenso_actual: La cotización reportada es USD 28.28 al 2026-12-01; el consenso
-    de precio objetivo es USD 30.26, con rango de USD 25 a USD 37 al 2026-12-02. (Resumen
-    financiero, fuentes y fechas indicadas.)
-  hipotesis_contraria: El rango de objetivos de analistas no demuestra por sí mismo
-    que el mercado esté valorando mal el crecimiento, la durabilidad de productos
-    ni los retornos sobre capital.
-  razonamiento: Los datos muestran FCF TTM positivo, pero beneficio neto TTM inferior
-    al de FY 2025 y deuda neta positiva según la serie reportada; faltan datos de
-    mercado direccionable, penetración y retornos incrementales.
-generated_at: '2026-12-02T11:53:27.458162-03:00'
+  catalizador_cambio: No hay en el paquete hitos corporativos fechados que permitan
+    identificar un catalizador de cambio de expectativas.
+  conclusion_error_valoracion: No validado; los objetivos de analistas son referencias
+    observadas y no sustituyen una valoración intrínseca.
+  consenso_actual: 'La cotización observada es USD 28.28 al 2026-12-01; el consenso
+    de precio objetivo reportado al 2026-12-31 es USD 29.68, con rango USD 23–37.
+    Fuentes: yfinance y stockanalysis, resumen financiero.'
+  hipotesis_contraria: 'La evidencia no permite establecer que el mercado esté equivocado:
+    faltan expectativas de ingresos por producto, evolución del pipeline y valoración
+    fundamental con inputs completos.'
+  razonamiento: 'Los ingresos TTM reportados son USD 63.624bn al 2026-09-27 y el FCF
+    TTM es 11.786bn, pero la utilidad neta TTM reportada es 4.033bn. Estos datos,
+    sin desglose de productos ni previsiones, no justifican por sí solos una conclusión
+    sobre expectativas implícitas. Fuente: stockanalysis, https://stockanalysis.com/stocks/pfe/financials/.'
+generated_at: '2026-12-31T21:37:06.190300-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-PFE
@@ -122,7 +128,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Pfizer Inc.
   operating_margin: 29.07
-  pe_ratio: 40.28
+  pe_ratio: 37.63
   products: ''
   revenue: 63620000000.0
   revenue_growth: 1.34
@@ -132,29 +138,44 @@ prompt_inputs:
 ratios_investigados:
 - formula: (revenue_t / revenue_t-3)^(1/3) - 1
   inputs:
-    revenue_history: TTM 63,624 al 2026-09-27; FY 2023 59,554 al 2023-12-31
-  limitations: No hay ingresos FY 2026 ni una observación anual comparable a FY 2023;
-    TTM al 2026-09-27 no coincide con el período FY requerido para un CAGR de tres
-    años.
+    revenue_history:
+    - period: FY 2023
+      period_end: '2023-12-31'
+      value: 59554.0
+    - period: FY 2024
+      period_end: '2024-12-31'
+      value: 63627.0
+    - period: FY 2025
+      period_end: '2025-12-31'
+      value: 62579.0
+    - period: TTM
+      period_end: '2026-09-27'
+      value: 63624.0
+  limitations: La serie no contiene una observación fechada comparable de revenue_t-3
+    para el TTM terminado 2026-09-27; no se puede completar la ventana de tres años
+    requerida.
   metric: revenue_cagr_3y_pct
-  period_end: null
+  period_end: '2026-09-27'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/pfe/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF growth reportado por la fuente; la fórmula requerida exige FCF_t y
-    FCF_t-1 comparables y positivos.
+- formula: Tasa de crecimiento de FCF reportada por el proveedor; definición de comparación
+    no detallada en el paquete.
   inputs:
-    fcf_growth_history: 'TTM terminado 2026-09-27: 13.59%'
-  limitations: El paquete reporta el crecimiento, pero no identifica con claridad
-    el período base utilizado para el dato TTM ni acredita por sí solo la comparabilidad
-    y positividad de ambos FCF.
+    fcf_growth_history:
+      period: TTM
+      period_end: '2026-09-27'
+      value: 13.59
+  limitations: El valor está reportado por el proveedor, pero el paquete no identifica
+    el período comparativo exacto; no se presenta como crecimiento recalculado entre
+    dos períodos identificados.
   metric: fcf_growth_pct
   period_end: '2026-09-27'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/pfe/financials/
   status: reported
   unit: percent
@@ -164,34 +185,45 @@ ratios_investigados:
   metric: fcf_conversion_pct
   period_end: '2026-09-27'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/pfe/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (total_debt - cash_and_equivalents) / EBITDA
+- formula: (total_debt - cash_and_equivalents) / EBITDA; net_debt / EBITDA
   inputs:
-    ebitda: No disponible como campo permitido para este ratio
-    net_cash_history: −49,129 al 2026-09-27
-  limitations: Falta un input EBITDA compatible dentro de los campos permitidos para
-    el ratio; no se deriva el valor aunque el paquete reporte EBITDA en otro campo.
+    ebitda:
+      period: TTM
+      period_end: '2026-09-27'
+      value: 24940000000.0
+    net_cash_history:
+      period: Current
+      period_end: '2026-09-27'
+      value: -49129.0
+  limitations: Los inputs tienen períodos coincidentes, pero la escala/unidad de net_cash_history
+    no está especificada como compatible con el EBITDA en moneda financiera; no se
+    deriva un cociente.
   metric: net_debt_ebitda
   period_end: '2026-09-27'
   sources:
-  - name: StockAnalysis, estados financieros
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/pfe/financials/
+  - name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PFE/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
-    shares_outstanding: 5,700,000,000 al 2026-09-27
-  limitations: Falta el número de acciones diluidas o en circulación del período comparable
-    anterior; una cifra puntual no permite calcular dilución interanual.
+    shares_outstanding:
+      period_end: '2026-09-27'
+      value: 5700000000.0
+  limitations: Sólo hay acciones en circulación para un período; falta el número del
+    período comparable anterior y no se proporciona historial de acciones diluidas.
   metric: dilution_yoy_pct
-  period_end: null
+  period_end: '2026-09-27'
   sources:
-  - name: StockAnalysis, estadísticas
+  - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/PFE/statistics/
   status: unavailable
   unit: percent
@@ -227,7 +259,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: 'Pfizer Inc. discovers, develops, manufactures, markets, distributes,
     and sells biopharmaceutical products in the United States and internationally.
     It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company
@@ -261,236 +293,316 @@ research_input_snapshot:
   debt_maturity_profile: N/A
   debt_to_equity: 0.71
   excess_return_roic_wacc: null
-  existing_wiki: "# PFE — Pfizer Inc.\n\n> **Estado de la evidencia:** los materiales\
-    \ disponibles describen el negocio y aportan algunas métricas financieras y de\
-    \ mercado, pero no incluyen series comparables completas ni permiten estimar con\
-    \ rigor el valor intrínseco. Se distinguen los datos reportados de las inferencias\
-    \ y de la información pendiente de verificación.  \n> **Fecha de referencia de\
-    \ los escenarios:** 21 de noviembre de 2026.  \n> **Fuentes:** paquete de investigación\
-    \ DDD y análisis AOIF; referencias de mercado y ratios citadas cuando están disponibles.\n\
-    \n## 1. Visión General de la Compañía\n\nPfizer es una compañía farmacéutica global\
-    \ que investiga, desarrolla, fabrica, comercializa y distribuye medicamentos biológicos,\
-    \ medicamentos prescritos y vacunas. Su cadena de valor comprende investigación\
-    \ y desarrollo (I+D), ensayos clínicos, aprobación regulatoria, fabricación y\
-    \ distribución.\n\nEntre los productos mencionados en el análisis están Eliquis,\
-    \ Nurtec ODT/Vydura, Zavzpret y Paxlovid, así como las vacunas Prevnar, Abrysvo,\
-    \ Nimenrix, FSME/IMMUN-TicoVac y Trumenba. La información disponible no aporta\
-    \ un desglose de ingresos por producto, área terapéutica o geografía, por lo que\
-    \ no permite cuantificar la concentración ni la contribución de cada franquicia.\n\
-    \nSus clientes y usuarios finales incluyen pacientes y cuidadores, hospitales,\
-    \ clínicas y sistemas de salud. La demanda y los ingresos dependen, entre otros\
-    \ factores, del volumen, los precios, la mezcla de productos y mercados, los lanzamientos,\
-    \ la expansión de indicaciones y la adopción de nuevos medicamentos.\n\nPfizer\
-    \ opera en la industria farmacéutica, caracterizada por altos costos y plazos\
-    \ de desarrollo, regulación estricta, protección mediante patentes y exclusividad,\
-    \ y retornos potencialmente elevados cuando un producto alcanza éxito comercial.\
-    \ Entre las compañías relacionadas del sector se encuentran [[ABBV]], [[ABT]],\
-    \ [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]].\n\
-    \n## 2. Modelo de Negocio y Posición Competitiva\n\n### Drivers de ingresos\n\n\
-    - Volumen, precio y mezcla de productos y mercados.\n- Adopción de nuevos medicamentos\
-    \ y vacunas.\n- Lanzamientos y expansión de indicaciones.\n- Evolución de la cartera\
-    \ comercial y de desarrollo.\n- Erosión de ventas cuando vencen patentes o exclusividades\
-    \ y aparecen genéricos o biosimilares.\n\n### Ventajas competitivas\n\nEl análisis\
-    \ AOIF identifica como posibles fuentes de ventaja las patentes y la exclusividad\
-    \ regulatoria, la escala en investigación y fabricación, la diversificación de\
-    \ la cartera y la presencia comercial. El mismo análisis califica la posición\
-    \ competitiva como “líder”, pero el moat como “estrecho”. Son evaluaciones del\
-    \ paquete de investigación, no mediciones cuantitativas independientes.\n\nLa\
-    \ protección competitiva puede ser temporal: el vencimiento de exclusividades\
-    \ puede habilitar la entrada de genéricos o biosimilares. La innovación y la ejecución\
-    \ de la cartera de desarrollo son importantes para reemplazar productos cuyas\
-    \ ventas se erosionen.\n\n### Dinámica competitiva\n\nPfizer compite con farmacéuticas\
-    \ y compañías biotecnológicas en el descubrimiento, desarrollo y comercialización\
-    \ de medicamentos y vacunas. Entre las compañías relacionadas para comparaciones\
-    \ sectoriales están [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]]\
-    \ y [[LLY]]. Los materiales disponibles no ofrecen comparaciones de cuota de mercado,\
-    \ crecimiento o rentabilidad frente a estas empresas.\n\n## 3. Perfil Financiero\n\
-    \n| Métrica | Valor reportado | Período / fecha | Interpretación y limitaciones\
-    \ |\n|---|---:|---|---|\n| Ingresos | USD 63.62 mil millones | TTM al 27-09-2026\
-    \ | No se proporcionan ingresos TTM comparables de tres años antes; no se puede\
-    \ calcular un CAGR comparable. |\n| Margen bruto | 74.9% | TTM; fecha no detallada\
-    \ en el extracto DDD | Margen elevado según el dato reportado; falta una serie\
-    \ histórica comparable. |\n| Beneficio neto | USD 4.033 mil millones | TTM; fecha\
-    \ no detallada en el extracto DDD | Inferior a lo que el paquete describe como\
-    \ margen bruto, pero no se suministran cifras adicionales para analizar la conversión\
-    \ a beneficio. |\n| Flujo de caja libre (FCF) | Positivo | TTM; fecha no detallada\
-    \ en el extracto DDD | No se aportan cifras comparables de flujo operativo, inversión\
-    \ y beneficio para verificar conversión o sostenibilidad. |\n| Crecimiento de\
-    \ FCF | −7.73% | FY 2025 | Dato reportado por el proveedor; no recalculado por\
-    \ falta de períodos subyacentes completos. |\n| Crecimiento de ingresos | 1.34%\
-    \ | Período y metodología no especificados en AOIF | Métrica indicativa del análisis;\
-    \ no debe tratarse como una tasa de crecimiento comparable validada. |\n| Margen\
-    \ operativo | 29.07% | Período no especificado en AOIF | Métrica indicativa; no\
-    \ se aporta serie temporal ni metodología. |\n| ROIC | 12.83% | Período no especificado\
-    \ en AOIF | Métrica indicativa; no se aporta serie temporal ni metodología. |\n\
-    | Current ratio | 1.42x | 27-09-2026 | Por encima del umbral de alerta de 0.5x\
-    \ indicado en DDD. Fuente: [StockAnalysis — estadísticas de PFE](https://stockanalysis.com/stocks/PFE/statistics/).\
-    \ |\n| Net cash | Negativo | Período no especificado en DDD | Indica deuda neta\
-    \ positiva en los datos reportados; no se proporciona aquí el importe. |\n| Net\
-    \ debt/EBITDA | Positivo y por debajo de 4.0x | Período no especificado en DDD\
-    \ | Ratio calculado según el paquete; no se incluyen los componentes ni su fecha\
-    \ exacta. |\n| Dilución de acciones | No disponible | — | Falta el recuento de\
-    \ acciones del período anterior; no se puede evaluar la dilución interanual. |\n\
-    \n### Tendencias y calidad financiera\n\nEl análisis AOIF describe la tendencia\
-    \ financiera como “estable”, pero advierte que las métricas son indicativas y\
-    \ que faltan estados financieros comparables por período, desglose de ingresos,\
-    \ deuda y márgenes por segmento. DDD también concluye que no hay datos suficientes\
-    \ para validar el crecimiento comparable de ingresos, FCF, beneficios o acciones\
-    \ diluidas.\n\nEl FCF TTM reportado es positivo y superior a la referencia de\
-    \ FY 2025, pero la comparación entre TTM y año fiscal no equivale a crecimiento\
-    \ anual comparable. Además, el proveedor reporta una contracción del FCF de 7.73%\
-    \ en FY 2025. La sostenibilidad y la conversión del beneficio en caja siguen pendientes\
-    \ de verificación.\n\n### Estructura de capital\n\nLos datos disponibles señalan\
-    \ deuda neta positiva, por lo que la deuda reduce la flexibilidad financiera.\
-    \ El net debt/EBITDA calculado se encuentra por debajo del umbral de 4.0x configurado\
-    \ en el análisis DDD. No se aportan importes completos ni fechas suficientes para\
-    \ reconstruir la estructura de capital.\n\n## 4. Management y Gobierno Corporativo\n\
-    \nEl análisis AOIF califica la calidad de la dirección como “regular”, la asignación\
-    \ de capital como “neutral” y el alineamiento de insiders como “débil”. Estas\
-    \ son valoraciones cualitativas del paquete y no están acompañadas de métricas\
-    \ de ejecución, remuneración o tenencia accionarial.\n\nNo se proporcionan datos\
-    \ sobre:\n\n- Historial de cumplimiento de objetivos operativos o financieros\
-    \ del equipo directivo.\n- Remuneración ejecutiva, métricas asociadas o posibles\
-    \ incentivos de largo plazo.\n- Tenencia accionarial de insiders o transacciones\
-    \ recientes.\n- Composición, independencia, experiencia o comités del consejo\
-    \ de administración.\n- Historial de asignación de capital, incluyendo adquisiciones,\
-    \ recompras o dividendos.\n\nPor tanto, no es posible evaluar de forma independiente\
-    \ el gobierno corporativo ni determinar si los incentivos de la dirección están\
-    \ alineados con la creación de valor por acción.\n\n## 5. Tesis de Inversión\n\
-    \n### Caso alcista\n\n- **Escala y cartera diversificada:** Pfizer combina actividades\
-    \ de investigación, fabricación, comercialización y distribución, con productos\
-    \ farmacéuticos y vacunas en distintas áreas. Esta escala puede respaldar el desarrollo\
-    \ y la comercialización de nuevos productos, aunque los materiales no cuantifican\
-    \ sus economías.\n- **Rentabilidad bruta reportada:** el margen bruto TTM de 74.9%\
-    \ y el FCF TTM positivo son señales favorables en los datos disponibles. La falta\
-    \ de series comparables impide determinar si reflejan una mejora sostenida.\n\
-    - **Capacidad de reinversión e innovación:** el modelo incluye investigación,\
-    \ desarrollo clínico, aprobaciones y lanzamientos. El éxito de productos nuevos\
-    \ o la expansión de indicaciones podría ayudar a compensar la erosión de productos\
-    \ maduros; el paquete no identifica fechas ni contribuciones cuantificables.\n\
-    - **Ancla de mercado observada:** al 30-10-2026, el precio reportado fue USD 30.52.\
-    \ El consenso de precio objetivo fue USD 30.22, con media y mediana iguales, dentro\
-    \ de un rango observado de USD 25–37. Estos datos sirven como referencias de mercado,\
-    \ no como evidencia de valor intrínseco.\n- **Momentum de precio:** DDD reporta\
-    \ momentum positivo a 12 meses según la fuente de mercado utilizada en el paquete.\
-    \ El momentum no demuestra una mejora de ingresos, beneficios o retornos sobre\
-    \ capital.\n\n### Lectura de conjunto\n\nLa oportunidad se clasifica como **investigación\
-    \ requerida; perfil multibagger no validado por los datos disponibles**. El paquete\
-    \ asigna un score general de 55 y caracteriza la calidad como mixta, con evidencia\
-    \ incompleta. La tesis depende de verificar la evolución de los resultados y la\
-    \ capacidad de renovar la cartera antes de concluir que la rentabilidad y el FCF\
-    \ son sostenibles.\n\n## 6. Riesgos y Contra-Tesis\n\n### Caso bajista\n\n- **Pérdida\
-    \ de exclusividad:** la entrada de genéricos o biosimilares puede erosionar las\
-    \ ventas de productos importantes. AOIF califica este riesgo como de impacto alto\
-    \ y probabilidad alta.\n- **Riesgo de desarrollo:** los ensayos pueden fracasar\
-    \ o retrasarse, y las aprobaciones regulatorias o los lanzamientos pueden no materializarse\
-    \ según lo previsto. AOIF califica este riesgo como de impacto alto y probabilidad\
-    \ media.\n- **Crecimiento no validado:** no hay ingresos TTM comparables de tres\
-    \ años antes, ni series suficientes de beneficios, FCF y acciones diluidas para\
-    \ verificar crecimiento por acción.\n- **Sostenibilidad del FCF incierta:** el\
-    \ FCF TTM es positivo, pero el crecimiento de FCF reportado para FY 2025 es −7.73%.\
-    \ La comparación TTM con FY no es directamente equivalente.\n- **Deuda neta:**\
-    \ los datos reportados muestran net cash negativo y un ratio net debt/EBITDA positivo,\
-    \ lo que reduce flexibilidad financiera.\n- **Conversión y rentabilidad no verificadas:**\
-    \ no se ofrecen cifras comparables de flujo operativo, inversiones y beneficio\
-    \ neto para validar la conversión a caja.\n- **Riesgo de valoración:** el precio\
-    \ está dentro del rango de objetivos de analistas observado, pero ni esos objetivos\
-    \ ni la cotización permiten concluir que exista infravaloración o un error de\
-    \ valoración.\n\n### Hipótesis contraria\n\nEl precio podría no reflejar una recuperación\
-    \ sostenida. La información aportada combina FCF TTM positivo con un beneficio\
-    \ neto TTM reportado de USD 4.033 mil millones, una caída de FCF FY 2025 de 7.73%\
-    \ y falta de evidencia sobre crecimiento comparable y dilución. Sin resultados\
-    \ históricos homogéneos, no se puede determinar si el desempeño reciente constituye\
-    \ un punto de inflexión o una situación no recurrente.\n\n### Falsadores y señales\
-    \ de revisión\n\nLa tesis debería revisarse a la baja si se confirma cualquiera\
-    \ de las siguientes condiciones:\n\n1. Series comparables que muestren contracción\
-    \ persistente de ingresos, FCF o margen bruto.\n2. Evidencia de que el FCF TTM\
-    \ reportado no es sostenible o no es comparable con la serie histórica.\n3. Deterioro\
-    \ persistente de la cartera comercial sin compensación suficiente por lanzamientos\
-    \ o expansión de productos.\n4. Aumento relevante de acciones diluidas, una vez\
-    \ disponible una serie histórica comparable.\n\n## 7. Catalizadores y Timeline\n\
-    \n| Catalizador o evento | Fecha esperada | Impacto potencial | Estado de evidencia\
-    \ |\n|---|---|---|---|\n| Publicación de resultados y actualización de perspectivas\
-    \ | No especificada en los materiales | Podría aclarar tendencias comparables\
-    \ de ingresos, beneficios, márgenes, FCF y deuda. | No se aportan calendario ni\
-    \ guía empresarial. |\n| Nuevos lanzamientos o expansión de indicaciones | No\
-    \ especificada | Podrían impulsar ventas y compensar vencimientos de exclusividad.\
-    \ | El análisis identifica lanzamientos y expansión de indicaciones como drivers,\
-    \ pero no detalla eventos concretos ni fechas. |\n| Evolución de productos clave\
-    \ y cartera de desarrollo | Continua; hitos sin fecha | El éxito clínico y regulatorio\
-    \ podría apoyar el crecimiento futuro; retrasos o fracasos podrían perjudicarlo.\
-    \ | No se proporciona calendario de ensayos, aprobaciones o decisiones regulatorias.\
-    \ |\n| Generación de FCF | TTM reportado como positivo; próximo hito no especificado\
-    \ | Confirmar su sostenibilidad podría mejorar la confianza en la capacidad de\
-    \ financiación interna. | DDD señala un aumento frente a FY 2025, pero advierte\
-    \ que la comparación de períodos no es equivalente. |\n\nNo se identifica un catalizador\
-    \ próximo verificable con fecha concreta. El análisis de escenarios de DDD usa\
-    \ el horizonte del **21-11-2027**, pero no vincula los escenarios a eventos corporativos\
-    \ específicos.\n\n## 8. Marco de Valoración\n\n### Metodología apropiada\n\nPara\
-    \ una farmacéutica diversificada, una valoración rigurosa debería combinar:\n\n\
-    - Proyección de ingresos, márgenes, impuestos, inversión y FCF por producto o\
-    \ área terapéutica.\n- Duración de exclusividad y erosión esperada tras vencimientos\
-    \ de patentes.\n- Probabilidad de éxito, tiempos y potencial comercial de los\
-    \ activos en desarrollo.\n- Análisis de flujo de caja descontado o de escenarios,\
-    \ con sensibilidad a crecimiento, márgenes, tasa de descuento y valor terminal.\n\
-    - Contraste con múltiplos de compañías comparables, considerando diferencias de\
-    \ cartera, vencimientos de exclusividad, crecimiento y balance.\n\nLos materiales\
-    \ disponibles no contienen los datos suficientes para construir estas proyecciones\
-    \ con rigor.\n\n### Métricas reportadas y limitaciones\n\n| Métrica / referencia\
-    \ | Valor | Limitación |\n|---|---:|---|\n| PER | 39.04x | AOIF señala que la\
-    \ fecha y metodología no están especificadas. |\n| EV/EBITDA | 8.23x | Fecha,\
-    \ metodología y datos subyacentes no detallados en AOIF. |\n| FCF yield | 0% |\
-    \ AOIF indica que el dato carece de fecha y metodología especificadas; no es reconciliable\
-    \ con el FCF TTM positivo reportado en DDD sin información adicional. |\n| Valor\
-    \ intrínseco estimado | No estimable | Faltan precio y fecha de referencia verificables\
-    \ para el análisis AOIF, proyecciones y supuestos. |\n| Margen de seguridad |\
-    \ Insuficiente | Conclusión cualitativa de AOIF, no una estimación independiente\
-    \ de valor intrínseco. |\n\n### Escenarios observados\n\nDDD presenta escenarios\
-    \ de precio a doce meses, con horizonte al 21-11-2027. Sus valores son extremos\
-    \ del rango de objetivos de analistas, no estimaciones de valor intrínseco.\n\n\
-    | Escenario | Precio objetivo | Interpretación |\n|---|---:|---|\n| Bajista |\
-    \ USD 25 | Ancla baja del rango observado de analistas. |\n| Alcista | USD 37\
-    \ | Ancla alta del rango observado de analistas. |\n\nComo referencia, el precio\
-    \ observado fue USD 30.52 al 30-10-2026 y el consenso reportado fue USD 30.22.\
-    \ Estos datos no establecen por sí solos el valor razonable de la acción.\n\n\
-    ## 9. Preguntas Abiertas y Agenda de Investigación\n\n1. ¿Cómo evolucionaron de\
-    \ forma comparable los ingresos, el beneficio neto, el FCF y los márgenes durante\
-    \ al menos tres años?\n2. ¿Cuál es la trayectoria comparable de las acciones diluidas\
-    \ y la dilución interanual?\n3. ¿Qué productos explican los ingresos y el FCF\
-    \ actuales, y qué parte está expuesta a vencimientos de exclusividad?\n4. ¿Cuáles\
-    \ son las fechas de vencimiento de patentes y exclusividades relevantes, y cuál\
-    \ es la erosión esperada de ventas ante la competencia de genéricos o biosimilares?\n\
-    5. ¿Qué oportunidades de reinversión, lanzamientos y expansiones de indicaciones\
-    \ están previstas, y cuáles son sus calendarios y probabilidades?\n6. ¿Qué parte\
-    \ del FCF TTM es recurrente? ¿Cómo se reconcilia con la caída de 7.73% reportada\
-    \ para FY 2025 y con el FCF yield de 0% consignado por AOIF?\n7. ¿Cuáles son los\
-    \ importes actuales de deuda bruta, deuda neta, vencimientos y costos financieros,\
-    \ y cómo se calculó el net debt/EBITDA?\n8. ¿Qué explican las diferencias entre\
-    \ margen bruto, beneficio neto y generación de caja en los períodos reportados?\n\
-    9. ¿Qué metodología y fecha respaldan las métricas de PER, EV/EBITDA, ROIC, margen\
-    \ operativo y crecimiento de ingresos?\n10. ¿Qué objetivos, remuneración, tenencia\
-    \ accionarial y métricas de ejecución pueden utilizarse para evaluar al equipo\
-    \ directivo y la alineación con accionistas?\n11. ¿Cuál es el calendario de resultados,\
-    \ ensayos, decisiones regulatorias y otros eventos que podrían actuar como catalizadores\
-    \ próximos?\n12. ¿Cómo se comparan Pfizer y sus pares —por ejemplo [[ABBV]], [[AMGN]],\
-    \ [[AZN]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]— en crecimiento, vencimientos\
-    \ de exclusividad, margen, FCF, deuda y valoración?\n\n**Conclusión provisional:**\
-    \ Pfizer presenta escala, cartera diversificada, margen bruto TTM reportado elevado\
-    \ y FCF TTM positivo, pero los datos suministrados no bastan para validar crecimiento\
-    \ por acción, sostenibilidad del FCF ni valor intrínseco. La decisión de inversión\
-    \ queda pendiente de completar las series financieras comparables y el análisis\
-    \ de productos, exclusividades y cartera de desarrollo.\n\n---\n\n## Related Companies\n\
-    \n- **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen\
-    \ Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb\
-    \ Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher\
-    \ Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson\
-    \ & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck\
-    \ & Co., Inc.]], [[NVS|Novartis AG]], [[TMO|Thermo Fisher Scientific Inc.]], [[UNH|UnitedHealth\
-    \ Group Incorporated]], [[VRTX|Vertex Pharmaceuticals Incorporated]]\n- **Same\
-    \ Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca PLC]],\
-    \ [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead Sciences,\
-    \ Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly and Company]],\
-    \ [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]]"
+  existing_wiki: '# PFE — Pfizer Inc.
+
+
+    > **Estado de la evidencia:** perfil preliminar basado únicamente en los materiales
+    DDD y AOIF proporcionados. Algunos datos financieros corresponden a períodos distintos
+    y no son directamente comparables. Las conclusiones sobre calidad del negocio,
+    valoración y management son provisionales cuando así se indica.
+
+
+    ## 1. Visión General de la Compañía
+
+
+    Pfizer es una compañía biofarmacéutica integrada: investiga, desarrolla, fabrica
+    y comercializa medicamentos y vacunas. Su cadena de valor comprende descubrimiento,
+    desarrollo preclínico y clínico, autorizaciones regulatorias, fabricación y comercialización.
+
+
+    El negocio atiende a pacientes y cuidadores, además de hospitales, clínicas y
+    centros de atención. El material describe operaciones en Estados Unidos y una
+    capacidad global, pero no aporta datos de ingresos por geografía.
+
+
+    Entre los productos mencionados en los materiales figuran Eliquis, productos para
+    migraña, Prevnar y Abrysvo. No se proporcionan ventas por producto ni una descripción
+    cuantitativa de su contribución al negocio.
+
+
+    Pfizer opera en la industria farmacéutica, intensiva en investigación, capital
+    y regulación, donde los resultados clínicos y la protección de patentes pueden
+    influir en la evolución comercial de los productos. Entre las compañías relacionadas
+    del sector se encuentran [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]], [[GSK]],
+    [[JNJ]] y [[LLY]].
+
+
+    ## 2. Modelo de Negocio y Posición Competitiva
+
+
+    ### Drivers de ingresos
+
+
+    Los ingresos dependen del desarrollo y comercialización de medicamentos y vacunas,
+    así como de la demanda, el acceso al mercado y la continuidad de la exclusividad
+    comercial de cada producto. Los materiales no incluyen ventas, penetración ni
+    tamaño de mercado direccionable por producto o geografía; por tanto, no permiten
+    evaluar cuantitativamente estos drivers.
+
+
+    ### Ventajas competitivas y moat
+
+
+    El análisis AOIF identifica posibles ventajas derivadas de la escala global, las
+    capacidades de I+D, la experiencia regulatoria, las marcas y las relaciones comerciales.
+    También clasifica a Pfizer como líder, pero califica la amplitud del moat como
+    **estrecha**. Estas apreciaciones son cualitativas y no vienen respaldadas por
+    métricas comparativas de cuota de mercado, retornos sobre capital o eficacia de
+    I+D.
+
+
+    La industria exige inversiones prolongadas y está expuesta a incertidumbre clínica,
+    regulatoria y comercial. La protección de patentes puede respaldar la exclusividad
+    de productos, pero su expiración puede abrir paso a genéricos o biosimilares.
+
+
+    ### Competencia
+
+
+    Pfizer comparte sector y riesgos estructurales con [[ABBV]], [[AMGN]], [[AZN]],
+    [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. Los materiales no contienen
+    comparaciones de crecimiento, márgenes, cartera de productos ni posición de mercado
+    frente a estas compañías.
+
+
+    ## 3. Perfil Financiero
+
+
+    | Métrica | Dato reportado | Período / observación | Limitación |
+
+    |---|---:|---|---|
+
+    | Ingresos | USD 63.624 millones | TTM terminado el 27-09-2026 | No es directamente
+    comparable con un ejercicio fiscal completo. |
+
+    | Ingresos | USD 59.554 millones | FY 2023 | No basta para calcular un CAGR comparable
+    con el dato TTM de 2026. |
+
+    | Margen bruto | 74,9% | TTM; la serie citada termina el 27-09-2026 | No se aporta
+    desglose ni serie comparable. |
+
+    | Flujo de caja libre (FCF) | USD 11.786 millones | TTM terminado el 27-09-2026
+    | No se proporcionan aquí los componentes necesarios para validar la conversión
+    de caja. |
+
+    | Crecimiento del FCF | 13,59% | Reportado para TTM terminado el 27-09-2026 |
+    La fuente no identifica con claridad el período base ni permite confirmar comparabilidad.
+    |
+
+    | Beneficio neto | USD 4.033 millones | TTM terminado el 27-09-2026 | Período
+    distinto del dato FY 2025. |
+
+    | Beneficio neto | USD 7.771 millones | FY 2025 | No debe compararse como si fuera
+    un período equivalente al TTM. |
+
+    | Ratio corriente | 1,42 | 27-09-2026 | No cruza el umbral de riesgo señalado
+    en el paquete, inferior a 0,5. |
+
+    | Deuda neta | Positiva según la serie citada | No se proporciona importe en los
+    materiales resumidos | No es posible evaluar su magnitud ni su evolución. |
+
+    | Dilución interanual | No evaluable | Sin serie comparable de acciones | No permite
+    concluir si existe dilución relevante. |
+
+
+    **Fuentes y comparabilidad:** DDD cita los estados financieros de StockAnalysis
+    para los períodos terminados el 27-09-2026 y FY 2025. También cita las estadísticas
+    de StockAnalysis para el ratio corriente y la disponibilidad de datos de acciones:
+    [StockAnalysis — estadísticas de PFE](https://stockanalysis.com/stocks/PFE/statistics/).
+    El paquete advierte que la serie de ingresos contiene puntos omitidos y observaciones
+    TTM, y que el beneficio neto TTM y el de FY 2025 corresponden a períodos distintos.
+
+
+    No se valida un CAGR de ingresos a tres años: el cálculo propuesto combina TTM
+    al 27-09-2026 con FY 2023, períodos no equivalentes. Tampoco se puede determinar
+    la sostenibilidad de la generación de FCF con los datos disponibles. AOIF indica
+    que faltan datos fechados para evaluar ROIC, tendencias de márgenes y conversión
+    de FCF.
+
+
+    ## 4. Management y Gobierno Corporativo
+
+
+    La evaluación AOIF califica provisionalmente la calidad del management como **regular**,
+    la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**.
+    El material no aporta datos suficientes para verificar estas apreciaciones.
+
+
+    No se proporcionan nombres o trayectoria del equipo directivo, remuneración, objetivos
+    de incentivos, participación accionarial de insiders ni composición del consejo
+    de administración. Por ello, no es posible valorar de forma independiente la calidad
+    del liderazgo, el alineamiento económico o las prácticas de gobierno corporativo.
+
+
+    ## 5. Tesis de Inversión
+
+
+    ### Caso alcista a contrastar
+
+
+    La tesis planteada es que la capacidad de generación de caja y la cartera de productos
+    de Pfizer podrían sostener el negocio y sus retornos. Como elementos observables,
+    el paquete reporta FCF TTM positivo de USD 11.786 millones, margen bruto TTM de
+    74,9% y una cartera que incluye medicamentos y vacunas como Eliquis, Prevnar y
+    Abrysvo. AOIF también identifica escala, capacidades de I+D y experiencia regulatoria
+    como posibles ventajas.
+
+
+    Estos datos no bastan para confirmar crecimiento sostenible, retornos incrementales
+    superiores o una ventaja competitiva duradera. No se aportan ventas por producto,
+    proyecciones financieras, datos de ROIC ni evidencia de penetración de mercado.
+
+
+    **Valoración de la evidencia:** el caso alcista es una hipótesis de investigación,
+    no una conclusión confirmada. La clasificación del paquete es “investigación requerida;
+    perfil multibaggers”; el score general reportado es 56, mientras que la oportunidad
+    de investigación tiene un discovery score y research priority de 73,9. Estas puntuaciones
+    no sustituyen evidencia financiera o comercial.
+
+
+    ## 6. Riesgos y Contra-Tesis
+
+
+    ### Caso bajista
+
+
+    La generación de caja y la cartera actual podrían no compensar la pérdida de exclusividad
+    de productos relevantes, una evolución comercial inferior a la esperada o resultados
+    insuficientes de la cartera en desarrollo. El beneficio neto reportado para el
+    TTM terminado el 27-09-2026 es inferior al de FY 2025, aunque los períodos no
+    son equivalentes y la comparación no demuestra por sí sola un deterioro anual.
+
+
+    AOIF señala como riesgos de negocio:
+
+    - **Alto impacto y alta probabilidad:** expiración de patentes y pérdida de exclusividad
+    de productos relevantes, con posible competencia de genéricos o biosimilares.
+
+    - **Alto impacto y probabilidad media:** resultados clínicos, regulatorios o comerciales
+    insuficientes para compensar productos maduros.
+
+
+    ### Triggers de falsación y seguimiento
+
+
+    La hipótesis de continuidad de la generación de caja se debilitaría ante resultados
+    financieros fechados que mostraran deterioro material del FCF o de su generación.
+    También se debilitaría si la evidencia por producto, vencimientos, competencia
+    y penetración no respaldara un crecimiento sostenible.
+
+
+    El paquete no identifica vencimientos específicos ni cuantifica la exposición
+    de ingresos asociada. La evolución del FCF TTM frente a FY 2025 se considera un
+    indicador observable, no un catalizador confirmado ni una comparación entre períodos
+    equivalentes.
+
+
+    ## 7. Catalizadores y Timeline
+
+
+    | Evento o indicador | Fecha esperada | Impacto potencial | Estado de la evidencia
+    |
+
+    |---|---|---|---|
+
+    | Hitos clínicos, regulatorios o comerciales futuros | No disponible | Podrían
+    influir en ventas o en las expectativas sobre la cartera | El paquete no aporta
+    hitos futuros fechados y verificables. |
+
+    | Evolución del FCF y de los resultados | Sin fecha futura especificada | Permitiría
+    evaluar la continuidad de la generación de caja y la evolución del negocio | Es
+    un indicador a monitorear; no constituye un evento futuro confirmado. |
+
+    | Patentes y pérdida de exclusividad | Sin fechas por producto | Podría afectar
+    ingresos y abrir espacio a genéricos o biosimilares | Riesgo estructural identificado;
+    no se aporta calendario de expiraciones. |
+
+
+    ## 8. Marco de Valoración
+
+
+    No es posible estimar con rigor el valor intrínseco ni el margen de seguridad
+    con los materiales disponibles. Faltan proyecciones de ingresos y márgenes, flujos
+    de caja futuros, detalle de deuda neta y supuestos verificables sobre patentes,
+    productos y retornos sobre capital.
+
+
+    El paquete DDD informa una cotización de **USD 28,28 al 01-12-2026** y un consenso
+    de precio objetivo de **USD 30,26**, con un rango de **USD 25 a USD 37**. En el
+    análisis de escenarios con fecha de referencia 02-12-2026 y horizonte 02-12-2027,
+    los valores de USD 25 (bajista) y USD 37 (alcista) se anclan a los extremos observados
+    del rango de objetivos de analistas; no son estimaciones intrínsecas propias.
+    Las fechas de referencia de la cotización y del escenario son distintas.
+
+
+    El rango de objetivos de analistas no demuestra por sí mismo que exista un error
+    de valoración. AOIF califica el margen de seguridad como insuficiente y no estima
+    valor intrínseco.
+
+
+    Una valoración futura debería separar, como mínimo, escenarios de ventas por producto,
+    pérdida de exclusividad, desempeño de la cartera, márgenes, inversión en I+D y
+    conversión de caja. Sin estos inputs, cualquier sensibilidad numérica sería especulativa.
+
+
+    ## 9. Preguntas Abiertas y Agenda de Investigación
+
+
+    1. ¿Qué productos y geografías explican los ingresos actuales, y cuál es la contribución
+    de cada uno?
+
+    2. ¿Cuáles son la penetración, el tamaño direccionable y la evolución de ventas
+    de los productos principales?
+
+    3. ¿Qué patentes o exclusividades vencen, cuándo y qué proporción de ingresos
+    está expuesta?
+
+    4. ¿Qué productos en desarrollo podrían compensar la maduración de productos existentes,
+    y cuáles son sus próximos hitos clínicos o regulatorios verificables?
+
+    5. ¿Cómo evolucionan los márgenes, el ROIC y la conversión de beneficio operativo
+    en FCF en períodos comparables?
+
+    6. ¿Cuál es el importe y la tendencia de la deuda neta, y cómo se asigna el capital
+    entre I+D, adquisiciones, dividendos y reducción de deuda?
+
+    7. ¿Cuál es la serie comparable de acciones para evaluar dilución y participación
+    de insiders?
+
+    8. ¿Quiénes integran el equipo directivo y el consejo, cómo se estructura su remuneración
+    y qué métricas determinan los incentivos?
+
+    9. ¿Qué explica la diferencia entre el beneficio neto TTM de USD 4.033 millones
+    y el FY 2025 de USD 7.771 millones, una vez se disponga de períodos comparables
+    y estados financieros detallados?
+
+    10. ¿Qué supuestos financieros y de cartera justificarían una valoración por encima
+    o por debajo de los objetivos de analistas reportados?
+
+
+    **Estado de decisión:** pendiente de investigación adicional; la información disponible
+    no permite validar una recomendación de inversión ni una valoración intrínseca.
+
+
+    ---
+
+
+    ## Related Companies
+
+
+    - **Same Sector**: [[ABBV|AbbVie Inc.]], [[ABT|Abbott Laboratories]], [[AMGN|Amgen
+    Inc.]], [[AZN|AstraZeneca PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb
+    Company]], [[CAH|Cardinal Health, Inc.]], [[CVS|CVS Health Corporation]], [[DHR|Danaher
+    Corporation]], [[GILD|Gilead Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson
+    & Johnson]], [[LLY|Eli Lilly and Company]], [[MDT|Medtronic plc]], [[MRK|Merck
+    & Co., Inc.]], [[NVS|Novartis AG]], [[PHG|Koninklijke Philips N.V.]], [[TMO|Thermo
+    Fisher Scientific Inc.]], [[UNH|UnitedHealth Group Incorporated]], [[VRTX|Vertex
+    Pharmaceuticals Incorporated]]
+
+    - **Same Industry**: [[ABBV|AbbVie Inc.]], [[AMGN|Amgen Inc.]], [[AZN|AstraZeneca
+    PLC]], [[BIIB|Biogen Inc.]], [[BMY|Bristol-Myers Squibb Company]], [[GILD|Gilead
+    Sciences, Inc.]], [[GSK|GSK plc]], [[JNJ|Johnson & Johnson]], [[LLY|Eli Lilly
+    and Company]], [[MRK|Merck & Co., Inc.]], [[NVS|Novartis AG]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -525,7 +637,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T14:52:57.800860+00:00", "period_end": "2026-09-27",
+    "observed_at": "2027-01-01T00:36:29.336435+00:00", "period_end": "2026-09-27",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -686,12 +798,14 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    37.0, "low": 25.0, "mean": 30.26, "median": 30.26, "observed_at": "2026-12-02T11:53:00.666468-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T11:53:00.666468-03:00", "observed_date": "2026-12-02", "target_price":
-    30.26, "url": "https://stockanalysis.com/stocks/pfe/forecast/"}]}, "current_quote":
-    {"as_of_date": "2026-12-01", "currency": "USD", "price": 28.280099868774414, "sources":
-    [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PFE/"}]}}'
+    37.0, "low": 23.0, "mean": 29.68, "median": 29.68, "observed_at": "2026-12-31T21:36:32.521421-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T21:36:32.521421-03:00", "observed_date": "2026-12-31", "target_price":
+    29.68, "url": "https://stockanalysis.com/stocks/pfe/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T21:36:32.521421-03:00",
+    "observed_date": "2026-12-31", "target_price": 29.68269, "url": "https://finance.yahoo.com/quote/PFE/"}]},
+    "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 28.280099868774414,
+    "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/PFE/"}]}}'
   sector: Healthcare
   ticker: PFE
 research_trigger:
@@ -699,116 +813,122 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: f56a30d9e3d6888ecfe52b5efc2b107d71b158905d3be799920dd4e58d9e475a
+    sha256: 651d4ca25934abfcf65ae2de81e5ff7cd99b0f909cfb375b2d12dc1da5c49759
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T11:53:27.458162-03:00'
+  triggered_at: '2026-12-31T21:37:06.190300-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.42 al 2026-09-27; no cruza el umbral.
-  source: StockAnalysis, estadísticas
-  threshold: below 0.5
-  url: https://stockanalysis.com/stocks/PFE/statistics/
+  observation: 1.42x al 2026-09-27; no cruza el umbral configurado.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PFE/statistics/
+  threshold: below 0.5x
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: falta serie comparable de acciones.'
-  source: StockAnalysis, estadísticas
-  threshold: above 10 percent
-  url: https://stockanalysis.com/stocks/PFE/statistics/
+  observation: 'No disponible: falta el dato comparable del período anterior; umbral
+    no evaluable.'
+  threshold: above 10%
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-27; no se puede validar el cálculo EBIT/gasto
-    por intereses porque no se aportó el gasto por intereses.
-  source: StockAnalysis, estadísticas
+  observation: El proveedor reporta 0 al 2026-09-27; requiere verificación con EBIT
+    y gasto por intereses desglosados.
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/PFE/statistics/
   threshold: below 2.0x
-  url: https://stockanalysis.com/stocks/PFE/statistics/
 - metric: negative_fcf_runway_months
-  observation: 'No aplica a la condición indicada: FCF reportado positivo de 11,786
-    para TTM terminado 2026-09-27.'
-  source: StockAnalysis, estadísticas
+  observation: 'No aplica a la observación TTM disponible: FCF reportado positivo
+    de 11.786bn al 2026-09-27.'
+  source:
+    name: stockanalysis.com
+    url: https://stockanalysis.com/stocks/pfe/financials/
   threshold: below 12 months, sólo si FCF es negativo
-  url: https://stockanalysis.com/stocks/PFE/statistics/
 - metric: net_debt_ebitda
-  observation: 'No evaluable con los campos permitidos para el ratio: falta input
-    EBITDA compatible.'
-  source: StockAnalysis, estados financieros
+  observation: No disponible por incompatibilidad explícita de escala/unidad entre
+    los inputs; umbral no evaluable.
   threshold: above 4.0x
-  url: https://stockanalysis.com/stocks/pfe/financials/
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: falta serie histórica de acciones para los períodos
-    requeridos.'
-  source: StockAnalysis, estadísticas
-  threshold: above 5 percent
-  url: https://stockanalysis.com/stocks/PFE/statistics/
+  observation: 'No disponible: falta historial de acciones para los períodos requeridos;
+    umbral no evaluable.'
+  threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Un método de valoración con inputs financieros fechados que sustente un resultado
-      inferior o superior al ancla.
-    - Datos verificables de negocio que permitan justificar un escenario operativo
-      específico.
+    - Datos posteriores verificables que demuestren crecimiento sostenido de ingresos
+      y FCF por producto y superen esta ancla.
     id: BEAR
     key_assumptions:
-    - El precio objetivo bajo observado es comparable en USD con la cotización reportada.
-    - No se supone una trayectoria de ingresos, márgenes o múltiplos no contenida
-      en el paquete.
+    - El precio objetivo bajo del consenso observado sirve como ancla de escenario,
+      no como pronóstico garantizado.
+    - No se presupone mejora operativa ni un catalizador que no esté documentado en
+      el paquete.
     rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas
-      al 2026-12-02, no valoración intrínseca propia. Representa el resultado adverso
-      plausible dentro del rango citado; la evidencia no permite atribuir ese extremo
-      a un supuesto operativo específico.'
+      reportado al 2026-12-31, no valoración intrínseca propia. Es el resultado adverso
+      plausible dentro de la evidencia disponible si la generación de caja y la utilidad
+      reportadas no se traducen en expectativas más favorables; el paquete no permite
+      atribuir ese extremo a un evento empresarial concreto.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-31'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/pfe/forecast/
-    target_price: 25
+    target_price: 23.0
   - falsifiers:
-    - Un método de valoración con inputs financieros fechados que sustente un resultado
-      fuera del rango observado.
-    - Datos verificables de negocio que permitan justificar un escenario operativo
-      específico.
+    - Evidencia posterior de deterioro sostenido de ingresos o FCF que contradiga
+      el extremo alto como resultado plausible.
     id: BULL
     key_assumptions:
-    - El precio objetivo alto observado es comparable en USD con la cotización reportada.
-    - No se supone una trayectoria de ingresos, márgenes o múltiplos no contenida
-      en el paquete.
+    - El precio objetivo alto del consenso observado sirve como ancla de escenario,
+      no como pronóstico garantizado.
+    - La evidencia disponible no permite cuantificar qué productos o reinversiones
+      podrían sostener ese resultado.
     rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas
-      al 2026-12-02, no valoración intrínseca propia. Representa el resultado favorable
-      plausible dentro del rango citado; la evidencia no permite atribuir ese extremo
-      a un supuesto operativo específico.'
+      reportado al 2026-12-31, no valoración intrínseca propia. Representa el resultado
+      favorable dentro del rango observado; no hay evidencia suficiente para sostener
+      una desviación por encima de esa ancla ni para atribuirla a un catalizador específico.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-31'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/pfe/forecast/
-    target_price: 37
+    target_price: 37.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 56
+score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T11:53:00.666468-03:00'
+  calculado_at: '2026-12-31T21:36:32.521421-03:00'
   fuentes:
-    stockanalysis: 30.26
-  mediana: 30.26
-  n_fuentes: 1
-  promedio: 30.26
+    stockanalysis: 29.68
+    yfinance: 29.68269
+  mediana: 29.68
+  n_fuentes: 2
+  promedio: 29.68
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T11:53:00.666468-03:00'
-    observed_date: '2026-12-02'
-    target_price: 30.26
+    observed_at: '2026-12-31T21:36:32.521421-03:00'
+    observed_date: '2026-12-31'
+    target_price: 29.68
     url: https://stockanalysis.com/stocks/pfe/forecast/
+  - as_of_date: '2026-12-31'
+    name: yfinance
+    observed_at: '2026-12-31T21:36:32.521421-03:00'
+    observed_date: '2026-12-31'
+    target_price: 29.68269
+    url: https://finance.yahoo.com/quote/PFE/
   target_high: 37.0
-  target_low: 25.0
-tesis_inversion: La tesis a contrastar es si la generación de caja y la cartera de
-  productos pueden sostener crecimiento y retornos sobre capital pese a la variabilidad
-  reciente de ingresos, FCF y beneficio neto. El paquete no aporta datos de cartera,
-  patentes, vencimientos, penetración, reinversión ni retorno sobre capital para validar
-  ese mecanismo.
+  target_low: 23.0
+tesis_inversion: 'La tesis a investigar es si los productos y actividades de desarrollo
+  de Pfizer pueden sostener crecimiento y generación de caja ante la ausencia de evidencia
+  aquí sobre mercados direccionables, penetración, retornos incrementales y evolución
+  del portafolio. Los datos disponibles muestran margen bruto TTM de 74.9% y FCF TTM
+  de 11.786bn, pero también utilidad neta TTM de 4.033bn y deuda neta reportada de
+  49.129bn; no bastan para validar crecimiento compuesto ni retornos sobre capital.
+  Fuentes: stockanalysis, https://stockanalysis.com/stocks/pfe/financials/ y https://stockanalysis.com/stocks/PFE/statistics/.'
 ticker: PFE
 version: '3.0'

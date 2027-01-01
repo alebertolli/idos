@@ -1,116 +1,158 @@
 # PFE — Pfizer Inc.
 
-> **Estado de la evidencia:** perfil preliminar basado únicamente en los materiales DDD y AOIF proporcionados. Algunos datos financieros corresponden a períodos distintos y no son directamente comparables. Las conclusiones sobre calidad del negocio, valoración y management son provisionales cuando así se indica.
+> **Estado de la evidencia:** perfil preliminar basado únicamente en los materiales DDD y AOIF proporcionados. Varias métricas financieras son referencias reportadas por proveedores o entradas de investigación no validadas con estados financieros comparables. No deben tratarse como cifras auditadas ni como estimaciones propias.
+
+Compañías de la misma industria o sector: [[ABBV]], [[ABT]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[CAH]], [[CVS]], [[DHR]], [[GILD]], [[GSK]], [[JNJ]], [[LLY]].
 
 ## 1. Visión General de la Compañía
 
-Pfizer es una compañía biofarmacéutica integrada: investiga, desarrolla, fabrica y comercializa medicamentos y vacunas. Su cadena de valor comprende descubrimiento, desarrollo preclínico y clínico, autorizaciones regulatorias, fabricación y comercialización.
+Pfizer es una compañía biofarmacéutica que descubre, desarrolla, fabrica y comercializa medicamentos y vacunas. Su cadena de valor comprende investigación y desarrollo, ensayos clínicos y aprobación regulatoria, fabricación y control de calidad, y comercialización.
 
-El negocio atiende a pacientes y cuidadores, además de hospitales, clínicas y centros de atención. El material describe operaciones en Estados Unidos y una capacidad global, pero no aporta datos de ingresos por geografía.
+Los materiales describen actividades o segmentos denominados Biopharma, PC1 y Pfizer Ignite, pero no proporcionan información suficiente para caracterizar sus ingresos, alcance o contribución económica por separado.
 
-Entre los productos mencionados en los materiales figuran Eliquis, productos para migraña, Prevnar y Abrysvo. No se proporcionan ventas por producto ni una descripción cuantitativa de su contribución al negocio.
-
-Pfizer opera en la industria farmacéutica, intensiva en investigación, capital y regulación, donde los resultados clínicos y la protección de patentes pueden influir en la evolución comercial de los productos. Entre las compañías relacionadas del sector se encuentran [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]].
+- **Productos mencionados:** medicamentos de medicina interna, cardiovasculares y metabólicos; vacunas y productos contra COVID-19.
+- **Clientes y usuarios:** pacientes y cuidadores, hospitales, clínicas y sistemas de salud.
+- **Geografía:** la evaluación AOIF alude a escala y comercialización globales, pero no incluye desglose geográfico de ingresos.
+- **Modelo de monetización:** venta de productos farmacéuticos y vacunas; no se aportan datos desglosados por producto, canal o área terapéutica.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
 ### Drivers de ingresos
 
-Los ingresos dependen del desarrollo y comercialización de medicamentos y vacunas, así como de la demanda, el acceso al mercado y la continuidad de la exclusividad comercial de cada producto. Los materiales no incluyen ventas, penetración ni tamaño de mercado direccionable por producto o geografía; por tanto, no permiten evaluar cuantitativamente estos drivers.
+Los materiales identifican como principales impulsores:
 
-### Ventajas competitivas y moat
+1. Adopción, precio y volumen de productos clave.
+2. Lanzamientos de productos y nuevas indicaciones.
+3. Resultados de ensayos clínicos y avance de la cartera en desarrollo.
 
-El análisis AOIF identifica posibles ventajas derivadas de la escala global, las capacidades de I+D, la experiencia regulatoria, las marcas y las relaciones comerciales. También clasifica a Pfizer como líder, pero califica la amplitud del moat como **estrecha**. Estas apreciaciones son cualitativas y no vienen respaldadas por métricas comparativas de cuota de mercado, retornos sobre capital o eficacia de I+D.
+La generación de ingresos depende de convertir inversiones en I+D en productos aprobados y comercialmente adoptados, y de mantener ventas cuando aparecen competidores genéricos o biosimilares.
 
-La industria exige inversiones prolongadas y está expuesta a incertidumbre clínica, regulatoria y comercial. La protección de patentes puede respaldar la exclusividad de productos, pero su expiración puede abrir paso a genéricos o biosimilares.
+### Ventajas competitivas y dinámica de la industria
 
-### Competencia
+AOIF describe posibles ventajas derivadas de escala global, capacidades de I+D, propiedad intelectual, experiencia regulatoria y capacidades de fabricación y comercialización. También caracteriza la posición competitiva como líder y el moat como amplio. Estas son valoraciones cualitativas del material AOIF; no están respaldadas aquí por datos comparables de participación de mercado, retornos sobre capital o desempeño por producto.
 
-Pfizer comparte sector y riesgos estructurales con [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. Los materiales no contienen comparaciones de crecimiento, márgenes, cartera de productos ni posición de mercado frente a estas compañías.
+La industria combina plazos largos y costos elevados de desarrollo, regulación estricta y potencial de precios elevados para terapias exitosas. La ventaja de un producto puede ser temporal: los vencimientos de patentes y la entrada de genéricos o biosimilares pueden erosionar ventas.
+
+Entre las compañías relacionadas para comparación sectorial se encuentran [[ABBV]], [[AMGN]], [[AZN]], [[BMY]], [[GILD]], [[GSK]], [[JNJ]] y [[LLY]]. No se aportan comparaciones cuantitativas con estas empresas.
 
 ## 3. Perfil Financiero
 
-| Métrica | Dato reportado | Período / observación | Limitación |
+Las cifras siguientes reflejan lo reportado en los materiales de investigación, con las limitaciones indicadas. No se dispone de una serie financiera completa y homogénea para validar tendencias multianuales.
+
+| Métrica | Valor reportado | Fecha / período | Observación |
 |---|---:|---|---|
-| Ingresos | USD 63.624 millones | TTM terminado el 27-09-2026 | No es directamente comparable con un ejercicio fiscal completo. |
-| Ingresos | USD 59.554 millones | FY 2023 | No basta para calcular un CAGR comparable con el dato TTM de 2026. |
-| Margen bruto | 74,9% | TTM; la serie citada termina el 27-09-2026 | No se aporta desglose ni serie comparable. |
-| Flujo de caja libre (FCF) | USD 11.786 millones | TTM terminado el 27-09-2026 | No se proporcionan aquí los componentes necesarios para validar la conversión de caja. |
-| Crecimiento del FCF | 13,59% | Reportado para TTM terminado el 27-09-2026 | La fuente no identifica con claridad el período base ni permite confirmar comparabilidad. |
-| Beneficio neto | USD 4.033 millones | TTM terminado el 27-09-2026 | Período distinto del dato FY 2025. |
-| Beneficio neto | USD 7.771 millones | FY 2025 | No debe compararse como si fuera un período equivalente al TTM. |
-| Ratio corriente | 1,42 | 27-09-2026 | No cruza el umbral de riesgo señalado en el paquete, inferior a 0,5. |
-| Deuda neta | Positiva según la serie citada | No se proporciona importe en los materiales resumidos | No es posible evaluar su magnitud ni su evolución. |
-| Dilución interanual | No evaluable | Sin serie comparable de acciones | No permite concluir si existe dilución relevante. |
+| Ingresos | USD 63.624 mil millones | TTM al 2026-09-27 | Reportado por StockAnalysis; no se aporta serie comparable que permita calcular CAGR de tres años. |
+| Flujo de caja libre (FCF) | USD 11.786 mil millones | TTM al 2026-09-27 | Reportado por StockAnalysis; su sostenibilidad y conversión requieren más información operativa. |
+| Crecimiento de FCF | 13,59% | Reportado al 2026-09-27 | El material no especifica la comparación exacta; no debe interpretarse como una tasa calculada de forma independiente. |
+| Utilidad neta | USD 4.033 mil millones | TTM al 2026-09-27 | El material señala que es inferior a los valores reportados para FY 2024 y FY 2025; falta una serie comparable para explicar la variación. |
+| Net cash | −USD 49.129 mil millones | 2026-09-27 | Equivale a deuda neta reportada; no se aporta cálculo de deuda neta/EBITDA ni calendario de vencimientos. |
+| Current ratio | 1,42x | 2026-09-27 | No cruza el umbral de riesgo configurado en el análisis DDD (<0,5x). |
+| Crecimiento de ingresos a 3 años | No disponible | TTM terminado el 2026-09-27 | No hay observación comparable de ingresos para el período base. |
+| Margen operativo | 29,07% | Sin fecha comparable especificada | Referencia incluida en AOIF; no validada con una serie financiera fechada. |
+| ROIC | 12,7% | Sin fecha comparable especificada | Referencia incluida en AOIF; no validada con una serie financiera fechada. |
+| Crecimiento de ingresos | 1,34% | Sin definición temporal comparable | Referencia incluida en AOIF; período y método no especificados. |
 
-**Fuentes y comparabilidad:** DDD cita los estados financieros de StockAnalysis para los períodos terminados el 27-09-2026 y FY 2025. También cita las estadísticas de StockAnalysis para el ratio corriente y la disponibilidad de datos de acciones: [StockAnalysis — estadísticas de PFE](https://stockanalysis.com/stocks/PFE/statistics/). El paquete advierte que la serie de ingresos contiene puntos omitidos y observaciones TTM, y que el beneficio neto TTM y el de FY 2025 corresponden a períodos distintos.
+### Lectura financiera
 
-No se valida un CAGR de ingresos a tres años: el cálculo propuesto combina TTM al 27-09-2026 con FY 2023, períodos no equivalentes. Tampoco se puede determinar la sostenibilidad de la generación de FCF con los datos disponibles. AOIF indica que faltan datos fechados para evaluar ROIC, tendencias de márgenes y conversión de FCF.
+AOIF caracteriza la tendencia como estable, pero también señala que la normalización de la demanda de productos contra COVID-19 afecta la interpretación de ingresos y márgenes. DDD indica que la evidencia disponible no basta para validar crecimiento multianual, retornos sobre capital ni ventaja competitiva sostenida.
+
+No puede evaluarse rigurosamente la conversión de FCF sin series comparables de flujo de caja operativo, inversión de capital y utilidad neta.
 
 ## 4. Management y Gobierno Corporativo
 
-La evaluación AOIF califica provisionalmente la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. El material no aporta datos suficientes para verificar estas apreciaciones.
+AOIF califica la calidad de la gestión como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. El material añade que Pfizer cuenta con experiencia operativa y comercial global, pero que la evaluación depende de ponderar su ejecución.
 
-No se proporcionan nombres o trayectoria del equipo directivo, remuneración, objetivos de incentivos, participación accionarial de insiders ni composición del consejo de administración. Por ello, no es posible valorar de forma independiente la calidad del liderazgo, el alineamiento económico o las prácticas de gobierno corporativo.
+Estas valoraciones no incluyen evidencia detallada sobre decisiones de capital, remuneración, propiedad accionaria de insiders ni resultados asociados. Los materiales disponibles tampoco describen la composición del consejo, su independencia, comités o historial de gobierno corporativo.
+
+**Evaluación:** insuficiente para concluir sobre la calidad del liderazgo o la alineación de incentivos. Se requiere revisar información corporativa y de compensación fechada antes de emitir una valoración más firme.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista a contrastar
+### Caso alcista a investigar
 
-La tesis planteada es que la capacidad de generación de caja y la cartera de productos de Pfizer podrían sostener el negocio y sus retornos. Como elementos observables, el paquete reporta FCF TTM positivo de USD 11.786 millones, margen bruto TTM de 74,9% y una cartera que incluye medicamentos y vacunas como Eliquis, Prevnar y Abrysvo. AOIF también identifica escala, capacidades de I+D y experiencia regulatoria como posibles ventajas.
+La hipótesis favorable es que la cartera de productos y las actividades de desarrollo de Pfizer puedan sostener crecimiento y generación de caja a medida que evoluciona la demanda de productos existentes y se incorporan nuevos productos o indicaciones.
 
-Estos datos no bastan para confirmar crecimiento sostenible, retornos incrementales superiores o una ventaja competitiva duradera. No se aportan ventas por producto, proyecciones financieras, datos de ROIC ni evidencia de penetración de mercado.
+Elementos que podrían respaldar esa hipótesis, aunque no la validan por sí solos:
 
-**Valoración de la evidencia:** el caso alcista es una hipótesis de investigación, no una conclusión confirmada. La clasificación del paquete es “investigación requerida; perfil multibaggers”; el score general reportado es 56, mientras que la oportunidad de investigación tiene un discovery score y research priority de 73,9. Estas puntuaciones no sustituyen evidencia financiera o comercial.
+- Pfizer cuenta con actividades de I+D, fabricación y comercialización, y una cartera diversificada según la descripción de AOIF.
+- Los ingresos TTM reportados fueron USD 63.624 mil millones y el FCF TTM USD 11.786 mil millones al 2026-09-27. Estas cifras muestran escala y generación de caja en el período, pero no establecen su sostenibilidad.
+- AOIF identifica como ventajas potenciales la escala global, la propiedad intelectual y la experiencia regulatoria y comercial.
+
+### Límites de la tesis
+
+No hay datos por producto que permitan evaluar crecimiento, márgenes, duración comercial, patentes, contribución al FCF o reemplazo de productos en declive. Tampoco se aportan resultados clínicos, aprobaciones, lanzamientos ni fechas de hitos. Por ello, la oportunidad de crecimiento no está validada y la clasificación DDD es **“Investigación requerida”**.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Caso bajista
+| Riesgo | Evaluación incluida en AOIF | Implicación |
+|---|---|---|
+| Vencimientos de patentes y erosión por genéricos o biosimilares | Impacto alto; probabilidad alta | Las ventas de productos establecidos podrían deteriorarse antes de que nuevos productos compensen la pérdida. |
+| Resultados clínicos adversos, retrasos o baja adopción | Impacto alto; probabilidad media | La cartera de desarrollo podría no generar reemplazos comerciales suficientes. |
+| Apalancamiento | Deuda neta reportada de USD 49.129 mil millones al 2026-09-27 | Faltan deuda neta/EBITDA, vencimientos y costo de financiación para medir capacidad de servicio. |
+| Evolución de utilidad neta | USD 4.033 mil millones TTM al 2026-09-27, inferior a los valores reportados para FY 2024 y FY 2025 | La serie disponible no permite atribuir la variación ni distinguir factores transitorios de deterioro persistente. |
+| Dilución | No evaluable | Falta el dato comparable del período anterior; el umbral de crecimiento interanual superior a 10% no puede comprobarse. |
 
-La generación de caja y la cartera actual podrían no compensar la pérdida de exclusividad de productos relevantes, una evolución comercial inferior a la esperada o resultados insuficientes de la cartera en desarrollo. El beneficio neto reportado para el TTM terminado el 27-09-2026 es inferior al de FY 2025, aunque los períodos no son equivalentes y la comparación no demuestra por sí sola un deterioro anual.
+### Contra-tesis
 
-AOIF señala como riesgos de negocio:
-- **Alto impacto y alta probabilidad:** expiración de patentes y pérdida de exclusividad de productos relevantes, con posible competencia de genéricos o biosimilares.
-- **Alto impacto y probabilidad media:** resultados clínicos, regulatorios o comerciales insuficientes para compensar productos maduros.
+La evidencia disponible no demuestra que el mercado esté equivocado ni que la cartera futura pueda compensar la erosión de productos existentes. El flujo de caja TTM y las valoraciones cualitativas de escala o moat no bastan para validar crecimiento sostenible, retornos atractivos o ventaja competitiva duradera.
 
-### Triggers de falsación y seguimiento
+### Falsadores a monitorear
 
-La hipótesis de continuidad de la generación de caja se debilitaría ante resultados financieros fechados que mostraran deterioro material del FCF o de su generación. También se debilitaría si la evidencia por producto, vencimientos, competencia y penetración no respaldara un crecimiento sostenible.
-
-El paquete no identifica vencimientos específicos ni cuantifica la exposición de ingresos asociada. La evolución del FCF TTM frente a FY 2025 se considera un indicador observable, no un catalizador confirmado ni una comparación entre períodos equivalentes.
+- Ingresos y FCF comparables que muestren deterioro sostenido sin compensación de nuevos productos.
+- Datos de ventas por producto, patentes o cartera de desarrollo que evidencien erosión material sin reemplazos suficientes.
 
 ## 7. Catalizadores y Timeline
 
-| Evento o indicador | Fecha esperada | Impacto potencial | Estado de la evidencia |
+No se identifican en los materiales hitos clínicos, regulatorios, lanzamientos, vencimientos de patentes ni fechas corporativas que puedan tratarse como catalizadores fechados.
+
+| Elemento | Fecha esperada | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Hitos clínicos, regulatorios o comerciales futuros | No disponible | Podrían influir en ventas o en las expectativas sobre la cartera | El paquete no aporta hitos futuros fechados y verificables. |
-| Evolución del FCF y de los resultados | Sin fecha futura especificada | Permitiría evaluar la continuidad de la generación de caja y la evolución del negocio | Es un indicador a monitorear; no constituye un evento futuro confirmado. |
-| Patentes y pérdida de exclusividad | Sin fechas por producto | Podría afectar ingresos y abrir espacio a genéricos o biosimilares | Riesgo estructural identificado; no se aporta calendario de expiraciones. |
+| Hitos clínicos, regulatorios o lanzamientos | No disponible | Podrían cambiar las expectativas de ingresos y el valor de la cartera, pero no se puede estimar dirección ni magnitud. | No se proporcionan eventos ni fechas. |
+| Vencimientos de patentes | No disponible | Podrían afectar ventas de productos expuestos y la necesidad de nuevos reemplazos. | Riesgo general descrito; sin productos ni fechas. |
+| FCF TTM de USD 11.786 mil millones | Dato al 2026-09-27 | Puede servir como referencia de generación de caja reciente; no es en sí un catalizador fechado. | Sostenibilidad futura no establecida. |
 
 ## 8. Marco de Valoración
 
-No es posible estimar con rigor el valor intrínseco ni el margen de seguridad con los materiales disponibles. Faltan proyecciones de ingresos y márgenes, flujos de caja futuros, detalle de deuda neta y supuestos verificables sobre patentes, productos y retornos sobre capital.
+No es posible estimar un valor intrínseco con rigor a partir de los datos disponibles. DDD advierte que los objetivos de analistas son referencias observadas y no sustituyen una valoración intrínseca propia.
 
-El paquete DDD informa una cotización de **USD 28,28 al 01-12-2026** y un consenso de precio objetivo de **USD 30,26**, con un rango de **USD 25 a USD 37**. En el análisis de escenarios con fecha de referencia 02-12-2026 y horizonte 02-12-2027, los valores de USD 25 (bajista) y USD 37 (alcista) se anclan a los extremos observados del rango de objetivos de analistas; no son estimaciones intrínsecas propias. Las fechas de referencia de la cotización y del escenario son distintas.
+### Referencias de mercado incluidas en DDD
 
-El rango de objetivos de analistas no demuestra por sí mismo que exista un error de valoración. AOIF califica el margen de seguridad como insuficiente y no estima valor intrínseco.
+| Referencia | Valor | Fecha | Interpretación |
+|---|---:|---|---|
+| Cotización observada | USD 28,28 | 2026-12-01 | Precio reportado en el material; no se aporta fuente enlazada para esta cifra. |
+| Consenso de precio objetivo | USD 29,68 | 2026-12-31 | Referencia de consenso; no constituye estimación independiente de valor. |
+| Extremo bajo del rango de objetivos | USD 23 | Horizonte al 2027-12-31 | Ancla de escenario bajista basada en un extremo observado del rango de analistas. |
+| Extremo alto del rango de objetivos | USD 37 | Horizonte al 2027-12-31 | Ancla de escenario alcista basada en un extremo observado del rango de analistas. |
 
-Una valoración futura debería separar, como mínimo, escenarios de ventas por producto, pérdida de exclusividad, desempeño de la cartera, márgenes, inversión en I+D y conversión de caja. Sin estos inputs, cualquier sensibilidad numérica sería especulativa.
+Los precios objetivo de USD 23 y USD 37 son anclas observadas, no resultados de un modelo de valoración. El material AOIF también informa EV/EBITDA de 8,01x y PER de 37,63x, pero no proporciona fecha o datos suficientes para verificar su cálculo. El FCF yield figura como 0, pero AOIF advierte que no se puede confirmar si representa un rendimiento nulo o un dato incompleto.
+
+### Metodología que requiere investigación
+
+Para una valoración defendible se necesitarían, como mínimo:
+
+- Proyecciones de ingresos, márgenes y duración comercial por producto o área terapéutica.
+- Efecto de vencimientos de patentes y erosión competitiva.
+- Inversión en I+D, adquisiciones y retornos asociados.
+- Flujo de caja operativo, capex y conversión de utilidad en FCF, con series comparables.
+- Deuda, vencimientos y costo de financiación.
+- Supuestos explícitos de tasa de descuento, crecimiento terminal y escenarios.
+
+Sin esos datos, no se puede determinar un margen de seguridad. AOIF califica el margen de seguridad como insuficiente y señala que el valor intrínseco no es estimable con suficiente rigor.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué productos y geografías explican los ingresos actuales, y cuál es la contribución de cada uno?
-2. ¿Cuáles son la penetración, el tamaño direccionable y la evolución de ventas de los productos principales?
-3. ¿Qué patentes o exclusividades vencen, cuándo y qué proporción de ingresos está expuesta?
-4. ¿Qué productos en desarrollo podrían compensar la maduración de productos existentes, y cuáles son sus próximos hitos clínicos o regulatorios verificables?
-5. ¿Cómo evolucionan los márgenes, el ROIC y la conversión de beneficio operativo en FCF en períodos comparables?
-6. ¿Cuál es el importe y la tendencia de la deuda neta, y cómo se asigna el capital entre I+D, adquisiciones, dividendos y reducción de deuda?
-7. ¿Cuál es la serie comparable de acciones para evaluar dilución y participación de insiders?
-8. ¿Quiénes integran el equipo directivo y el consejo, cómo se estructura su remuneración y qué métricas determinan los incentivos?
-9. ¿Qué explica la diferencia entre el beneficio neto TTM de USD 4.033 millones y el FY 2025 de USD 7.771 millones, una vez se disponga de períodos comparables y estados financieros detallados?
-10. ¿Qué supuestos financieros y de cartera justificarían una valoración por encima o por debajo de los objetivos de analistas reportados?
+1. ¿Qué crecimiento, margen y duración comercial se esperan por producto y área terapéutica?
+2. ¿Qué productos enfrentan vencimientos de patentes, y cuándo ocurriría la entrada de genéricos o biosimilares?
+3. ¿Qué productos en desarrollo pueden reemplazar las ventas expuestas y cuáles son sus hitos clínicos y regulatorios?
+4. ¿Qué gasto de I+D y qué adquisiciones se requieren para sostener el portafolio, y qué retornos producen?
+5. ¿Cómo se explican los ingresos, la utilidad neta y el FCF en una serie financiera comparable, incluida la normalización de la demanda relacionada con COVID-19?
+6. ¿Cuál es la deuda neta/EBITDA, el calendario de vencimientos y la capacidad de servicio de deuda?
+7. ¿Qué composición y contribución económica tienen Biopharma, PC1 y Pfizer Ignite?
+8. ¿Qué información verificable permite evaluar incentivos de management, propiedad de insiders, compensación y composición del consejo?
+9. ¿Cómo se calculan y a qué fecha corresponden el PER, EV/EBITDA y FCF yield indicados por AOIF?
+10. ¿Qué evidencia de ventas, cartera y retornos sobre capital permitiría comprobar o refutar la existencia de un moat sostenible?
 
-**Estado de decisión:** pendiente de investigación adicional; la información disponible no permite validar una recomendación de inversión ni una valoración intrínseca.
+**Agenda prioritaria:** obtener estados financieros fechados y comparables; construir un análisis de ventas, márgenes y patentes por producto; revisar cartera clínica y asignación de capital; y rehacer la valoración con supuestos transparentes antes de tomar una decisión. La recomendación permanece **pendiente de decisión**.
 
 ---
 

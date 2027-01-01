@@ -1,19 +1,20 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento de ventas subyacentes del ejercicio 2027 es inferior
-      al 3%.
+  - condition: El crecimiento orgánico de ingresos del ejercicio 2027 será inferior
+      a 2%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Dos o más segmentos reportan ventas subyacentes decrecientes en el
-      ejercicio 2027.
+  - condition: El crecimiento orgánico de ingresos del ejercicio 2027 superará 5%,
+      lo que refutaría la predicción de crecimiento moderado.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ventas subyacentes del ejercicio 2027 es inferior al 3%.
-  - Dos o más segmentos reportan ventas subyacentes decrecientes en el ejercicio 2027.
+  - El crecimiento orgánico de ingresos del ejercicio 2027 será inferior a 2%.
+  - El crecimiento orgánico de ingresos del ejercicio 2027 superará 5%, lo que refutaría
+    la predicción de crecimiento moderado.
   horizon: medio
   id: H1-OPP-MB-PSO
   opportunity_id: OPP-MB-PSO
@@ -21,45 +22,46 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 3.0
+    expected: 3.5
     met: null
-    metric: Crecimiento de ventas subyacentes
-    prediction: En los resultados del ejercicio 2027, Pearson reportará crecimiento
-      de ventas subyacentes de al menos el 3%, excluyendo adquisiciones, desinversiones
-      y efectos cambiarios conforme a su definición publicada.
-    unit: porcentaje interanual mínimo en el ejercicio 2027
-  priority: important
+    metric: Crecimiento orgánico de ingresos del ejercicio 2027
+    prediction: En los resultados del ejercicio 2027, Pearson informará crecimiento
+      orgánico de ingresos de entre 2% y 5% frente al ejercicio anterior.
+    unit: '% interanual; intervalo esperado de 2% a 5%'
+  priority: critical
   probability: 0.5
-  rationale: La oferta diversificada de cursos, evaluaciones y servicios educativos
-    en varios segmentos y geografías podría sostener la demanda. Sin embargo, la información
-    disponible no demuestra crecimiento estructural; esta hipótesis pone a prueba
-    si la diversificación se traduce en crecimiento comparable.
-  review_trigger: Dejar de creerla si Pearson informa crecimiento subyacente inferior
-    al 3% para 2027 o revisa a la baja su perspectiva anual por deterioro de la demanda
-    antes de publicar los resultados.
+  rationale: La oferta diversificada de evaluación, aprendizaje y educación puede
+    sostener la demanda entre segmentos; sin embargo, los ingresos históricos irregulares
+    y la falta de datos suficientes sobre penetración y retornos de inversión no respaldan
+    asumir una aceleración duradera.
+  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio 2027
+    informa crecimiento orgánico inferior a 2% o superior a 5%, o si antes Pearson
+    comunica una revisión material de su perímetro que impida comparar el crecimiento
+    orgánico.
   secondary_hypotheses: []
-  statement: Pearson mantendrá crecimiento orgánico comparable positivo y alcanzará
-    al menos un 3% de crecimiento de ventas subyacentes en el ejercicio 2027.
+  statement: Pearson mantendrá crecimiento orgánico de ingresos en el ejercicio 2027,
+    pero el crecimiento será moderado y no bastará por sí solo para validar una aceleración
+    estructural.
   status: ACTIVE
   ticker: PSO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón entre FCF reportado y beneficio operativo ajustado es inferior
-      al 80% en 2027.
+  - condition: El margen operativo ajustado del ejercicio 2027 aumenta menos de 0,3
+      puntos porcentuales frente al ejercicio 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La conversión depende de forma material de una reducción de capital
-      circulante que Pearson identifica como no recurrente.
+  - condition: El margen operativo ajustado del ejercicio 2027 disminuye frente al
+      ejercicio 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón entre FCF reportado y beneficio operativo ajustado es inferior al 80%
-    en 2027.
-  - La conversión depende de forma material de una reducción de capital circulante
-    que Pearson identifica como no recurrente.
+  - El margen operativo ajustado del ejercicio 2027 aumenta menos de 0,3 puntos porcentuales
+    frente al ejercicio 2026.
+  - El margen operativo ajustado del ejercicio 2027 disminuye frente al ejercicio
+    2026.
   horizon: medio
   id: H2-OPP-MB-PSO
   opportunity_id: OPP-MB-PSO
@@ -67,124 +69,118 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 80.0
+    expected: 0.3
     met: null
-    metric: FCF reportado dividido por beneficio operativo ajustado
-    prediction: Para el ejercicio 2027, el FCF reportado será al menos el 80% del
-      beneficio operativo ajustado, usando las definiciones de Pearson y cifras de
-      un mismo periodo.
-    unit: porcentaje mínimo en el ejercicio 2027
-  priority: critical
+    metric: Variación del margen operativo ajustado
+    prediction: El margen operativo ajustado del ejercicio 2027 será al menos 0,3
+      puntos porcentuales superior al del ejercicio 2026.
+    unit: puntos porcentuales interanuales como mínimo
+  priority: important
   probability: 0.5
-  rationale: El FCF TTM reportado de 765 millones y el margen bruto TTM de 52,04%
-    son puntos de partida favorables, pero por sí solos no prueban conversión sostenible
-    ni permiten evaluar las necesidades de inversión. La prueba relevante es comparar
-    el FCF anual con el beneficio operativo ajustado del mismo periodo y revisar la
-    conciliación de partidas.
-  review_trigger: Dejar de creerla cuando los resultados de 2027 muestren conversión
-    inferior al 80%, o antes si una actualización de la empresa anticipa una conversión
-    menor para ese ejercicio.
+  rationale: Los márgenes brutos al alza son compatibles con una mejora de la economía
+    de los productos y servicios; si los costes operativos crecen más despacio que
+    los ingresos, parte de esa mejora puede trasladarse al margen operativo. La evidencia
+    disponible no confirma todavía que ese traslado ocurra.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    mejora inferior a 0,3 puntos porcentuales, o si Pearson anuncia antes una revisión
+    que haga no comparable la definición del margen.
   secondary_hypotheses:
   - H1-OPP-MB-PSO
-  statement: Pearson convertirá una proporción alta de su beneficio operativo ajustado
-    en flujo de caja libre durante el ejercicio 2027.
+  statement: Pearson elevará su margen operativo ajustado en el ejercicio 2027, apoyada
+    por el avance previo de los márgenes brutos y por apalancamiento operativo.
   status: ACTIVE
   ticker: PSO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de PSO menos la del FTSE 250 es inferior a 5
-      puntos porcentuales durante el periodo definido.
+  - condition: Pearson reporta FCF de cero o negativo para el ejercicio 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de PSO es igual o inferior a la del FTSE 250
-      al cierre del periodo.
+  - condition: Una reclasificación o cambio metodológico impide comparar la medida
+      reportada con la definición publicada para 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de PSO menos la del FTSE 250 es inferior a 5 puntos porcentuales
-    durante el periodo definido.
-  - La rentabilidad total de PSO es igual o inferior a la del FTSE 250 al cierre del
-    periodo.
+  - Pearson reporta FCF de cero o negativo para el ejercicio 2027.
+  - Una reclasificación o cambio metodológico impide comparar la medida reportada
+    con la definición publicada para 2026.
   horizon: medio
   id: H3-OPP-MB-PSO
   opportunity_id: OPP-MB-PSO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 1.0
     met: null
-    metric: Rentabilidad total de PSO menos rentabilidad total del FTSE 250
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de PSO, incluidos dividendos y medida en libras esterlinas, superará en
-      al menos 5 puntos porcentuales la rentabilidad total del FTSE 250.
-    unit: puntos porcentuales mínimos entre 2026-12-02 y 2027-12-02
-  priority: informational
+    metric: Flujo de caja libre reportado del ejercicio 2027
+    prediction: El flujo de caja libre reportado para el ejercicio 2027 será positivo
+      y superior a 0 millones de libras esterlinas.
+    unit: millones de libras esterlinas como mínimo; mayor que cero
+  priority: important
   probability: 0.5
-  rationale: Si Pearson confirma crecimiento comparable y conversión de caja, el mercado
-    podría valorar más favorablemente la calidad y previsibilidad de sus resultados.
-    La información disponible no permite concluir que exista una infravaloración;
-    por ello, esta hipótesis se limita a una comparación futura y medible de rentabilidad,
-    no a afirmar un precio objetivo.
-  review_trigger: Dejar de creerla el 2027-12-02 si la diferencia de rentabilidad
-    total frente al FTSE 250 es inferior a 5 puntos porcentuales, o antes si Pearson
-    reduce sustancialmente sus previsiones de beneficios o flujo de caja.
-  secondary_hypotheses:
-  - H1-OPP-MB-PSO
-  - H2-OPP-MB-PSO
-  statement: La rentabilidad total de la acción PSO superará la del FTSE 250 durante
-    los doce meses posteriores a la fecha de corte.
+  rationale: La compañía ha reportado FCF positivo, lo que ofrece una base para esperar
+    generación de caja; no obstante, sin datos suficientes sobre inversión, capital
+    circulante y conversión de beneficios, una mejora marcada no debe darse por sentada.
+  review_trigger: Dejar de creerla si los resultados del ejercicio 2027 informan FCF
+    nulo o negativo, o si la empresa retira la medida y no proporciona una conciliación
+    comparable.
+  secondary_hypotheses: []
+  statement: Pearson conservará flujo de caja libre positivo en el ejercicio 2027,
+    pero no hay evidencia suficiente para concluir que la conversión de caja mejore
+    sustancialmente.
   status: ACTIVE
   ticker: PSO
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón de deuda neta sobre EBITDA ajustado al cierre de 2027 es igual
-      o superior a 2,0 veces.
+  - condition: El rendimiento total de PSO iguala o supera al del FTSE All-Share durante
+      el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Pearson no publica una conciliación suficiente para verificar la deuda
-      neta y el EBITDA ajustado.
+  - condition: El rendimiento total de PSO queda menos de 5 puntos porcentuales por
+      debajo del índice.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón de deuda neta sobre EBITDA ajustado al cierre de 2027 es igual o superior
-    a 2,0 veces.
-  - Pearson no publica una conciliación suficiente para verificar la deuda neta y
-    el EBITDA ajustado.
+  - El rendimiento total de PSO iguala o supera al del FTSE All-Share durante el periodo.
+  - El rendimiento total de PSO queda menos de 5 puntos porcentuales por debajo del
+    índice.
   horizon: medio
   id: H4-OPP-MB-PSO
   opportunity_id: OPP-MB-PSO
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 2.0
+    deadline: '2027-12-31'
+    expected: -5.0
     met: null
-    metric: Deuda neta dividida por EBITDA ajustado
-    prediction: La razón de deuda neta sobre EBITDA ajustado divulgada por Pearson
-      para el cierre del ejercicio 2027 será inferior a 2,0 veces, calculada según
-      la definición de la compañía.
-    unit: veces, máximo no incluido al cierre del ejercicio 2027
+    metric: Rendimiento total relativo de PSO frente al FTSE All-Share
+    prediction: Entre el 2026-12-31 y el 2027-12-31, el rendimiento total de PSO,
+      incluidos dividendos, quedará al menos 5 puntos porcentuales por debajo del
+      rendimiento total del FTSE All-Share.
+    unit: puntos porcentuales como máximo
   priority: important
   probability: 0.5
-  rationale: La sostenibilidad de la generación de caja depende también de que el
-    endeudamiento no absorba una parte creciente de los recursos disponibles. La información
-    proporcionada no incluye una cifra de deuda neta ni una trayectoria verificable,
-    por lo que el umbral sirve como prueba futura y no como descripción de la situación
-    actual.
-  review_trigger: Dejar de creerla si Pearson informa apalancamiento de 2,0 veces
-    o más al cierre de 2027, o si una adquisición, recompra u otro uso de efectivo
-    anunciado antes de esa fecha hace probable que supere el umbral.
+  rationale: El contexto indica que la cotización está por encima del consenso, mientras
+    que la trayectoria de ingresos disponible no confirma claramente una aceleración.
+    Si los resultados no validan las expectativas, el riesgo de decepción puede pesar
+    sobre el rendimiento relativo; esta hipótesis es condicional, no una afirmación
+    sobre el precio objetivo.
+  review_trigger: Dejar de creerla el 2027-12-31 si la diferencia de rendimiento total
+    frente al FTSE All-Share es mayor o igual a -5 puntos porcentuales; abandonarla
+    antes si Pearson comunica resultados que validan un crecimiento orgánico superior
+    al 5% y una expansión del margen operativo ajustado de al menos 0,3 puntos porcentuales.
   secondary_hypotheses:
+  - H1-OPP-MB-PSO
   - H2-OPP-MB-PSO
-  statement: Pearson mantendrá su apalancamiento neto en un nivel inferior a 2,0 veces
-    el EBITDA ajustado al cierre del ejercicio 2027.
+  statement: En los próximos doce meses, la cotización de Pearson tendrá un rendimiento
+    total inferior al del FTSE All-Share si las expectativas implícitas de mejora
+    no se acompañan de evidencia suficiente de crecimiento y rentabilidad.
   status: ACTIVE
   ticker: PSO
   version: 1
