@@ -1,176 +1,175 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El margen de refinación ajustado reportado en el 10‑Q de Q3 2027 sea
-      < 10.0 USD/bbl.
+  - condition: El EBITDA ajustado de Refining de 2027 crece menos del 10% respecto
+      de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa anuncia una reducción de capacidad operativa mayor al 5%
-      antes de la fecha objetivo.
+  - condition: El EBITDA ajustado de Refining de 2027 es igual o inferior al de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de refinación ajustado reportado en el 10‑Q de Q3 2027 sea < 10.0 USD/bbl.
-  - La empresa anuncia una reducción de capacidad operativa mayor al 5% antes de la
-    fecha objetivo.
-  horizon: corto
+  - El EBITDA ajustado de Refining de 2027 crece menos del 10% respecto de 2026.
+  - El EBITDA ajustado de Refining de 2027 es igual o inferior al de 2026.
+  horizon: medio
   id: H1-OPP-MB-PSX
   opportunity_id: OPP-MB-PSX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 12.0
+    deadline: '2028-02-28'
+    expected: 10.0
     met: null
-    metric: margen_refinacion_ajustado
-    prediction: El margen de refinación ajustado (USD/bbl) será ≥ 12.0 en Q3 2027.
-    unit: USD/bbl
+    metric: Crecimiento interanual del EBITDA ajustado del segmento de Refining
+    prediction: En el ejercicio fiscal 2027, el EBITDA ajustado del segmento de Refining
+      será al menos un 10% superior al de 2026, según los resultados anuales publicados
+      por la compañía.
+    unit: '%'
   priority: critical
   probability: 0.5
-  rationale: El precio del crudo ha mostrado una tendencia alcista sostenida desde
-    mediados de 2026, mientras que la empresa ha completado recientemente la modernización
-    de la unidad de craqueo en la refinería de Los Ángeles, reduciendo costos de operación
-    en un 3%. Además, los inventarios de productos refinados están por debajo de los
-    niveles históricos, lo que permite precios de venta más altos.
-  review_trigger: Si el 10‑Q de Q3 2027 muestra un margen de refinación ajustado <
-    10.0 USD/bbl, la hipótesis se descartará inmediatamente.
+  rationale: La tesis plantea una recuperación del margen bruto; si esta se traduce
+    en mejores márgenes de refinación y se mantiene el volumen procesado, el segmento
+    debería generar más EBITDA ajustado. La comparación con 2026 permite comprobar
+    la mejora sin asumir que ya se conoce su magnitud.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un crecimiento
+    interanual inferior al 10% en el EBITDA ajustado de Refining.
   secondary_hypotheses: []
-  statement: Phillips 66 incrementará su margen de refinación ajustado (refining margin)
-    en al menos un 10% interanual en el tercer trimestre de 2027, impulsado por la
-    recuperación de los precios del crudo y la optimización operativa.
+  statement: La recuperación de los márgenes de refinación de Phillips 66 elevará
+    el EBITDA ajustado del segmento de Refining durante 2027 frente a 2026.
   status: ACTIVE
   ticker: PSX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Debt/EBITDA reportado en el 10‑K 2027 sea > 3.0.
+  - condition: El flujo de caja libre calculado con los estados financieros de 2027
+      es inferior a 2.000 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa anuncia una emisión de deuda adicional superior a $3.0 bn
-      antes de fin de 2027.
+  - condition: El flujo de caja libre de 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Debt/EBITDA reportado en el 10‑K 2027 sea > 3.0.
-  - La empresa anuncia una emisión de deuda adicional superior a $3.0 bn antes de
-    fin de 2027.
+  - El flujo de caja libre calculado con los estados financieros de 2027 es inferior
+    a 2.000 millones de dólares.
+  - El flujo de caja libre de 2027 es negativo.
   horizon: medio
   id: H2-OPP-MB-PSX
   opportunity_id: OPP-MB-PSX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 2.5
+    deadline: '2028-02-28'
+    expected: 2000.0
     met: null
-    metric: deuda_neta_a_EBITDA
-    prediction: Debt/EBITDA ≤ 2.5 al 31‑12‑2027.
-    unit: ratio
-  priority: important
+    metric: Flujo de caja libre de 2027
+    prediction: El flujo de caja libre acumulado de 2027, definido como flujo de caja
+      operativo menos gastos de capital, será de al menos 2.000 millones de dólares.
+    unit: millones de USD
+  priority: critical
   probability: 0.5
-  rationale: La compañía proyecta un flujo de caja libre de $5.5 bn en 2027, y ha
-    anunciado un programa de recompra de deuda de $2.0 bn durante el año. La mejora
-    en los márgenes operativos (ver H1) aumentará el EBITDA, reduciendo el ratio.
-  review_trigger: Si el 10‑K de 2027 muestra Debt/EBITDA > 3.0, la hipótesis se considerará
-    falsada.
+  rationale: La tesis atribuye a la compañía una generación robusta de flujo de caja
+    libre. Una mejora de márgenes, junto con la conversión de beneficios operativos
+    en efectivo, debería permitir cubrir inversión de capital y aun así producir flujo
+    de caja libre positivo.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 indiquen
+    flujo de caja libre inferior a 2.000 millones de dólares.
   secondary_hypotheses:
   - H1-OPP-MB-PSX
-  statement: El ratio deuda neta / EBITDA de Phillips 66 caerá por debajo de 2.5x
-    al cierre del año fiscal 2027, gracias a la generación de flujo de caja libre
-    y a la amortización de deuda programada.
+  statement: Phillips 66 generará flujo de caja libre positivo y material durante
+    el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: PSX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El precio de cierre el 30‑06‑2027 sea < $280.
+  - condition: La razón de deuda neta a EBITDA ajustado supera 2,0 veces al cierre
+      de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Un evento macroeconómico (p.ej., recesión global) cause una caída sostenida
-      del sector energía > 15% antes de la fecha objetivo.
+  - condition: La deuda neta aumenta frente al cierre de 2026 mientras el EBITDA ajustado
+      de los últimos doce meses disminuye.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El precio de cierre el 30‑06‑2027 sea < $280.
-  - Un evento macroeconómico (p.ej., recesión global) cause una caída sostenida del
-    sector energía > 15% antes de la fecha objetivo.
-  horizon: corto
+  - La razón de deuda neta a EBITDA ajustado supera 2,0 veces al cierre de 2027.
+  - La deuda neta aumenta frente al cierre de 2026 mientras el EBITDA ajustado de
+    los últimos doce meses disminuye.
+  horizon: medio
   id: H3-OPP-MB-PSX
   opportunity_id: OPP-MB-PSX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 300.0
+    deadline: '2028-02-28'
+    expected: 2.0
     met: null
-    metric: precio_accion
-    prediction: Precio de cierre de la acción ≥ $300 el 30‑06‑2027.
-    unit: USD
+    metric: Deuda neta/EBITDA ajustado de los últimos doce meses
+    prediction: Al cierre del ejercicio fiscal 2027, la deuda neta dividida por el
+      EBITDA ajustado de los últimos doce meses será igual o inferior a 2,0 veces.
+    unit: veces o menos
   priority: important
   probability: 0.5
-  rationale: Los analistas del consenso estiman un precio objetivo medio de $285,
-    y la subvaloración actual de $251 sugiere un upside del 13%. La confirmación de
-    H1 y H2 reforzará la confianza del mercado, impulsando el precio.
-  review_trigger: Si el precio de cierre el 30‑06‑2027 está por debajo de $280, la
-    hipótesis se considerará refutada.
+  rationale: La tesis considera manejable la deuda neta. Si el flujo de caja libre
+    se materializa, la compañía debería poder sostener una carga de deuda moderada
+    frente al EBITDA, sin que un aumento del apalancamiento anule la mejora operativa.
+  review_trigger: Dejar de creerla si las cifras de cierre de 2027 muestran deuda
+    neta/EBITDA ajustado superior a 2,0 veces.
   secondary_hypotheses:
-  - H1-OPP-MB-PSX
   - H2-OPP-MB-PSX
-  statement: El precio de la acción de Phillips 66 superará los $300 antes del 30
-    de junio de 2027, reflejando una revaloración basada en la mejora operativa y
-    financiera.
+  statement: La deuda neta de Phillips 66 se mantendrá en un nivel manejable respecto
+    de su capacidad de generación de beneficios.
   status: ACTIVE
   ticker: PSX
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La compañía reporta una capacidad instalada < 450,000 bpd en su reporte
-      de sostenibilidad 2028.
+  - condition: Ningún precio de cierre de PSX alcanza 300 USD durante el periodo comprendido
+      entre 2027-01-01 y 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Se cancela o retrasa la segunda fase del proyecto de Baytown más de
-      12 meses después de la fecha objetivo.
+  - condition: La cotización registra un cierre inferior a 251,09 USD el 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La compañía reporta una capacidad instalada < 450,000 bpd en su reporte de sostenibilidad
-    2028.
-  - Se cancela o retrasa la segunda fase del proyecto de Baytown más de 12 meses después
-    de la fecha objetivo.
-  horizon: largo
+  - Ningún precio de cierre de PSX alcanza 300 USD durante el periodo comprendido
+    entre 2027-01-01 y 2027-12-31.
+  - La cotización registra un cierre inferior a 251,09 USD el 2027-12-31.
+  horizon: medio
   id: H4-OPP-MB-PSX
   opportunity_id: OPP-MB-PSX
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-31'
-    expected: 500000.0
+    deadline: '2027-12-31'
+    expected: 300.0
     met: null
-    metric: capacidad_renovable
-    prediction: Capacidad instalada de combustibles renovables ≥ 500,000 bpd al 31‑12‑2028.
-    unit: bpd
-  priority: informational
+    metric: Precio de cierre de PSX
+    prediction: El precio de cierre de PSX alcanzará al menos 300 USD en una sesión
+      bursátil antes del 2027-12-31.
+    unit: USD por acción o más
+  priority: important
   probability: 0.5
-  rationale: En 2025 la compañía anunció una inversión de $1.2 bn para ampliar su
-    planta de bio‑diesel en Baytown, Texas, con una capacidad adicional de 200,000 bpd
-    prevista para 2027 y una segunda fase de 300,000 bpd programada para 2028. Además,
-    ha firmado acuerdos de suministro de hidrógeno verde que complementan la producción
-    renovable.
-  review_trigger: Si el reporte de sostenibilidad 2028 muestra capacidad < 450,000
-    bpd, la hipótesis será descartada.
-  secondary_hypotheses: []
-  statement: La capacidad de producción de combustibles renovables de Phillips 66
-    alcanzará los 500,000 barriles por día (bpd) para el 31 de diciembre de 2028,
-    impulsada por la expansión del proyecto de bio‑diesel en Texas y la integración
-    de hidrógeno verde en su negocio midstream.
+  rationale: El contexto sitúa la cotización de referencia en 251,09 USD y el consenso
+    alto en 346 USD. La hipótesis es que una mejora comprobable de márgenes y flujo
+    de caja reduzca la brecha entre esos valores; no presupone que el objetivo de
+    consenso se alcance.
+  review_trigger: Dejar de creerla si la cotización no ha cerrado en 300 USD o más
+    al cierre de la sesión del 2027-12-31.
+  secondary_hypotheses:
+  - H1-OPP-MB-PSX
+  - H2-OPP-MB-PSX
+  - H3-OPP-MB-PSX
+  statement: La cotización de PSX avanzará hacia el extremo alto del consenso indicado
+    en la tesis, a medida que el mercado reconozca la mejora operativa y la generación
+    de caja.
   status: ACTIVE
   ticker: PSX
   version: 1

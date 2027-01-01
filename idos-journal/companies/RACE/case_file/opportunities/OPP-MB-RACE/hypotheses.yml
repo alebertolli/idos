@@ -1,188 +1,215 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de RACE menos la del STOXX Europe 600 es inferior
-      a 5 puntos porcentuales en el periodo.
+  - condition: Los ingresos netos del ejercicio fiscal 2027 crecen menos de un 5%
+      frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de RACE es inferior a la del índice en el periodo.
+  - condition: Los ingresos crecen, pero las entregas aumentan más de un 5%, contradiciendo
+      la predicción de crecimiento sin expansión sustancial del volumen.
     metric: ''
     threshold: 0.0
     triggered: false
-  falsification_conditions:
-  - La rentabilidad total de RACE menos la del STOXX Europe 600 es inferior a 5 puntos
-    porcentuales en el periodo.
-  - La rentabilidad total de RACE es inferior a la del índice en el periodo.
-  horizon: medio
-  id: H4-OPP-MB-RACE
-  opportunity_id: OPP-MB-RACE
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: Rentabilidad total de RACE menos rentabilidad total del STOXX Europe 600
-    prediction: Entre el cierre del 2026-11-20 y el cierre del 2027-11-20, la rentabilidad
-      total de RACE, incluidos dividendos, superará en al menos 5 puntos porcentuales
-      la del STOXX Europe 600, medida en euros.
-    unit: puntos porcentuales mínimos en 12 meses
-  priority: important
-  probability: 0.5
-  rationale: La tesis plantea que el mercado podría estar subestimando la persistencia
-    de crecimiento y márgenes, pero la información suministrada no incluye valoración,
-    expectativas de consenso ni precio de mercado. La hipótesis convierte esa posible
-    brecha en una prueba relativa de rendimiento, sin asumir que la valoración actual
-    sea barata.
-  review_trigger: Dejar de creerla si al cierre del 2027-11-20 la ventaja de rentabilidad
-    total de RACE frente al índice es inferior a 5 puntos porcentuales.
-  secondary_hypotheses:
-  - H1-OPP-MB-RACE
-  - H2-OPP-MB-RACE
-  statement: Durante los 12 meses posteriores a la fecha de corte, la acción de Ferrari
-    superará al índice STOXX Europe 600 en rentabilidad total, reflejando que el mercado
-    no descuenta por completo la persistencia del crecimiento y los márgenes.
-  status: ACTIVE
-  ticker: RACE
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El crecimiento de ingresos a tipos de cambio constantes de 2027 frente
-      a 2026 es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Ferrari no publica una cifra comparable de crecimiento a tipos de cambio
-      constantes y los datos disponibles no permiten calcularla.
+  - condition: La dirección atribuye el crecimiento principalmente a partidas no recurrentes
+      o a efectos cambiarios, sin crecimiento comparable de la actividad subyacente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento de ingresos a tipos de cambio constantes de 2027 frente a 2026
-    es inferior al 5%.
-  - Ferrari no publica una cifra comparable de crecimiento a tipos de cambio constantes
-    y los datos disponibles no permiten calcularla.
+  - Los ingresos netos del ejercicio fiscal 2027 crecen menos de un 5% frente a 2026.
+  - Los ingresos crecen, pero las entregas aumentan más de un 5%, contradiciendo la
+    predicción de crecimiento sin expansión sustancial del volumen.
+  - La dirección atribuye el crecimiento principalmente a partidas no recurrentes
+    o a efectos cambiarios, sin crecimiento comparable de la actividad subyacente.
   horizon: medio
   id: H1-OPP-MB-RACE
   opportunity_id: OPP-MB-RACE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
+    deadline: '2028-03-31'
     expected: 5.0
     met: null
-    metric: Crecimiento de ingresos netos a tipos de cambio constantes frente a 2026
-    prediction: Los ingresos netos de 2027, medidos en euros y a tipos de cambio constantes
-      según la metodología que publique Ferrari, serán al menos un 5% superiores a
-      los de 2026.
+    metric: Crecimiento interanual de ingresos netos en el ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, los ingresos netos aumentarán al menos
+      un 5% frente al ejercicio fiscal 2026 y las entregas no crecerán más de un 5%
+      interanual.
     unit: porcentaje mínimo
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: El contexto disponible muestra crecimiento histórico de ingresos y un
-    negocio con varias fuentes de ingresos. La diversificación podría sostener el
-    crecimiento, aunque no se dispone de datos suficientes para verificar la demanda
-    futura ni la contribución de cada actividad.
-  review_trigger: Dejar de creerla cuando Ferrari publique los resultados de 2027
-    si el crecimiento comparable de ingresos es inferior al 5%, o si una actualización
-    oficial previa reduce la previsión de crecimiento anual por debajo de ese umbral.
+  rationale: La tesis aportada describe ingresos históricos crecientes y una franquicia
+    de productos de alto valor. Si la demanda por personalización, mezcla de modelos
+    y precios se mantiene, los ingresos pueden crecer aunque las entregas aumenten
+    poco. El contexto no incluye cifras suficientes para verificar la magnitud histórica
+    ni la demanda futura, por lo que esta hipótesis requiere validación.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 publicados antes
+    del 2028-03-31 muestran crecimiento de ingresos inferior al 5% o si el crecimiento
+    depende de entregas superiores al umbral previsto.
   secondary_hypotheses: []
-  statement: Ferrari aumentará sus ingresos en 2027, apoyada por la combinación de
-    automóviles de alto desempeño y actividades de posventa, repuestos, motores y
-    licencias.
+  statement: Ferrari mantendrá crecimiento de ingresos en 2027 sin depender de un
+    aumento sustancial del volumen de entregas.
   status: ACTIVE
   ticker: RACE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre industrial de 2027 es inferior al de 2026.
+  - condition: El margen bruto de 2027 aumenta menos de 0,5 puntos porcentuales frente
+      a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento del flujo de caja libre industrial frente a 2026 es
-      inferior al 5%.
+  - condition: El margen bruto de 2027 disminuye frente a 2026.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La expansión reportada depende de un cambio contable o de una partida
+      extraordinaria que impida atribuirla a la operación recurrente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre industrial de 2027 es inferior al de 2026.
-  - El crecimiento del flujo de caja libre industrial frente a 2026 es inferior al
-    5%.
+  - El margen bruto de 2027 aumenta menos de 0,5 puntos porcentuales frente a 2026.
+  - El margen bruto de 2027 disminuye frente a 2026.
+  - La expansión reportada depende de un cambio contable o de una partida extraordinaria
+    que impida atribuirla a la operación recurrente.
   horizon: medio
   id: H2-OPP-MB-RACE
   opportunity_id: OPP-MB-RACE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-04-30'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 0.5
     met: null
-    metric: Crecimiento del flujo de caja libre industrial frente a 2026
-    prediction: El flujo de caja libre industrial reportado por Ferrari para 2027
-      será al menos un 5% superior al de 2026.
-    unit: porcentaje mínimo
+    metric: Cambio del margen bruto entre los ejercicios fiscales 2026 y 2027
+    prediction: El margen bruto del ejercicio fiscal 2027 será al menos 0,5 puntos
+      porcentuales superior al margen bruto del ejercicio fiscal 2026.
+    unit: puntos porcentuales, mínimo
   priority: critical
   probability: 0.5
-  rationale: El contexto señala crecimiento histórico del flujo de caja libre. La
-    hipótesis es que el crecimiento de ingresos y la evolución favorable del margen
-    bruto contribuirán a la generación de caja, aunque la inversión, el capital circulante
-    y otros usos de efectivo pueden contrarrestarlo.
-  review_trigger: Dejar de creerla al publicarse los resultados de 2027 si el aumento
-    interanual es inferior al 5%, o antes si Ferrari comunica una previsión oficial
-    que implique una caída respecto de 2026.
+  rationale: El contexto indica que los márgenes brutos históricos han aumentado.
+    Una mezcla favorable de modelos y opciones, junto con la capacidad de sostener
+    precios, podría prolongar esa tendencia. Sin datos sobre costes, capacidad, descuentos
+    o márgenes por modelo, la persistencia no está demostrada.
+  review_trigger: Dejar de creerla cuando los resultados anuales de 2027 muestren
+    una expansión inferior a 0,5 puntos porcentuales o una caída del margen bruto.
   secondary_hypotheses:
   - H1-OPP-MB-RACE
-  statement: Ferrari aumentará su flujo de caja libre industrial en 2027, convirtiendo
-    el crecimiento del negocio en una mayor generación de caja.
+  statement: El margen bruto de Ferrari seguirá expandiéndose en 2027, señal de que
+    precios y mezcla de productos compensan los costes adicionales.
   status: ACTIVE
   ticker: RACE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de RACE menos la del S&P 500 es inferior a 5
-      puntos porcentuales en la fecha objetivo.
+  - condition: El flujo de caja libre de 2027 es cero o negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede calcularse con precios ajustados por dividendos
-      y acciones corporativas en ambas fechas.
+  - condition: La razón entre flujo de caja libre y EBITDA de 2027 es inferior al
+      50%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La conversión depende de una reducción puntual del capital circulante
+      que no sea sostenible según la información divulgada por la empresa.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de RACE menos la del S&P 500 es inferior a 5 puntos porcentuales
-    en la fecha objetivo.
-  - La comparación no puede calcularse con precios ajustados por dividendos y acciones
-    corporativas en ambas fechas.
+  - El flujo de caja libre de 2027 es cero o negativo.
+  - La razón entre flujo de caja libre y EBITDA de 2027 es inferior al 50%.
+  - La conversión depende de una reducción puntual del capital circulante que no sea
+    sostenible según la información divulgada por la empresa.
   horizon: medio
   id: H3-OPP-MB-RACE
   opportunity_id: OPP-MB-RACE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-03-31'
+    expected: 50.0
     met: null
-    metric: Rentabilidad total de RACE menos rentabilidad total del S&P 500
-    prediction: Entre el 2026-12-02 y el 2027-12-02, la rentabilidad total de RACE,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500.
-    unit: puntos porcentuales mínimo
-  priority: informational
+    metric: Flujo de caja libre como porcentaje del EBITDA en el ejercicio fiscal
+      2027
+    prediction: En el ejercicio fiscal 2027, el flujo de caja libre será positivo
+      y equivaldrá al menos al 50% del EBITDA del mismo ejercicio.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: El crecimiento histórico de ingresos y flujo de caja, junto con la expansión
-    histórica del margen bruto descritos en el contexto, podrían respaldar el rendimiento
-    de la acción. Sin una valoración propia ni expectativas operativas detalladas,
-    esta hipótesis es una prueba de desempeño relativo y no una conclusión de infravaloración.
-  review_trigger: Dejar de creerla el 2027-12-02 si RACE no supera al S&P 500 por
-    al menos 5 puntos porcentuales en rentabilidad total; abandonar antes si una revisión
-    de la tesis concluye que el crecimiento y la generación de caja no sostienen las
-    expectativas incorporadas en el precio.
+  rationale: El contexto señala que los datos proporcionados muestran flujo de caja
+    libre positivo. La generación de caja puede persistir si la rentabilidad operativa
+    supera las necesidades de inversión y capital circulante. No se aportan cifras
+    de EBITDA, capex ni capital circulante para evaluar esa conversión, por lo que
+    la hipótesis exige comprobarlos.
+  review_trigger: Dejar de creerla al publicarse los resultados anuales de 2027 si
+    el flujo de caja libre es negativo o representa menos del 50% del EBITDA.
   secondary_hypotheses:
   - H1-OPP-MB-RACE
   - H2-OPP-MB-RACE
-  statement: La acción de Ferrari ofrecerá una rentabilidad total superior a la del
-    mercado estadounidense durante los próximos doce meses.
+  statement: Ferrari conservará una conversión sólida de EBITDA en flujo de caja libre
+    en 2027, pese a las inversiones necesarias para sostener el negocio.
+  status: ACTIVE
+  ticker: RACE
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La prima de Ferrari frente a la mediana de los comparables es inferior
+      al 20% el 2028-06-30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Ferrari cotiza con una relación precio-beneficio esperado inferior
+      o igual a la mediana del grupo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El cálculo no puede sostenerse con estimaciones de beneficios comparables
+      y vigentes para las cuatro compañías.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La prima de Ferrari frente a la mediana de los comparables es inferior al 20%
+    el 2028-06-30.
+  - Ferrari cotiza con una relación precio-beneficio esperado inferior o igual a la
+    mediana del grupo.
+  - El cálculo no puede sostenerse con estimaciones de beneficios comparables y vigentes
+    para las cuatro compañías.
+  horizon: largo
+  id: H4-OPP-MB-RACE
+  opportunity_id: OPP-MB-RACE
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 20.0
+    met: null
+    metric: Prima de la relación precio-beneficio esperado de Ferrari frente a la
+      mediana de los comparables
+    prediction: Al 2028-06-30, la relación precio-beneficio esperado a doce meses
+      de Ferrari será al menos un 20% superior a la mediana de Mercedes-Benz Group,
+      Porsche AG y Aston Martin Lagonda, usando estimaciones de consenso disponibles
+      en esa fecha.
+    unit: porcentaje mínimo
+  priority: informational
+  probability: 0.5
+  rationale: La tesis plantea una franquicia de productos de alto valor y una trayectoria
+    de ingresos y margen bruto crecientes, factores que pueden justificar una valoración
+    relativa superior. Sin datos de precio, beneficios esperados, múltiplos comparables
+    ni expectativas ya incorporadas, no puede concluirse que la prima actual esté
+    justificada o vaya a persistir.
+  review_trigger: Dejar de creerla el 2028-06-30 si la prima calculada es inferior
+    al 20%; si no existen estimaciones comparables verificables, considerar la hipótesis
+    no confirmada y no usarla como fundamento de valoración.
+  secondary_hypotheses:
+  - H1-OPP-MB-RACE
+  - H2-OPP-MB-RACE
+  - H3-OPP-MB-RACE
+  statement: La valoración de Ferrari conservará una prima frente a fabricantes automovilísticos
+    de lujo comparables, reflejando la expectativa del mercado de que su crecimiento
+    y márgenes sean superiores.
   status: ACTIVE
   ticker: RACE
   version: 1

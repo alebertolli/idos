@@ -1,128 +1,133 @@
 ## 1. Visión General de la Compañía
 
-Southern Copper Corporation (SCCO) es una minera integrada que explora y adquiere concesiones, extrae minerales y procesa, funde y refina cobre y otros metales. Su cadena de valor incluye operaciones a cielo abierto y subterráneas, trituración, molienda y etapas metalúrgicas. Sus productos incluyen concentrados de cobre, cobre blíster, ánodos, cátodos, alambrón y molibdeno.
+Southern Copper Corporation ([[SCCO]]) es una empresa minera integrada, enfocada en cobre y otros metales. Su cadena de valor comprende exploración y concesiones, extracción minera, procesamiento del mineral y actividades de fundición y refinación. Entre los productos identificados en la investigación figuran cobre en concentrados y cátodos, y molibdeno.
 
-La compañía opera en América y vende principalmente a fundiciones, refinerías y fabricantes de productos eléctricos, electrónicos y de infraestructura. El negocio pertenece al sector minero-metalúrgico, intensivo en capital y expuesto a los precios globales de los metales. Comparte riesgos sectoriales —como la volatilidad del cobre, los costos operativos y la ejecución de proyectos— con compañías como [[BHP]], [[FCX]], [[NEM]] y [[AEM]].
+Sus clientes incluyen fundiciones y refinadores, así como fabricantes de productos de cobre y semielaborados. La información disponible no detalla la distribución geográfica de las operaciones, ventas o reservas; por tanto, no se presenta aquí una exposición regional específica.
 
-**Estado de la información:** los datos financieros disponibles están fechados al 30 de septiembre de 2026, salvo indicación distinta. Las descripciones operativas provienen del contexto de investigación aportado; no se proporcionó un período específico para ellas.
+La compañía pertenece al sector minero y su desempeño está expuesto a los ciclos de precios de los metales, las condiciones operativas de sus minas y la inversión necesaria para mantener o ampliar su capacidad. Entre compañías relacionadas del sector figuran [[BHP]], [[FCX]], [[NEM]] y [[AEM]].
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los ingresos dependen principalmente del volumen producido y vendido, los precios realizados del cobre y otros metales, la mezcla de productos y los costos de extracción, procesamiento, fundición y refinación. La información disponible identifica una oferta integrada, desde la mina hasta productos refinados, pero no desglosa ingresos, volúmenes ni resultados por operación o metal.
+### Fuentes de ingresos y drivers
 
-La investigación caracteriza a SCCO como un productor de gran escala y señala posibles ventajas por integración minera y metalúrgica, experiencia operativa y escala. También califica la amplitud de su ventaja competitiva como **estrecha**: la evidencia suministrada no cuantifica costos relativos, reservas, retornos sobre capital frente a competidores ni duración de las ventajas.
+Los ingresos dependen principalmente de la producción y venta de cobre, con exposición adicional a otros metales. Los principales factores económicos que pueden afectar los resultados son:
 
-La demanda de cobre puede beneficiarse de la electrificación y de la inversión en infraestructura, pero estos factores no garantizan crecimiento de volúmenes, precios ni márgenes para SCCO. La compañía compite en un entorno global con productores como [[BHP]] y [[FCX]], entre otros; el material disponible no ofrece una comparación cuantitativa entre ellos.
+- Precios realizados del cobre y otros metales.
+- Volúmenes de producción y ventas.
+- Leyes del mineral, recuperación y mezcla de productos.
+- Costos de extracción, procesamiento, fundición y refinación.
+- Continuidad operativa, permisos y ejecución de proyectos.
+
+La información recibida no permite cuantificar cuánto del crecimiento financiero reciente se debe a precios, volúmenes, mezcla, adquisiciones o costos.
+
+### Moat y competencia
+
+El análisis AOIF describe ventajas potenciales asociadas a activos mineros de larga vida, escala e integración entre mina, concentradora, fundición y refinación. Clasifica la amplitud del moat como **estrecha** y la posición competitiva como **líder**, pero no aporta comparables, datos de costos relativos ni evidencia detallada que permita validar esas conclusiones de forma independiente.
+
+La industria está condicionada por la disponibilidad y calidad de los yacimientos, permisos, inversión intensiva y plazos de desarrollo. En consecuencia, la integración y la escala pueden ser ventajas, pero no eliminan la exposición a precios, costos, riesgos operativos ni retrasos. Entre los pares del sector incluidos en la wiki figuran [[BHP]] y [[FCX]].
 
 ## 3. Perfil Financiero
 
-### Indicadores reportados
-
-| Métrica | Valor | Fecha o período | Fuente / observación |
+| Métrica | Valor informado | Fecha o período | Fuente y limitaciones |
 |---|---:|---|---|
-| Ingresos | USD 17.107 millones | TTM al 30-09-2026 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/) |
-| Margen bruto | 65,84% | TTM al 30-09-2026 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/) |
-| Flujo de caja libre (FCF) | USD 5.599 millones | TTM al 30-09-2026 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/) |
-| Efectivo e inversiones | USD 8.063 millones | 30-09-2026 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/) |
-| Deuda total | USD 8.598 millones | 30-09-2026 | [Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/) |
-| Razón corriente | 4,31× | 30-09-2026 | [Stock Analysis — Statistics](https://stockanalysis.com/stocks/SCCO/statistics/) |
-| Margen operativo | 58,63% | Período no especificado | AOIF; faltan fuente y fecha verificables |
-| ROIC | 46,67% | Período no especificado | AOIF; faltan fuente y fecha verificables |
-| Crecimiento de ingresos | 38,69% | Período no especificado | AOIF; faltan fuente y fecha verificables |
+| Ingresos TTM | 17.107 | 30-sep-2026 | StockAnalysis; la unidad no está especificada en el extracto recibido. |
+| Margen bruto TTM | 65,84% | 30-sep-2026 | [StockAnalysis — estadísticas de SCCO](https://stockanalysis.com/stocks/SCCO/statistics/) |
+| Margen operativo | 58,63% | No especificado | Cifra del análisis AOIF; faltan fecha, definición y referencia explícita a la fuente. |
+| Crecimiento de ingresos | 38,69% | No especificado | Cifra del análisis AOIF; período y base de comparación no identificados. |
+| ROIC | 46,67% | No especificado | Cifra del análisis AOIF; fecha, metodología y fuente no identificadas. |
+| Crecimiento de FCF | 60,86% | TTM al 30-sep-2026 | Reportado en DDD; la fuente no está identificada y no se define la base de comparación. |
+| PER | 19,77x | No especificado | Cifra de AOIF; fecha, precio de referencia y fuente no identificados. |
+| EV/EBITDA | 11,39x | No especificado | Cifra de AOIF; fecha, metodología y fuente no identificadas. |
+| FCF yield | 0% | No especificado | Cifra de AOIF; no se proporcionan precio, definición ni cálculo verificable. |
+| Current ratio | 4,31x | 30-sep-2026 | StockAnalysis; no cruza el umbral de alerta configurado de 0,5x. |
+| Dilución interanual | No disponible | — | No hay serie comparable de acciones para calcularla. |
 
-Los indicadores de margen operativo, ROIC y crecimiento de ingresos se recibieron sin fuente, período ni base de comparación suficientemente especificados. No deben interpretarse como una tendencia confirmada ni compararse directamente con las cifras TTM fechadas.
+DDD señala que los ingresos TTM y el margen bruto TTM superaban las cifras del ejercicio fiscal 2025, pero el extracto no proporciona el detalle de esa comparación. El análisis DDD considera favorables los resultados recientes, aunque advierte que no demuestran que la mejora sea estructural.
 
-El efectivo e inversiones reportados son inferiores a la deuda total, pero estas cifras por sí solas no establecen la deuda neta ni la capacidad de pago. El paquete no incluye vencimientos, costo de deuda, capex, flujo operativo ni una serie histórica comparable. La investigación señala además que no puede evaluarse la conversión del resultado en FCF con los datos del análisis AOIF, aunque DDD aporta un valor TTM de FCF.
-
-### Valoración observada y cobertura
-
-| Métrica | Valor | Fecha / limitación |
-|---|---:|---|
-| PER | 20,15× | AOIF; fecha y fuente no especificadas |
-| EV/EBITDA | 11,62× | AOIF; fecha y fuente no especificadas |
-| FCF yield | 0% | AOIF; fecha y metodología no especificadas; no reconciliado con el FCF TTM informado por DDD |
-| Acciones en circulación | Una observación | TTM terminado el 30-09-2026; no permite medir dilución interanual |
-
-Los valores de PER, EV/EBITDA y FCF yield no bastan para estimar valor razonable: faltan fecha, metodología, precio y capitalización comparables, deuda neta y una estimación de beneficios y FCF normalizados.
+No se proporcionan datos suficientes para evaluar de forma fiable la conversión de beneficios a caja, el gasto de capital, la deuda neta o la evolución de las acciones diluidas. El crecimiento de FCF reportado no sustituye esos datos ni permite establecer por sí solo la sostenibilidad de la generación de caja.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible no permite una evaluación concluyente del equipo directivo, su trayectoria, incentivos, gobierno corporativo ni asignación de capital. AOIF caracteriza la calidad de la gestión como **regular**, la asignación de capital como **neutral** y la alineación de insiders como **moderada**, pero no aporta datos de respaldo suficientes para validar esas valoraciones.
+El paquete AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **moderado**. No incluye nombres de directivos, porcentajes de propiedad interna, remuneración, historial de decisiones de capital ni composición del consejo de administración.
 
-No se suministraron composición del directorio, remuneración, tenencia de insiders, historial de decisiones de inversión ni métricas de desempeño frente a objetivos. Tampoco hay una serie comparable de acciones en circulación para evaluar dilución. Estos puntos requieren investigación adicional antes de formular una conclusión sobre gobierno corporativo.
+Por tanto, estas calificaciones deben tratarse como valoraciones del análisis aportado, no como conclusiones verificadas mediante datos detallados. Para evaluar el gobierno corporativo se necesita revisar, entre otros aspectos, la estructura de incentivos, las decisiones de inversión y dividendos, la ejecución de proyectos y la propiedad de insiders.
 
 ## 5. Tesis de Inversión
 
-La hipótesis alcista se apoya en una combinación de activos mineros a escala, integración desde extracción hasta refinación y exposición a la demanda de cobre y otros metales. La integración y la escala podrían aportar ventajas operativas, aunque el material disponible no cuantifica su efecto sobre costos o retornos frente a competidores como [[FCX]] y [[BHP]].
+### Caso alcista a investigar
 
-Los datos TTM al 30 de septiembre de 2026 muestran ingresos de USD 17.107 millones, margen bruto de 65,84% y FCF de USD 5.599 millones ([Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/)). Si estos resultados se mantienen y se convierten en liquidez disponible para financiar operaciones, proyectos y obligaciones, respaldarían la capacidad de generación de caja. La sostenibilidad de esa mejora no está demostrada.
+La hipótesis alcista es que el crecimiento reciente de ingresos, márgenes y flujo de caja libre pueda mantenerse, respaldado por activos mineros de escala y una cadena integrada. Si los resultados comparables futuros confirman esa continuidad, se fortalecería la evidencia de que la mejora no es solamente temporal.
 
-**Clasificación de investigación:** oportunidad que requiere más análisis; exposición cíclica al cobre. El paquete asigna un score de descubrimiento de 71,04, pero ese puntaje no constituye por sí solo evidencia de valor intrínseco ni una recomendación de inversión.
+Elementos observados que apoyan la investigación de esta hipótesis:
+
+- Ingresos TTM de 17.107 y margen bruto TTM de 65,84% al 30-sep-2026, según StockAnalysis.
+- Crecimiento de FCF de 60,86% reportado para TTM al 30-sep-2026, aunque sin definición explícita de la base de comparación ni fuente identificada en el paquete.
+- El análisis AOIF informa crecimiento de ingresos, margen operativo y ROIC elevados; sin fechas ni referencias de evidencia explícitas, estas cifras requieren verificación antes de usarse como fundamento cuantitativo.
+- La integración de actividades mineras, procesamiento, fundición y refinación podría favorecer el control de etapas de la cadena de valor; el material disponible no cuantifica su contribución económica.
+
+La clasificación de oportunidad recibida es **“empresa minera cíclica de cobre; research requerido”**. El puntaje de descubrimiento informado es 71,04, pero no se aporta metodología para interpretarlo como medida de rentabilidad o calidad.
 
 ## 6. Riesgos y Contra-Tesis
 
-La hipótesis bajista es que los resultados recientes reflejen condiciones cíclicas favorables que no se mantengan. El paquete no incluye precios realizados del cobre, sensibilidad de resultados a los metales, costos unitarios, leyes minerales ni una serie histórica que permita distinguir mejora estructural de efecto de ciclo.
+### Caso bajista
 
-| Riesgo | Evaluación aportada | Implicación |
-|---|---|---|
-| Caída del precio del cobre u otros metales | Impacto alto; probabilidad alta, según AOIF | Menores ingresos y márgenes |
-| Interrupciones de producción, menores leyes minerales, fallas de equipos o mayores costos | Impacto alto; probabilidad media, según AOIF | Menores volúmenes o mayor costo por unidad |
-| Capex, costos y ejecución de proyectos no cuantificados | Evidencia incompleta | Podrían limitar el crecimiento o reducir el FCF |
-| Deuda y liquidez | USD 8.598 millones de deuda total y USD 8.063 millones de efectivo e inversiones al 30-09-2026 | Se requieren vencimientos, costo de deuda y generación de caja para evaluar la carga |
-| Dilución | No evaluable con una observación aislada de acciones en circulación | No se puede validar la tendencia interanual de acciones |
+La contra-tesis es que los resultados recientes reflejen condiciones cíclicas favorables y no una mejora estructural. Una caída del precio del cobre u otros metales puede reducir ingresos, márgenes y caja; asimismo, interrupciones, costos mayores, menores leyes del mineral o retrasos en proyectos pueden erosionar resultados.
 
-La razón corriente reportada de 4,31× no activa el umbral de alerta configurado en el análisis ([Stock Analysis — Statistics](https://stockanalysis.com/stocks/SCCO/statistics/)). No elimina otros riesgos financieros ni sustituye el análisis de vencimientos y flujos de caja.
+| Riesgo | Evaluación del material recibido |
+|---|---|
+| Ciclicidad y precios de metales | Impacto alto y probabilidad alta en AOIF. |
+| Interrupciones operativas o aumento de costos | Impacto alto; AOIF asigna probabilidad media al conjunto de riesgos operativos descritos. |
+| Menores leyes del mineral | Identificado como riesgo; sin cuantificación. |
+| Retrasos en proyectos o expansiones | Identificado como riesgo; no se incluyen proyectos ni cronogramas. |
+| Ejecución y asignación de capital | No hay presupuestos, retornos incrementales ni evidencia detallada sobre decisiones de management. |
+| Sostenibilidad de la mejora financiera | No está establecida: faltan datos desglosados de precios, volúmenes, costos y mezcla. |
 
-**Falsadores de la tesis alcista:**
-- Caída sostenida de ingresos, margen bruto o FCF frente a los datos TTM terminados el 30-09-2026.
-- Evidencia de costos, necesidades de capital o problemas de ejecución que impida sostener el FCF.
-- Datos operativos que muestren deterioro persistente de producción, leyes minerales o costos, cuando estén disponibles.
+**Falsadores de la tesis:**
+
+- Períodos financieros futuros comparables que muestren contracción persistente de ingresos, margen bruto y FCF.
+- Datos de producción, costos o precios realizados que contradigan la hipótesis de sostenibilidad de la mejora reciente.
+- Evidencia de que el aumento reciente depende de condiciones puntuales que no se mantienen, una vez disponibles los desgloses de precios, volúmenes, mezcla y costos.
 
 ## 7. Catalizadores y Timeline
 
-| Catalizador | Fecha esperada | Impacto potencial | Evidencia disponible |
+| Evento o catalizador | Fecha esperada | Impacto potencial | Qué observar |
 |---|---|---|---|
-| Confirmación de que se sostienen ingresos, margen bruto y FCF recientes | Próxima actualización de resultados; fecha no suministrada | Positivo si se mantienen; negativo si se deterioran | Ingresos TTM de USD 17.107 millones, margen bruto de 65,84% y FCF de USD 5.599 millones al 30-09-2026 ([Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/)) |
-| Conversión de resultados en liquidez y gestión de deuda | Próxima actualización financiera; fecha no suministrada | Una mejora de liquidez o reducción de deuda podría respaldar la tesis; el paquete no ofrece guía | Efectivo e inversiones de USD 8.063 millones y deuda total de USD 8.598 millones al 30-09-2026 ([Stock Analysis — Financials](https://stockanalysis.com/stocks/scco/financials/)) |
-| Actualizaciones verificables de producción, costos, capex o proyectos | Sin fecha en el paquete | Podrían modificar la evaluación de crecimiento, riesgo de ejecución y FCF | El paquete identifica estas variables como información pendiente, no como eventos confirmados |
+| Próximos resultados financieros comparables | Fecha no proporcionada | Confirmar o refutar la continuidad del crecimiento | Ingresos, margen bruto, margen operativo y FCF comparables. |
+| Evidencia de conversión de resultados a caja | Fecha no proporcionada | Aclarar la calidad y sostenibilidad de los resultados | Flujo operativo, capex y conciliación entre beneficio neto y FCF. |
+| Información sobre proyectos y expansiones | Fecha no proporcionada | Permitir evaluar crecimiento, necesidades de capital y retornos | Presupuestos, cronogramas, capacidad incremental y retornos esperados. |
 
-No se proporcionaron fechas de publicación de resultados, hitos de proyectos ni guías corporativas. Por ello, el calendario de catalizadores es indicativo y no debe interpretarse como una agenda confirmada.
+El paquete no incluye un calendario corporativo de eventos. Por ello, los catalizadores anteriores son puntos de seguimiento, no anuncios con fechas confirmadas.
 
 ## 8. Marco de Valoración
 
-Para una minera cíclica e intensiva en capital, la evaluación debería combinar escenarios de FCF normalizado y múltiplos con supuestos explícitos sobre precios de metales, producción, costos, capex y deuda. Una valoración por FCF requiere estimar resultados a través del ciclo, no extrapolar automáticamente un único período TTM.
+La valoración adecuada debe considerar la naturaleza cíclica del negocio. Un análisis robusto requeriría estimar precios de metales a lo largo del ciclo, volúmenes, costos, capex de mantenimiento y crecimiento, impuestos y necesidades de capital, y contrastar esos supuestos con la generación de caja y la estructura de capital.
 
-El paquete no permite calcular con rigor un valor intrínseco. Las métricas de PER, EV/EBITDA y FCF yield aportadas por AOIF carecen de fecha y metodología suficiente; tampoco se suministran los insumos necesarios para una valoración normalizada.
+El análisis AOIF informa PER de 19,77x, EV/EBITDA de 11,39x y FCF yield de 0%, pero faltan fecha, referencias de mercado y detalles metodológicos. Además, AOIF señala que no es posible estimar robustamente el valor intrínseco con la información disponible, incluida la falta de precio de mercado y acciones diluidas comparables.
 
-### Referencias de mercado, no estimaciones de valor intrínseco
+DDD informa que, al **31-dic-2026**, el consenso de precio objetivo era **USD 168,91**, con un rango de **USD 143,48–235,00**. El mismo análisis observa una cotización fechada el **26-oct-2026** superior al objetivo medio, pero las fechas difieren y el material no permite tratar esa comparación como evidencia de infravaloración o sobrevaloración.
 
-Al 2 de diciembre de 2026, DDD reporta un precio observado de **USD 186,795** y un objetivo medio y mediano de analistas de **USD 175,77**. El precio observado supera el consenso medio, pero la diferencia no demuestra sobrevaloración ni error de valoración. Los objetivos son referencias de analistas, no una valoración intrínseca validada.
+Los escenarios recibidos son anclas observadas del rango de objetivos de analistas, no estimaciones propias de valor intrínseco:
 
-El análisis de escenarios de DDD utiliza extremos del rango de objetivos de analistas como anclas observadas:
-
-| Escenario | Precio de referencia | Interpretación |
+| Escenario | Precio objetivo | Interpretación |
 |---|---:|---|
-| Bajista | USD 143,48 | Extremo bajo del rango de objetivos; no es valoración intrínseca |
-| Alcista | USD 272,12 | Extremo alto del rango de objetivos; no es valoración intrínseca |
+| Bajista | USD 143,48 | Extremo inferior del rango observado al 31-dic-2026. |
+| Alcista | USD 235,00 | Extremo superior del rango observado al 31-dic-2026. |
 
-No se suministran probabilidades para estos escenarios ni supuestos operativos que permitan inferir retornos esperados. El horizonte indicado para el análisis es el 2 de diciembre de 2027.
-
-**Sensibilidades que deberían modelarse:** precio del cobre y otros metales, volumen y mezcla de producción, costos unitarios, capex, ejecución de proyectos, impuestos, capital de trabajo, deuda y tasa de descuento. No hay datos suficientes para asignar valores fiables a esas variables.
+DDD concluye que **no se valida un error de valoración** con la evidencia disponible. Los escenarios no deben interpretarse como pronósticos propios ni como recomendación.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué producción, reservas, leyes minerales, costos, capex y proyectos sustentan el crecimiento futuro?
-2. ¿Cuáles son los costos unitarios y los retornos sobre capital de SCCO frente a [[FCX]], [[BHP]] y otros productores?
-3. ¿Qué parte de la mejora de ingresos, margen y FCF al 30-09-2026 se explica por precios de metales, volúmenes, mezcla, costos o factores no recurrentes?
-4. ¿Cómo varían el margen y el FCF ante distintos precios del cobre y otros metales?
-5. ¿Qué capex de mantenimiento y expansión requiere la compañía y qué proyectos tienen hitos, presupuestos y calendarios verificables?
-6. ¿Cuáles son los vencimientos, tasas y condiciones de la deuda, y cómo se compara la deuda neta con el FCF normalizado?
-7. ¿Cuál es la serie histórica de acciones en circulación, y hay dilución o recompras materiales?
-8. ¿Qué respaldo documental existe para los indicadores AOIF de crecimiento de ingresos del 38,69%, margen operativo del 58,63% y ROIC del 46,67%?
-9. ¿Cómo se reconcilia el FCF yield de 0% informado por AOIF con el FCF TTM de USD 5.599 millones reportado por DDD?
-10. ¿Qué información sobre trayectoria del equipo directivo, incentivos, tenencia de insiders y composición del directorio permitiría evaluar gobierno corporativo y asignación de capital?
-11. ¿Cuál es la fuente, fecha y metodología de los múltiplos de valoración aportados, y qué beneficios y flujos normalizados los sustentan?
-12. ¿Qué riesgos operativos, regulatorios y de ejecución específicos de cada operación deben incorporarse al análisis, y qué evidencia disponible permite cuantificarlos?
+1. ¿Qué proporción del crecimiento reciente procede de precios, volúmenes, mezcla de productos, adquisiciones o costos?
+2. ¿Cuáles son los datos comparables de producción, ventas, costos unitarios y precios realizados por metal?
+3. ¿Cuál es la conciliación entre beneficio neto, flujo de caja operativo, capex y FCF? ¿Qué explica el crecimiento de FCF reportado?
+4. ¿Cuáles son los proyectos vigentes, sus presupuestos, cronogramas, necesidades de capital y retornos incrementales?
+5. ¿Qué parte del capex es de mantenimiento y qué parte de expansión?
+6. ¿Cómo han evolucionado las reservas, las leyes del mineral, la recuperación y la vida útil de los activos?
+7. ¿Cuál es la deuda neta y cómo se distribuyen vencimientos, tasas y compromisos de capital?
+8. ¿Qué precio de mercado, número de acciones diluidas y fecha se utilizaron para las métricas de valoración de AOIF?
+9. ¿Cuál es la composición del consejo, la remuneración ejecutiva y el porcentaje de propiedad de insiders?
+10. ¿Qué evidencia comparativa respalda las calificaciones de posición competitiva líder, moat estrecho y calidad regular del management?
+11. ¿Se sostienen los ingresos, márgenes y FCF en períodos futuros comparables, o revierten con cambios de precios, costos o producción?
 
 ---
 

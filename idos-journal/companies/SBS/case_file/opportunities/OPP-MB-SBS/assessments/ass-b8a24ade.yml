@@ -1,0 +1,30 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: RESEARCH_REQUIRED'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible:
+  el consenso es una referencia observada, no una valoración intrínseca.'
+- 'Thesis: SABESP presta servicios de agua y saneamiento en el estado de São Paulo,
+  según el resumen financiero. La tesis dependería de que la inversión se traduzca
+  en crecimiento rentable y generación de caja, '
+generated_at: '2026-12-31T22:06:06.407774-03:00'
+id: ass-b8a24ade
+recommendation: REVIEW
+risks:
+- fuente: StockAnalysis, estados financieros, período TTM terminado el 2026-09-30
+    y ejercicios FY 2024–FY 2025.
+  riesgo: El FCF TTM reportado es negativo y el historial presentado muestra FCF negativo
+    en FY 2024 y FY 2025.
+- fuente: StockAnalysis, estados financieros, FY 2025 y período terminado el 2026-09-30.
+  riesgo: La deuda total reportada aumentó de 40.142 al cierre de FY 2025 a 46.437
+    al 2026-09-30; la unidad de origen no está especificada de manera compatible con
+    EBITDA.
+- fuente: Yahoo Finance, historial de SBS, período 2025-10-23/2026-10-23.
+  riesgo: La volatilidad de 90 días reportada fue 42,78% al 2026-10-23.
+- fuente: Limitación del Research Intake Package y del resumen financiero.
+  riesgo: El paquete no ofrece evidencia sobre penetración, retornos sobre capital,
+    regulación o desempeño de la administración; estas dimensiones quedan abiertas,
+    no se presumen favorables ni desfavorables.
+score: 48
+status: COMPLETED
+version: '3.0'

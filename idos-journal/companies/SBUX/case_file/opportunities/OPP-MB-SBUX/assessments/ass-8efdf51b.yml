@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; evidencia fundamental mixta'
+- 'Market error: No se valida un error de valoración: los objetivos de analistas son
+  anclas observadas, no estimaciones propias de valor intrínseco.'
+- 'Thesis: La tesis a investigar es si la escala de Starbucks puede convertir crecimiento
+  de ingresos en crecimiento sostenido de FCF sin seguir deteriorando márgenes. La
+  evidencia disponible muestra ingresos de'
+generated_at: '2026-12-31T22:08:10.748245-03:00'
+id: ass-8efdf51b
+recommendation: REVIEW
+risks:
+- fuente: https://stockanalysis.com/stocks/sbux/financials/
+  implicacion: La recuperación de ventas o FCF no demuestra por sí sola recuperación
+    de rentabilidad bruta.
+  observacion: El margen bruto reportado bajó de 27,43% en FY 2023 a 22,56% en FY
+    2026.
+- fuente: https://stockanalysis.com/stocks/sbux/financials/
+  implicacion: El balance mantiene deuda neta positiva; falta EBITDA compatible en
+    los campos de entrada permitidos para calcular el ratio solicitado.
+  observacion: La deuda total reportada fue 22.436 y el efectivo e inversiones 3.864
+    en FY 2026; el proveedor reporta net_cash de -18.572.
+- implicacion: No se puede validar dilución ni cuantificar el potencial de expansión
+    del mercado con esta evidencia.
+  observacion: El paquete no aporta series de acciones diluidas o en circulación ni
+    datos de mercado direccionable o penetración.
+score: 68
+status: COMPLETED
+version: '3.0'

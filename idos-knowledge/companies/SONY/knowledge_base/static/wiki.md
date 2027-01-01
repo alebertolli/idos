@@ -1,144 +1,133 @@
 ## 1. Visión General de la Compañía
 
-Sony Group Corporation es un conglomerado global de entretenimiento y tecnología, con actividades que abarcan juegos y servicios de red, música, películas, electrónica y tecnología de imagen y sensores. Su modelo combina la venta de hardware y productos tecnológicos con la monetización de servicios, contenido, propiedad intelectual y componentes.
+Sony Group Corporation es un conglomerado global de entretenimiento y tecnología. Su modelo combina hardware y componentes con la creación, adquisición, gestión y distribución de propiedad intelectual y contenido. La información disponible identifica como productos y actividades las consolas PlayStation, videojuegos y servicios de red; música grabada, edición musical y licencias; y actividades de cine, televisión y electrónica. También atiende a creadores, estudios, artistas y titulares de derechos.
 
-La cadena de valor descrita comprende I+D y diseño, desarrollo de patentes y propiedad intelectual, fabricación —principalmente externalizada— y comercialización mediante marca y canales de venta. Entre los productos mencionados están PlayStation y sus servicios de red, cámaras y sensores de imagen. Sus clientes incluyen consumidores de electrónica y entretenimiento, así como desarrolladores y publishers de videojuegos.  
-**Fuente:** AOIF, pasos 1 y 3; sin fecha específica indicada.
+La cartera abarca negocios con dinámicas distintas: tecnología y componentes, videojuegos, música y contenido audiovisual. Esta diversificación puede ofrecer fuentes de ingresos variadas, pero no basta para concluir que los resultados estén equilibrados entre segmentos. No se proporcionan datos segmentarios comparables que permitan evaluar esa cuestión.
 
-La información disponible no detalla la distribución geográfica de ingresos, operaciones o clientes.
+**Fuentes:** resumen del negocio de AOIF; métricas financieras atribuidas a [StockAnalysis](https://stockanalysis.com/stocks/SONY/statistics/).
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+### Drivers de ingresos
 
-Las actividades descritas permiten identificar como fuentes de ingresos la venta de hardware, los servicios de red asociados a juegos, el contenido de entretenimiento y los productos tecnológicos. Sin datos por segmento, no es posible determinar qué actividades generan la mayor parte de los ingresos, márgenes o flujo de caja.
+Los principales impulsores identificados en la información disponible son:
 
-### Ventajas competitivas
+- **Videojuegos y servicios de red:** consolas PlayStation, videojuegos, contenido digital y servicios asociados. La base instalada, el contenido exclusivo y la actividad de servicios son variables competitivas relevantes, pero no se aportan cifras para medir su contribución o evolución.
+- **Música:** grabación, edición, licencias y actividades relacionadas con artistas y catálogo.
+- **Cine y televisión:** creación, producción y gestión de contenido audiovisual.
+- **Tecnología y componentes:** diseño, producción y venta de tecnología y electrónica; la información disponible no desglosa productos, clientes ni contribución financiera por actividad.
 
-AOIF caracteriza la posición competitiva como líder y el moat como amplio. Atribuye esa ventaja a la combinación de hardware premium, contenido exclusivo, patentes de sensores de imagen y reconocimiento de marca. Estas conclusiones son evaluaciones del análisis AOIF; el paquete no aporta datos segmentarios o comparaciones con competidores para verificarlas de manera independiente.
+### Moat y competencia
 
-La amplitud del portafolio puede ofrecer exposición a varias áreas de entretenimiento y tecnología, aunque también hace más difícil evaluar el desempeño consolidado sin información por segmento.
+AOIF caracteriza la amplitud del moat como amplia y la posición competitiva como líder. La base cualitativa para esa evaluación es la combinación de franquicias de videojuegos, catálogo musical y audiovisual, capacidades de producción y distribución, y relaciones con creadores y titulares de derechos. Esta caracterización es una evaluación aportada por AOIF, no una conclusión verificada con datos de cuota de mercado o rentabilidad por segmento.
 
-### Dinámica competitiva
-
-AOIF describe una industria con alta competencia e innovación rápida en electrónica de consumo, además de consolidación en plataformas de streaming y videojuegos. Entre los riesgos competitivos indicados están la desaceleración de videojuegos y la presión sobre los márgenes de sensores de imagen frente a competidores de bajo costo.
-
-Empresas del universo relacionado que pueden servir como referencias sectoriales incluyen [[AAPL]], [[AMD]], [[ARM]], [[ASML]] y [[ADI]]. El paquete no establece que todas compitan directamente con Sony en sus principales líneas de negocio.
+Las industrias son heterogéneas y competitivas. En videojuegos, la competencia depende, entre otros factores, de la base instalada, el contenido y los servicios; en entretenimiento, de la capacidad para atraer público, sostener franquicias y competir por tiempo de atención y suscripciones. Entre compañías relacionadas por sector amplio figuran [[AAPL]], [[ADBE]], [[AMD]], [[AVGO]] y [[AMAT]], aunque la información disponible no permite establecer comparaciones directas de producto, cuota o valoración.
 
 ## 3. Perfil Financiero
 
-Las métricas de esta sección proceden de dos entradas de investigación con alcances y metodologías que no se detallan por completo. No deben interpretarse como una serie plenamente reconciliada.
+Las cifras recopiladas por DDD y AOIF no están plenamente homologadas. En particular, no se especifica la unidad monetaria de algunos campos, existen observaciones duplicadas de ingresos para FY 2025 y hay inconsistencias entre las cifras de FCF. Por ello, las métricas deben tratarse como datos reportados pendientes de conciliación, no como una serie financiera comparable.
 
-| Métrica | Valor reportado | Periodo / fecha | Fuente y observaciones |
+| Métrica | Valor reportado | Periodo / fecha | Fuente y limitaciones |
 |---|---:|---|---|
-| Margen bruto | 29,33% | FY 2025 | Stock Analysis, financials, según DDD. |
-| Margen bruto | 33,45% | TTM terminado el 2026-09-30 | Stock Analysis, financials, según DDD. La evolución y sus causas no están desglosadas. |
-| Variación de FCF | −6,52% | TTM terminado el 2026-09-30 | Variación reportada por el proveedor; DDD indica que no se proporcionan los dos FCF comparables para verificar el cálculo. |
-| Resultado neto TTM | Negativo | TTM terminado el 2026-09-30 | DDD no aporta el importe. |
-| Crecimiento de ingresos | 6,46% | Periodo no especificado en AOIF | Definición y base temporal no indicadas. |
-| Margen operativo | 15,02% | Periodo no especificado en AOIF | AOIF; periodo no indicado. |
-| Conversión de FCF | 0,85 | Periodo no especificado en AOIF | AOIF; fórmula y periodo no indicados. |
-| ROIC | 16,88% | Periodo no especificado en AOIF | AOIF; metodología no indicada. |
-| EV/EBITDA | 10,98x | Periodo no especificado en AOIF | AOIF; base de cálculo no indicada. |
-| FCF yield | 3,5% | Periodo no especificado en AOIF | AOIF; base de cálculo no indicada. |
-| PER | 12,0x | Periodo no especificado en AOIF | AOIF; base de cálculo no indicada. |
-| Current ratio | 1,25x | 2026-09-30 | Stock Analysis, statistics. Está por encima del umbral de revisión configurado de 0,5x. |
-| Dilución interanual | No evaluable | 2026-09-30 | Falta una serie comparable de acciones; no se puede contrastar con el umbral de revisión de 10%. |
+| Ingresos | 13,017,315 | TTM al 2026-09-30 | StockAnalysis; unidad no aclarada en el paquete. No hay serie homogénea suficiente para calcular CAGR de tres años. |
+| Crecimiento de ingresos | 6.46% | Periodo no especificado | AOIF; indicado como valor aportado en la solicitud, sin base contable ni fecha detalladas. |
+| Margen bruto | 33.45% | TTM al 2026-09-30 | StockAnalysis; frente a 31.24% en FY 2026, terminado el 2026-03-31. Bases temporales distintas. |
+| Beneficio neto | -133,978 | TTM al 2026-09-30 | StockAnalysis; unidad no aclarada en el paquete. |
+| Beneficio neto | -326,865 | FY 2026, terminado el 2026-03-31 | StockAnalysis; unidad no aclarada en el paquete. |
+| FCF | 1,614,348 | TTM al 2026-09-30 | StockAnalysis; unidad no aclarada en el paquete. |
+| Crecimiento TTM de FCF | -6.52% | Reportado al 2026-09-30 | StockAnalysis; la historia disponible no permite verificar de forma independiente el cálculo. |
+| FCF | 9,910,000,000 | Periodo no especificado | Cifra presente en los inputs de DDD, sin unidad/base comparable aclarada; no conciliada con el FCF TTM de 1,614,348. |
+| Margen operativo | 15.02% | Periodo no especificado | AOIF; no se especifican fuente, periodo ni base contable. |
+| ROIC | 16.88% | Periodo no especificado | AOIF; no se especifican fuente, periodo ni metodología. |
+| EV/EBITDA | 10.73x | Fecha no especificada | AOIF; no se detallan componentes ni periodo de EBITDA. |
+| Current ratio | 1.25x | Al 2026-09-30 | [StockAnalysis](https://stockanalysis.com/stocks/SONY/statistics/); por encima del umbral de alerta configurado de 0.5x. |
 
-DDD no pudo calcular el CAGR de ingresos a tres años: el historial disponible no contiene dos observaciones comparables separadas exactamente por tres años.
+**Lectura provisional:** los datos disponibles señalan beneficio neto negativo en los periodos indicados y crecimiento TTM de FCF reportado negativo, pese a que el FCF TTM aparece positivo. El margen bruto reportado es mayor en TTM al 2026-09-30 que en FY 2026, pero no deben interpretarse los dos valores como una comparación de periodos equivalentes.
 
-**Lectura conjunta:** AOIF presenta métricas de rentabilidad y retorno favorables, mientras que DDD registra FCF TTM decreciente y resultado neto TTM negativo. La diferencia de periodos, definiciones y bases de cálculo impide resolver la discrepancia con la información disponible. La combinación de margen bruto creciente, FCF decreciente y resultado neto negativo constituye una señal mixta, no una conclusión definitiva sobre la calidad financiera.
-
-No se aporta un desglose de deuda, caja, vencimientos ni estructura de capital.
+**Estructura de capital y dilución:** no hay información suficiente para evaluar deuda, liquidez integral, número de acciones diluidas o dilución interanual. DDD indica que no se dispone del número de acciones diluidas comparable del periodo anterior.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad general como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. No se proporcionan nombres de ejecutivos, historial de decisiones de capital, métricas de remuneración, porcentaje de propiedad de insiders ni información sobre la composición o independencia del board.
+La evaluación de AOIF califica la calidad del management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. La justificación disponible es cualitativa: la diversificación y las alianzas estratégicas podrían favorecer resiliencia y especialización, pero faltan datos para evaluar su ejecución y efectos financieros.
 
-Por tanto, estas evaluaciones deben tratarse como valoraciones del análisis AOIF y no como conclusiones verificadas en detalle. La calidad del liderazgo y el gobierno corporativo requieren investigación adicional.
+No se proporcionan nombres o trayectorias de directivos, composición del consejo, estructura de comités, remuneración, objetivos de incentivos ni porcentaje de propiedad de insiders. Por tanto, no es posible verificar de manera independiente esas calificaciones ni valorar el alineamiento económico de la dirección con los accionistas.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista
+La hipótesis de inversión a investigar es que la combinación de negocios de tecnología y entretenimiento, junto con activos de propiedad intelectual y capacidades de producción y distribución, pueda sostener el crecimiento y la generación de caja a través de distintas fuentes de ingresos.
 
-- **Portafolio diversificado:** Sony opera en juegos, entretenimiento y tecnología. Esa amplitud puede reducir la dependencia de una sola actividad, aunque el paquete no permite cuantificar el efecto.
-- **Ecosistema de entretenimiento y tecnología:** AOIF atribuye a la compañía un moat amplio basado en hardware premium, contenido exclusivo, patentes de sensores de imagen y reconocimiento de marca.
-- **Margen bruto al alza en los datos reportados:** pasó de 29,33% en FY 2025 a 33,45% en el TTM terminado el 2026-09-30. La causa y sostenibilidad de la mejora no están identificadas.  
-  **Fuente:** Stock Analysis, financials, según DDD.
-- **Indicadores de rentabilidad de AOIF:** se reportan margen operativo de 15,02% y ROIC de 16,88%, aunque no se indican periodo ni metodología.  
-  **Fuente:** AOIF, paso 2.
-- **Posición competitiva potencialmente relevante:** PlayStation y los servicios de red podrían ofrecer oportunidades de monetización recurrente. AOIF recomienda vigilar su rendimiento y el crecimiento de suscripciones, pero no proporciona cifras actuales.
+Elementos que podrían respaldar esa hipótesis:
 
-AOIF estima un valor intrínseco de **USD 45**, con PER de 12,0x, EV/EBITDA de 10,98x y FCF yield de 3,5%; no se describen los supuestos ni la metodología que sustentan esa estimación. La misma evaluación clasifica el margen de seguridad como insuficiente y deja la recomendación pendiente de decisión del board.
+- La cartera incluye actividades de videojuegos, música, cine y televisión, además de tecnología y componentes. Esta diversidad ofrece exposiciones a varios mercados, aunque no demuestra por sí sola una reducción de volatilidad o una mayor rentabilidad.
+- AOIF considera que las franquicias de videojuegos, el catálogo de contenido y las capacidades de distribución constituyen activos diferenciadores.
+- El paquete reporta margen bruto TTM de 33.45% al 2026-09-30 y FCF TTM positivo de 1,614,348, según StockAnalysis. La unidad del FCF no está aclarada y el dato debe conciliarse con otras cifras presentes en los inputs.
+- AOIF aporta un crecimiento de ingresos de 6.46%, un margen operativo de 15.02% y ROIC de 16.88%, pero sin fuente, periodo ni metodología especificados. No deben tomarse como evidencia confirmada de una tendencia sostenible.
+
+El caso alcista depende de comprobar que los negocios principales puedan mantener o mejorar sus resultados, y que el FCF sea comparable y recurrente. La información actual no permite estimar responsablemente el valor intrínseco.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Debilidad en la conversión de resultados a caja:** DDD informa una caída de FCF de 6,52% en el periodo TTM terminado el 2026-09-30, junto con resultado neto TTM negativo. Los importes y factores causales no están disponibles.
-- **Presión competitiva en videojuegos:** una desaceleración del mercado o una menor adopción de servicios de suscripción podría afectar ingresos y monetización. AOIF clasifica este riesgo como de impacto alto y probabilidad media.
-- **Presión de márgenes en sensores:** AOIF identifica competencia de proveedores de bajo costo; clasifica el riesgo como de impacto medio y probabilidad media.
-- **Complejidad del conglomerado:** la falta de datos por segmento impide identificar los motores de margen, FCF y resultado neto. Un buen indicador consolidado podría ocultar debilidad en una actividad, o viceversa.
-- **Calidad de las métricas incierta:** las cifras de AOIF no incluyen periodos ni metodología para varios indicadores, mientras que DDD señala limitaciones para verificar el cambio de FCF y calcular crecimiento de ingresos a tres años.
-- **Valoración no validada:** el rango de objetivos de analistas y la estimación de AOIF no bastan para confirmar valor intrínseco o un error de valoración.
+### Caso bajista y riesgos principales
+
+- **Beneficio neto débil:** StockAnalysis reporta beneficio neto negativo de -133,978 en TTM al 2026-09-30 y de -326,865 en FY 2026 terminado el 2026-03-31. La unidad monetaria no está aclarada en el paquete.
+- **Deterioro de FCF:** el crecimiento TTM de FCF reportado es -6.52%. Además, los inputs contienen otra cifra de FCF —9,910,000,000— que no está conciliada con el dato TTM.
+- **Dependencia de contenido y franquicias:** el rendimiento puede verse afectado por éxitos o fracasos de contenido, cambios en preferencias y competencia por la atención de consumidores y suscriptores.
+- **Riesgo de comparabilidad:** unidades, periodos y bases contables insuficientemente especificados limitan la interpretación de los resultados. DDD también señala observaciones duplicadas de FY 2025 en ingresos.
+- **Riesgo de concentración por segmento:** aunque Sony está diversificada, no hay datos segmentarios comparables para determinar si uno o varios negocios concentran el crecimiento o las pérdidas.
 
 ### Triggers de falsación
 
-- Resultados posteriores que confirmen la persistencia de un resultado neto negativo o un deterioro adicional de FCF debilitarían una tesis basada en mejora de rentabilidad y conversión a caja.
-- Evidencia segmentaria de erosión competitiva o retornos sobre capital insuficientes contradiría la hipótesis de calidad y moat.
-- Un deterioro sostenido del rendimiento de PlayStation o de la adopción de sus servicios de red debilitaría el caso de monetización del ecosistema.
-- Una reducción de los márgenes en sensores de imagen atribuible a competencia de bajo costo debilitaría la tesis de diferenciación tecnológica.
+La tesis se debilitaría si:
+
+1. Los ingresos comparables y el FCF muestran contracción sostenida frente a periodos equivalentes.
+2. El margen bruto retrocede materialmente desde el 33.45% reportado para TTM al 2026-09-30.
+3. La conciliación de datos revela que el FCF recurrente es considerablemente menor o más volátil de lo que sugieren las cifras disponibles.
+4. Los resultados por segmento muestran debilidad persistente en negocios clave sin compensación suficiente de las demás actividades.
 
 ## 7. Catalizadores y Timeline
 
-El paquete no identifica eventos corporativos fechados ni fechas esperadas concretas. Los siguientes elementos son áreas de seguimiento, no catalizadores confirmados:
-
-| Elemento a monitorear | Fecha esperada | Impacto potencial | Evidencia disponible |
+| Fecha / periodo | Evento o seguimiento | Impacto potencial | Estado de evidencia |
 |---|---|---|---|
-| Evolución del margen bruto | Próximos trimestres; sin fecha concreta | Confirmar si la mejora reportada continúa y esclarecer qué segmentos la impulsan. | Margen bruto de 29,33% en FY 2025 y 33,45% TTM al 2026-09-30; DDD, Stock Analysis, financials. |
-| Generación de FCF y resultado neto | Próximos trimestres; sin fecha concreta | Una recuperación respaldaría la tesis; una persistente debilidad la cuestionaría. | FCF −6,52% TTM y resultado neto TTM negativo al 2026-09-30; DDD. |
-| Rendimiento de PlayStation y suscripciones | Sin fecha concreta | Aclarar la fortaleza de la actividad de juegos y la monetización recurrente. | Punto de monitoreo indicado por AOIF; no se aportan métricas actuales. |
-| Evolución de sensores de imagen | Sin fecha concreta | Medir la capacidad de sostener márgenes frente a competidores de bajo costo. | Riesgo identificado por AOIF; no se aportan datos segmentarios. |
+| Próxima actualización financiera disponible; fecha no indicada | Revisar resultados segmentarios, beneficio neto y FCF en bases comparables | Aclararía si la debilidad reportada es temporal o persistente | Catalizador de investigación; no hay evento corporativo fechado en los inputs |
+| Próximos periodos de reporte | Seguir el margen bruto frente al 33.45% TTM al 2026-09-30 | Una mejora sostenida apoyaría la resiliencia de márgenes; una caída material sería un falsador | DDD identifica el seguimiento de márgenes como punto de atención |
+| Próximos periodos de reporte | Conciliar FCF TTM, crecimiento de -6.52% y la cifra adicional de FCF incluida en los inputs | Determinaría la calidad y tendencia de la conversión de caja | DDD identifica la verificación de la trayectoria del FCF como catalizador |
+| Horizonte de escenarios: 2027-12-31 | Seguimiento de los escenarios de precio recogidos en DDD | Actualizaría las referencias de mercado, pero no constituiría por sí mismo evidencia de valor intrínseco | Escenarios con fecha de análisis 2026-12-31 |
 
-DDD indica que la evidencia disponible no identifica catalizadores fechados. La mejora o el deterioro verificable de FCF y resultado neto se plantean como aspectos a confirmar, no como eventos programados.
+Los inputs no identifican resultados, lanzamientos u otros catalizadores corporativos con fechas concretas. No se asignan fechas estimadas que no estén incluidas en la evidencia disponible.
 
 ## 8. Marco de Valoración
 
-La valoración requiere separar las actividades de Sony por segmento, dadas las diferencias entre hardware, servicios, contenido y tecnología de sensores. El paquete no ofrece datos suficientes para realizar esa valoración segmentaria.
+No hay información suficiente para calcular un valor intrínseco de forma responsable. AOIF considera insuficiente el margen de seguridad y señala que faltan precio y fecha de referencia, acciones diluidas y otros inputs necesarios. El múltiplo EV/EBITDA de 10.73x es un dato aportado sin fecha, fuente ni metodología detalladas, por lo que no permite concluir si la valoración es atractiva.
 
-### Referencias disponibles
+DDD registra un precio observado de **USD 27.05 al 2026-12-01** y un consenso de precio objetivo con media y mediana de **USD 31.75**. El rango de objetivos de analistas observado se usa en el análisis de escenarios como ancla, no como estimación independiente de valor:
 
-- **AOIF:** valor intrínseco estimado de USD 45; PER de 12,0x, EV/EBITDA de 10,98x y FCF yield de 3,5%. No se detallan supuestos, periodo de referencia ni metodología. AOIF considera insuficiente el margen de seguridad.
-- **DDD:** precio observado de USD 27,05 al 2026-12-01. Al 2026-12-02, registra un consenso de precio objetivo de USD 31,75 y un rango de USD 26–34.
-- **Escenarios DDD a 2027-12-02:** escenario bajista de USD 26 y escenario alcista de USD 34. Ambos se anclan en extremos del rango de objetivos de analistas, no en una valoración intrínseca propia.
+| Escenario | Precio objetivo | Interpretación |
+|---|---:|---|
+| Bear | USD 26 | Extremo bajo observado del rango de objetivos de analistas; no es una valoración intrínseca propia. |
+| Bull | USD 34 | Extremo alto observado del rango de objetivos de analistas; no es una valoración intrínseca propia. |
 
-Estos valores son referencias de fuentes distintas y no deben combinarse como si utilizaran una metodología homogénea. DDD señala que el consenso y la cotización están expresados en USD, pero no aporta el desglose de expectativas incorporadas ni valida un error de valoración. El rango de analistas no equivale a una estimación de valor intrínseco.
+**Metodología de trabajo recomendada:** separar los negocios por segmento y estimar ingresos, márgenes, reinversión y generación de caja con bases contables comparables; después, contrastar una valoración por flujo de caja descontado con múltiplos apropiados para cada actividad. No es posible fijar supuestos cuantitativos con el paquete actual.
 
-### Sensibilidades que requieren análisis
-
-1. **FCF normalizado:** confirmar importes, conversión de caja y factores que explican la variación TTM reportada.
-2. **Rentabilidad por segmento:** identificar márgenes, crecimiento y necesidades de reinversión de cada actividad.
-3. **Retornos sobre capital:** validar el ROIC reportado por AOIF, su definición y su sostenibilidad.
-4. **Crecimiento:** construir series comparables; DDD no pudo calcular el CAGR de ingresos a tres años con los datos disponibles.
-5. **Supuestos de valoración:** establecer tasas de crecimiento, márgenes, inversión, coste de capital y múltiplos comparables antes de adoptar la estimación de USD 45 de AOIF.
+**Sensibilidades que deben evaluarse al disponer de datos:** crecimiento de ingresos por segmento, márgenes operativos, conversión de beneficios en FCF, inversión de capital, tasa de descuento, valor terminal y deuda neta. La conclusión de DDD es que no se valida un error de valoración con la evidencia disponible.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Qué segmentos explican la mejora del margen bruto entre FY 2025 y el TTM terminado el 2026-09-30?
-- ¿Qué actividades explican la caída de FCF reportada y el resultado neto TTM negativo?
-- ¿Cuál es la evolución del FCF absoluto y qué inversiones, capital circulante u otros factores afectan su variación?
-- ¿Cuáles son los retornos sobre capital por segmento y qué necesidades de reinversión requiere cada actividad?
-- ¿Qué medidas de penetración de mercado, adopción y retención existen para PlayStation y sus servicios de red?
-- ¿Cómo se distribuyen ingresos, márgenes y flujo de caja entre juegos, música, películas, electrónica y sensores de imagen?
-- ¿Cuál es la base temporal y la metodología de las métricas de crecimiento de ingresos, margen operativo, conversión de FCF, ROIC y múltiplos de AOIF?
-- ¿Cuál es la evolución del número de acciones y existe dilución comparable con el umbral de revisión señalado?
-- ¿Qué nivel de deuda, caja y compromisos de capital tiene la compañía?
-- ¿Qué datos respaldan las evaluaciones de moat, posición de liderazgo, calidad del management y asignación de capital?
-- ¿Cuáles son la propiedad de insiders, los incentivos de la dirección y la composición e independencia del board?
-- ¿Qué supuestos sustentan el valor intrínseco de USD 45 calculado por AOIF, y cómo cambia bajo escenarios alternativos?
-- ¿Qué expectativas están incorporadas en el precio observado y cómo se comparan con estimaciones propias basadas en datos verificables?
+1. ¿Qué segmentos explican el crecimiento de ingresos, la evolución de márgenes y la generación de FCF?
+2. ¿Cuál es la unidad monetaria y la base contable comparable de cada cifra financiera del paquete?
+3. ¿Cómo se reconcilian el FCF TTM de 1,614,348, el crecimiento reportado de -6.52% y la cifra de 9,910,000,000?
+4. ¿Qué periodos y metodologías corresponden al crecimiento de ingresos de 6.46%, margen operativo de 15.02%, ROIC de 16.88% y EV/EBITDA de 10.73x aportados por AOIF?
+5. ¿Cuál es la trayectoria comparable de ingresos, beneficio neto y FCF durante varios años? No se dispone de una serie homogénea para calcular CAGR de ingresos a tres años.
+6. ¿Qué proporción del desempeño depende de videojuegos, música, cine y televisión, y tecnología o componentes?
+7. ¿Cuál es la deuda neta, la inversión de capital, la conversión de beneficios en caja y la estructura de vencimientos?
+8. ¿Cómo han evolucionado las acciones diluidas y qué nivel de dilución interanual existe?
+9. ¿Quiénes integran la dirección y el consejo, cómo se determinan sus incentivos y cuál es la participación accionaria de insiders?
+10. ¿Qué supuestos justifican el consenso de precio objetivo y cómo difieren entre analistas?
+
+**Estado de investigación:** research requerido. La evidencia disponible permite formular una agenda de diligencia, pero no sustenta una conclusión definitiva de valoración o una decisión de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 - **Same Industry**: [[AAPL|Apple Inc.]]

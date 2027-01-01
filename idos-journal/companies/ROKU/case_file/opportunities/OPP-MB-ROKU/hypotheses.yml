@@ -53,21 +53,28 @@ hypotheses:
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos de plataforma en 2027 es
-      inferior a 15%.
+  - condition: Los ingresos de plataforma crecen menos del 15% interanual en el ejercicio
+      fiscal 2027.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía deja de divulgar una métrica comparable y no proporciona
-      datos suficientes para calcularla.
+  - condition: La tasa de crecimiento de los ingresos de plataforma supera en menos
+      de 5 puntos porcentuales la de los ingresos consolidados.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de divulgar ingresos de plataforma y no ofrece una
+      métrica comparable que permita verificar la predicción.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos de plataforma en 2027 es inferior a
-    15%.
-  - La compañía deja de divulgar una métrica comparable y no proporciona datos suficientes
-    para calcularla.
+  - Los ingresos de plataforma crecen menos del 15% interanual en el ejercicio fiscal
+    2027.
+  - La tasa de crecimiento de los ingresos de plataforma supera en menos de 5 puntos
+    porcentuales la de los ingresos consolidados.
+  - La empresa deja de divulgar ingresos de plataforma y no ofrece una métrica comparable
+    que permita verificar la predicción.
   horizon: medio
   id: H1-OPP-MB-ROKU
   opportunity_id: OPP-MB-ROKU
@@ -77,46 +84,51 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 15.0
     met: null
-    metric: crecimiento interanual de los ingresos de plataforma en 2027
-    prediction: En los resultados anuales de 2027, Roku reportará un crecimiento interanual
-      de los ingresos de plataforma de al menos 15% frente a 2026.
-    unit: '%'
+    metric: Crecimiento interanual de ingresos de plataforma en el ejercicio fiscal
+      2027 y diferencia frente al crecimiento consolidado
+    prediction: En los resultados del ejercicio fiscal 2027, publicados a más tardar
+      el 2028-03-31, los ingresos de plataforma crecerán al menos un 15% interanual
+      y superarán por al menos 5 puntos porcentuales el crecimiento de los ingresos
+      consolidados.
+    unit: '% mínimo de crecimiento; al menos 5 puntos porcentuales por encima del
+      crecimiento consolidado'
   priority: critical
   probability: 0.5
-  rationale: La evidencia disponible indica crecimiento de ingresos y Roku opera un
-    negocio de plataforma que vende publicidad y servicios relacionados con el streaming.
-    Sin datos suficientes para verificar penetración o expectativas incorporadas en
-    el precio, la hipótesis se limita a un umbral de crecimiento comprobable, no a
-    una afirmación de ventaja competitiva duradera.
-  review_trigger: Dejar de creerla si un informe de resultados publicado antes del
-    2028-03-31 muestra que los ingresos de plataforma acumulados de 2027 crecen menos
-    de 10% interanual.
+  rationale: La plataforma es el principal mecanismo potencial para monetizar la audiencia
+    y el inventario publicitario; el crecimiento de ingresos y FCF TTM señalado en
+    la tesis es compatible con esa posibilidad, pero no demuestra que vaya a persistir.
+    La hipótesis se comprobará comparando las tasas de crecimiento interanual de ambas
+    líneas en el ejercicio fiscal 2027.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 incumplen
+    cualquiera de los dos umbrales cuantitativos, o si al 2028-03-31 no se publica
+    información comparable para evaluarlos.
   secondary_hypotheses: []
-  statement: Los ingresos de la plataforma de Roku crecerán durante 2027, impulsados
-    por la monetización publicitaria y otros servicios de plataforma.
+  statement: Los ingresos de plataforma de Roku crecerán más rápido que los ingresos
+    consolidados durante el ejercicio fiscal 2027, señal de que el negocio publicitario
+    y de distribución seguirá ganando peso frente a los dispositivos.
   status: ACTIVE
   ticker: ROKU
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de flujo de caja libre de 2027 es inferior a 7%.
+  - condition: El FCF del ejercicio fiscal 2027 es negativo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja libre de 2027 es nulo o negativo.
+  - condition: El margen de FCF del ejercicio fiscal 2027 es inferior al 8%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía modifica la definición de flujo de caja libre sin publicar
-      una conciliación comparable.
+  - condition: La comparación con ejercicios anteriores no puede realizarse porque
+      Roku cambia la definición de FCF sin proporcionar una conciliación suficiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de flujo de caja libre de 2027 es inferior a 7%.
-  - El flujo de caja libre de 2027 es nulo o negativo.
-  - La compañía modifica la definición de flujo de caja libre sin publicar una conciliación
-    comparable.
+  - El FCF del ejercicio fiscal 2027 es negativo.
+  - El margen de FCF del ejercicio fiscal 2027 es inferior al 8%.
+  - La comparación con ejercicios anteriores no puede realizarse porque Roku cambia
+    la definición de FCF sin proporcionar una conciliación suficiente.
   horizon: medio
   id: H2-OPP-MB-ROKU
   opportunity_id: OPP-MB-ROKU
@@ -124,72 +136,83 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 7.0
+    expected: 8.0
     met: null
-    metric: margen de flujo de caja libre de 2027
-    prediction: Para el ejercicio 2027, el flujo de caja libre anual dividido por
-      los ingresos anuales será igual o superior a 7%, y el flujo de caja libre anual
-      será positivo.
-    unit: '%'
+    metric: Margen de FCF del ejercicio fiscal 2027
+    prediction: El FCF del ejercicio fiscal 2027, calculado con una definición consistente
+      con la divulgación de Roku, será positivo y representará al menos el 8% de los
+      ingresos consolidados de ese ejercicio.
+    unit: '% de los ingresos consolidados'
   priority: critical
   probability: 0.5
-  rationale: La evidencia disponible señala mejora del flujo de caja libre. La hipótesis
-    pone a prueba si esa mejora se traduce en una rentabilidad de caja relevante frente
-    a los ingresos, sin asumir que se conocen la reinversión necesaria o los retornos
-    sobre capital.
-  review_trigger: Dejar de creerla si los resultados de cualquier trimestre de 2027
-    muestran flujo de caja libre acumulado negativo y la compañía no lo atribuye a
-    un factor temporal cuantificado y reversible.
+  rationale: La tesis indica que el FCF TTM ha crecido, pero no aporta datos suficientes
+    para determinar si ese avance es recurrente, si depende de capital circulante
+    o si refleja retornos duraderos sobre el capital. Un umbral de margen sobre ingresos
+    permite comprobar directamente si la generación de caja acompaña al crecimiento
+    del negocio.
+  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
+    FCF negativo o margen de FCF inferior al 8%; si no hay divulgación comparable
+    al 2028-03-31, clasificar la hipótesis como no verificable y no mantenerla como
+    tesis confirmada.
   secondary_hypotheses:
   - H1-OPP-MB-ROKU
-  statement: Roku mantendrá una generación de caja positiva y alcanzará un margen
-    de flujo de caja libre de al menos 7% en 2027.
+  statement: Roku sostendrá la conversión de crecimiento en generación de caja y alcanzará
+    un margen de FCF de al menos el 8% en el ejercicio fiscal 2027.
   status: ACTIVE
   ticker: ROKU
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de Roku es igual o inferior a la del Nasdaq Composite
-      durante el período.
+  - condition: La rentabilidad total de Roku supera la del S&P 500 durante el periodo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Roku supera al Nasdaq Composite, pero por menos de 10 puntos porcentuales.
+  - condition: El rezago relativo de Roku frente al S&P 500 es inferior a 10 puntos
+      porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible calcular rentabilidades comparables por falta de datos
+      de precios ajustados o de una serie de referencia verificable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de Roku es igual o inferior a la del Nasdaq Composite durante
-    el período.
-  - Roku supera al Nasdaq Composite, pero por menos de 10 puntos porcentuales.
+  - La rentabilidad total de Roku supera la del S&P 500 durante el periodo.
+  - El rezago relativo de Roku frente al S&P 500 es inferior a 10 puntos porcentuales.
+  - No es posible calcular rentabilidades comparables por falta de datos de precios
+    ajustados o de una serie de referencia verificable.
   horizon: medio
   id: H3-OPP-MB-ROKU
   opportunity_id: OPP-MB-ROKU
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 10.0
+    deadline: '2027-12-31'
+    expected: -10.0
     met: null
-    metric: rentabilidad total de ROKU menos rentabilidad total del Nasdaq Composite
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, la rentabilidad
-      total de Roku, incluidos dividendos si los hubiera, superará en al menos 10
-      puntos porcentuales la del Nasdaq Composite.
-    unit: puntos porcentuales
+    metric: Rentabilidad total relativa de Roku frente al S&P 500
+    prediction: Entre el cierre del mercado del 2026-12-31 y el cierre del 2027-12-31,
+      la rentabilidad total de las acciones de Roku será al menos 10 puntos porcentuales
+      inferior a la rentabilidad total del S&P 500 durante el mismo periodo, incluyendo
+      dividendos y ajustada por acciones corporativas.
+    unit: puntos porcentuales como máximo
   priority: important
   probability: 0.5
-  rationale: 'Si el crecimiento de la plataforma se mantiene y la generación de caja
-    mejora, el mercado podría reconocer una trayectoria de negocio más sólida. Sin
-    información suficiente sobre valoración actual, expectativas del consenso o prima
-    incorporada en el precio, esta hipótesis no presupone una expansión concreta del
-    múltiplo: contrasta directamente el desempeño bursátil relativo.'
-  review_trigger: Dejar de creerla si al cierre del 2027-06-02 Roku acumula una rentabilidad
-    total inferior a la del Nasdaq Composite en 15 puntos porcentuales o más.
+  rationale: La información disponible señala crecimiento de ingresos y FCF, pero
+    no permite determinar si las expectativas de crecimiento implícitas en la cotización
+    son demasiado altas o bajas. Un rezago relativo futuro es observable y permite
+    poner a prueba la hipótesis de que la valoración exige resultados que la empresa
+    aún no ha demostrado, aunque por sí solo no identifica la causa del movimiento.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si Roku no acumula un
+    rezago de al menos 10 puntos porcentuales frente al S&P 500 desde el cierre del
+    2026-12-31.
   secondary_hypotheses:
   - H1-OPP-MB-ROKU
   - H2-OPP-MB-ROKU
-  statement: La acción de Roku obtendrá una rentabilidad total superior a la del Nasdaq
-    Composite durante los 12 meses posteriores a la fecha de corte.
+  statement: La rentabilidad bursátil de Roku quedará rezagada frente al S&P 500 durante
+    2027, consistente con que el mercado exija pruebas adicionales de crecimiento
+    rentable antes de sostener una valoración elevada.
   status: ACTIVE
   ticker: ROKU
   version: 1
