@@ -1,191 +1,183 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de MSFT menos la del Nasdaq-100 durante el período
-      es inferior a 5 puntos porcentuales.
+  - condition: El crecimiento de ingresos de FY 2027 frente a FY 2026 es inferior
+      al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se dispone de precios ajustados por dividendos y acciones corporativas
-      para calcular rendimientos comparables.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de MSFT menos la del Nasdaq-100 durante el período es inferior
-    a 5 puntos porcentuales.
-  - No se dispone de precios ajustados por dividendos y acciones corporativas para
-    calcular rendimientos comparables.
-  horizon: medio
-  id: H4-OPP-MB-MSFT
-  opportunity_id: OPP-MB-MSFT
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-20'
-    expected: 5.0
-    met: null
-    metric: rentabilidad total relativa de MSFT frente al Nasdaq-100
-    prediction: Entre el 2026-11-20 y el 2027-11-20, la rentabilidad total de MSFT,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del Nasdaq-100.
-    unit: puntos porcentuales de exceso mínimo
-  priority: informational
-  probability: 0.5
-  rationale: El paquete no incluye expectativas de crecimiento, múltiplos comparables
-    ni una valoración propia con inputs fechados, por lo que no permite afirmar que
-    el mercado esté valorando mal MSFT. La rentabilidad relativa futura sí es observable
-    y permite poner a prueba una hipótesis de comportamiento de mercado sin confundirla
-    con una conclusión de valoración.
-  review_trigger: Dejar de creerla al cierre del 2027-11-20 si la rentabilidad total
-    relativa es inferior a 5 puntos porcentuales.
-  secondary_hypotheses:
-  - H1-OPP-MB-MSFT
-  - H2-OPP-MB-MSFT
-  statement: La acción de Microsoft superará moderadamente al Nasdaq-100 en rentabilidad
-    total durante los próximos doce meses, aunque esta predicción no implica que la
-    acción esté infravalorada.
-  status: ACTIVE
-  ticker: MSFT
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos TTM reportados al 2027-06-30 son inferiores a USD 381.090
-      millones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento interanual de ingresos TTM al 2027-06-30 es inferior
+  - condition: La compañía informa que el aumento de ingresos comparables es inferior
       al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos TTM reportados al 2027-06-30 son inferiores a USD 381.090 millones.
-  - El crecimiento interanual de ingresos TTM al 2027-06-30 es inferior al 10%.
+  - El crecimiento de ingresos de FY 2027 frente a FY 2026 es inferior al 10%.
+  - La compañía informa que el aumento de ingresos comparables es inferior al 10%.
   horizon: medio
   id: H1-OPP-MB-MSFT
   opportunity_id: OPP-MB-MSFT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 381090.0
+    deadline: '2027-08-15'
+    expected: 10.0
     met: null
-    metric: Ingresos TTM
-    prediction: Al 2027-06-30, los ingresos TTM serán al menos un 10% superiores a
-      USD 346.445 millones, es decir, alcanzarán al menos USD 381.090 millones.
-    unit: USD millones
-  priority: critical
+    metric: Crecimiento interanual de ingresos de FY 2027
+    prediction: En los resultados de FY 2027, los ingresos anuales reportados crecerán
+      al menos un 10% frente a FY 2026, calculados sobre bases comparables y en dólares
+      reportados.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La base disponible registra ingresos TTM de USD 346.445 millones al 2026-09-30,
-    pero no identifica impulsores por segmento. La hipótesis plantea que la expansión
-    del negocio agregado continuará; no presupone qué segmento la impulsará.
-  review_trigger: Dejar de creerla si los ingresos TTM publicados para el periodo
-    terminado el 2027-03-31 muestran crecimiento interanual inferior al 8%, o, como
-    máximo, si al 2027-06-30 no se cumple el umbral de USD 381.090 millones.
+  rationale: El aumento de ingresos entre FY 2023 y FY 2026 es compatible con una
+    demanda empresarial resiliente y con ingresos recurrentes de software y servicios.
+    La diversificación podría amortiguar la desaceleración de productos individuales,
+    aunque la evidencia disponible no permite atribuir el crecimiento a líneas concretas.
+  review_trigger: Dejar de creerla si el informe anual de FY 2027 muestra crecimiento
+    de ingresos inferior al 10% frente a FY 2026.
   secondary_hypotheses: []
-  statement: Microsoft mantendrá un crecimiento de ingresos de doble dígito, señal
-    de que la expansión del negocio no depende únicamente de los resultados ya reflejados
-    en el TTM al 2026-09-30.
+  statement: La cartera diversificada de Microsoft sostendrá el crecimiento de ingresos
+    durante FY 2027, pese a la presión observada sobre el flujo de caja libre y el
+    margen bruto.
   status: ACTIVE
   ticker: MSFT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF TTM al 2027-06-30 es inferior a USD 65.000 millones.
+  - condition: El FCF TTM reportado al cierre de FY 2027 es inferior al 110% del valor
+      reportado al 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de FCF TTM al 2027-06-30 es inferior a 16,5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El FCF aumenta, pero el crecimiento de ingresos y caja se acompaña
-      de una caída persistente del margen durante dos trimestres consecutivos.
+  - condition: El FCF TTM permanece por debajo del nivel de 2026-12-31 en dos informes
+      trimestrales consecutivos de FY 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF TTM al 2027-06-30 es inferior a USD 65.000 millones.
-  - El margen de FCF TTM al 2027-06-30 es inferior a 16,5%.
-  - El FCF aumenta, pero el crecimiento de ingresos y caja se acompaña de una caída
-    persistente del margen durante dos trimestres consecutivos.
+  - El FCF TTM reportado al cierre de FY 2027 es inferior al 110% del valor reportado
+    al 2026-12-31.
+  - El FCF TTM permanece por debajo del nivel de 2026-12-31 en dos informes trimestrales
+    consecutivos de FY 2027.
   horizon: medio
   id: H2-OPP-MB-MSFT
   opportunity_id: OPP-MB-MSFT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-06-30'
-    expected: 70000.0
+    deadline: '2027-08-15'
+    expected: 10.0
     met: null
-    metric: FCF TTM
-    prediction: Al 2027-06-30, el FCF TTM será de al menos USD 70.000 millones y el
-      margen de FCF TTM será de al menos 17,5%.
-    unit: USD millones
+    metric: Cambio del FCF TTM frente al 2026-12-31
+    prediction: El flujo de caja libre TTM al cierre de FY 2027 será al menos un 10%
+      superior al FCF TTM reportado al 2026-12-31.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El FCF TTM disponible es USD 59.957 millones al 2026-09-30, equivalente
-    a aproximadamente 17,3% de los ingresos TTM. Un aumento del FCF junto con un margen
-    sostenido permitiría evaluar si el crecimiento se traduce en caja, aunque la evidencia
-    disponible no detalla inversión, capital de trabajo ni retornos sobre capital.
-  review_trigger: Dejar de creerla si el FCF TTM reportado al 2027-03-31 es inferior
-    a USD 63.000 millones o si su margen cae por debajo de 16,5%; en cualquier caso,
-    reevaluar definitivamente con los resultados disponibles al 2027-06-30.
+  rationale: El contexto indica que el FCF TTM reportado cayó un 23,15% frente a FY
+    2026. Si el crecimiento de ingresos se mantiene y los desembolsos de inversión
+    no crecen más deprisa que la generación operativa de efectivo, el FCF debería
+    estabilizarse y recuperarse. Esta hipótesis no presupone que una línea de producto
+    específica explique el cambio.
+  review_trigger: Dejar de creerla si el informe anual de FY 2027 muestra que el FCF
+    TTM no alcanzó un aumento del 10% frente al valor reportado al 2026-12-31.
   secondary_hypotheses:
   - H1-OPP-MB-MSFT
-  statement: El crecimiento de ingresos se convertirá en una mejora del flujo de caja
-    libre, llevando el FCF TTM a por lo menos USD 70.000 millones sin deterioro sustancial
-    del margen de FCF.
+  statement: Microsoft recuperará parte de la conversión de ingresos en flujo de caja
+    libre, aun manteniendo inversión continua.
   status: ACTIVE
   ticker: MSFT
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La capitalización bursátil al cierre del 2027-12-02 dividida por el
-      FCF TTM reportado más reciente es inferior a 30 veces.
+  - condition: El margen bruto TTM al cierre de FY 2027 aumenta menos de 1 punto porcentual
+      frente al valor reportado al 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El múltiplo cae por debajo de 30 veces durante al menos 20 sesiones
-      bursátiles consecutivas antes de la fecha objetivo.
+  - condition: El margen bruto TTM cae al menos 1 punto porcentual frente al valor
+      reportado al 2026-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La capitalización bursátil al cierre del 2027-12-02 dividida por el FCF TTM reportado
-    más reciente es inferior a 30 veces.
-  - El múltiplo cae por debajo de 30 veces durante al menos 20 sesiones bursátiles
-    consecutivas antes de la fecha objetivo.
+  - El margen bruto TTM al cierre de FY 2027 aumenta menos de 1 punto porcentual frente
+    al valor reportado al 2026-12-31.
+  - El margen bruto TTM cae al menos 1 punto porcentual frente al valor reportado
+    al 2026-12-31.
   horizon: medio
   id: H3-OPP-MB-MSFT
   opportunity_id: OPP-MB-MSFT
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 30.0
+    deadline: '2027-08-15'
+    expected: 1.0
     met: null
-    metric: Capitalización bursátil / FCF TTM
-    prediction: Al 2027-12-02, la capitalización bursátil de Microsoft dividida por
-      su FCF TTM más reciente será igual o superior a 30 veces.
-    unit: veces
+    metric: Variación del margen bruto TTM
+    prediction: El margen bruto TTM al cierre de FY 2027 será al menos 1 punto porcentual
+      superior al margen bruto TTM reportado al 2026-12-31.
+    unit: punto porcentual mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis plantea que la valoración depende de sostener el crecimiento
-    y generar FCF suficiente. Como no se aportan precio, capitalización bursátil ni
-    estimaciones de analistas, esta hipótesis se limita a una prueba futura y verificable
-    de capitalización bursátil sobre FCF TTM, sin afirmar cuál es el múltiplo actual.
-  review_trigger: Dejar de creerla si el múltiplo capitalización bursátil/FCF TTM
-    permanece por debajo de 30 veces durante 20 sesiones bursátiles consecutivas,
-    o si al 2027-12-02 no alcanza ese umbral.
+  rationale: El margen bruto TTM disponible es inferior al de FY 2023, lo que señala
+    presión sobre la rentabilidad bruta. Una recuperación gradual sería compatible
+    con que el crecimiento de ingresos absorba costes y con una mejor combinación
+    entre ingresos y costes; la información disponible no permite identificar qué
+    productos o costes explican la caída.
+  review_trigger: Dejar de creerla si el informe anual de FY 2027 no muestra una mejora
+    de al menos 1 punto porcentual en el margen bruto TTM frente al 2026-12-31.
+  secondary_hypotheses:
+  - H1-OPP-MB-MSFT
+  statement: La presión sobre el margen bruto TTM se moderará y el margen empezará
+    a recuperarse durante FY 2027.
+  status: ACTIVE
+  ticker: MSFT
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de MSFT menos el rendimiento total del Nasdaq-100
+      es inferior a 5 puntos porcentuales en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: MSFT registra un rendimiento total negativo durante el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de MSFT menos el rendimiento total del Nasdaq-100 es inferior
+    a 5 puntos porcentuales en el periodo definido.
+  - MSFT registra un rendimiento total negativo durante el periodo definido.
+  horizon: medio
+  id: H4-OPP-MB-MSFT
+  opportunity_id: OPP-MB-MSFT
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de MSFT frente al Nasdaq-100
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de MSFT, incluidos dividendos, superará al rendimiento total del Nasdaq-100
+      en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimo
+  priority: informational
+  probability: 0.5
+  rationale: Si el crecimiento de ingresos se mantiene y el FCF deja de deteriorarse,
+    el mercado podría sostener la valoración relativa de Microsoft frente a grandes
+    compañías tecnológicas. La caída reportada del FCF TTM y el menor margen bruto
+    frente a FY 2023 son riesgos que podrían impedir esa superioridad.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la diferencia de rendimiento
+    total frente al Nasdaq-100 es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-MB-MSFT
   - H2-OPP-MB-MSFT
-  statement: El mercado seguirá asignando a Microsoft una valoración elevada respecto
-    de su generación de caja, consistente con la expectativa de que el crecimiento
-    y la conversión a FCF sean duraderos.
+  statement: La acción de Microsoft obtendrá un rendimiento total superior al del
+    Nasdaq-100 en los 12 meses posteriores a la fecha de corte, apoyada por la continuidad
+    del crecimiento empresarial.
   status: ACTIVE
   ticker: MSFT
   version: 1

@@ -1,0 +1,1 @@
+> **Estado de la investigación:** preliminar. Los datos financieros y de mercado que siguen proceden del paquete de investigación proporcionado; no todos incluyen fuente primaria, metodología o definiciones comparables. Se distingue entre cifras reportadas, evaluaciones cualitativas e hipótesis.

@@ -1,131 +1,139 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los envíos de acero de 2027 son iguales o inferiores a los de 2026.
+  - condition: El margen bruto consolidado del ejercicio fiscal 2027 es inferior al
+      15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los envíos de 2027 aumentan menos del 3% frente a 2026.
+  - condition: Dos trimestres consecutivos de 2027 registran un margen bruto consolidado
+      inferior al 13%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los envíos de acero de 2027 son iguales o inferiores a los de 2026.
-  - Los envíos de 2027 aumentan menos del 3% frente a 2026.
+  - El margen bruto consolidado del ejercicio fiscal 2027 es inferior al 15%.
+  - Dos trimestres consecutivos de 2027 registran un margen bruto consolidado inferior
+    al 13%.
   horizon: medio
   id: H1-OPP-MB-NUE
   opportunity_id: OPP-MB-NUE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-15'
-    expected: 3.0
+    deadline: '2028-03-31'
+    expected: 15.0
     met: null
-    metric: Variación interanual de envíos anuales de acero
-    prediction: En los resultados del ejercicio 2027, los envíos anuales de acero
-      serán al menos un 3% mayores que en 2026.
-    unit: '%'
-  priority: important
+    metric: Margen bruto consolidado del ejercicio fiscal 2027
+    prediction: En el ejercicio fiscal 2027, el margen bruto consolidado de Nucor
+      será igual o superior al 15%.
+    unit: porcentaje mínimo
+  priority: critical
   probability: 0.5
-  rationale: La mejora reciente del margen bruto TTM podría reflejar condiciones operativas
-    más favorables. Si esa mejora se mantiene y se traduce en demanda y utilización
-    suficientes, debería observarse en mayores envíos; el contexto disponible no permite
-    confirmar todavía esa conversión.
-  review_trigger: Dejar de creerla si Nucor informa que los envíos acumulados de los
-    tres primeros trimestres de 2027 están por debajo de los del mismo período de
-    2026 y la guía vigente no anticipa una recuperación suficiente en el cuarto trimestre.
+  rationale: La tesis favorable señala una mejora reciente del margen bruto TTM. La
+    diversidad de Steel Mills, Steel Products y Raw Materials podría amortiguar parcialmente
+    la volatilidad de un segmento, pero la información disponible no demuestra que
+    la mejora sea estructural.
+  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
+    muestra dos trimestres consecutivos con margen bruto consolidado inferior al 13%.
   secondary_hypotheses: []
-  statement: Nucor aumentará el volumen anual de envíos de acero en 2027 frente a
-    2026.
+  statement: Nucor mantendrá una rentabilidad operativa superior a un nivel de ciclo
+    débil durante 2027, aunque la mejora reciente no implique una ventaja competitiva
+    duradera.
   status: ACTIVE
   ticker: NUE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre de 2027 es inferior a 1.000 millones de dólares.
+  - condition: El flujo de caja libre acumulado de 2027 es inferior a 1.000 millones
+      de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El flujo de caja operativo de 2027 no cubre los gastos de capital del
-      mismo ejercicio.
+  - condition: El flujo de caja libre acumulado resulta negativo en cualquiera de
+      los tres primeros trimestres de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre de 2027 es inferior a 1.000 millones de dólares.
-  - El flujo de caja operativo de 2027 no cubre los gastos de capital del mismo ejercicio.
+  - El flujo de caja libre acumulado de 2027 es inferior a 1.000 millones de dólares.
+  - El flujo de caja libre acumulado resulta negativo en cualquiera de los tres primeros
+    trimestres de 2027.
   horizon: medio
   id: H2-OPP-MB-NUE
   opportunity_id: OPP-MB-NUE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-15'
+    deadline: '2028-03-31'
     expected: 1000.0
     met: null
-    metric: FCF del ejercicio 2027
-    prediction: El flujo de caja libre acumulado del ejercicio 2027 será de al menos
-      1.000 millones de dólares, calculado como flujo de efectivo operativo menos
-      gastos de capital.
-    unit: millones de USD
+    metric: Flujo de caja libre del ejercicio fiscal 2027
+    prediction: Nucor reportará al menos 1.000 millones de dólares de flujo de caja
+      libre acumulado en el ejercicio fiscal 2027, calculado como flujo de caja operativo
+      menos adquisiciones de propiedades, planta y equipo.
+    unit: millones de dólares, mínimo
   priority: critical
   probability: 0.5
-  rationale: El contexto indica que el FCF TTM se recuperó frente al FY 2025, aunque
-    también señala variaciones marcadas en el historial. La hipótesis es que la generación
-    de caja se mantendrá positiva durante el ejercicio siguiente, sujeta a la volatilidad
-    operativa y al nivel de inversión.
-  review_trigger: Dejar de creerla si al cierre del tercer trimestre de 2027 el FCF
-    acumulado es negativo y la información publicada sobre inversión y generación
-    operativa no permite alcanzar 1.000 millones de dólares en el cuarto trimestre.
+  rationale: La tesis identifica generación de FCF positiva en el período TTM reciente,
+    pero advierte que en períodos anteriores hubo resultados débiles. La hipótesis
+    pone a prueba si la caja operativa puede cubrir las inversiones de capital pese
+    a la naturaleza cíclica del acero.
+  review_trigger: Dejar de creerla si los estados financieros de cualquier trimestre
+    de 2027 muestran FCF acumulado negativo, o si el informe anual de 2027 confirma
+    FCF inferior a 1.000 millones de dólares.
   secondary_hypotheses:
   - H1-OPP-MB-NUE
-  statement: Nucor generará flujo de caja libre positivo en 2027, pero la recuperación
-    reciente no bastará por sí sola para demostrar una mejora estructural.
+  statement: 'La mejora reciente de la generación de caja de Nucor no desaparecerá
+    por completo en 2027: la compañía generará flujo de caja libre positivo y material
+    en el ejercicio.'
   status: ACTIVE
   ticker: NUE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de NUE menos la del S&P 500 es inferior a 5 puntos
-      porcentuales en el período.
+  - condition: El retorno total de NUE supera al de XLB en 10 puntos porcentuales
+      o más durante el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: NUE registra una rentabilidad total negativa en el período.
+  - condition: NUE iguala o supera el retorno total de XLB durante el período definido.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de NUE menos la del S&P 500 es inferior a 5 puntos porcentuales
-    en el período.
-  - NUE registra una rentabilidad total negativa en el período.
+  - El retorno total de NUE supera al de XLB en 10 puntos porcentuales o más durante
+    el período definido.
+  - NUE iguala o supera el retorno total de XLB durante el período definido.
   horizon: medio
   id: H3-OPP-MB-NUE
   opportunity_id: OPP-MB-NUE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: -10.0
     met: null
-    metric: Rentabilidad total de NUE menos rentabilidad total del S&P 500
-    prediction: La rentabilidad total de NUE, incluidos dividendos, superará la rentabilidad
-      total del S&P 500 en al menos 5 puntos porcentuales entre 2026-12-02 y 2027-12-02.
-    unit: puntos porcentuales
-  priority: informational
+    metric: Desempeño relativo de retorno total de NUE frente a XLB
+    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2027-12-31, el
+      retorno total de NUE será al menos 10 puntos porcentuales inferior al retorno
+      total del ETF Materials Select Sector SPDR (XLB).
+    unit: puntos porcentuales o menos
+  priority: important
   probability: 0.5
-  rationale: Si la recuperación de FCF y margen bruto se sostiene y los inversores
-    la interpretan como una mejora de la generación de caja, NUE podría obtener una
-    rentabilidad superior a la del mercado. La volatilidad histórica y el apalancamiento
-    neto reportado también podrían impedirlo; no hay datos de valoración suficientes
-    para afirmar que la acción esté infravalorada.
-  review_trigger: Dejar de creerla si, al cierre del 30 de junio de 2027, NUE acumula
-    una rentabilidad total inferior a la del S&P 500 y las últimas publicaciones muestran
-    deterioro interanual del margen bruto TTM o FCF acumulado negativo.
+  rationale: La tesis identifica el riesgo de que el mercado esté valorando una recuperación
+    de resultados que no se sostenga. Una reversión de márgenes o FCF podría reducir
+    las expectativas de beneficios y presionar el rendimiento relativo de NUE; no
+    se dispone de evidencia suficiente para afirmar una prima competitiva duradera.
+  review_trigger: Abandonar la hipótesis si, antes del 2027-12-31, NUE acumula un
+    retorno total superior al de XLB en 10 puntos porcentuales o más desde el cierre
+    del 2026-12-31.
   secondary_hypotheses:
+  - H1-OPP-MB-NUE
   - H2-OPP-MB-NUE
-  statement: Desde la fecha de corte hasta el 2 de diciembre de 2027, la rentabilidad
-    total de NUE superará la del S&P 500.
+  statement: La acción de Nucor tendrá un desempeño inferior al de un referente amplio
+    de materiales básicos si el mercado no confirma que la mejora reciente de márgenes
+    y caja es sostenible.
   status: ACTIVE
   ticker: NUE
   version: 1

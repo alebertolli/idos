@@ -1,106 +1,98 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La variación histórica de margen y FCF es consistente con riesgo de resultados
-    cíclicos, pero el paquete no demuestra sus causas.
-  - La recuperación TTM frente a FY 2025 es evidencia favorable reciente, no prueba
-    de persistencia.
-  - 'El resumen financiero describe tres segmentos: Steel Mills, Steel Products y
-    Raw Materials, sin indicar un período para esa descripción.'
-  - Al 2026-10-03, StockAnalysis reporta ingresos TTM de 38,829 millones, FCF de 2,658
-    millones y margen bruto de 17.39%; la fuente expresa las series históricas como
-    importes reportados.
-  - Al 2026-12-01, yfinance reporta precio de USD 268.79 y momentum de precio a 12
-    meses de 67.262%.
+  - La variabilidad de márgenes y FCF es consistente con riesgo de ciclicidad; por
+    sí sola no demuestra una ventaja o desventaja competitiva.
+  - La recuperación de margen y FCF podría ser temporal o persistente; los datos del
+    paquete no resuelven esa disyuntiva.
+  - Nucor opera en Steel Mills, Steel Products y Raw Materials, según el resumen financiero
+    de contexto sin fecha de período indicada.
+  - Al 2026-10-03, Stock Analysis reportó ingresos TTM de 38,829 millones, FCF TTM
+    de 2,658 millones y margen bruto TTM de 17.39%.
+  - YFinance reportó momentum de precio de 67.262% para 2025-12-01/2026-12-01; período
+    terminado el 2026-12-01.
   preguntas_abiertas:
-  - ¿Qué retornos sobre capital y retornos incrementales genera cada segmento, y cuánto
-    capital requiere su crecimiento?
-  - ¿Cuál es el mercado direccionable, la penetración de Nucor y la evidencia cuantitativa
-    de ventaja competitiva o erosión?
-  - ¿Qué expectativas de ventas, márgenes, inversión y retornos están incorporadas
-    en el precio, y qué hitos operativos las validarían?
-  - ¿Qué datos comparables permiten evaluar remuneración de management y asignación
-    histórica de capital?
+  - ¿Cuáles son los retornos sobre capital y la reinversión por segmento en períodos
+    comparables?
+  - ¿Qué tamaño y crecimiento tienen los mercados atendidos, y cuál es la penetración
+    de Nucor?
+  - ¿Qué explica el valor 0 reportado para cobertura de intereses y cuáles son los
+    datos de acciones diluidas históricas?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-20T17:36:36.868966-03:00'
+  generated_at: '2026-12-02T11:28:11.816345-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-NUE
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T17:36:36.868966-03:00'
-  horizonte: ''
-  impacto: ''
-  nivel_confianza: ''
-  opp_id: OPP-MB-NUE
-  probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-11-20T17:36:36.868966-03:00'
+  generated_at: '2026-12-02T11:28:11.816345-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-NUE
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; perfil de descubrimiento MULTIBAGGERS
-  justificacion: El paquete asigna una puntuación de descubrimiento de 82.74 y pide
-    investigación. Esa puntuación no representa probabilidad de retorno ni recomendación.
+  categoria: Research requerido; fabricante de acero cíclico
+  justificacion: El paquete muestra momentum de precio positivo y mejora del margen
+    bruto TTM frente a FY 2025, pero también fuerte variabilidad histórica de FCF
+    y ausencia de evidencia suficiente para valorar retornos sobre capital o penetración
+    de mercado.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La compañía opera tres segmentos vinculados a acero, pero la evidencia
-    no permite juzgar su ventaja competitiva, rentabilidad sobre capital, reinversión
-    incremental ni calidad de la asignación de capital. Las cifras históricas disponibles
-    muestran volatilidad sustancial y no incluyen guía operativa o datos de management.
-  rating: Indeterminado
+  analisis: La empresa opera en tres segmentos y reporta ventas de acero y productos
+    de acero. No se proporcionan datos verificables sobre moat, retornos sobre capital,
+    reinversión, cuota de mercado o eficacia de la asignación de capital.
+  rating: Evidencia insuficiente para calificar
 dominio_catalizadores:
-- catalizador: Recuperación del FCF reportado
-  observacion: El FCF fue USD 2,658 millones TTM al 2026-10-03, frente a -USD 188
-    millones en FY 2025; no se proporcionan explicaciones operativas que permitan
-    evaluar su sostenibilidad.
-- catalizador: Mejora del margen bruto frente a FY 2025
-  observacion: El margen bruto TTM fue 17.39% al 2026-10-03 frente a 12.03% en FY
-    2025; el dato no identifica impulsores ni compromisos futuros.
+- catalizador: Persistencia de la recuperación de margen
+  detalle: El margen bruto TTM reportado al 2026-10-03 fue 17.39%, frente a 12.03%
+    en FY 2025; el paquete no establece si la mejora continuará.
+- catalizador: Conversión de resultados en caja
+  detalle: El FCF TTM reportado al 2026-10-03 fue 2,658 millones, después de -188
+    millones en FY 2025; observar períodos comparables posteriores ayudaría a evaluar
+    su sostenibilidad.
+- catalizador: Evolución de expectativas de analistas
+  detalle: El consenso observado al 2026-12-31 fue USD 306.19, con rango USD 226–345;
+    el paquete no identifica cambios de estimaciones ni sus causas.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuentes:
-  - as_of_date: '2026-10-03'
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/nue/financials/
-  observacion: El margen bruto fue 30.18% en FY 2022, 12.03% en FY 2025 y 17.39% TTM
-    al 2026-10-03; el FCF pasó de USD 8,124 millones en FY 2022 a -USD 188 millones
-    en FY 2025 y USD 2,658 millones TTM.
-  riesgo: Ciclicidad y variabilidad de resultados
-- fuentes:
-  - as_of_date: '2026-10-03'
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/nue/financials/
-  observacion: El historial reporta net cash de -3,453 al 2026-10-03; esto indica
-    deuda neta según la convención cash menos deuda de la fuente, pero no basta para
-    calcular deuda neta/EBITDA con unidades verificablemente compatibles.
-  riesgo: Deuda neta reportada
-- observacion: El paquete no aporta retornos sobre capital, datos de mercado direccionable
-    o penetración, ni evidencia de erosión o duración de ventajas competitivas.
-  riesgo: Información insuficiente sobre ventajas y retornos
+- detalle: El margen bruto reportado varió entre 12.03% y 30.18% en FY 2025–FY 2022;
+    FCF pasó de USD 8,124 millones en FY 2022 a USD -188 millones en FY 2025.
+  riesgo: Ciclicidad y volatilidad financiera
+- detalle: La cotización avanzó 67.262% en los doce meses terminados el 2026-12-01,
+    pero el paquete no incluye estimaciones de resultados futuros que permitan comprobar
+    qué expectativas refleja el precio.
+  riesgo: Expectativas frente a evidencia operativa
+- detalle: El saldo reportado de deuda total fue 7,093 millones al 2026-10-03; la
+    razón de cobertura de intereses figura como 0 en la fuente y requiere verificación
+    antes de interpretarse.
+  riesgo: Apalancamiento y cobertura
+- detalle: El paquete describe segmentos y productos, pero no aporta datos sobre costos
+    relativos, retornos sobre capital, cuota de mercado, reinversión ni decisiones
+    de asignación de capital.
+  riesgo: Ventaja competitiva y asignación de capital no verificadas
 error_mercado:
-  catalizador_cambio: La evidencia disponible no identifica catalizadores futuros
-    concretos ni fechas de hitos.
-  conclusion_error_valoracion: 'No puede validarse un error de valoración con los
-    datos disponibles: el rango de analistas aporta anclas observadas, no una valoración
-    intrínseca.'
-  consenso_actual: La cotización reportada es USD 268.79 al 2026-12-01; el consenso
-    de precio objetivo reportado al 2026-12-02 es USD 304.56, con rango USD 226–345.
-  hipotesis_contraria: La mejora del flujo de caja libre (FCF) TTM y del margen bruto
-    TTM podría coexistir con volatilidad de resultados y apalancamiento neto reportado.
-  razonamiento: El precio avanzó 67.262% en los doce meses reportados al 2026-12-01,
-    mientras el FCF y el margen bruto TTM al 2026-10-03 superan sus valores FY 2025;
-    faltan expectativas operativas detalladas para atribuir qué parte de ello ya refleja
-    el mercado.
-generated_at: '2026-12-02T11:28:11.816345-03:00'
+  catalizador_cambio: Una mejora sostenida y verificable de márgenes y FCF podría
+    respaldar la continuación de la recuperación; el paquete no aporta hitos corporativos
+    específicos.
+  conclusion_error_valoracion: No hay evidencia suficiente para concluir que exista
+    un error de valoración; el rango de analistas es una referencia observada, no
+    una valoración intrínseca.
+  consenso_actual: La cotización observada fue USD 268.79 al 2026-12-01; el consenso
+    de precio objetivo reportado fue USD 306.19, con rango USD 226–345 al 2026-12-31.
+  hipotesis_contraria: El mercado podría estar valorando una recuperación de resultados
+    que no se sostenga si los márgenes y el FCF vuelven a niveles débiles observados
+    en períodos anteriores.
+  razonamiento: El precio subió 67.262% en los doce meses terminados el 2026-12-01,
+    mientras el margen bruto TTM al 2026-10-03 fue 17.39%, frente a 12.03% en FY 2025.
+    La volatilidad de FCF y la falta de datos de valoración y retornos sobre capital
+    impiden validar una discrepancia fundamental.
+generated_at: '2026-12-31T21:10:19.275056-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-NUE
@@ -135,7 +127,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Nucor Corporation
   operating_margin: 13.29
-  pe_ratio: 17.14
+  pe_ratio: 17.47
   products: ''
   revenue: 38830000000.0
   revenue_growth: 21.79
@@ -148,76 +140,51 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/nue/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_FY_2024 / FCF_FY_2023) - 1
-  inputs:
-    fcf_growth_history:
-      period: FY 2024
-      period_end: '2024-12-31'
-      unit: percent
-      value: -83.54
-    fcf_history:
-    - period: FY 2023
-      period_end: '2023-12-31'
-      unit: source_reported_amount
-      value: 4898
-    - period: FY 2024
-      period_end: '2024-12-31'
-      unit: source_reported_amount
-      value: 806
-  limitations: Porcentaje de crecimiento FY 2024 reportado por la fuente; ambos FCF
-    anuales son positivos y corresponden a períodos comparables.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_growth_pct
   period_end: '2024-12-31'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/nue/financials/
-  status: reported
+  status: unavailable
   unit: percent
-  value: -83.54
+  value: null
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/nue/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    ebitda:
-      period_end: '2026-10-03'
-      value: 6700000000
     net_cash_history:
-      period: Current
-      period_end: '2026-10-03'
-      unit: source_reported_amount
-      value: -3453
-  limitations: No se puede verificar que net_cash_history y EBITDA tengan escala y
-    moneda compatibles; no se calcula el múltiplo a partir de entradas potencialmente
-    incompatibles.
+      Current: -3453.0
+  limitations: La entrada configurada permite deuda o caja neta, pero no EBITDA; el
+    campo EBITDA disponible no está entre los inputs autorizados para este ratio.
   metric: net_debt_ebitda
   period_end: '2026-10-03'
   sources:
-  - name: stockanalysis.com
+  - name: Stock Analysis
     url: https://stockanalysis.com/stocks/nue/financials/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/NUE/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs: {}
-  limitations: Faltan dos observaciones de acciones diluidas comparables con fechas;
-    shares_outstanding disponible para un único período no satisface la fórmula.
+  limitations: No hay historia de acciones diluidas o acciones en circulación para
+    dos períodos comparables; sólo se reporta una observación de acciones en circulación.
   metric: dilution_yoy_pct
-  period_end: null
+  period_end: '2026-10-03'
   sources: []
   status: unavailable
   unit: percent
@@ -253,7 +220,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: 'Nucor Corporation engages in the manufacture and sale of steel
     and steel products. The company operates in three segments: Steel Mills, Steel
     Products, and Raw Materials. The Steel Mills segment produces hot-rolled, cold-rolled,
@@ -289,351 +256,317 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Nucor Corporation (NUE) fabrica y vende acero y productos de acero. Opera mediante
-    tres segmentos: **Steel Mills**, **Steel Products** y **Raw Materials**. Su cadena
-    de valor incluye el procesamiento de chatarra y otras materias primas, la producción
-    de hierro de reducción directa y acero, y la transformación del acero en productos
-    terminados.
+    **Nucor Corporation (NUE)** fabrica y vende acero y productos de acero. La investigación
+    describe tres segmentos: **Steel Mills**, **Steel Products** y **Raw Materials**.
+    Su cadena de valor incluye el procesamiento de chatarra y otras materias primas,
+    la producción de hierro de reducción directa (DRI) y la fabricación y comercialización
+    de productos de acero.
 
 
-    Entre los productos descritos en la investigación figuran acero plano —laminado
-    en caliente, laminado en frío y galvanizado—, planchas, vigas, perfiles estructurales,
-    barras y productos para refuerzo de concreto. Sus clientes incluyen centros de
-    servicio de acero y fabricantes y transformadores industriales.
+    Entre los productos mencionados figuran acero laminado plano —en caliente, en
+    frío y galvanizado—, planchas, vigas, perfiles estructurales, pilotes y productos
+    de barra. Los clientes descritos incluyen centros de servicio de acero y fabricantes
+    o transformadores.
 
 
-    La compañía pertenece a una industria intensiva en capital y cíclica, expuesta
-    a la demanda de construcción, automoción, infraestructura y manufactura. La información
-    disponible no permite caracterizar con detalle su distribución geográfica de ingresos
-    o activos. Para comparaciones sectoriales y de exposición a materias primas pueden
-    ser relevantes [[GGB]] y [[BHP]], aunque sus modelos de negocio no son idénticos.
+    La información facilitada no especifica la distribución geográfica de ingresos,
+    plantas o clientes. Nucor participa en una industria intensiva en capital, sensible
+    a la actividad de construcción, manufactura e infraestructura y a las condiciones
+    de oferta y demanda de acero.
+
+
+    **Estado de la evidencia:** la descripción operativa y los segmentos se presentan
+    en los outputs de investigación, pero estos no incluyen enlaces o referencias
+    primarias que permitan verificar cada dato.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    ### Drivers de ingresos
+    ### Drivers de ingresos y resultados
 
 
-    Los principales factores que pueden influir en los ingresos y resultados son:
+    Los resultados dependen de la demanda y los precios del acero, los volúmenes vendidos,
+    la utilización de capacidad y los costos de chatarra, energía y otras materias
+    primas. La integración de actividades y la amplitud de productos podrían contribuir
+    a la posición competitiva, aunque la información disponible no cuantifica su efecto
+    sobre márgenes o retornos.
 
 
-    - Precios y volúmenes de acero, además de la mezcla de productos.
-
-    - Utilización de las plantas y demanda de los sectores clientes.
-
-    - Costos y disponibilidad de chatarra, energía, transporte y otras materias primas.
-
-    - Márgenes entre el costo de los insumos y el precio de los productos terminados.
-
-    - Desempeño relativo de los segmentos Steel Mills, Steel Products y Raw Materials.
+    ### Ventajas competitivas: hipótesis por verificar
 
 
-    La investigación señala que Nucor combina escala siderúrgica, procesamiento de
-    materias primas e integración a lo largo de la cadena de valor. AOIF califica
-    su posición competitiva como “líder” y su amplitud de moat como “estrecho”. Estas
-    son valoraciones analíticas del paquete, no medidas independientes de cuota de
-    mercado o rentabilidad por producto.
+    El análisis AOIF caracteriza a Nucor como líder y atribuye posibles ventajas a
+    la escala, la red de plantas, la integración con materias primas, la amplitud
+    de productos y la capacidad operativa. También califica el moat como **estrecho**.
+    Estas valoraciones son conclusiones del análisis, no hechos cuantitativos demostrados
+    por el paquete: faltan comparaciones con competidores, datos por segmento y evidencia
+    sobre persistencia de retornos superiores.
 
 
-    ### Ventajas y dinámica competitiva
-
-
-    Las ventajas potenciales identificadas son la escala, la red de instalaciones,
-    la integración con el procesamiento de chatarra y una cartera amplia de productos.
-    La evidencia disponible no cuantifica cuánto de estas ventajas se traduce en retornos
-    superiores a los competidores a través de un ciclo completo.
-
-
-    La dinámica de la industria es cíclica e intensiva en capital. La sensibilidad
-    a la demanda y a los precios del acero puede amplificar las variaciones de utilización,
-    márgenes y generación de caja. [[GGB]] es un vínculo sectorial relevante; [[BHP]]
-    puede servir como referencia más amplia para riesgos de materias primas, sin que
-    ello implique que compita directamente en todos los productos de Nucor.
+    La ciclicidad de la industria y la exposición a precios de insumos pueden limitar
+    la estabilidad de los márgenes. Como referencias sectoriales relacionadas pueden
+    consultarse [[GGB]] y compañías de materias primas como [[BHP]] y [[FCX]]; el
+    material disponible no contiene una comparación directa de sus operaciones o resultados
+    con los de Nucor.
 
 
     ## 3. Perfil Financiero
 
 
-    Las métricas de AOIF no incluyen en el paquete una fecha de corte o referencias
-    explícitas a sus fuentes; deben tratarse como cifras reportadas por esa evaluación,
-    no como datos reconciliados con los períodos de DDD.
+    Las métricas siguientes proceden de los outputs de investigación. Salvo donde
+    se indica una URL, el paquete no identifica una fuente verificable para las cifras.
+    Por ello, deben tratarse como **datos reportados por la investigación pendientes
+    de comprobación**, no como cifras auditadas aquí.
 
 
-    | Métrica | Valor reportado | Período / fecha | Nota |
+    | Métrica | Valor reportado | Período / fecha | Observación |
 
     |---|---:|---|---|
 
-    | Crecimiento de ingresos | 21,79% | No especificado en el paquete | AOIF; período
-    y método no detallados |
+    | Margen bruto | 30,18% | FY 2022 | Cifra reportada en DDD; fuente no identificada.
+    |
 
-    | Margen operativo | 13,29% | No especificado en el paquete | AOIF |
+    | Margen bruto | 12,03% | FY 2025 | Descenso frente a FY 2022; la causa no está
+    documentada. |
 
-    | ROIC | 14,87% | No especificado en el paquete | AOIF |
+    | Margen bruto | 17,39% | TTM al 2026-10-03 | Recuperación respecto de FY 2025;
+    no demuestra persistencia. |
 
-    | Margen bruto | 30,18% | FY 2022 | DDD |
+    | FCF | USD 8.124 millones | FY 2022 | Cifra reportada en DDD; fuente no identificada.
+    |
 
-    | Margen bruto | 12,03% | FY 2025 | DDD |
+    | FCF | -USD 188 millones | FY 2025 | Cifra reportada en DDD; fuente no identificada.
+    |
 
-    | Margen bruto | 17,39% | TTM al 2026-10-03 | DDD |
+    | FCF | USD 2.658 millones | TTM al 2026-10-03 | Mejora frente a FY 2025; no se
+    aportan componentes ni explicación. |
 
-    | Flujo de caja libre (FCF) | Negativo | FY 2025 | DDD |
+    | ROIC | 15,32% | Período no especificado | Reportado por AOIF; período, fuente
+    y comparabilidad por verificar. |
 
-    | FCF | Positivo | FY 2024 | DDD |
+    | Margen operativo | 13,29% | Período no especificado | Reportado por AOIF; período
+    y fuente no especificados. |
 
-    | FCF | Positivo | TTM al 2026-10-03 | DDD |
+    | Crecimiento de ingresos | 21,79% | Período no especificado | Reportado por AOIF;
+    no se proporcionan serie ni base de comparación. |
 
-    | Current ratio | 2,46x | Al 2026-10-03 | StockAnalysis; supera el umbral de alerta
-    configurado de 0,5x |
+    | Ratio corriente | 2,46x | Al 2026-10-03 | StockAnalysis lo reporta por encima
+    del umbral de alerta configurado de 0,5x: [estadísticas de NUE](https://stockanalysis.com/stocks/NUE/statistics/).
+    |
 
-    | Cobertura de intereses | 0x | Al 2026-10-03 | StockAnalysis; requiere validación
-    antes de interpretarse |
-
-    | P/E | 15,44x | Fecha no especificada en AOIF | AOIF |
-
-    | EV/EBITDA | 8,62x | Fecha no especificada en AOIF | AOIF |
-
-    | FCF yield | 0% | Fecha no especificada en AOIF | AOIF |
-
-
-    La variación del margen bruto —de 30,18% en FY 2022 a 12,03% en FY 2025, con 17,39%
-    TTM al 2026-10-03— es compatible con exposición cíclica, pero los datos proporcionados
-    no establecen la causa. Del mismo modo, el paso de FCF negativo en FY 2025 a positivo
-    en el período TTM no permite determinar si la mejora es duradera.
+    | Net cash, convención efectivo menos deuda | -3.453 | Al 2026-10-03 | DDD lo
+    interpreta como deuda neta; moneda y fuente no detalladas en el extracto. |
 
 
-    DDD reporta un crecimiento de FCF de **-83,54% para FY 2024**, conservado como
-    valor del proveedor. El paquete no incluye los importes subyacentes necesarios
-    para recalcularlo.
+    La variación del margen bruto y del FCF es consistente con exposición a ciclos
+    y volatilidad de resultados, pero los datos disponibles no bastan para atribuir
+    las variaciones a causas específicas. AOIF indica que no se proporcionaron cifras
+    de flujo operativo y capex para calcular o evaluar la conversión a FCF.
 
 
-    En cuanto a estructura de capital, la información disponible no proporciona cifras
-    de deuda, vencimientos, costo de financiación ni composición detallada del capital.
-    StockAnalysis reporta current ratio de 2,46x y cobertura de intereses de 0x; esta
-    última observación debe validarse antes de extraer conclusiones sobre solvencia
-    o capacidad de pago.
-
-
-    Fuentes citadas en el paquete:
-
-
-    - [StockAnalysis — estadísticas de NUE](https://stockanalysis.com/stocks/NUE/statistics/)
-    (consulta reportada al 2026-10-03 para los ratios citados).
+    **Estructura de capital:** el net cash negativo reportado sugiere deuda neta bajo
+    la convención indicada. No se incluyen vencimientos, costo de deuda ni evolución
+    histórica comparable. La dilución interanual no pudo evaluarse porque faltan datos
+    comparables de acciones diluidas.
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    AOIF califica la calidad del management como **buena**, la asignación de capital
-    como **creadora de valor** y el alineamiento de insiders como **moderado**. El
-    paquete no aporta métricas, transacciones ni análisis detallado que permitan verificar
-    esas evaluaciones de manera independiente.
+    AOIF califica la calidad del management como **buena**, el alineamiento de insiders
+    como **moderado** y la asignación de capital como **neutral**. El comentario alude
+    a una trayectoria extensa como operador industrial y a una estructura diversificada,
+    pero no aporta nombres, métricas de desempeño, datos de remuneración o evidencia
+    detallada para verificar esas valoraciones.
 
 
-    No se proporcionan nombres o trayectorias del equipo directivo, porcentaje de
-    propiedad de insiders, estructura de remuneración, composición del board, independencia
-    de sus miembros ni historial detallado de decisiones de capital. Por ello, no
-    es posible evaluar de forma completa la gobernanza ni contrastar el alineamiento
-    declarado con incentivos cuantificables.
+    No se proporcionan datos sobre:
+
+
+    - composición, independencia o experiencia del board;
+
+    - propiedad accionaria de insiders;
+
+    - objetivos y métricas de remuneración ejecutiva;
+
+    - recompras, dividendos, adquisiciones o retornos de capital por período;
+
+    - retornos sobre capital o retornos incrementales por segmento.
+
+
+    Por tanto, la evaluación de gobierno corporativo es preliminar.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista — hipótesis por comprobar
+    ### Caso alcista
 
 
-    - **Escala e integración:** Nucor combina fabricación de acero, productos terminados
-    y actividades de materias primas. Esa amplitud podría favorecer eficiencia operativa
-    o flexibilidad, aunque el paquete no cuantifica el beneficio económico.
+    - **Recuperación reciente de métricas:** el margen bruto TTM reportado subió a
+    17,39% desde 12,03% en FY 2025, y el FCF TTM reportado fue USD 2.658 millones
+    frente a -USD 188 millones en FY 2025. Son señales favorables recientes, pero
+    no prueban que la mejora sea sostenible.
 
-    - **Recuperación de caja:** el FCF TTM reportado al 2026-10-03 fue positivo tras
-    un FY 2025 negativo. Si la mejora persiste y se confirma en períodos comparables,
-    podría mejorar la percepción de resiliencia financiera.
+    - **Amplitud e integración del negocio:** la producción de acero, productos relacionados
+    y materias primas podría apoyar la capacidad de atender distintos productos y
+    clientes. La información disponible no mide cuánto valor crea esa integración.
 
-    - **Mejora de márgenes frente al FY 2025:** el margen bruto TTM reportado fue
-    17,39%, superior al 12,03% de FY 2025. No obstante, permanece por debajo del 30,18%
-    de FY 2022 y no se identifica si la recuperación refleja condiciones cíclicas
-    o factores estructurales.
+    - **Escala y amplitud de productos:** AOIF identifica estos factores como ventajas
+    potenciales y clasifica a Nucor como líder, aunque la evidencia aportada no cuantifica
+    su ventaja frente a competidores.
 
-    - **Capacidades competitivas potenciales:** AOIF identifica escala, red de instalaciones,
-    procesamiento de chatarra y amplitud de productos como posibles fuentes de ventaja.
-    La evaluación de moat es estrecha y falta evidencia de retornos por segmento a
-    través del ciclo.
-
-
-    DDD registra un momentum de precio a 12 meses de **82,5192% al 2026-10-30**. Es
-    una observación de mercado y no evidencia por sí misma de valor intrínseco. Al
-    2026-11-20, el consenso de precio objetivo observado era **USD 304,56**, con un
-    rango de **USD 226–345**; estos objetivos tampoco constituyen una valoración fundamental
-    independiente.
+    - **Ancla de consenso superior a la cotización reportada:** la cotización indicada
+    fue USD 268,79 al 2026-12-01 y el precio objetivo de consenso reportado fue USD
+    304,5 al 2026-12-02. La diferencia no constituye por sí sola evidencia de infravaloración:
+    no se proporcionan metodología, distribución ni horizonte del consenso.
 
 
-    **Síntesis:** Nucor es una posible oportunidad cíclica que merece investigación
-    adicional, pero los datos disponibles no validan una tesis de multibagger ni permiten
-    establecer que la mejora reciente de márgenes y FCF sea estructural. DDD asigna
-    un score general de 61 y clasifica la oportunidad como investigación prioritaria,
-    no como oportunidad confirmada.
+    ### Grado de confianza
+
+
+    La tesis requiere investigación adicional. DDD asigna una puntuación general de
+    72 y una puntuación de descubrimiento de 82,74, pero el paquete advierte que la
+    puntuación de descubrimiento **no representa una probabilidad de éxito**. AOIF
+    deja la recomendación pendiente de decisión por el comité.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Caso bajista y riesgos principales
+    - **Ciclicidad:** el margen bruto reportado varió de 30,18% en FY 2022 a 12,03%
+    en FY 2025. La amplitud de esta variación es compatible con exposición al ciclo,
+    aunque el paquete no permite determinar cuánto corresponde a precios, volúmenes
+    o costos.
+
+    - **Volatilidad de insumos y precios:** AOIF identifica como riesgo de impacto
+    alto y probabilidad alta la variación de precios del acero, chatarra, energía
+    y otros insumos, con potencial de comprimir márgenes.
+
+    - **Debilidad macroeconómica:** una caída de la actividad de construcción, manufactura
+    o infraestructura podría reducir la demanda de acero. AOIF la califica como riesgo
+    de impacto alto y probabilidad media.
+
+    - **Deuda neta:** DDD reporta net cash de -3.453 al 2026-10-03, interpretado como
+    deuda neta. Faltan moneda, calendario de vencimientos y una serie temporal para
+    evaluar la materialidad.
+
+    - **Sostenibilidad del FCF y de los márgenes:** el repunte TTM podría ser temporal;
+    no se aportan explicaciones de los cambios ni datos segmentados.
+
+    - **Riesgo de valoración:** el paquete no permite validar un error de valoración.
+    Los objetivos de analistas son anclas observadas, no una estimación independiente
+    de valor intrínseco.
 
 
-    - **Ciclicidad de resultados:** el margen bruto reportado varió entre 30,18% en
-    FY 2022 y 12,03% en FY 2025. Una caída de precios del acero o de la demanda puede
-    reducir utilización, márgenes y caja.
-
-    - **FCF irregular:** el FCF fue negativo en FY 2025, positivo en FY 2024 y positivo
-    en el TTM al 2026-10-03. La recuperación podría ser temporal.
-
-    - **Costos de insumos:** la volatilidad o encarecimiento de chatarra, energía,
-    transporte y otras materias primas puede presionar los márgenes.
-
-    - **Intensidad de capital:** la industria requiere inversión y el paquete no aporta
-    datos suficientes sobre necesidades de capital de mantenimiento, proyectos o retornos
-    por segmento.
-
-    - **Riesgo de demanda:** la exposición a construcción, automoción, infraestructura
-    y manufactura puede transmitir desaceleraciones económicas a volúmenes y utilización.
-
-    - **Señal de cobertura de intereses por validar:** StockAnalysis reporta 0x al
-    2026-10-03, por debajo del umbral configurado de 2,0x. No debe interpretarse sin
-    verificar la definición y los datos de entrada.
-
-    - **Valoración no demostrada:** no se cuenta con una estimación de valor intrínseco
-    ni con supuestos explícitos de beneficios normalizados del ciclo. La cotización
-    y los objetivos de analistas no prueban que exista un error de valoración.
+    ### Falsadores a vigilar
 
 
-    ### Hipótesis contraria y falsadores
+    1. FCF TTM posterior negativo o deterioro persistente del margen bruto, verificados
+    con períodos y fuentes comparables.
 
+    2. Evidencia de que la mejora TTM no es sostenible.
 
-    La hipótesis contraria es que la mejora del FCF TTM y del margen bruto frente
-    a FY 2025 sea temporal y no represente una recuperación sostenible.
-
-
-    Falsadores definidos en la investigación:
-
-
-    1. Períodos financieros comparables que muestren deterioro persistente del margen
-    bruto y del FCF.
-
-    2. Evidencia posterior de que la mejora TTM no se sostiene en resultados subsiguientes.
+    3. Aumento material de la deuda neta confirmado por datos comparables.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Catalizador | Fecha esperada | Impacto potencial | Qué observar |
+    | Catalizador | Fecha / horizonte disponible | Impacto potencial y límites |
 
-    |---|---|---|---|
+    |---|---|---|
 
-    | Publicación de resultados financieros comparables | Sin fecha concreta en el
-    paquete | Permitiría evaluar si la recuperación de márgenes y FCF continúa; impacto
-    positivo si se confirma, negativo si se revierte | Márgenes, volúmenes, mezcla,
-    utilización y FCF |
+    | Confirmación de la recuperación del FCF | Próximos reportes; fecha no especificada
+    | Podría reforzar la tesis si el FCF se mantiene; un dato TTM aislado no establece
+    persistencia. |
 
-    | Evolución del FCF tras el TTM al 2026-10-03 | Próximos períodos reportados;
-    sin calendario indicado | Ayudaría a distinguir una recuperación sostenida de
-    un repunte temporal | Conversión de beneficios en caja e inversión de capital
-    |
+    | Evolución del margen bruto | Próximos reportes; fecha no especificada | Permitirá
+    evaluar si el aumento TTM frente a FY 2025 continúa. Los impulsores no están identificados
+    en el paquete. |
 
-    | Evolución de márgenes por segmento | Próximos resultados; sin fecha indicada
-    | Podría confirmar o debilitar la hipótesis de recuperación cíclica | Precios,
-    costos de insumos, volúmenes y márgenes de Steel Mills, Steel Products y Raw Materials
-    |
+    | Condiciones de demanda y costos | Sin fechas ni hitos concretos | Cambios en
+    construcción, manufactura, infraestructura, acero, chatarra y energía podrían
+    afectar volúmenes y márgenes. |
+
+    | Escenarios de precio a 12 meses | Horizonte al 2027-12-02 | El análisis DDD
+    utiliza USD 226 como escenario bajista y USD 345 como escenario alcista, descritos
+    como extremos de objetivos de analistas. No son pronósticos propios ni se proporciona
+    una probabilidad para cada escenario. |
 
 
-    La investigación no identifica eventos corporativos fechados, previsiones de resultados
-    ni anuncios concretos que permitan asignar un calendario más preciso.
+    La investigación disponible **no identifica catalizadores futuros concretos ni
+    fechas de hitos**. Las fechas de publicación de resultados u otros eventos no
+    están incluidas.
 
 
     ## 8. Marco de Valoración
 
 
-    La valoración intrínseca se considera **no determinable** con la información proporcionada.
-    En una compañía siderúrgica cíclica, una evaluación debería normalizar beneficios
-    y caja a través del ciclo, en lugar de extrapolar directamente un único período
-    favorable o desfavorable.
+    El valor intrínseco no puede determinarse rigurosamente con el material disponible.
+    AOIF informa un PER de **17,14x**, un EV/EBITDA de **9,55x** y un FCF yield de
+    **0%**, pero no especifica fecha de referencia, fuente, período de resultados
+    ni metodología. Deben verificarse antes de utilizarlos en una valoración.
 
 
-    ### Enfoques apropiados para investigar
+    Para una compañía siderúrgica cíclica, un marco apropiado debería considerar:
 
 
-    - **Beneficios o flujo de caja normalizados:** estimar márgenes y generación de
-    caja bajo condiciones representativas del ciclo, con supuestos explícitos sobre
-    precios, volúmenes, costos y utilización.
+    - **Resultados normalizados a través del ciclo:** evitar extrapolar un único año
+    o período TTM.
 
-    - **Valoración por segmentos:** evaluar Steel Mills, Steel Products y Raw Materials
-    por separado si se obtienen datos comparables de rentabilidad, inversión y necesidades
-    de capital.
+    - **Valoración por flujo de caja:** construir supuestos explícitos sobre volúmenes,
+    precios, costos de acero y materias primas, capex, capital de trabajo y FCF.
 
-    - **Sensibilidad de escenarios:** probar cambios en márgenes, volúmenes, costos
-    de chatarra y energía, inversión de capital y duración de la recuperación.
+    - **Análisis por segmentos:** contrastar retornos y necesidades de capital de
+    Steel Mills, Steel Products y Raw Materials.
 
+    - **Valoración relativa:** comparar múltiplos y rentabilidad con empresas siderúrgicas
+    pertinentes, verificando diferencias en mezcla de productos, geografía, integración
+    y ciclo.
 
-    AOIF informa P/E de **15,44x**, EV/EBITDA de **8,62x** y FCF yield de **0%**,
-    pero no especifica la fecha de corte, las bases de cálculo ni los supuestos. No
-    deben tratarse como una conclusión de valoración ni compararse sin verificar su
-    consistencia con resultados normalizados.
-
-
-    El análisis de escenarios de DDD utiliza anclas observadas en objetivos de analistas,
-    no una valoración intrínseca propia:
+    - **Escenarios y sensibilidad:** probar variaciones en demanda, precios de acero,
+    chatarra y energía, utilización de capacidad, capex y deuda neta.
 
 
-    | Escenario | Precio objetivo | Interpretación en el paquete |
-
-    |---|---:|---|
-
-    | Bajista | USD 226 | Extremo bajo del rango observado de objetivos de analistas
-    |
-
-    | Alcista | USD 345 | Extremo alto del rango observado de objetivos de analistas
-    |
-
-
-    Fecha del análisis: **2026-11-20**. Horizonte indicado: **2027-11-20**. Estos
-    valores no son estimaciones propias de valor razonable. DDD concluye que no se
-    puede validar un error de valoración con la evidencia disponible.
+    Los escenarios DDD para el 2027-12-02 son USD 226 (bajista) y USD 345 (alcista),
+    basados en los extremos bajo y alto de objetivos de analistas. El consenso reportado
+    es USD 304,5 al 2026-12-02 y la cotización reportada es USD 268,79 al 2026-12-01.
+    Estas referencias no constituyen una valoración fundamental y no se aporta distribución
+    de probabilidades ni análisis de sensibilidad propio.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Qué retornos sobre capital obtiene Nucor por segmento y cómo evolucionan a
-    través de un ciclo completo?
+    1. **Verificar las cifras financieras:** obtener fuentes primarias, períodos exactos
+    y definiciones para márgenes, FCF, ROIC, margen operativo, ingresos, deuda neta
+    y métricas de valoración.
 
-    2. ¿Cuál es el mercado direccionable, la penetración y la dinámica competitiva
-    por producto y geografía?
+    2. **Analizar retornos por segmento:** ¿qué retornos sobre capital e incrementales
+    genera cada segmento y cuánto capital requiere su crecimiento?
 
-    3. ¿Qué proporción de la mejora reciente de margen y FCF se debe a factores cíclicos,
-    mezcla, volúmenes, costos u otros factores?
+    3. **Evaluar la ventaja competitiva:** ¿qué evidencia cuantitativa respalda la
+    ventaja de escala, red de plantas, integración y amplitud de productos? ¿Cómo
+    evoluciona frente a pares como [[GGB]]?
 
-    4. ¿Son comparables las métricas financieras de AOIF con los períodos de FY y
-    TTM reportados por DDD? ¿Cuáles son sus fechas y fuentes originales?
+    4. **Entender el mercado:** ¿cuál es el mercado direccionable, la penetración
+    de Nucor y la exposición por producto, cliente y geografía?
 
-    5. ¿Cuáles son las necesidades de inversión de capital, la conversión de beneficios
-    en caja y el FCF normalizado?
+    5. **Descomponer la recuperación TTM:** ¿qué parte del aumento de margen y FCF
+    provino de precios, volúmenes, mezcla, costos, capital de trabajo o partidas no
+    recurrentes?
 
-    6. ¿Qué niveles de deuda, vencimientos y costos de financiación tiene la compañía,
-    y cómo se calcula la cobertura de intereses reportada como 0x?
+    6. **Evaluar capital y balance:** ¿cuáles son los vencimientos, costos y covenants
+    de la deuda? ¿Cómo se distribuye el capital entre inversión, adquisiciones y retornos
+    al accionista?
 
-    7. ¿Qué retornos han obtenido los principales proyectos de capital y cómo se asigna
-    el capital entre crecimiento, mantenimiento y retornos a accionistas?
+    7. **Revisar gestión y gobierno:** obtener composición del board, remuneración
+    ejecutiva, propiedad de insiders y evidencia histórica de asignación de capital.
 
-    8. ¿Qué datos respaldan las evaluaciones de AOIF sobre calidad del management,
-    creación de valor en asignación de capital y alineamiento de insiders?
-
-    9. ¿Cómo se comparan los márgenes, costos, retornos y capacidades de producto
-    de Nucor con competidores siderúrgicos relevantes, incluida [[GGB]]?
-
-    10. ¿Qué supuestos de beneficios normalizados y valor terminal justificarían los
-    múltiplos reportados, y cómo cambiaría la valoración bajo escenarios de márgenes
-    y demanda distintos?
+    8. **Completar la valoración:** confirmar los inputs de PER, EV/EBITDA y FCF yield,
+    y construir escenarios con beneficios y flujos normalizados a través del ciclo.
 
 
     ---
@@ -646,9 +579,10 @@ research_input_snapshot:
     [[BHP|BHP Group Limited]], [[CDE|Coeur Mining, Inc.]], [[CX|CEMEX, S.A.B. de C.V.]],
     [[DD|DuPont de Nemours, Inc.]], [[DOW|Dow Inc.]], [[ECL|Ecolab Inc.]], [[FCX|Freeport-McMoRan
     Inc.]], [[GGB|Gerdau S.A.]], [[HL|Hecla Mining Company]], [[IFF|International
-    Flavors & Fragrances Inc.]], [[NEM|Newmont Corporation]]
+    Flavors & Fragrances Inc.]], [[NEM|Newmont Corporation]], [[SCCO|Southern Copper
+    Corporation]], [[TX|Ternium S.A.]]
 
-    - **Same Industry**: [[GGB|Gerdau S.A.]]'
+    - **Same Industry**: [[GGB|Gerdau S.A.]], [[TX|Ternium S.A.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -683,7 +617,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T14:27:43.124489+00:00", "period_end": "2026-10-03",
+    "observed_at": "2027-01-01T00:09:47.715942+00:00", "period_end": "2026-10-03",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -844,12 +778,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    345.0, "low": 226.0, "mean": 304.56, "median": 304.56, "observed_at": "2026-12-02T11:27:46.250331-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T11:27:46.250331-03:00", "observed_date": "2026-12-02", "target_price":
-    304.56, "url": "https://stockanalysis.com/stocks/nue/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:27:46.250331-03:00",
-    "observed_date": "2026-12-02", "target_price": 304.5625, "url": "https://finance.yahoo.com/quote/NUE/"}]},
+    345.0, "low": 226.0, "mean": 306.19, "median": 306.19, "observed_at": "2026-12-31T21:09:51.003350-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T21:09:51.003350-03:00", "observed_date": "2026-12-31", "target_price":
+    306.19, "url": "https://stockanalysis.com/stocks/nue/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T21:09:51.003350-03:00",
+    "observed_date": "2026-12-31", "target_price": 306.1875, "url": "https://finance.yahoo.com/quote/NUE/"}]},
     "current_quote": {"as_of_date": "2026-12-01", "currency": "USD", "price": 268.7900085449219,
     "sources": [{"as_of_date": "2026-12-01", "name": "yfinance", "url": "https://finance.yahoo.com/quote/NUE/"}]}}'
   sector: Basic Materials
@@ -859,121 +793,113 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 7067b009368b9328308ab16abb75ebd559196303398273c68ad1aa72ceeae728
+    sha256: e30935000f410f980b3d947d9a192681147c7d68b56ad7322e477634a0677832
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T11:28:11.816345-03:00'
+  triggered_at: '2026-12-31T21:10:19.275056-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 2.46x al 2026-10-03, por encima del umbral configurado.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/NUE/statistics/
+  observation: 2.46x al 2026-10-03; no cruza el umbral configurado.
+  source: https://stockanalysis.com/stocks/NUE/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No evaluable: faltan acciones diluidas comparables con fecha.'
+  observation: No disponible; faltan acciones comparables para dos períodos.
+  source: null
   threshold: above 10%
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-10-03, pero el paquete no aporta EBIT ni
-    gasto por intereses para validar la observación; requiere revisión, no conclusión.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/NUE/statistics/
+  observation: La fuente reporta 0 al 2026-10-03; requiere verificación y no se interpreta
+    aquí como cobertura económica validada.
+  source: https://stockanalysis.com/stocks/NUE/statistics/
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: No aplicable al FCF TTM reportado como positivo al 2026-10-03; el paquete
-    no aporta un burn mensual negativo que permita calcular runway.
-  threshold: below 12 months cuando FCF es negativo
+  observation: 'No se calcula: el FCF TTM reportado al 2026-10-03 es positivo; no
+    aplica el supuesto de consumo mensual negativo.'
+  source: https://stockanalysis.com/stocks/NUE/financials/
+  threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No evaluable por incompatibilidad verificable de escala entre entradas;
-    ver ratio unavailable.
+  observation: 'No disponible: el EBITDA no está entre los inputs permitidos para
+    este ratio.'
+  source: https://stockanalysis.com/stocks/nue/financials/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No evaluable: el paquete no contiene una serie de acciones fechada
-    para tres años.'
+  observation: 'No disponible: falta historia de acciones para tres años comparables.'
+  source: null
   threshold: above 5%
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Evidencia futura de FCF y márgenes sostenidos por encima de los niveles FY 2025,
-      con fuente y período comparables.
+    - Márgenes y FCF sostenidos o crecientes en períodos reportados posteriores.
     id: BEAR
     key_assumptions:
-    - El extremo bajo observado representa el ancla del resultado adverso; no se extrapola
-      una métrica operativa no reportada.
-    - La recuperación TTM no se trata como evidencia suficiente de mejora duradera.
-    rationale: 'Ancla de consenso observada: extremo bajo de los objetivos de analistas.
-      Es compatible con un resultado adverso en el que no se sostenga la recuperación
-      reciente de FCF y margen, dada la variabilidad histórica reportada; no es una
-      valoración intrínseca propia.'
+    - El margen bruto se debilita desde el 17.39% TTM reportado al 2026-10-03.
+    - La generación de FCF no sostiene el nivel TTM reportado al 2026-10-03.
+    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado,
+      no en una valoración intrínseca. Es consistente con una reversión de la mejora
+      reciente de margen y FCF en un negocio cuya evidencia histórica muestra variabilidad.
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: Stock Analysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/nue/forecast/
     - as_of_date: '2026-10-03'
-      name: stockanalysis.com
+      name: Stock Analysis, información financiera
       url: https://stockanalysis.com/stocks/nue/financials/
     target_price: 226
   - falsifiers:
-    - La reversión de la mejora TTM de FCF y margen bruto debilitaría el supuesto
-      de persistencia.
+    - Deterioro posterior del margen bruto o retorno a FCF negativo.
     id: BULL
     key_assumptions:
-    - El extremo alto observado representa el ancla del resultado favorable.
-    - La mejora TTM frente a FY 2025 persiste, aunque el paquete no aporta guía que
-      lo confirme.
-    rationale: 'Ancla de consenso observada: extremo alto de los objetivos de analistas.
-      Es compatible con un resultado favorable en el que se sostenga la mejora de
-      FCF y margen bruto TTM; no es una valoración intrínseca propia ni un resultado
-      garantizado.'
+    - El margen bruto se mantiene por encima del 12.03% reportado en FY 2025.
+    - El FCF se mantiene positivo tras el TTM reportado al 2026-10-03.
+    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado,
+      no en una valoración intrínseca. Es consistente con la continuidad de la mejora
+      reciente de margen y FCF, aunque el paquete no aporta previsiones que validen
+      esa continuidad.
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: Stock Analysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/nue/forecast/
     - as_of_date: '2026-10-03'
-      name: stockanalysis.com
+      name: Stock Analysis, información financiera
       url: https://stockanalysis.com/stocks/nue/financials/
     target_price: 345
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
   status: valid_pending_decision_board
-score_general: 72
+score_general: 64
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T11:27:46.250331-03:00'
+  calculado_at: '2026-12-31T21:09:51.003350-03:00'
   fuentes:
-    stockanalysis: 304.56
-    yfinance: 304.5625
-  mediana: 304.56
+    stockanalysis: 306.19
+    yfinance: 306.1875
+  mediana: 306.19
   n_fuentes: 2
-  promedio: 304.56
+  promedio: 306.19
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T11:27:46.250331-03:00'
-    observed_date: '2026-12-02'
-    target_price: 304.56
+    observed_at: '2026-12-31T21:09:51.003350-03:00'
+    observed_date: '2026-12-31'
+    target_price: 306.19
     url: https://stockanalysis.com/stocks/nue/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T11:27:46.250331-03:00'
-    observed_date: '2026-12-02'
-    target_price: 304.5625
+    observed_at: '2026-12-31T21:09:51.003350-03:00'
+    observed_date: '2026-12-31'
+    target_price: 306.1875
     url: https://finance.yahoo.com/quote/NUE/
   target_high: 345.0
   target_low: 226.0
-tesis_inversion: Nucor fabrica y vende acero y productos de acero mediante los segmentos
-  Steel Mills, Steel Products y Raw Materials, según el resumen financiero sin fecha
-  de período especificada. La evidencia financiera muestra recuperación de FCF y margen
-  bruto TTM frente a FY 2025, pero el historial de FCF y márgenes también presenta
-  variaciones marcadas; no hay información suficiente sobre retornos sobre capital,
-  inversión por segmento, capacidad, mercado direccionable, penetración, ventaja competitiva
-  o remuneración de ejecutivos para confirmar una tesis de crecimiento compuesto.
+tesis_inversion: Nucor fabrica acero y productos de acero en los segmentos Steel Mills,
+  Steel Products y Raw Materials. La tesis favorable depende de que la mejora reciente
+  del margen bruto y la generación de FCF observada en TTM puedan sostenerse; la evidencia
+  disponible no permite establecer el crecimiento del mercado direccionable, la penetración,
+  retornos sobre capital ni una ventaja competitiva duradera.
 ticker: NUE
 version: '3.0'

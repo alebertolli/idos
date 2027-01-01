@@ -1,0 +1,30 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación fundamental requerida'
+- 'Market error: No se valida un error de valoración: los objetivos de analistas son
+  referencias observadas, no una valoración intrínseca independiente.'
+- 'Thesis: NEE combina generación, almacenamiento, transmisión y distribución eléctrica,
+  con operaciones FPL y NEER según el resumen financiero. La tesis de crecimiento
+  dependería de que la reinversión en infrae'
+generated_at: '2026-12-31T21:06:13.328060-03:00'
+id: ass-18a303de
+recommendation: REVIEW
+risks:
+- detalle: 'FCF reportado de -USD 18,011 millones en TTM al 2026-09-30; la serie anual
+    disponible también muestra valores negativos para FY 2022–FY 2025. Fuente: Stock
+    Analysis, financials.'
+  riesgo: FCF negativo
+- detalle: La serie de net cash reporta -108,353 en Current al 2026-09-30; interpretado
+    según la definición configurada, equivale a deuda neta, aunque la unidad monetaria
+    no está explicitada en esa serie.
+  riesgo: Apalancamiento
+- detalle: No se proporcionan series de retorno sobre capital, rentabilidad de proyectos
+    ni coste de capital para evaluar la calidad económica de la reinversión.
+  riesgo: Evidencia incompleta de retornos
+- detalle: No hay evidencia del paquete sobre moat, erosión competitiva, penetración
+    de mercado o poder de fijación de precios.
+  riesgo: Ventaja competitiva no verificada
+score: 55
+status: COMPLETED
+version: '3.0'

@@ -1,0 +1,34 @@
+confidence: LOW
+engine: ResearchWorker
+findings:
+- 'Classification: Research requerido; evidencia fundamental incompleta'
+- 'Market error: No se valida un error de valoración: el paquete aporta cotización
+  y objetivos de analistas, pero no inputs suficientes para estimar valor intrínseco.'
+- 'Thesis: Realty Income busca crecer como proveedor de capital inmobiliario y operador
+  de una cartera diversificada de propiedades, mientras paga dividendos mensuales.
+  La evidencia disponible describe escala y '
+generated_at: '2026-12-31T21:15:29.488330-03:00'
+id: ass-8109889a
+recommendation: REVIEW
+risks:
+- implicacion: No puede calcularse de forma verificable net debt/EBITDA con los datos
+    y unidades aportados.
+  riesgo: 'Apalancamiento: la fuente reporta net cash de -31,707 al 2026-09-30; la
+    escala monetaria no está especificada en la observación.'
+- implicacion: La divergencia impide utilizar FCF para medir conversión, crecimiento
+    o runway sin aclarar definiciones y comparabilidad.
+  riesgo: El flujo de caja libre aparece como -USD 3.16bn TTM al 2026-09-30 en una
+    observación, mientras la serie histórica de la misma fuente reporta 4,149 para
+    TTM.
+- implicacion: El dato requiere verificación antes de interpretarlo como capacidad
+    de servicio de deuda.
+  riesgo: La cobertura de intereses reportada es 0x TTM al 2026-09-30, pero no se
+    aportan EBIT e interés pagado en una unidad comparable.
+- implicacion: No se puede evaluar cuantitativamente la resistencia operativa de la
+    cartera.
+  riesgo: La cartera de más de 15,500 propiedades implica exposición a inmuebles y
+    contrapartes; el paquete no incluye vencimientos de arrendamientos, ocupación
+    ni concentración de inquilinos.
+score: 46
+status: COMPLETED
+version: '3.0'

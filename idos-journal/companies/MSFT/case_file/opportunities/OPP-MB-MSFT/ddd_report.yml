@@ -1,95 +1,106 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - La caída del FCF TTM podría limitar la tesis si persiste; el paquete no identifica
-    sus causas.
-  - Los extremos del consenso son anclas observadas para escenarios, no estimaciones
-    de valor intrínseco.
-  - 'El precio de cierre informado fue USD 521,91 al 2026-10-30, según yfinance: https://finance.yahoo.com/quote/MSFT/.'
-  - 'Los ingresos TTM reportados fueron 346.445.000.000 y el FCF TTM 59.960.000.000
-    al 2026-09-30, según StockAnalysis: https://stockanalysis.com/stocks/MSFT/statistics/.'
-  - 'El crecimiento de precio a 12 meses reportado fue 0,7918% y la volatilidad a
-    90 días 36,3759% al 2026-10-30, según yfinance: https://finance.yahoo.com/quote/MSFT/history/.'
+  - El crecimiento histórico de ingresos es compatible con una oportunidad de crecimiento,
+    pero por sí solo no prueba TAM, penetración, ventaja competitiva ni retornos sobre
+    capital.
+  - La contracción reportada del FCF y el margen bruto TTM inferior al FY 2023 son
+    riesgos para la conversión del crecimiento en caja.
+  - 'Ingresos: 211,915 millones FY 2023 y 331,839 millones FY 2026; stockanalysis,
+    período terminado 2023-06-30 y 2026-06-30.'
+  - 'FCF: 59,957 millones TTM; margen bruto: 67.66% TTM; ambos reportados por stockanalysis
+    para el período terminado 2026-09-30.'
+  - Cotización USD 521.91 al 2026-10-30 y rango de objetivos USD 440–870 observado
+    al 2026-12-31; yfinance y stockanalysis.
   preguntas_abiertas:
-  - ¿Qué negocios y segmentos explican el crecimiento, la inversión y la variación
-    del FCF?
-  - ¿Cuáles son los retornos sobre capital, necesidades de reinversión y tendencias
-    de gasto de capital?
-  - ¿Qué supuestos subyacen a los objetivos de analistas y a su amplio rango?
+  - ¿Qué productos o segmentos explican el crecimiento y qué evidencia cuantifica
+    su TAM y penetración?
+  - ¿Cuál es el ROIC por segmento y cómo se compara con el costo de capital?
+  - ¿Qué parte del cambio de FCF y margen responde a inversión, mezcla de ingresos
+    o factores temporales?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-21T16:55:15.773651-03:00'
+  generated_at: '2026-12-02T11:16:53.767447-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-MSFT
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-21T16:55:15.773651-03:00'
+  generated_at: '2026-12-02T11:16:53.767447-03:00'
+  horizonte: ''
+  impacto: ''
+  nivel_confianza: ''
+  opp_id: OPP-MB-MSFT
+  probabilidad_anterior: null
+- descripcion: ''
+  generated_at: '2026-12-02T11:16:53.767447-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-MSFT
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación fundamental requerida
-  justificacion: El paquete clasifica MSFT como RESEARCH_REQUIRED dentro del perfil
-    multibaggers. La evidencia disponible muestra crecimiento de ingresos, pero también
-    una caída del FCF TTM interanual; no basta para concluir sobre valoración intrínseca.
+  categoria: Investigación requerida — perfil multibagger
+  justificacion: El paquete asigna discovery_score 66.24 y market_confirmation 66.24,
+    pero esos puntajes no sustituyen una valoración ni constituyen una recomendación.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La descripción del paquete identifica una cartera amplia de software,
-    servicios, dispositivos y videojuegos, y los datos reportan margen bruto TTM de
-    67,66% al 2026-09-30. Sin datos de retornos sobre capital, segmentos, gasto de
-    capital o competidores, no es posible validar la durabilidad del moat, la calidad
-    de la reinversión ni la capacidad de la gerencia para asignar capital.
-  rating: Calidad operativa aparente, evaluación incompleta
+  analisis: El resumen describe una cartera de sistemas operativos, aplicaciones,
+    herramientas, videojuegos y dispositivos; el extracto del modelo de negocio queda
+    truncado y no especifica segmentos completos, TAM ni penetración. Ingresos FY
+    2026 de 331,839 millones y margen bruto de 67.94% están reportados, pero la evidencia
+    no incluye capital invertido ni retornos sobre capital; por tanto, no permite
+    evaluar directamente ROIC, moat o erosión competitiva.
+  rating: Calidad operativa respaldada parcialmente; retornos sobre capital no validados
 dominio_catalizadores:
-- catalizador: 'La continuidad del crecimiento de ingresos es un hito verificable:
-    la serie reporta ingresos de 331.839 al cierre fiscal 2026 y 346.445 TTM al 2026-09-30,
-    aunque los períodos no son idénticos.'
-  fuente: https://stockanalysis.com/stocks/msft/financials/
-- catalizador: La evolución del FCF en próximos períodos permitiría comprobar si la
-    caída TTM reportada se revierte o persiste; el paquete no aporta guía futura.
-  fuente: https://stockanalysis.com/stocks/msft/financials/
-- catalizador: La publicación de información de segmentos, gasto de capital y retornos
-    sobre capital permitiría evaluar reinversión, penetración y economía de los negocios;
-    no está incluida en el paquete.
+- catalizador: Crecimiento de ingresos
+  detalle: Los ingresos reportados aumentan de 211,915 millones en FY 2023 a 331,839
+    millones en FY 2026.
+- catalizador: Conversión de beneficios en caja
+  detalle: La evolución del FCF y su conversión frente al ingreso neto permitiría
+    comprobar si el crecimiento se traduce en caja.
+- catalizador: Recuperación de márgenes y FCF
+  detalle: Los próximos períodos reportados permitirían observar si el margen bruto
+    y el FCF revierten sus descensos recientes.
+- catalizador: Revisión de expectativas observadas
+  detalle: Cambios posteriores en cotización y objetivos de analistas serían evidencia
+    para actualizar el rango de mercado, no una valoración intrínseca.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuente: https://stockanalysis.com/stocks/msft/financials/
-  riesgo: El FCF TTM reportado disminuyó 23,15% interanual al 2026-09-30; la evidencia
-    no desglosa sus causas ni permite separar inversión de deterioro operativo.
-- fuente: https://stockanalysis.com/stocks/msft/financials/
-  riesgo: El efectivo e inversiones reportados bajaron de 76.843 al cierre fiscal
-    2026 a 64.509 al 2026-09-30; la unidad de esos valores no está especificada en
-    el paquete.
-- fuente: https://stockanalysis.com/stocks/msft/financials/
-  riesgo: La serie reportada de deuda neta pasa de -17.619 al cierre fiscal 2025 a
-    -69.422 al 2026-09-30; el paquete no permite reconciliar sus componentes con EBITDA
-    en unidades compatibles.
-- riesgo: Faltan datos de segmentos, competidores, retornos sobre capital y asignación
-    de capital para evaluar erosión de ventaja competitiva o concentración de riesgos.
+- detalle: El FCF reportado para TTM al 2026-09-30 es 59,957 millones en unidades
+    reportadas por el proveedor; el crecimiento TTM reportado es -23.15%.
+  riesgo: Debilitamiento del flujo de caja libre
+- detalle: El margen bruto reportado es 67.66% TTM al 2026-09-30, frente a 68.92%
+    en FY 2023.
+  riesgo: Presión en margen bruto
+- detalle: El proveedor reporta net cash de -69,422 millones al 2026-09-30 y current
+    ratio de 1.22; no se valida net debt/EBITDA porque falta un input permitido y
+    verificable con la fuente requerida.
+  riesgo: Apalancamiento neto y liquidez
+- detalle: El rango de objetivos de analistas es amplio y no se incluyen estimaciones
+    operativas que expliquen sus extremos.
+  riesgo: Expectativas y valoración no verificables
 error_mercado:
-  catalizador_cambio: Una evolución futura del crecimiento de ingresos y del FCF podría
-    cambiar la lectura; no hay guía corporativa ni calendario de hitos en la evidencia
-    entregada.
-  conclusion_error_valoracion: 'No se puede validar un error de valoración: hay anclas
-    de consenso, pero no método de valoración ni inputs suficientes para estimar valor
-    intrínseco.'
-  consenso_actual: El consenso de precio objetivo reportado es USD 636.18, con rango
-    de USD 440 a USD 870, observado el 2026-12-02; la cotización disponible es USD
-    521.91 al 2026-10-30.
-  hipotesis_contraria: El rango amplio de objetivos es compatible con desacuerdo sobre
-    la capacidad de sostener crecimiento y convertirlo en flujo de caja, pero el paquete
-    no aporta estimaciones de analistas ni sus supuestos.
-  razonamiento: El consenso medio supera la cotización observada, aunque las fechas
-    de observación difieren. Esto describe expectativas de mercado reportadas, no
-    demuestra infravaloración.
-generated_at: '2026-12-02T11:16:53.767447-03:00'
+  catalizador_cambio: Una evolución observable de ingresos, FCF y márgenes en períodos
+    financieros posteriores permitiría evaluar si la monetización compensa la inversión
+    y la presión reciente sobre FCF.
+  conclusion_error_valoracion: No se puede validar un error de valoración con la evidencia
+    disponible; el rango de objetivos de analistas sirve como ancla observada, no
+    como valor intrínseco.
+  consenso_actual: El precio observado es USD 521.91 al 2026-10-30; el consenso de
+    precio objetivo reportado es USD 635.32, con rango USD 440–870, observado al 2026-12-31.
+    El paquete no proporciona la tesis detallada de los analistas.
+  hipotesis_contraria: La evidencia financiera muestra crecimiento de ingresos, pero
+    el FCF TTM reportado cae 23.15% y el margen bruto TTM es inferior al FY 2023;
+    esos datos podrían tensionar expectativas de crecimiento rentable.
+  razonamiento: El precio observado y el rango de objetivos están expresados en USD,
+    pero el paquete no aporta múltiplos, estimaciones operativas futuras ni un método
+    de valoración propio que permita concluir que el mercado está equivocado.
+generated_at: '2026-12-31T20:59:45.010855-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-MSFT
@@ -125,7 +136,7 @@ prompt_inputs:
   insider_ownership: 0
   name: Microsoft Corporation
   operating_margin: 47.1
-  pe_ratio: 24.83
+  pe_ratio: 23.88
   products: ''
   revenue: 346450000000.0
   revenue_growth: 17.91
@@ -143,16 +154,19 @@ ratios_investigados:
   status: unavailable
   unit: percent
   value: null
-- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
-    a sus inputs de evidencia.
+- formula: Crecimiento TTM reportado por la fuente; no recalculado
+  inputs:
+    fcf_growth_history: -23.15
+  limitations: La fuente reporta el crecimiento TTM; no se proporcionan aquí las fechas
+    y valores completos del período comparativo para recalcularlo independientemente.
   metric: fcf_growth_pct
-  period_end: '2026-06-30'
+  period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/msft/financials/
-  status: unavailable
+  status: reported
   unit: percent
-  value: null
+  value: -23.15
 - limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
     a sus inputs de evidencia.
   metric: fcf_conversion_pct
@@ -165,28 +179,22 @@ ratios_investigados:
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    ebitda: 205690000000.0
-    net_cash_history:
-      Current: -69422.0
-  limitations: La serie de net_cash_history no especifica su unidad monetaria; no
-    puede reconciliarse de forma verificable con EBITDA, reportado en provider_financial_currency.
-    No se deriva un ratio con unidades potencialmente incompatibles.
+    net_cash_history: -69422.0
+  limitations: Falta un input EBITDA permitido por configured_ratio_inputs y respaldado
+    por una URL de trusted_source_urls; por ello no se calcula el ratio.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
   - name: stockanalysis.com
     url: https://stockanalysis.com/stocks/msft/financials/
-  - name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/MSFT/statistics/
   status: unavailable
   unit: x
   value: null
 - formula: (diluted_shares_t / diluted_shares_t-1) - 1
   inputs:
     shares_outstanding: 7430000000.0
-  limitations: Sólo hay un dato puntual de shares_outstanding; faltan diluted_shares
-    comparables de dos períodos o una serie histórica de acciones para calcular variación
-    interanual.
+  limitations: Sólo hay un dato actual de shares_outstanding; falta una serie histórica
+    comparable o el dato del período anterior para calcular dilución interanual.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
@@ -226,7 +234,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: Microsoft Corporation, a technology company, develops and supports
     a portfolio of technology solutions for individuals and businesses worldwide.
     Its products include operating systems, server applications, business solution
@@ -263,352 +271,409 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    Microsoft Corporation ([[MSFT]]) es una empresa tecnológica global que combina
-    software con licencia, servicios en la nube, suscripciones, publicidad, videojuegos
-    y dispositivos. Su cadena de valor incluye investigación y desarrollo, inversión
-    en infraestructura de centros de datos y distribución de plataformas, software
-    y servicios digitales.
+    Microsoft Corporation ([[MSFT]]) es una compañía tecnológica con actividades en
+    software, servicios en la nube, dispositivos, videojuegos y publicidad. Su oferta
+    incluye sistemas operativos, aplicaciones de productividad, plataformas cloud
+    y herramientas para desarrolladores. Atiende a consumidores, empresas de distintos
+    tamaños, gobiernos e instituciones. El material disponible no especifica la distribución
+    geográfica de sus ingresos.
 
 
-    Su cartera incluye Microsoft 365 y aplicaciones de productividad, Azure y otros
-    servicios de nube e inteligencia artificial. Atiende a empresas pequeñas, medianas
-    y grandes, así como a organismos públicos y entidades educativas. La información
-    disponible no desglosa ingresos por geografía, productos o segmentos.
+    El modelo combina productos y servicios de suscripción con plataformas cuyo uso
+    y consumo pueden impulsar ingresos recurrentes. Entre sus productos citados están
+    Microsoft 365, Teams, Exchange, SharePoint, Copilot, LinkedIn y Dynamics 365.
+    La descripción disponible caracteriza a Microsoft como líder competitivo, aunque
+    no aporta cuotas de mercado que permitan cuantificar esa posición.
 
 
-    La categoría de inversión preliminar es **empresa de alta calidad con señales
-    mixtas de crecimiento y generación de caja**. Los datos apuntan a crecimiento
-    de ingresos y beneficio neto en los ejercicios reportados, pero la evolución reciente
-    del flujo de caja libre (FCF) requiere aclaración. La evaluación de calidad se
-    considera alta, aunque la validación es incompleta.
+    **Alcance de la evidencia:** los datos de investigación reúnen cifras y observaciones
+    de distintos períodos. Algunas métricas carecen de fuente, definición o período
+    verificable; se señalan como tales en las secciones correspondientes.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    Los principales drivers de ingresos identificados son:
+    ### Drivers de ingresos
 
 
-    - Consumo y suscripciones de Azure y otros servicios de nube.
+    - Adopción y consumo de Azure, servicios cloud y servicios de inteligencia artificial.
 
-    - Suscripciones comerciales y de consumo de Microsoft 365.
+    - Suscripciones y renovaciones de Microsoft 365 y otros productos empresariales.
 
-
-    El modelo combina ingresos por licencias con servicios y suscripciones. El paquete
-    de investigación atribuye ventajas competitivas a los costos de cambio del software
-    empresarial, el ecosistema integrado, la escala de distribución y las relaciones
-    con clientes corporativos. La posición competitiva se describe como líder y el
-    moat como amplio; son evaluaciones cualitativas, no medidas de mercado aportadas
-    por los datos.
+    - Venta de software, dispositivos, videojuegos y publicidad, según la descripción
+    del negocio.
 
 
-    La industria evoluciona rápidamente hacia la nube, la inteligencia artificial
-    y los servicios por suscripción. La competencia en nube e inteligencia artificial
-    podría presionar el crecimiento, los precios o la rentabilidad. Entre las compañías
-    relacionadas del sector se encuentran [[AAPL]], [[ACN]], [[ADBE]], [[ADI]], [[ADP]],
-    [[ALAB]], [[AMAT]], [[AMD]], [[ARM]], [[ASML]], [[AVGO]], [[BB]] y [[CLS]].
+    ### Ventajas competitivas
+
+
+    El análisis proporcionado atribuye a Microsoft ventajas potenciales derivadas
+    de costos de cambio empresariales, un ecosistema integrado, distribución global
+    y marcas consolidadas. También describe su moat como amplio. Estas son evaluaciones
+    cualitativas del paquete de investigación, no medidas independientes de retención,
+    cuota de mercado o poder de precios.
+
+
+    La integración de software y servicios empresariales puede favorecer la recurrencia
+    y la retención, pero su efecto sobre el crecimiento y la rentabilidad debe verificarse
+    con datos segmentados.
+
+
+    ### Dinámica competitiva
+
+
+    La investigación identifica cloud, IA generativa, ciberseguridad y modelos de
+    suscripción como áreas de evolución rápida. La competencia en nube e IA podría
+    presionar precios, márgenes, participación de mercado o el retorno de las inversiones
+    en infraestructura. Entre las compañías relacionadas del sector figuran [[AAPL]],
+    [[ACN]] y [[ADBE]]; el material disponible no aporta comparaciones cuantitativas
+    directas con ellas.
 
 
     ## 3. Perfil Financiero
 
 
-    Las cifras siguientes se reproducen en las unidades reportadas por la fuente,
-    salvo que se indique otra cosa. El material no proporciona una tabla de periodos
-    comparables completa ni referencias explícitas para todos los indicadores.
-
-
-    | Métrica | Dato reportado | Periodo / fecha | Observación |
+    | Métrica u observación | Valor reportado | Período / fecha | Calidad y limitaciones
+    |
 
     |---|---:|---|---|
 
-    | Ingresos | 211.915 | FY 2023 | Unidad reportada por el proveedor |
-
-    | Ingresos | 331.839 | FY 2026 | Unidad reportada por el proveedor |
-
-    | Beneficio neto | 72.361 | FY 2023 | Unidad reportada por el proveedor |
-
-    | Beneficio neto | 133.749 | FY 2026 | Unidad reportada por el proveedor |
-
-    | Margen bruto | 67,66% | TTM; fecha no especificada en el dato | Reportado en
-    DDD |
-
-    | Crecimiento de ingresos | 17,91% | Periodo no especificado | Indicador AOIF;
-    no se aportan periodos comparables |
-
-    | Margen operativo | 47,1% | Periodo no especificado | Indicador AOIF |
-
-    | ROIC | 25,35% | Periodo no especificado | Indicador AOIF |
-
-    | FCF | 66.987 | FY 2026, al 30-06-2026 | Unidad reportada por el proveedor |
-
-    | FCF | 59.957 | TTM, al 30-09-2026 | Unidad reportada por el proveedor |
-
-    | Crecimiento del FCF | −23,15% | TTM, al 30-09-2026 | Tasa reportada; el paquete
-    no especifica los valores comparativos usados |
-
-    | Efectivo e inversiones | 64.509 | Al 30-09-2026 | Unidad reportada por el proveedor
+    | Crecimiento de ingresos | 17,91% | No especificado en la cifra de AOIF | La
+    investigación advierte que el período, la definición y la fuente requieren verificación.
     |
 
-    | Deuda total | 133.931 | Al 30-09-2026 | Unidad reportada por el proveedor |
+    | Margen operativo | 47,1% | No especificado en la cifra de AOIF | No se aportan
+    fuente ni período verificables para este dato. |
 
-    | Current ratio | 1,22x | Al 30-09-2026 | No cruza el umbral de alerta de 0,5x
+    | ROIC | 28,45% | No especificado en la cifra de AOIF | No se aportan fuente ni
+    período verificables para este dato. |
+
+    | Ingresos | 331.839 | Cierre fiscal citado por DDD; el año no queda establecido
+    inequívocamente en el resumen | Serie referenciada en Stock Analysis; unidades
+    y detalle temporal deben confirmarse. |
+
+    | Variación interanual del FCF TTM | −23,15% | 2026-09-30 | Reportada por DDD;
+    no se desglosan las causas ni la contribución de cada factor. |
+
+    | Efectivo e inversiones | 64.509 | 2026-09-30 | DDD reporta una disminución desde
+    76.843 al cierre fiscal de 2026; las unidades no quedan especificadas en el resumen.
     |
 
+    | Current ratio | 1,22 | 2026-09-30 | No cruza el umbral de alerta configurado
+    de 0,5; fuente: [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/MSFT/statistics/).
+    |
 
-    La tendencia de ingresos y beneficio neto entre FY 2023 y FY 2026 es creciente
-    en las cifras reportadas. Esto no demuestra que el crecimiento vaya a continuar.
-    El FCF TTM al 30-09-2026 es inferior al FCF de FY 2026, aunque los periodos no
-    son directamente equivalentes; el proveedor también reporta crecimiento TTM negativo.
-    No se aportan flujo de caja operativo, capex ni una serie suficiente para evaluar
-    la conversión de beneficios en efectivo.
+    | Dilución interanual | No disponible | — | Falta una serie comparable de acciones
+    diluidas. |
+
+    | Crecimiento de ingresos a tres años (CAGR) | No disponible | Período terminado
+    el 2026-06-30 | No calculado: el paquete no identifica referencias explícitas
+    para los inputs. |
+
+    | Crecimiento del FCF | No disponible | Período terminado el 2026-06-30 | No calculado
+    por la misma limitación de referencias. |
 
 
-    AOIF proporciona múltiplos de P/E de 25,3x y EV/EBITDA de 17,83x, pero advierte
-    que no constituyen una cotización verificada a la fecha del análisis. El FCF yield
-    aparece como 0; no se especifica si refleja una medición válida, un valor faltante
-    o una convención del proveedor, por lo que no debe interpretarse como una rentabilidad
-    confirmada.
+    **Tendencia e interpretación:** AOIF califica la tendencia financiera como estable,
+    pero también señala una caída del FCF TTM sin explicar sus causas. DDD cuantifica
+    esa caída interanual en 23,15% al 2026-09-30. No es posible determinar con la
+    información disponible cuánto corresponde a inversión de capital, capital de trabajo,
+    costos u otros factores.
 
 
-    La relación entre efectivo e inversiones y deuda no se resume aquí como caja neta:
-    el paquete señala que las cifras reportadas se movieron en direcciones desfavorables
-    frente a FY 2026, pero no aporta el desglose y la comparación completos necesarios
-    para atribuir causas.
+    AOIF también consigna PER de 24,83, EV/EBITDA de 17,5 y FCF yield de 0. Se desconoce
+    el período, la fecha de referencia y la fuente de esas cifras; por ello no deben
+    tratarse como métricas comparables o verificadas. El paquete no ofrece suficiente
+    información para evaluar de forma completa la estructura de capital, las necesidades
+    de reinversión ni los retornos incrementales sobre el capital.
+
+
+    **Fuentes financieras:** [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/msft/financials/)
+    y [Stock Analysis — estadísticas](https://stockanalysis.com/stocks/MSFT/statistics/).
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación AOIF califica la calidad del management como buena, la asignación
+    AOIF califica cualitativamente la calidad del management como buena, la asignación
     de capital como creadora de valor y el alineamiento de insiders como moderado.
-    El comentario vincula estas valoraciones cualitativas con la amplitud de la cartera
-    y la capacidad de sostener una posición competitiva, pero no aporta métricas de
-    desempeño de capital ni evidencia detallada sobre decisiones específicas.
+    La evaluación se apoya, según el resumen, en la amplitud de la cartera, la inversión
+    en plataformas y la capacidad de sostener el crecimiento; no se presentan métricas
+    detalladas que permitan comprobar esas valoraciones.
 
 
-    No se proporcionan nombres o cargos de los integrantes del equipo directivo, datos
-    de remuneración, estructura de incentivos, porcentajes de propiedad de insiders
-    ni composición del board. Tampoco hay información suficiente para evaluar independencia,
-    diversidad de experiencia o cambios recientes en la gobernanza.
+    No hay información suficiente en los materiales disponibles sobre:
+
+
+    - Identidad, trayectoria o evaluación individual del equipo directivo.
+
+    - Remuneración, incentivos y métricas asociadas a la compensación.
+
+    - Porcentaje de propiedad de insiders o transacciones recientes.
+
+    - Composición, independencia, experiencia o comités del consejo de administración.
+
+    - Historial cuantificado de retornos de adquisiciones, recompras, dividendos e
+    inversiones de capital.
+
+
+    Por tanto, las valoraciones cualitativas de management no equivalen a una revisión
+    completa del gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista
+    ### Caso alcista — hipótesis de trabajo
 
 
-    - Los ingresos reportados aumentaron de 211.915 en FY 2023 a 331.839 en FY 2026,
-    mientras que el beneficio neto pasó de 72.361 a 133.749, en unidades reportadas
-    por el proveedor. Esto respalda investigar la continuidad del crecimiento, pero
-    no la prueba.
-
-    - El margen bruto TTM reportado de 67,66%, junto con los indicadores AOIF de margen
-    operativo de 47,1% y ROIC de 25,35%, es compatible con un perfil de rentabilidad
-    elevado. Los periodos de estos indicadores no están especificados de forma suficiente
-    para confirmar comparabilidad.
-
-    - El modelo combina software empresarial, suscripciones y nube. Los costos de
-    cambio, el ecosistema integrado y la distribución a clientes corporativos pueden
-    contribuir a la retención y a la posición competitiva, según la evaluación cualitativa
-    de AOIF.
-
-    - La escala y la presencia en nube e inteligencia artificial ofrecen áreas para
-    seguir investigando el crecimiento de ingresos recurrentes y la utilización de
-    infraestructura.
-
-    - La valoración de calidad permanece condicionada a demostrar que el crecimiento
-    y los márgenes se sostienen y se convierten en efectivo.
+    La tesis a investigar es si Microsoft puede sostener el crecimiento de ingresos
+    y convertirlo en generación de flujo de caja libre. La combinación de software
+    empresarial recurrente con exposición a nube e IA podría respaldar ese crecimiento
+    si se mantienen la adopción, las renovaciones y la rentabilidad de las inversiones.
 
 
-    **Evidencia citada:** Stock Analysis, datos financieros de MSFT, https://stockanalysis.com/stocks/msft/financials/;
-    Stock Analysis, estadísticas de MSFT, https://stockanalysis.com/stocks/MSFT/statistics/.
-    Las fechas y cifras indicadas arriba corresponden a los datos incluidos en el
-    paquete de investigación; no se añadieron fuentes externas.
+    Elementos favorables reportados por la investigación:
+
+
+    - Una cartera amplia de software, servicios, dispositivos y videojuegos, con productos
+    empresariales como Microsoft 365, Teams y Dynamics 365.
+
+    - Exposición a drivers de crecimiento identificados en Azure, servicios cloud
+    e IA.
+
+    - Ventajas competitivas cualitativas atribuidas a costos de cambio, integración
+    de ecosistemas y distribución.
+
+    - Una serie de ingresos que, según DDD, incluye un valor de 331.839 al cierre
+    fiscal citado. La fecha exacta, la unidad y la serie completa deben confirmarse
+    antes de extraer conclusiones de tendencia.
+
+    - AOIF reporta crecimiento de ingresos de 17,91%, ROIC de 28,45% y margen operativo
+    de 47,1%, pero advierte que sus períodos, fuentes y definiciones necesitan verificación.
+
+
+    **Límite de la tesis:** el dato de crecimiento de ingresos y las métricas de rentabilidad
+    no están documentados con suficiente detalle en el paquete para considerarlos
+    una base financiera plenamente verificada. La caída reportada del FCF TTM es un
+    contrapeso material que debe explicarse.
+
+
+    ### Consenso y expectativas de mercado
+
+
+    A fecha de observación **2026-12-02**, DDD reporta un precio objetivo promedio
+    de analistas de **USD 636,18**, con un rango de **USD 440 a USD 870**. El resumen
+    no proporciona la cotización de MSFT con fecha comparable; por ello, no se puede
+    cuantificar de forma fiable la diferencia entre consenso y precio observado.
+
+
+    Los extremos del rango se utilizan aquí únicamente como anclas de escenarios observadas,
+    no como estimaciones de valor intrínseco. El rango amplio es compatible con desacuerdo
+    sobre la capacidad de sostener el crecimiento y transformarlo en flujo de caja,
+    pero por sí solo no identifica qué supuestos explican esa divergencia.
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    ### Caso bajista y riesgos clave
+    ### Caso bajista
 
 
-    - **Presión en FCF:** el FCF TTM reportado fue de 59.957 al 30-09-2026, frente
-    a 66.987 en FY 2026 al 30-06-2026, y el proveedor reporta crecimiento TTM de −23,15%.
-    La diferencia de periodo limita la comparación directa y el paquete no explica
-    la variación.
+    La tesis puede debilitarse si el crecimiento de ingresos pierde continuidad o
+    si el crecimiento del negocio requiere inversiones que reduzcan persistentemente
+    la generación de FCF. El paquete reporta una caída interanual del FCF TTM de 23,15%
+    al 2026-09-30, pero no permite atribuirla a una causa concreta.
 
-    - **Inversión en infraestructura:** el gasto elevado en centros de datos e infraestructura
-    puede no traducirse oportunamente en ingresos o FCF. No se aportan cifras de capex
-    para cuantificar este riesgo.
 
-    - **Competencia:** la intensidad competitiva en nube e inteligencia artificial
-    podría afectar crecimiento, precios o rentabilidad. Empresas del sector como [[AMZN]],
-    [[GOOGL]] y [[ORCL]] son referencias potenciales para investigación competitiva,
-    aunque no se aportan comparaciones directas en este paquete.
+    ### Riesgos principales
 
-    - **Balance y liquidez:** al 30-09-2026 se reportan efectivo e inversiones de
-    64.509 y deuda total de 133.931, en unidades del proveedor. También se reporta
-    un current ratio de 1,22x, por encima del umbral de alerta de 0,5x. Falta contexto
-    detallado sobre vencimientos, composición y comparabilidad de las cifras.
 
-    - **Riesgo de ejecución:** la inversión en IA y nube puede crecer más rápido que
-    los ingresos asociados o reducir temporalmente la rentabilidad.
+    | Riesgo | Evidencia disponible | Qué falta por determinar |
 
-    - **Valoración no validada:** no se aportan supuestos de consenso, una valoración
-    intrínseca ni una trayectoria financiera suficientemente detallada para concluir
-    si el precio refleja correctamente los riesgos.
+    |---|---|---|
+
+    | Deterioro o persistencia de la caída del FCF | FCF TTM −23,15% interanual al
+    2026-09-30, según DDD. [Fuente](https://stockanalysis.com/stocks/msft/financials/)
+    | Desglose entre inversión de capital, capital de trabajo, costos y otros factores;
+    conversión del beneficio en caja. |
+
+    | Competencia en nube e IA | AOIF identifica riesgo de presión sobre precios,
+    márgenes, cuota de mercado o retornos de infraestructura. | Comparación de cuota,
+    precios, márgenes y retorno sobre nuevas inversiones. |
+
+    | Menor saldo de efectivo e inversiones | DDD reporta 64.509 al 2026-09-30 frente
+    a 76.843 al cierre fiscal de 2026. [Fuente](https://stockanalysis.com/stocks/msft/financials/)
+    | Unidades, composición, movimientos y causas del cambio. |
+
+    | Riesgo de valoración | El valor intrínseco no es estimable con rigor a partir
+    de los datos suministrados. | Precio de referencia fechado, estados financieros
+    comparables y supuestos de valoración explícitos. |
+
+    | Incertidumbre sobre dilución | No hay serie comparable de acciones diluidas.
+    | Evolución de acciones diluidas y compensación basada en acciones. |
+
+
+    El *current ratio* reportado fue 1,22 al 2026-09-30; no cruza el umbral de alerta
+    de 0,5 utilizado en el análisis. Este indicador aislado no sustituye un examen
+    completo de liquidez y vencimientos.
 
 
     ### Triggers de falsación
 
 
-    - Resultados futuros que muestren contracción sostenida de ingresos o beneficio
-    neto frente a la trayectoria histórica reportada.
+    - Una serie futura de ingresos que contradiga la continuidad del crecimiento utilizada
+    en la tesis.
 
-    - FCF persistentemente decreciente, sin evidencia de recuperación en periodos
-    comparables.
+    - Una recuperación o un deterioro persistente del FCF que contradiga los supuestos
+    empleados en los escenarios.
 
-    - Evidencia de que las inversiones en centros de datos e infraestructura no generan
-    retornos suficientes o presionan de forma sostenida los márgenes.
-
-    - Deterioro de la posición competitiva en nube o inteligencia artificial que se
-    traduzca en menor crecimiento, presión sobre precios o pérdida de rentabilidad.
+    - Evidencia de que la inversión en cloud e IA no produce retornos suficientes
+    para sostener los márgenes o la generación de caja.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Evento o catalizador | Fecha esperada / referencia | Impacto potencial | Qué
-    comprobar |
+    | Catalizador o hito verificable | Fecha esperada | Impacto potencial | Evidencia
+    |
 
     |---|---|---|---|
 
-    | Próxima publicación de resultados posterior a la información disponible | Posterior
-    al 30-09-2026; fecha exacta no proporcionada | Puede confirmar o cuestionar la
-    continuidad del crecimiento y la conversión en caja | Ingresos, beneficio neto,
-    márgenes, FCF y explicación de capex |
+    | Publicación de nuevos resultados de ingresos | No especificada en el paquete
+    | Permitirá comprobar si continúa el crecimiento; una serie que lo contradiga
+    debilitaría la tesis. | DDD identifica la continuidad del crecimiento como hito.
+    [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/msft/financials/)
+    |
 
-    | Nuevos datos de FCF | Próximos periodos reportados; sin fecha exacta proporcionada
-    | Permitirán evaluar si la caída TTM persiste o se revierte | Comparaciones entre
-    periodos equivalentes y conciliación de flujo de caja |
+    | Evolución del FCF en períodos posteriores | No especificada en el paquete |
+    Permitirá determinar si la caída TTM se revierte o persiste; el efecto dependerá
+    de sus causas y de la conversión de beneficios en caja. | DDD identifica la evolución
+    del FCF como catalizador de seguimiento. [Stock Analysis — estados financieros](https://stockanalysis.com/stocks/msft/financials/)
+    |
 
-    | Resultados de Azure y otros servicios de nube | Próxima publicación de resultados;
-    fecha no proporcionada | Podrían aclarar el ritmo de crecimiento de uno de los
-    drivers identificados | Crecimiento, contribución a ingresos y relación con el
-    gasto en infraestructura |
-
-    | Evolución de las inversiones en centros de datos e IA | Seguimiento durante
-    próximos resultados | Puede afectar márgenes y FCF, positiva o negativamente según
-    el retorno de la inversión | Capex, utilización y evidencia de monetización; estos
-    datos no están incluidos en el paquete |
-
-    | Precio y objetivos de analistas observados | Referencias de mercado incluidas
-    en DDD; el paquete presenta fechas distintas | Contexto de expectativas, no valoración
-    intrínseca | Supuestos, dispersión y actualización de las estimaciones |
+    | Seguimiento del consenso de analistas | Observación disponible al 2026-12-02;
+    próxima actualización no indicada | Los cambios en objetivos pueden reflejar expectativas
+    revisadas, pero no validan por sí mismos el valor intrínseco. | Consenso reportado:
+    promedio USD 636,18; rango USD 440–870. |
 
 
-    DDD reporta un precio de USD 521,91 al 30-10-2026 y un consenso medio de precio
-    objetivo de USD 636,12, con un rango cuyo detalle no queda completo en el material.
-    En el análisis de escenarios al 21-11-2026 se usan objetivos de USD 440 (bajista)
-    y USD 870 (alcista), tomados de extremos observados de objetivos de analistas,
-    no de una valoración intrínseca propia. No se proporciona fecha de publicación
-    para el próximo resultado.
+    No se aportan fechas de resultados, anuncios de producto, contratos u otros eventos
+    corporativos concretos. Por ello, el horizonte de escenarios a un año definido
+    en el paquete (**2027-12-02**) debe entenderse como horizonte analítico, no como
+    fecha de un catalizador corporativo.
 
 
     ## 8. Marco de Valoración
 
 
-    La valoración intrínseca no es estimable con rigor a partir de la información
-    suministrada. AOIF indica que faltan un precio y una fecha de referencia verificables,
-    además de datos suficientes para proyectar flujos. DDD concluye que no puede validarse
-    un error de valoración con la evidencia disponible: faltan múltiplos consistentes,
-    valoración intrínseca y trayectoria financiera.
+    ### Enfoque apropiado
 
 
-    ### Enfoques apropiados para investigar
+    Una valoración rigurosa debería conectar los supuestos operativos con la generación
+    de caja:
 
 
-    1. **Flujo de caja descontado (DCF):** requiere proyecciones de ingresos por segmentos,
-    márgenes, impuestos, capex, capital de trabajo y una tasa de descuento. La inversión
-    en centros de datos debe reflejarse explícitamente en capex y en los flujos futuros.
+    1. Proyectar ingresos por segmentos o drivers, en especial software empresarial,
+    Azure y otros servicios cloud.
 
-    2. **Valoración relativa:** comparar P/E y EV/EBITDA con empresas tecnológicas
-    relevantes, cuidando diferencias de crecimiento, márgenes, mezcla de negocio y
-    periodos contables.
+    2. Estimar márgenes operativos y necesidades de reinversión, incluido el gasto
+    de capital asociado a infraestructura.
 
-    3. **Análisis por segmentos o suma de partes:** puede ser útil si se obtienen
-    datos verificables de nube, productividad, publicidad, videojuegos y otras actividades.
+    3. Proyectar la conversión a FCF y contrastarla con la caída TTM reportada.
 
-
-    ### Supuestos y sensibilidad pendientes
+    4. Evaluar la sensibilidad del valor a crecimiento, márgenes, inversión y generación
+    de caja, utilizando datos comparables y fechas consistentes.
 
 
-    Los principales factores de sensibilidad serían:
+    Los múltiplos de mercado pueden servir como contraste, pero las cifras de PER,
+    EV/EBITDA y FCF yield consignadas por AOIF carecen de período y fuente especificados.
+    No son una base suficiente para concluir si la acción está barata o cara.
 
 
-    - Crecimiento de ingresos de Azure y Microsoft 365.
-
-    - Ritmo de crecimiento y nivel de márgenes operativos.
-
-    - Capex de centros de datos y retorno de la inversión en infraestructura.
-
-    - Conversión de beneficios en FCF y duración de cualquier presión sobre caja.
-
-    - Tasa de descuento y crecimiento terminal.
+    ### Anclas de escenarios disponibles
 
 
-    El material incluye P/E de 25,3x y EV/EBITDA de 17,83x, pero no permite confirmar
-    fecha, precio o metodología subyacente. El FCF yield de 0 no es interpretable
-    sin aclaración. Los escenarios de USD 440 y USD 870 son anclas de objetivos de
-    analistas, no estimaciones propias de valor razonable. Por tanto, no se puede
-    calcular un margen de seguridad verificable; AOIF lo califica como insuficiente.
+    | Escenario | Precio objetivo | Interpretación y límite |
+
+    |---|---:|---|
+
+    | Bajista | USD 440 | Extremo inferior del rango de objetivos de analistas observado;
+    no es una valoración intrínseca propia. |
+
+    | Alcista | USD 870 | Extremo superior del rango de objetivos de analistas observado;
+    no es una valoración intrínseca propia. |
+
+
+    - **Fecha de análisis:** 2026-12-02.
+
+    - **Moneda:** USD.
+
+    - **Horizonte del escenario:** 2027-12-02.
+
+    - **Consenso medio reportado:** USD 636,18, con rango de USD 440–870, observado
+    el 2026-12-02.
+
+    - **Conclusión sobre margen de seguridad:** no evaluable con rigor a partir de
+    la información disponible. AOIF califica el margen de seguridad como insuficiente,
+    pero el paquete no ofrece un valor intrínseco estimado ni los inputs necesarios
+    para validarlo.
+
+
+    El rango de analistas sirve para describir expectativas observadas, no para establecer
+    un valor razonable independiente. Además, el resumen indica que las fechas de
+    observación de cotización y consenso pueden diferir, por lo que no permite inferir
+    una oportunidad de valoración.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    - ¿Qué segmentos, productos y mercados explican el crecimiento de ingresos y beneficio,
-    y cuál es el mercado direccionable y la penetración de cada uno?
+    1. ¿Qué segmentos explican el crecimiento de ingresos, la inversión y la variación
+    del FCF?
 
-    - ¿Qué parte del crecimiento corresponde a Azure, otros servicios de nube, Microsoft
-    365, publicidad, videojuegos y otras actividades?
+    2. ¿Cuál es la serie histórica comparable de ingresos, FCF y acciones diluidas,
+    con fechas, unidades y definiciones consistentes?
 
-    - ¿Qué periodos y definiciones sustentan los indicadores AOIF de crecimiento de
-    ingresos, margen operativo y ROIC?
+    3. ¿Qué factores explican la caída interanual de 23,15% del FCF TTM al 2026-09-30:
+    inversión de capital, capital de trabajo, costos u otros?
 
-    - ¿Cómo se reconcilia el FCF TTM de 59.957 al 30-09-2026 con los 66.987 de FY
-    2026 al 30-06-2026? ¿Qué efecto tuvieron capex, capital de trabajo y otros componentes?
+    4. ¿Cómo se compara el FCF con el beneficio operativo y qué proporción corresponde
+    a inversión necesaria para mantener o ampliar el negocio?
 
-    - ¿La caída del FCF TTM es transitoria o persistente? ¿Qué muestran periodos comparables
-    posteriores?
+    5. ¿Cuáles son los retornos sobre capital por segmento, las necesidades de reinversión
+    y las tendencias de gasto de capital?
 
-    - ¿Cuál es el nivel de inversión en centros de datos y qué retorno sobre capital
-    se espera y se observa?
+    6. ¿Qué retorno generan las inversiones en infraestructura de nube e IA, y qué
+    supuestos de utilización, precios y costos lo sustentan?
 
-    - ¿Qué métricas públicas permiten medir crecimiento, márgenes y monetización en
-    nube e inteligencia artificial frente a competidores?
+    7. ¿Cuál es la fecha fiscal exacta, la unidad y la serie asociada al ingreso de
+    331.839 reportado por DDD?
 
-    - ¿Cuál es la composición de efectivo, inversiones y deuda, y cómo se distribuyen
-    los vencimientos?
+    8. ¿Qué período, fuente y definición sustentan el crecimiento de ingresos de 17,91%,
+    el margen operativo de 47,1%, el ROIC de 28,45%, el PER de 24,83, el EV/EBITDA
+    de 17,5 y el FCF yield de 0?
 
-    - ¿Qué explica las diferencias entre el precio observado al 30-10-2026 y las referencias
-    de objetivos de analistas al 21-11-2026? ¿Qué supuestos justifican el rango?
+    9. ¿Cómo evolucionaron el efectivo y las inversiones entre 76.843 al cierre fiscal
+    de 2026 y 64.509 al 2026-09-30, y en qué unidades están expresados esos valores?
 
-    - ¿Cuáles son la remuneración, los incentivos, la propiedad de insiders y la composición
-    del board?
+    10. ¿Qué datos comparables permiten evaluar la competencia de [[AAPL]], [[ACN]]
+    y [[ADBE]] en negocios, clientes o segmentos relevantes?
 
-    - ¿Existe dilución de acciones? No es evaluable con el paquete disponible porque
-    falta una serie fechada de acciones.
+    11. ¿Qué información sobre liderazgo, remuneración, propiedad de insiders y consejo
+    de administración respalda las valoraciones cualitativas de management?
 
-    - ¿Qué resultados posteriores confirmarían o falsarían la tesis de crecimiento
-    rentable?
+    12. ¿Cuál era el precio de MSFT en una fecha comparable al consenso observado
+    el 2026-12-02, y qué supuestos explican la dispersión entre objetivos de USD 440
+    y USD 870?
 
 
-    **Estado de decisión:** pendiente de validación adicional. La evidencia apoya
-    investigar una compañía con escala, rentabilidad reportada y una posición competitiva
-    cualitativamente sólida, pero no basta para confirmar continuidad del crecimiento,
-    recuperación del FCF ni valoración atractiva.
+    **Estado de investigación:** la compañía presenta una calidad operativa aparente
+    y una posición competitiva descrita como sólida en el análisis cualitativo, pero
+    la evaluación permanece incompleta. La clasificación del paquete es **“Investigación
+    fundamental requerida”**; no se valida un error de valoración ni se establece
+    una recomendación final de inversión con la evidencia disponible.
 
 
     ---
@@ -625,11 +690,13 @@ research_input_snapshot:
     [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign,
     Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSI|Motorola Solutions, Inc.]],
     [[NVDA|NVIDIA Corporation]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake
-    Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio
-    Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]]
+    Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan
+    Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas
+    Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 
     - **Same Industry**: [[BB|BlackBerry Limited]], [[CRWD|CrowdStrike Holdings, Inc.]],
-    [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]]'
+    [[PANW|Palo Alto Networks, Inc.]], [[TWLO|Twilio Inc.]], [[VRSN|VeriSign, Inc.]],
+    [[XYZ|Block, Inc.]]'
   fcf_adjusted: null
   financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
     ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
@@ -664,7 +731,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T14:16:24.958556+00:00", "period_end": "2026-09-30",
+    "observed_at": "2026-12-31T23:59:17.116477+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -825,12 +892,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    870.0, "low": 440.0, "mean": 636.18, "median": 636.18, "observed_at": "2026-12-02T11:16:28.032259-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T11:16:28.032259-03:00", "observed_date": "2026-12-02", "target_price":
-    636.18, "url": "https://stockanalysis.com/stocks/msft/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T11:16:28.032259-03:00",
-    "observed_date": "2026-12-02", "target_price": 636.17645, "url": "https://finance.yahoo.com/quote/MSFT/"}]},
+    870.0, "low": 440.0, "mean": 635.32, "median": 635.32, "observed_at": "2026-12-31T20:59:20.394375-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T20:59:20.394375-03:00", "observed_date": "2026-12-31", "target_price":
+    635.32, "url": "https://stockanalysis.com/stocks/msft/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T20:59:20.394375-03:00",
+    "observed_date": "2026-12-31", "target_price": 635.32465, "url": "https://finance.yahoo.com/quote/MSFT/"}]},
     "current_quote": {"as_of_date": "2026-10-30", "currency": "USD", "price": 521.9099731445312,
     "sources": [{"as_of_date": "2026-10-30", "name": "yfinance", "url": "https://finance.yahoo.com/quote/MSFT/"}]}}'
   sector: Technology
@@ -840,92 +907,83 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: 44322cb0ddcfe3ee31d3882921c90b18e229af9483c5043fa50252429ad081f3
+    sha256: afd1cb4cd3dd928a3cdc5b033dd13de3078aa48b519d449bba58aa470592d581
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T11:16:53.767447-03:00'
+  triggered_at: '2026-12-31T20:59:45.010855-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1.22 al 2026-09-30; no cruza el umbral configurado.
+  observation: 1.22 al 2026-09-30; no está por debajo del umbral.
   source:
     name: stockanalysis.com
     url: https://stockanalysis.com/stocks/MSFT/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: 'No disponible: falta una serie comparable de acciones diluidas.'
+  observation: 'No evaluable: falta el dato comparable del período anterior.'
   threshold: above 10 percent
 - metric: interest_coverage
-  observation: La fuente reporta 0 al 2026-09-30, pero el paquete no explica el cálculo
-    ni permite validar EBIT e interés; requiere aclaración antes de interpretarlo.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/MSFT/statistics/
+  observation: El campo reportado es 0, pero no se valida como cobertura EBIT/intereses;
+    requiere aclaración de definición y componentes.
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: No aplicable con FCF positivo reportado de 59.960.000.000 TTM al 2026-09-30.
-  source:
-    name: stockanalysis.com
-    url: https://stockanalysis.com/stocks/MSFT/statistics/
+  observation: No aplica al FCF TTM positivo reportado de 59,957 millones al 2026-09-30.
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No disponible por incompatibilidad verificable de unidades entre net_cash_history
-    y EBITDA.
+  observation: 'No evaluable: falta un input EBITDA admisible y respaldado por la
+    URL confiable especificada.'
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: 'No disponible: falta una serie de acciones con observaciones fechadas
+  observation: 'No evaluable: el paquete no aporta una serie histórica de acciones
     para tres años.'
   threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
     - Una recuperación sostenida del FCF en períodos posteriores debilitaría el supuesto
-      de presión persistente.
-    - El rango de objetivos de analistas cambia; la evidencia actual no aporta sus
-      fundamentos.
+      adverso.
     id: BEAR
     key_assumptions:
-    - El FCF TTM no recupera la trayectoria previa; el paquete no permite atribuir
-      la caída a causas concretas.
-    - El mercado mantiene una valoración en el extremo bajo del rango de consenso
-      observado.
-    rationale: Ancla baja del rango de objetivos de analistas observado, no valoración
-      intrínseca propia. Es coherente con una lectura adversa en la que la caída del
-      FCF TTM reportada persiste y el crecimiento de ingresos no compensa la presión
-      sobre conversión de caja.
+    - El FCF TTM reportado continúa bajo presión respecto del período FY 2026.
+    - El extremo bajo del rango de analistas se usa como ancla observada, no como
+      valoración propia.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Como escenario adverso de la misma tesis, una persistencia de la caída del FCF
+      y la presión en margen bruto podría limitar la justificación de expectativas
+      superiores; la evidencia no permite derivar un precio intrínseco alternativo.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: stockanalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/msft/forecast/
     - as_of_date: '2026-09-30'
-      name: StockAnalysis financials
+      name: stockanalysis, estados financieros
       url: https://stockanalysis.com/stocks/msft/financials/
-    target_price: 440
+    target_price: 440.0
   - falsifiers:
-    - La persistencia de una caída del FCF junto con una desaceleración de ingresos
-      debilitaría este caso.
-    - El rango de objetivos de analistas cambia; la evidencia actual no aporta sus
-      fundamentos.
+    - Una persistencia de la contracción del FCF junto con deterioro adicional del
+      margen bruto debilitaría el supuesto favorable.
     id: BULL
     key_assumptions:
-    - El crecimiento de ingresos reportado se sostiene en períodos futuros.
-    - El FCF mejora frente al dato TTM disponible y el mercado mantiene una valoración
-      en el extremo alto del rango observado.
-    rationale: Ancla alta del rango de objetivos de analistas observado, no valoración
-      intrínseca propia. Es coherente con una lectura favorable en la que el crecimiento
-      de ingresos continúa y la generación de FCF mejora frente a la caída TTM reportada.
+    - El crecimiento de ingresos observado puede mantenerse sin deterioro persistente
+      de la conversión a FCF.
+    - El extremo alto del rango de analistas se usa como ancla observada, no como
+      valoración propia.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Como escenario favorable de la misma tesis, el crecimiento de ingresos reportado
+      tendría que coexistir con estabilización o mejora de FCF y márgenes; el paquete
+      no aporta estimaciones que demuestren ese resultado.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: stockanalysis
+    - as_of_date: '2026-12-31'
+      name: stockanalysis, consenso de objetivos de analistas
       url: https://stockanalysis.com/stocks/msft/forecast/
     - as_of_date: '2026-09-30'
-      name: StockAnalysis financials
+      name: stockanalysis, estados financieros
       url: https://stockanalysis.com/stocks/msft/financials/
-    target_price: 870
+    target_price: 870.0
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
@@ -933,34 +991,33 @@ scenario_validation:
 score_general: 66.24
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T11:16:28.032259-03:00'
+  calculado_at: '2026-12-31T20:59:20.394375-03:00'
   fuentes:
-    stockanalysis: 636.18
-    yfinance: 636.17645
-  mediana: 636.18
+    stockanalysis: 635.32
+    yfinance: 635.32465
+  mediana: 635.32
   n_fuentes: 2
-  promedio: 636.18
+  promedio: 635.32
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T11:16:28.032259-03:00'
-    observed_date: '2026-12-02'
-    target_price: 636.18
+    observed_at: '2026-12-31T20:59:20.394375-03:00'
+    observed_date: '2026-12-31'
+    target_price: 635.32
     url: https://stockanalysis.com/stocks/msft/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T11:16:28.032259-03:00'
-    observed_date: '2026-12-02'
-    target_price: 636.17645
+    observed_at: '2026-12-31T20:59:20.394375-03:00'
+    observed_date: '2026-12-31'
+    target_price: 635.32465
     url: https://finance.yahoo.com/quote/MSFT/
   target_high: 870.0
   target_low: 440.0
-tesis_inversion: La tesis a investigar es si el crecimiento de ingresos de Microsoft
-  puede sostenerse y traducirse en generación de FCF suficiente para respaldar el
-  valor asignado por el mercado. La evidencia aportada muestra ingresos TTM de USD
-  346.445 millones y FCF TTM de USD 59.957 millones al 2026-09-30, pero no documenta
-  impulsores por segmento, retornos sobre capital ni expectativas detalladas. Por
-  ello, el análisis de reinversión, mercado direccionable, penetración, moat y asignación
-  de capital queda condicionado a información adicional.
+tesis_inversion: La tesis a investigar es que la cartera diversificada de software,
+  servicios y soluciones empresariales de Microsoft pueda sostener crecimiento y convertirlo
+  en flujo de caja mediante inversión continua. La evidencia disponible confirma aumento
+  de ingresos entre FY 2023 y FY 2026, pero también FCF TTM decreciente frente al
+  FY 2026 y margen bruto TTM inferior al FY 2023; no permite atribuir esos cambios
+  a productos concretos ni medir retornos sobre capital.
 ticker: MSFT
 version: '3.0'

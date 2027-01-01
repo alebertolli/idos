@@ -1,152 +1,197 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El beneficio ajustado por acción del ejercicio fiscal 2027 crece menos
-      del 5% frente al ejercicio fiscal 2026.
+  - condition: El crecimiento acumulado de clientes entre el 2026-09-30 y el 2027-12-31
+      es inferior al 2,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa revisa a la baja su guía de crecimiento del beneficio ajustado
-      para 2027 y atribuye la revisión a menores aportes operativos de FPL o NEER.
+  - condition: NEE deja de divulgar una cifra comparable y los datos regulatorios
+      disponibles muestran crecimiento inferior al 2,0%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El beneficio ajustado por acción del ejercicio fiscal 2027 crece menos del 5%
-    frente al ejercicio fiscal 2026.
-  - La empresa revisa a la baja su guía de crecimiento del beneficio ajustado para
-    2027 y atribuye la revisión a menores aportes operativos de FPL o NEER.
-  horizon: medio
+  - El crecimiento acumulado de clientes entre el 2026-09-30 y el 2027-12-31 es inferior
+    al 2,0%.
+  - NEE deja de divulgar una cifra comparable y los datos regulatorios disponibles
+    muestran crecimiento inferior al 2,0%.
+  horizon: corto
   id: H1-OPP-MB-NEE
   opportunity_id: OPP-MB-NEE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 2.0
     met: null
-    metric: Crecimiento del beneficio ajustado por acción de 2027 frente a 2026
-    prediction: El beneficio ajustado por acción del ejercicio fiscal 2027 será al
-      menos un 5% superior al del ejercicio fiscal 2026, según resultados anuales
-      publicados a más tardar el 2028-02-29.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: Crecimiento del número de clientes minoristas de FPL frente al 2026-09-30
+    prediction: Al 2027-12-31, el número de clientes minoristas de FPL será al menos
+      un 2,0% superior al del 2026-09-30, según cifras comparables divulgadas por
+      NEE.
+    unit: '%'
+  priority: important
   probability: 0.5
-  rationale: La tesis atribuye el crecimiento a inversiones en generación, almacenamiento,
-    transmisión y distribución. La evidencia disponible describe esas actividades,
-    pero no permite verificar por sí sola sus retornos; por ello, el crecimiento del
-    beneficio ajustado es una prueba observable de si la expansión se traduce en resultados.
-  review_trigger: Dejar de creerla si la guía corporativa para el ejercicio fiscal
-    2027 se reduce por debajo de un crecimiento del 5% del beneficio ajustado por
-    acción frente a 2026, o si el resultado anual de 2027 no alcanza ese umbral.
+  rationale: FPL opera la distribución eléctrica en un territorio en crecimiento.
+    Una expansión de clientes puede elevar la demanda y respaldar inversiones en infraestructura,
+    aunque el contexto disponible no aporta datos recientes de altas ni de crecimiento
+    de la base regulada.
+  review_trigger: Dejar de creerla si el informe anual de 2027 muestra crecimiento
+    de clientes inferior al 2,0% frente al 2026-09-30, o si FPL informa una contracción
+    de clientes en cualquier periodo semestral antes de esa fecha.
   secondary_hypotheses: []
-  statement: FPL y NEER mantendrán crecimiento operativo suficiente para que el beneficio
-    ajustado por acción de NEE aumente en el ejercicio fiscal 2027, aunque la expansión
-    requiera inversión elevada.
+  statement: FPL seguirá ampliando su base de clientes, aportando crecimiento operativo
+    regulado a NEE.
   status: ACTIVE
   ticker: NEE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre acumulado de los doce meses terminados el 2027-12-02
-      es cero o positivo.
+  - condition: El flujo de caja libre TTM al 2027-12-31 es igual o más negativo que
+      USD 14.409 millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda total reportada al 2027-12-02 aumenta menos del 5% respecto
-      de la deuda total reportada al 2026-12-02.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa reduce materialmente su plan de inversión y aun así mantiene
-      flujo de caja libre positivo, contradiciendo el mecanismo de financiación propuesto.
+  - condition: La mejora frente al dato de referencia se explica principalmente por
+      ventas extraordinarias de activos y no por flujo de caja operativo recurrente
+      o menor inversión de capital.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre acumulado de los doce meses terminados el 2027-12-02 es
-    cero o positivo.
-  - La deuda total reportada al 2027-12-02 aumenta menos del 5% respecto de la deuda
-    total reportada al 2026-12-02.
-  - La empresa reduce materialmente su plan de inversión y aun así mantiene flujo
-    de caja libre positivo, contradiciendo el mecanismo de financiación propuesto.
-  horizon: medio
+  - El flujo de caja libre TTM al 2027-12-31 es igual o más negativo que USD 14.409
+    millones.
+  - La mejora frente al dato de referencia se explica principalmente por ventas extraordinarias
+    de activos y no por flujo de caja operativo recurrente o menor inversión de capital.
+  horizon: corto
   id: H2-OPP-MB-NEE
   opportunity_id: OPP-MB-NEE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: -14409.0
     met: null
-    metric: Cambio de deuda total frente al 2026-12-02
-    prediction: En el periodo de doce meses terminado el 2027-12-02, el flujo de caja
-      libre acumulado será negativo y la deuda total reportada será al menos un 5%
-      mayor que al 2026-12-02.
-    unit: porcentaje mínimo; junto con flujo de caja libre TTM negativo
+    metric: Flujo de caja libre TTM
+    prediction: El flujo de caja libre TTM, definido como flujo de caja operativo
+      menos inversión de capital, será menos negativo que USD 14.409 millones al 2027-12-31;
+      esto equivale a una mejora de al menos el 20% respecto del déficit de USD 18.011
+      millones al 2026-09-30.
+    unit: USD millones
   priority: critical
   probability: 0.5
-  rationale: El contexto indica que el flujo de caja libre TTM fue negativo y que
-    la deuda reportada aumentó frente al ejercicio fiscal 2025. Si las inversiones
-    continúan superando el efectivo generado por las operaciones, NEE tendrá que cubrir
-    parte de la diferencia con deuda, capital u otras fuentes de financiación.
-  review_trigger: Dejar de creerla si un informe trimestral muestra flujo de caja
-    libre TTM positivo y deuda total estable o decreciente frente al 2026-12-02; confirmar
-    la evaluación con los estados financieros del periodo terminado el 2027-12-02.
+  rationale: El flujo de caja libre TTM informado fue negativo en USD 18.011 millones
+    al 2026-09-30. Una mejora de la conversión de inversión en efectivo aliviaría
+    la presión financiera; sin embargo, el contexto no permite confirmar retornos
+    incrementales sobre el capital ni anticipar el ritmo de inversión.
+  review_trigger: Dejar de creerla si, en cualquier informe trimestral publicado hasta
+    el 2027-12-31, el flujo de caja libre TTM vuelve a deteriorarse hasta USD 18.011
+    millones negativos o más, salvo que NEE identifique una causa claramente temporal
+    y cuantificada.
   secondary_hypotheses:
   - H1-OPP-MB-NEE
-  statement: La expansión seguirá financiándose con flujo de caja libre negativo y
-    un aumento de deuda, lo que limitará la flexibilidad financiera de NEE durante
-    los próximos doce meses.
+  statement: NEE reducirá el consumo neto de efectivo asociado a su inversión, aunque
+    el flujo de caja libre podría seguir siendo negativo.
   status: ACTIVE
   ticker: NEE
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de NEE iguala o supera el rendimiento total del
-      S&P 500 Utilities entre las fechas de comparación.
+  - condition: El aumento de capacidad operativa acumulada en el periodo es inferior
+      a 3.000 MW.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: NEE supera al índice por más de 5 puntos porcentuales durante el periodo,
-      aun cuando el flujo de caja libre siga siendo negativo y la deuda aumente.
+  - condition: NEE divulga únicamente capacidad contratada, en construcción o anunciada,
+      sin demostrar que la capacidad correspondiente haya entrado en operación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de NEE iguala o supera el rendimiento total del S&P 500 Utilities
-    entre las fechas de comparación.
-  - NEE supera al índice por más de 5 puntos porcentuales durante el periodo, aun
-    cuando el flujo de caja libre siga siendo negativo y la deuda aumente.
+  - El aumento de capacidad operativa acumulada en el periodo es inferior a 3.000
+    MW.
+  - NEE divulga únicamente capacidad contratada, en construcción o anunciada, sin
+    demostrar que la capacidad correspondiente haya entrado en operación.
   horizon: medio
   id: H3-OPP-MB-NEE
   opportunity_id: OPP-MB-NEE
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 3000.0
     met: null
-    metric: Rendimiento total inferior al S&P 500 Utilities
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-02, el rendimiento
-      total de NEE, incluidos dividendos, será al menos 5 puntos porcentuales inferior
-      al del índice S&P 500 Utilities en el mismo periodo.
-    unit: puntos porcentuales
+    metric: Incremento neto de capacidad operativa de generación renovable y almacenamiento
+      de NEER
+    prediction: La capacidad operativa acumulada de generación renovable y almacenamiento
+      de NEER aumentará al menos 3.000 MW entre el 2026-09-30 y el 2028-12-31, de
+      acuerdo con cifras divulgadas por NEE y ajustadas para evitar doble conteo de
+      proyectos.
+    unit: MW
   priority: important
   probability: 0.5
-  rationale: Si la expansión no demuestra retornos verificables y requiere financiación
-    externa persistente, los inversores podrían exigir una prima de riesgo mayor.
-    La deuda creciente y la necesidad de refinanciar o captar capital pueden limitar
-    la valoración incluso si el negocio mantiene crecimiento operativo.
-  review_trigger: Dejar de creerla si, al 2027-06-02, NEE supera al S&P 500 Utilities
-    por al menos 5 puntos porcentuales en rendimiento total acumulado desde el 2026-12-02
-    y la empresa mantiene sin deterioro su guía financiera; evaluar definitivamente
-    el 2027-12-02.
+  rationale: La tesis de NEE depende de que la reinversión en generación y almacenamiento
+    se traduzca en activos productivos y crecimiento rentable. El contexto disponible
+    no cuantifica la cartera de proyectos, las puestas en servicio ni sus retornos,
+    por lo que el avance debe comprobarse con capacidad instalada divulgada.
+  review_trigger: Dejar de creerla si al 2028-06-30 NEE informa menos de 1.500 MW
+    de aumento neto de capacidad operativa frente al 2026-09-30, o si cancela o retrasa
+    proyectos de forma que impida alcanzar 3.000 MW al cierre de 2028.
   secondary_hypotheses:
   - H2-OPP-MB-NEE
-  statement: El mercado penalizará la combinación de flujo de caja libre negativo
-    y aumento de deuda, y NEE tendrá un rendimiento inferior al de un índice amplio
-    de utilities estadounidenses durante los próximos doce meses.
+  statement: El crecimiento de las actividades de generación y almacenamiento de NEER
+    será acompañado por una expansión verificable de la capacidad operativa, no solo
+    por anuncios de proyectos.
+  status: ACTIVE
+  ticker: NEE
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La prima del múltiplo precio-beneficio proyectado de NEE frente a la
+      mediana comparable se reduce menos de 3 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La prima aumenta durante el periodo y no existe una mejora material
+      y sostenida del flujo de caja libre que justifique la expansión relativa.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La prima del múltiplo precio-beneficio proyectado de NEE frente a la mediana comparable
+    se reduce menos de 3 puntos porcentuales.
+  - La prima aumenta durante el periodo y no existe una mejora material y sostenida
+    del flujo de caja libre que justifique la expansión relativa.
+  horizon: medio
+  id: H4-OPP-MB-NEE
+  opportunity_id: OPP-MB-NEE
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 3.0
+    met: null
+    metric: Reducción de la prima del múltiplo precio-beneficio proyectado frente
+      a la mediana de utilities comparables
+    prediction: Entre el 2026-12-31 y el 2028-12-31, la prima del múltiplo precio-beneficio
+      proyectado de NEE frente a la mediana de un grupo comparable de utilities reguladas
+      se reducirá al menos 3 puntos porcentuales, usando la misma fuente y estimaciones
+      para ambas fechas.
+    unit: puntos porcentuales
+  priority: informational
+  probability: 0.5
+  rationale: El flujo de caja libre TTM negativo y la deuda neta implícita elevada
+    pueden limitar el efectivo disponible y aumentar la sensibilidad de la valoración
+    a la financiación y a la ejecución de inversiones. La evidencia entregada no incluye
+    una valoración actual ni una medida comparable, por lo que la hipótesis se define
+    sobre una prima de múltiplos verificable al inicio y al final del periodo.
+  review_trigger: Dejar de creerla si al 2027-12-31 la prima frente a la mediana comparable
+    ha aumentado al menos 3 puntos porcentuales respecto del 2026-12-31 y el flujo
+    de caja libre TTM sigue siendo igual o más negativo que USD 18.011 millones.
+  secondary_hypotheses:
+  - H2-OPP-MB-NEE
+  statement: La valoración relativa de NEE se comprimirá frente a la de las utilities
+    si la conversión de inversión en efectivo no mejora con suficiente rapidez.
   status: ACTIVE
   ticker: NEE
   version: 1
