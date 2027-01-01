@@ -1,120 +1,143 @@
 ## 1. Visión General de la Compañía
 
-YPF Sociedad Anónima es una compañía energética integrada con actividades de exploración y producción de hidrocarburos, procesamiento y transporte, refinación y comercialización. El material de investigación describe una presencia en upstream, midstream, downstream, LNG, gas integrado y nuevas energías. Su actividad está vinculada principalmente al sector energético argentino, aunque el paquete no detalla la distribución geográfica de sus ingresos ni de sus activos.
+YPF Sociedad Anónima es una compañía energética integrada, con operaciones principalmente en Argentina y otras actividades en Sudamérica. Participa en exploración y desarrollo de yacimientos, producción de petróleo y gas, transporte de hidrocarburos, procesamiento y refinación, y comercialización. Los materiales de investigación también describen actividades relacionadas con LNG, gas integrado y nuevas energías, sin aportar desglose por segmento.
 
-La cadena de valor abarca la exploración y desarrollo de yacimientos, la extracción de petróleo y gas, el procesamiento y transporte, y la producción y venta de combustibles y otros productos refinados. Entre sus productos se identifican petróleo crudo, gas natural y combustibles refinados. Sus clientes incluyen consumidores, estaciones de servicio, industrias y empresas de transporte.
+Sus productos incluyen petróleo crudo, gas natural, combustibles refinados y nafta. Entre sus clientes se encuentran consumidores y empresas que compran combustibles, así como industrias y generadores eléctricos que utilizan gas, derivados y electricidad.
 
-**Clasificación de la evidencia:** el modelo integrado y las actividades descritas proceden del resumen de negocio de AOIF. Los datos financieros y de mercado mencionados más adelante son observaciones de proveedores citados en DDD; no se proporcionaron estados financieros primarios ni documentación metodológica completa.
+La compañía opera en una industria intensiva en capital, cíclica y expuesta a precios internacionales, costos, tipo de cambio y regulación. Por su exposición y perfil integrado, puede compararse con compañías del sector como [[PBR]], [[SHEL]], [[BP]], [[CVX]] y [[COP]]. Esa comparación es sectorial y no implica equivalencia de activos, escala o valoración.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Los ingresos dependen de la producción y venta de petróleo y gas, del procesamiento, transporte y refinación, y de la comercialización de combustibles. La integración vertical puede aportar escala, infraestructura y exposición a varios eslabones de la cadena, pero también vincula el desempeño a precios de hidrocarburos y productos refinados, costos operativos, inversión de capital y condiciones regulatorias.
+### Drivers de ingresos
 
-AOIF caracteriza la posición competitiva como de liderazgo en su mercado y el moat como **estrecho**. La integración, la escala y los activos e infraestructura pueden constituir ventajas, aunque el material no aporta datos comparativos suficientes para medirlas frente a competidores. La industria se describe como cíclica e intensiva en capital, con resultados sensibles a precios, costos y disponibilidad de infraestructura.
+Los principales impulsores identificados son:
 
-Como referencias sectoriales —no como comparables de valoración ya validados— se pueden considerar [[PBR]], [[BP]], [[CVX]], [[SHEL]], [[COP]] y [[EQNR]]. La exposición a servicios y equipos petroleros también conecta el análisis con [[BKR]], [[HAL]] y [[SLB]]. El paquete no establece comparabilidad directa entre estas compañías y YPF.
+- Producción y venta de petróleo crudo y gas natural.
+- Refinación y comercialización de combustibles, incluida la nafta.
+- Transporte y procesamiento de hidrocarburos.
+- Actividades de gas integrado y LNG mencionadas en el resumen financiero, sin información suficiente para cuantificar su aporte.
+- Precios de hidrocarburos, volúmenes producidos, costos, inversión y condiciones regulatorias.
+
+No se proporcionan datos comparables de producción, reservas, ventas o rentabilidad por segmento que permitan atribuir el crecimiento a un driver específico.
+
+### Moat y competencia
+
+La evaluación AOIF califica la amplitud del moat como **estrecha** y la posición competitiva como **líder**. Los posibles atributos diferenciales identificados son la escala, la integración vertical, los activos e infraestructura, la experiencia operativa y el acceso a recursos hidrocarburíferos. La evidencia disponible no cuantifica cuánto contribuye cada atributo a costos, retornos o participación de mercado.
+
+La industria es cíclica e intensiva en capital. La posición de YPF está condicionada por precios de materias primas, costos de inversión y operación, disponibilidad de financiamiento y regulación. Entre las compañías del sector relevantes para contextualizar estos riesgos se encuentran [[E]], [[EQNR]], [[OXY]], [[PSX]] y [[SHEL]].
 
 ## 3. Perfil Financiero
 
-Las métricas recibidas tienen limitaciones importantes: AOIF no especifica período, moneda ni metodología para varios indicadores, y DDD señala que algunas comparaciones de FCF y deuda pueden depender de la homogeneidad de unidades y definiciones. Deben tratarse como datos reportados o suministrados, no como cifras verificadas de forma independiente.
+Las métricas siguientes proceden de los materiales de investigación. Varias carecen de fecha, unidad monetaria o base comparable; no deben interpretarse como series homogéneas ni combinarse sin validación.
 
-| Métrica | Dato reportado | Período / referencia | Fuente y limitación |
+| Métrica | Valor reportado | Fecha o período | Observaciones |
 |---|---:|---|---|
-| Crecimiento de ingresos | 52,51% | No especificado | AOIF; no se indican período, moneda ni método |
-| Margen operativo | 22,39% | No especificado | AOIF; definición y período no especificados |
-| ROIC | 11,1% | No especificado | AOIF; faltan período y metodología |
-| Crecimiento de FCF | -80,37% | Cierre indicado: 2025-12-31 | DDD; dato del proveedor, sin definición detallada ni inputs verificables |
-| Margen bruto y FCF | Se describe una mejora reciente | TTM al 2026-09-30 | StockAnalysis; la sostenibilidad y las causas no están establecidas |
-| Net cash | -11.136.224 | 2026-09-30 | StockAnalysis; unidades y comparabilidad requieren validación |
-| Cobertura de intereses | 0 | 2026-09-30 | StockAnalysis; el paquete no aclara cálculo ni contexto |
-| Current ratio | 1,24 | 2026-09-30 | StockAnalysis; no activa el umbral de alerta configurado en 0,5 |
-| Revenue CAGR a 3 años | No disponible | Cierre indicado: 2025-12-31 | DDD descartó el cálculo por falta de referencias explícitas a inputs |
-| Acciones diluidas interanuales | No calculable | No disponible | Falta una serie comparable por período |
+| Crecimiento de ingresos | 52,51% | No especificado | AOIF; sin período ni base de comparación indicados. |
+| Margen operativo | 22,39% | No especificado | AOIF; faltan fecha y definición comparable. |
+| ROIC | 11,1% | No especificado | AOIF; faltan fecha y método de cálculo. |
+| Margen bruto TTM | 38,74% | 30-09-2026 | Reportado por DDD; unidad/base contable no especificada. |
+| Margen bruto FY | 27,78% | FY 2025 | Reportado por DDD; comparar con TTM con cautela. |
+| Crecimiento de FCF | −80,37% | FY 2025 frente a FY 2024 | Variación reportada; importes sin unidad monetaria especificada. |
+| FCF TTM | No indicado | 30-09-2026 | Se señala como dato que debe contrastarse con períodos posteriores y capex comparable. |
+| Net cash | −11.136.224 | 30-09-2026 | Serie reportada; unidad no especificada. El signo indica posición negativa según la fuente, pero requiere confirmar definición y unidad. |
+| Current ratio | 1,24 | 30-09-2026 | No cae por debajo del umbral de 0,5 utilizado en el análisis. |
+| PER | 7,67 | Fecha no especificada | AOIF; precio y período de referencia no informados. |
+| EV/EBITDA | 3,05 | Fecha no especificada | AOIF; base de cálculo no informada. |
+| FCF yield | 0% | Fecha no especificada | AOIF; método y denominador no informados. |
 
-AOIF también suministra PER de 6,84, EV/EBITDA de 2,88 y FCF yield de 0. Estas métricas no pueden interpretarse de forma robusta sin fecha, precio de referencia, moneda, definiciones y conciliación con los estados financieros.
+DDD indica que el ingreso neto alternó entre ganancias y pérdidas durante FY 2022–FY 2025 y que el FCF también fue variable. No se incluyen en el paquete los importes de cada año ni sus unidades. El cálculo de CAGR de ingresos a tres años no estuvo disponible por falta de referencias explícitas a sus inputs.
 
-La evolución del margen bruto y del FCF descrita para el TTM puede ser una señal de mejora reportada, pero no demuestra una mejora estructural. DDD plantea verificar resultados en períodos homogéneos y establecer cuánto de la evolución proviene de precios, volúmenes, costos, capital de trabajo o inversión.
+La evaluación de conversión de ganancias a FCF es **no concluyente**: no hay cifras, período y capex comparable suficientes para juzgarla. Tampoco hay historial comparable de acciones diluidas o en circulación para evaluar dilución.
+
+**Fuentes y límites:** DDD atribuye datos financieros a Stock Analysis, estados financieros, para FY 2022–FY 2025 y el período terminado el 30-09-2026. La referencia disponible para estadísticas es [Stock Analysis — YPF statistics](https://stockanalysis.com/stocks/YPF/statistics/). AOIF no identifica la fecha, el precio de referencia ni los inputs de varias métricas.
 
 ## 4. Management y Gobierno Corporativo
 
-La información disponible no permite una evaluación completa del equipo directivo ni del gobierno corporativo. AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas valoraciones no vienen acompañadas de datos detallados sobre remuneración, participación accionaria, historial de proyectos o retorno sobre el capital invertido.
+La evaluación AOIF califica la calidad del management como **regular**, la asignación de capital como **neutral** y el alineamiento de insiders como **débil**. Estas son valoraciones del análisis suministrado; no se aportan datos que permitan verificar sus criterios o cuantificar el alineamiento.
 
-No se proporcionan la composición del board, independencia de sus miembros, estructura de comités, tenencia accionaria de insiders ni historial cuantificado de decisiones de capital. Por tanto, no es posible confirmar la calidad de supervisión ni inferir el grado de alineación económica de la dirección con los accionistas.
+No hay información en los materiales sobre nombres y trayectoria de ejecutivos, composición del board, independencia de directores, remuneración, tenencia accionaria de insiders o cambios recientes de gobierno corporativo. Por lo tanto, no es posible emitir una evaluación más detallada de liderazgo e incentivos.
 
 ## 5. Tesis de Inversión
 
-**Tesis a investigar:** determinar si la mejora reportada en ingresos, margen bruto y flujo de caja libre puede sostenerse mediante desempeño operativo y una asignación de capital disciplinada, o si refleja factores transitorios. La evidencia actual no basta para establecer que la mejora sea estructural.
+La tesis a investigar es si la mejora reciente de márgenes e ingresos y el FCF TTM reportado pueden sostenerse y convertirse en una mejora durable de la generación de caja.
 
-Elementos que podrían respaldar el caso alcista:
+**Elementos que podrían respaldar el caso alcista:**
 
-- **Integración y escala:** la presencia en varios eslabones de la cadena puede ofrecer flexibilidad operativa y exposición diversificada dentro del sector energético. AOIF describe la posición competitiva como líder, aunque no aporta comparaciones que permitan cuantificar esa ventaja.
-- **Señales financieras recientes:** StockAnalysis reporta una mejora de margen bruto y FCF para el TTM al 2026-09-30. Una persistencia en períodos comparables fortalecería la hipótesis de recuperación operativa.
-- **Exposición a hidrocarburos y refinación:** un desempeño favorable en precios, volúmenes, disponibilidad y márgenes de productos podría beneficiar los resultados, aunque el material no cuantifica la sensibilidad.
+- YPF combina actividades de exploración y producción con transporte, procesamiento, refinación y comercialización. Esa integración podría ofrecer flexibilidad operativa, aunque el paquete no cuantifica sus beneficios.
+- La evaluación AOIF identifica escala, infraestructura, experiencia operativa y acceso a recursos como posibles ventajas, y califica a YPF como líder competitivo, aunque con moat estrecho.
+- El margen bruto TTM reportado fue de 38,74% al 30-09-2026, frente a 27,78% en FY 2025. Si esa mejora se confirma en períodos posteriores comparables y no obedece a diferencias de base, podría señalar un avance operativo.
+- DDD reporta un precio de USD 47,00 al 30-10-2026 y un consenso de precio objetivo de USD 61,09 al 31-12-2026. Son referencias de mercado observadas, no estimaciones de valor intrínseco.
+- El escenario alcista suministrado utiliza USD 84 como objetivo a 31-12-2027, anclado en el extremo alto del consenso reportado. Para justificarlo, tendría que persistir la mejora operativa y confirmarse la conversión a caja.
 
-El caso alcista sigue siendo condicional. El paquete no incluye una valoración intrínseca verificable ni separa las contribuciones de precio, volumen, costos y capital de trabajo. Tampoco demuestra que la mejora financiera sea sostenible.
+**Calificación de investigación:** DDD clasifica la oportunidad como **“Investigación requerida”**, con score general de 60. La valoración AOIF señala que el valor intrínseco no puede estimarse de forma fiable con la información disponible y que el margen de seguridad es insuficiente.
 
 ## 6. Riesgos y Contra-Tesis
 
-La contra-tesis principal es que la mejora reciente de margen bruto y FCF sea transitoria, mientras que las necesidades de inversión, la deuda y la volatilidad del sector limiten el flujo disponible para los accionistas.
+- **Volatilidad financiera:** el ingreso neto alternó entre ganancias y pérdidas en FY 2022–FY 2025 y el FCF fue variable, según DDD. La caída de FCF reportada para FY 2025 fue de 80,37% frente a FY 2024.
+- **Apalancamiento:** la serie de net cash reportó −11.136.224 al 30-09-2026. La unidad y la definición de la serie no están especificadas, por lo que la magnitud debe verificarse antes de extraer conclusiones.
+- **Riesgo regulatorio:** AOIF asigna impacto y probabilidad altos a cambios regulatorios, controles de precios, restricciones de exportación o modificaciones de las reglas sectoriales.
+- **Riesgo macroeconómico:** AOIF asigna impacto y probabilidad altos a volatilidad macroeconómica, inflación, devaluación, restricciones cambiarias y acceso limitado a financiamiento.
+- **Ciclicidad y capital requerido:** precios internacionales, costos y necesidades de inversión pueden afectar márgenes y caja. No se dispone de una serie de capex comparable.
+- **Riesgo de que la mejora no sea sostenible:** el margen TTM podría no mantenerse; además, el FCF TTM podría deteriorarse o no confirmarse en datos posteriores.
+- **Riesgo de valoración:** el rango de analistas y los múltiplos suministrados no constituyen una valoración intrínseca. En particular, PER, EV/EBITDA y FCF yield carecen de fecha o inputs comparables.
+- **Dilución no evaluada:** falta historia comparable de acciones diluidas o en circulación.
 
-| Riesgo | Evidencia disponible | Implicación |
-|---|---|---|
-| Precios y ciclo de hidrocarburos | AOIF identifica sensibilidad a petróleo, gas y productos refinados | Puede afectar ingresos y márgenes |
-| Riesgo regulatorio y gubernamental | AOIF destaca posibles cambios regulatorios, controles de precios y restricciones de comercio | Puede alterar precios realizados, costos y acceso a mercados |
-| Deuda y servicio de deuda | StockAnalysis reporta net cash de -11.136.224 y cobertura de intereses de 0 al 2026-09-30 | Requiere validar unidades, definiciones y capacidad de servicio |
-| Volatilidad y drawdown | Yahoo Finance reporta volatilidad a 90 días de 33,8976% y drawdown de 18,4169% para el período 2025-10-31 a 2026-10-30 | Riesgo de mercado elevado; no equivale por sí solo a riesgo fundamental |
-| Intensidad de capital | AOIF describe una industria intensiva en capital; no hay series comparables de capex y FCF | La reinversión puede limitar el flujo distribuible |
-| Calidad de la mejora financiera | DDD no puede determinar qué explica la evolución de ingresos, margen y FCF | La mejora podría no ser estructural |
-| Dilución | No hay serie comparable de acciones diluidas | No se puede evaluar la evolución del valor por acción |
+**Caso bajista:** el precio podría no reflejar una mejora operativa sostenible. La mejora de margen podría revertirse, mientras que la generación de caja continuaría débil frente a la inversión necesaria. El FCF anual reportado para FY 2025 fue mucho menor que en FY 2024, y aún no hay evidencia suficiente en el paquete para confirmar una recuperación duradera.
 
-**Falsadores definidos en DDD:**
+**Triggers de falsación de la tesis alcista:**
 
-1. La mejora del margen bruto y del FCF del TTM no persiste en períodos financieros comparables.
-2. La validación de unidades homogéneas altera materialmente las comparaciones de FCF, deuda o EBITDA.
-
-También debilitaría la tesis que la mejora financiera dependa principalmente de condiciones de mercado favorables y no de cambios operativos sostenibles. El paquete no permite confirmar ni descartar esa posibilidad.
+1. El margen bruto TTM no se mantiene en períodos posteriores comparables.
+2. El FCF TTM no se confirma en datos posteriores o se deteriora significativamente.
+3. Al normalizar por unidad monetaria, período, capex y base contable, la mejora financiera resulta menor o no comparable con la reportada.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha o período | Catalizador / observación | Impacto potencial | Evidencia |
-|---|---|---|---|
-| A partir del 2026-09-30; fecha de publicación no indicada | Nuevos resultados en períodos homogéneos para contrastar la mejora del margen bruto y del FCF del TTM | Alto para la tesis: confirmaría o debilitaría la sostenibilidad de la mejora | [StockAnalysis: financieros](https://stockanalysis.com/stocks/ypf/financials/) |
-| 2026-12-02 | Actualización de expectativas de analistas; rango de objetivos disponible de USD 47 a USD 78 | Puede cambiar las referencias de mercado, pero no sustituye una valoración propia ni revela por sí mismo los supuestos | [StockAnalysis: previsiones](https://stockanalysis.com/stocks/ypf/forecast/) |
-| 2027-12-02 | Horizonte de los escenarios de DDD | Fecha de referencia para revisar los escenarios, no evento corporativo anunciado | Escenarios bear/bull de DDD |
+| Fecha / período | Catalizador o hito de seguimiento | Impacto potencial |
+|---|---|---|
+| Períodos posteriores al 30-09-2026 | Confirmación de si el margen bruto TTM de 38,74% se mantiene en datos comparables. | Alto para la tesis: permitiría evaluar si la mejora operativa es persistente. |
+| Períodos posteriores al 30-09-2026 | Contrastar el FCF TTM con estados financieros posteriores y con inversión de capital comparable. | Alto para la tesis: puede validar o refutar la conversión de la mejora operativa en caja. |
+| 31-12-2026 | Fecha de referencia del consenso de precio objetivo reportado: USD 61,09. | Referencia de mercado; no es catalizador operativo ni valoración intrínseca. |
+| 31-12-2027 | Horizonte de los escenarios suministrados: USD 47 en el caso bajista y USD 84 en el alcista. | Anclas de escenarios observadas; la realización de estos resultados depende de supuestos que deben validarse. |
 
-El material no identifica fechas de resultados, anuncios de proyectos ni eventos corporativos concretos. Las fechas anteriores deben interpretarse como referencias de investigación, no como calendario confirmado de acontecimientos.
+El paquete no identifica fechas de publicación de resultados, proyectos concretos, decisiones regulatorias específicas ni hitos de producción. Las fechas de la tabla son fechas de corte o de escenario, no calendarios confirmados de eventos corporativos.
 
 ## 8. Marco de Valoración
 
-El valor intrínseco **no es determinable** con la información disponible. AOIF presenta PER de 6,84, EV/EBITDA de 2,88 y FCF yield de 0, pero no especifica fecha, moneda, metodología ni datos subyacentes. No se debe inferir que estos múltiplos representen una oportunidad sin validar sus inputs.
+Con la información disponible no es posible establecer un valor intrínseco fiable. La evaluación AOIF informa PER de 7,67 y EV/EBITDA de 3,05, pero no proporciona fecha, precio de referencia, período financiero ni definición de los inputs. También informa FCF yield de 0%, sin método de cálculo identificable. Estos múltiplos no bastan para concluir que YPF está barata o cara.
 
-Para una compañía integrada e intensiva en capital, un marco de valoración adecuado debería combinar:
+### Metodología apropiada para la siguiente fase
 
-1. **Flujo de caja descontado:** estimar flujos por segmento o actividad, con supuestos explícitos de precios realizados, volúmenes, costos, impuestos, capital de trabajo y capex.
-2. **Valoración por segmentos:** separar, cuando los datos lo permitan, upstream, transporte, refinación y comercialización, evitando asignar múltiplos uniformes a negocios con perfiles diferentes.
-3. **Comparables sectoriales:** contrastar múltiplos con compañías como [[PBR]], [[CVX]], [[SHEL]] y [[BP]], solo después de normalizar moneda, fecha, ciclo y definiciones contables.
-4. **Análisis de balance y valor por acción:** conciliar deuda neta, obligaciones, acciones diluidas y necesidades de reinversión antes de traducir el valor del negocio en valor accionarial.
+- **Valoración por flujo de caja:** construir escenarios de FCF con producción, precios realizados, costos, impuestos, inversión y capital de trabajo explícitos. La conversión de ganancias a FCF y el capex comparable son actualmente vacíos de evidencia.
+- **Valoración por segmentos:** analizar por separado las actividades de exploración y producción, transporte y procesamiento, refinación y comercialización, y gas/LNG, si se consigue información segmentada comparable.
+- **Múltiplos comparables:** contrastar múltiplos con compañías del sector como [[PBR]], [[E]], [[SHEL]] y [[CVX]], normalizando ciclo, mezcla de negocios, deuda, moneda y período. No se aportan datos suficientes para realizar esa comparación ahora.
+- **Escenarios:** tratar los objetivos de USD 47 y USD 84 con horizonte al 31-12-2027 como anclas de escenario suministradas, no como resultados de una valoración independiente. DDD reporta además un consenso de USD 61,09 al 31-12-2026 y una cotización observada de USD 47,00 al 30-10-2026.
 
-**Anclas de escenario disponibles:** DDD informa una cotización de USD 47,00 al 2026-10-30 y un rango de objetivos de analistas de USD 47 a USD 78 al 2026-12-02. Sus escenarios asignan USD 47 al caso bajo —igual a la cotización observada— y USD 78 al caso alto, anclado al extremo superior del rango de analistas. Son referencias de mercado, no valores intrínsecos ni objetivos propios validados.
+### Sensibilidades prioritarias
 
-La conclusión de DDD es que no se valida un error de valoración: faltan una valoración intrínseca y los supuestos publicados del consenso. La sensibilidad debería centrarse en precios y volúmenes de hidrocarburos, márgenes de refinación, costos, capex, deuda y sostenibilidad del FCF.
+1. Persistencia de márgenes y precios realizados.
+2. Volúmenes y producción por segmento.
+3. Inversión de capital necesaria para sostener o expandir producción.
+4. Costos, tipo de cambio, inflación y restricciones cambiarias.
+5. Regulación de precios y exportaciones.
+6. Deuda neta y su medición en una unidad monetaria confirmada.
+7. Descuento aplicado al riesgo macroeconómico, regulatorio y de financiamiento.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-- ¿Qué explica la evolución de ingresos, margen bruto y FCF, y qué proporción es sostenible?
-- ¿Se mantiene la mejora del margen bruto y del FCF en períodos financieros comparables posteriores al 2026-09-30?
-- ¿Qué definiciones, moneda y unidades utiliza cada proveedor para ingresos, FCF, deuda neta, EBITDA y cobertura de intereses?
-- ¿Cuáles son los retornos sobre el capital por segmento y cómo se comparan con las necesidades de reinversión?
-- ¿Qué parte del FCF queda disponible después de capex, capital de trabajo, intereses y otras obligaciones?
-- ¿Cuál es la trayectoria comparable de acciones diluidas y existe dilución material?
-- ¿Cuál es la composición de la deuda, su calendario de vencimientos y la sensibilidad del servicio a tasas y moneda?
-- ¿Qué políticas de regulación, precios y comercio afectan actualmente las operaciones, y cómo se trasladan a los precios realizados?
-- ¿Qué historial de ejecución y retorno tienen los principales proyectos y decisiones de asignación de capital?
-- ¿Cuáles son la participación accionaria de insiders, los incentivos del management y la composición e independencia del board?
-- ¿Cuáles son los supuestos detrás de los objetivos de analistas de USD 47 a USD 78 y qué fecha y metodología usan?
-- ¿Son comparables los múltiplos de AOIF con datos financieros validados y con empresas como [[PBR]], [[BP]] y [[CVX]]?
+1. ¿Qué producción, reservas, inversión y retornos por segmento sustentan el crecimiento?
+2. ¿Cuál es la unidad monetaria, la definición y la base contable comparable de las series financieras reportadas?
+3. ¿Qué componentes explican la diferencia entre el margen bruto TTM al 30-09-2026 y el margen de FY 2025?
+4. ¿El FCF TTM al 30-09-2026 está calculado con una definición consistente y qué nivel de capex lo respalda?
+5. ¿Qué explica la caída de FCF reportada para FY 2025 frente a FY 2024?
+6. ¿Cuál es la deuda bruta, la caja disponible y la deuda neta en una unidad confirmada, y cómo vencen sus obligaciones?
+7. ¿Qué proporción de ingresos, EBITDA y caja corresponde a cada segmento, cliente y mercado geográfico?
+8. ¿Qué métricas y período sustentan el crecimiento de ingresos de 52,51%, el margen operativo de 22,39% y el ROIC de 11,1% informados por AOIF?
+9. ¿Qué datos sustentan la evaluación de moat estrecho, posición competitiva de liderazgo y alineamiento débil de insiders?
+10. ¿Cuáles son los incentivos ejecutivos, la composición del board y la tenencia accionaria de insiders?
+11. ¿Qué supuestos y datos de mercado respaldan el PER, EV/EBITDA y FCF yield reportados por AOIF?
+12. ¿Cómo se comparan los objetivos de analistas con estimaciones independientes de valor intrínseco?
 
-**Estado de investigación:** pendiente de validar datos financieros, sostenibilidad del FCF, estructura de capital y valoración. La decisión de inversión permanece abierta; el paquete no establece una recomendación final.
+**Agenda de seguimiento:** normalizar moneda, unidades y períodos; obtener series financieras y de producción comparables; contrastar FCF con capex; desglosar resultados por segmento; y reevaluar márgenes, apalancamiento y valoración con evidencia verificable posterior.
 
 ---
 

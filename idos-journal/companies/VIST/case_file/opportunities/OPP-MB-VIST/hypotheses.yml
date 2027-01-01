@@ -1,24 +1,22 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción media diaria de 2027 resulta inferior a la de 2026.
+  - condition: La producción promedio de 2027 crece menos de 15% frente a 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El crecimiento interanual de la producción media diaria de 2027 es
-      menor a 10%.
+  - condition: La producción de 2027 queda por debajo de la de 2026.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía deja de publicar datos comparables que permitan calcular
-      la métrica.
+  - condition: La empresa no publica datos comparables que permitan verificar la variación.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La producción media diaria de 2027 resulta inferior a la de 2026.
-  - El crecimiento interanual de la producción media diaria de 2027 es menor a 10%.
-  - La compañía deja de publicar datos comparables que permitan calcular la métrica.
+  - La producción promedio de 2027 crece menos de 15% frente a 2026.
+  - La producción de 2027 queda por debajo de la de 2026.
+  - La empresa no publica datos comparables que permitan verificar la variación.
   horizon: medio
   id: H1-OPP-MB-VIST
   opportunity_id: OPP-MB-VIST
@@ -26,160 +24,157 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 10.0
+    expected: 15.0
     met: null
-    metric: Variación de la producción media diaria de 2027 frente a 2026
-    prediction: La producción media diaria de 2027 será al menos 10% superior a la
-      media diaria de 2026, calculadas ambas con la misma definición de producción
-      que utilice la compañía.
-    unit: porcentaje mínimo
+    metric: Crecimiento de la producción promedio anual de hidrocarburos
+    prediction: La producción promedio de hidrocarburos de 2027 será al menos 15%
+      superior a la de 2026, medida en barriles equivalentes de petróleo por día y
+      con la misma metodología de consolidación.
+    unit: porcentaje interanual mínimo
   priority: important
   probability: 0.5
-  rationale: La tesis contempla crecimiento del negocio, pero la información disponible
-    no verifica el mecanismo operativo ni el ritmo de reinversión. Por eso, el crecimiento
-    de producción debe confirmarse en los reportes operativos y no inferirse solo
-    del crecimiento de ingresos.
-  review_trigger: Dejar de creerla si el reporte operativo del cuarto trimestre de
-    2027 muestra que la producción media de 2027 creció menos de 10% frente a 2026,
-    o si antes de esa fecha la compañía anuncia una reducción material de su plan
-    de desarrollo que haga inalcanzable el umbral.
+  rationale: El crecimiento de ingresos y el elevado margen bruto reportados son compatibles
+    con una expansión operativa, pero no bastan para probarla. La hipótesis es que
+    la inversión en los activos de Vaca Muerta se traducirá en mayor producción, siempre
+    que los informes operativos confirmen volúmenes crecientes.
+  review_trigger: Dejar de creerla si el informe operativo del cuarto trimestre de
+    2027 o el informe anual de producción, publicado a más tardar el 2028-03-31, muestra
+    crecimiento inferior a 15% o ausencia de datos comparables.
   secondary_hypotheses: []
-  statement: Vista aumentará su producción media diaria en 2027 frente a la media
-    diaria reportada para 2026, siempre que la actividad de desarrollo sostenga el
-    crecimiento sin una caída material de la producción de los pozos existentes.
+  statement: Vista aumentará la producción promedio anual de hidrocarburos en 2027
+    respecto de 2026, impulsada principalmente por el desarrollo de Vaca Muerta.
   status: ACTIVE
   ticker: VIST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El FCF acumulado de 2027 es cero o negativo.
+  - condition: El flujo de caja libre de FY2027 es igual o inferior a 0 millones de
+      dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF resulta positivo solo al excluir inversiones de capital recurrentes
-      o partidas operativas recurrentes.
+  - condition: La compañía excluye desembolsos recurrentes de inversión de capital
+      de su cálculo presentado como FCF y, al incluirlos, el resultado es igual o
+      inferior a 0.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica información suficiente para reconciliar flujo
-      operativo e inversiones de capital.
+  - condition: No se publica información suficiente para reconciliar flujo operativo
+      e inversión de capital.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El FCF acumulado de 2027 es cero o negativo.
-  - El FCF resulta positivo solo al excluir inversiones de capital recurrentes o partidas
-    operativas recurrentes.
-  - La compañía no publica información suficiente para reconciliar flujo operativo
-    e inversiones de capital.
+  - El flujo de caja libre de FY2027 es igual o inferior a 0 millones de dólares.
+  - La compañía excluye desembolsos recurrentes de inversión de capital de su cálculo
+    presentado como FCF y, al incluirlos, el resultado es igual o inferior a 0.
+  - No se publica información suficiente para reconciliar flujo operativo e inversión
+    de capital.
   horizon: medio
   id: H2-OPP-MB-VIST
   opportunity_id: OPP-MB-VIST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2028-04-30'
     expected: 0.0
     met: null
-    metric: FCF acumulado de 2027
-    prediction: El FCF acumulado de los cuatro trimestres de 2027 será mayor que cero
-      en dólares estadounidenses, usando una definición consistente de FCF —flujo
-      de caja operativo menos inversiones de capital— y sin excluir partidas recurrentes.
-    unit: USD, estrictamente mayor que cero
+    metric: Flujo de caja libre de FY2027
+    prediction: El flujo de caja libre de FY2027 será positivo, definido como flujo
+      de efectivo neto de actividades operativas menos compras de propiedades, planta
+      y equipo, y superará los 0 millones de dólares.
+    unit: millones de dólares, estrictamente superior a
   priority: critical
   probability: 0.5
-  rationale: El FCF anual fue negativo en FY2024 y FY2025, según el contexto disponible.
-    La tesis de crecimiento solo se fortalece si los ingresos y márgenes se traducen
-    en caja suficiente para cubrir inversiones, intereses e impuestos, sin depender
-    de nuevo endeudamiento para sostenerlas.
-  review_trigger: Dejar de creerla si el FCF acumulado de los últimos cuatro trimestres
-    vuelve a ser negativo en dos reportes trimestrales consecutivos de 2027, o si
-    el cierre de 2027 confirma FCF anual igual o inferior a cero.
+  rationale: La evidencia disponible combina ingresos TTM de 4.114,0 y margen bruto
+    TTM de 82,46% al 2026-09-30 con FCF negativo en FY2025. La hipótesis es que los
+    márgenes elevados y la generación de ingresos alcanzarán para cubrir inversión
+    de capital y otros desembolsos operativos en 2027.
+  review_trigger: Dejar de creerla si los estados financieros anuales de FY2027, publicados
+    a más tardar el 2028-04-30, muestran FCF no positivo bajo la definición indicada.
   secondary_hypotheses:
   - H1-OPP-MB-VIST
-  statement: Vista generará flujo de caja libre anual positivo en 2027, convirtiendo
-    el crecimiento operativo y los márgenes en efectivo después de inversiones.
+  statement: Vista convertirá el crecimiento operativo en flujo de caja libre positivo
+    en 2027, pese a las necesidades de inversión.
   status: ACTIVE
   ticker: VIST
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta sobre EBITDA ajustado supera 2,0x en cualquier
-      cierre trimestral de 2027.
+  - condition: La razón deuda neta/EBITDA ajustado de FY2027 es igual o superior a
+      2,0x.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La deuda neta aumenta durante 2027 mientras el EBITDA ajustado cae,
-      y la compañía no presenta una reducción verificable de apalancamiento antes
-      del cierre anual.
+  - condition: La deuda neta aumenta en 2027 y el EBITDA ajustado no crece lo suficiente
+      para mantener la razón por debajo de 2,0x.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Cambios de definición impiden comparar la razón entre trimestres.
+  - condition: La empresa no publica datos que permitan reconciliar deuda neta y EBITDA
+      ajustado.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta sobre EBITDA ajustado supera 2,0x en cualquier cierre trimestral
-    de 2027.
-  - La deuda neta aumenta durante 2027 mientras el EBITDA ajustado cae, y la compañía
-    no presenta una reducción verificable de apalancamiento antes del cierre anual.
-  - Cambios de definición impiden comparar la razón entre trimestres.
+  - La razón deuda neta/EBITDA ajustado de FY2027 es igual o superior a 2,0x.
+  - La deuda neta aumenta en 2027 y el EBITDA ajustado no crece lo suficiente para
+    mantener la razón por debajo de 2,0x.
+  - La empresa no publica datos que permitan reconciliar deuda neta y EBITDA ajustado.
   horizon: medio
   id: H3-OPP-MB-VIST
   opportunity_id: OPP-MB-VIST
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2028-04-30'
     expected: 2.0
     met: null
-    metric: Deuda neta / EBITDA ajustado
-    prediction: La razón deuda neta sobre EBITDA ajustado se mantendrá en 2,0x o menos
-      al cierre de cada trimestre de 2027, calculada con definiciones consistentes
-      de deuda neta y EBITDA ajustado.
-    unit: veces como máximo en cada cierre trimestral de 2027
-  priority: critical
+    metric: Deuda neta/EBITDA ajustado
+    prediction: La razón deuda neta/EBITDA ajustado de FY2027 será inferior a 2,0x,
+      calculada con deuda neta y EBITDA de los últimos doce meses en la misma fecha
+      y sobre una base consistente.
+    unit: veces, estrictamente inferior a
+  priority: important
   probability: 0.5
-  rationale: La deuda reportada aumentó y el FCF fue negativo en FY2024 y FY2025.
-    Si el FCF se recupera, la empresa tendrá más capacidad para financiar inversiones
-    y atender deuda sin deteriorar el balance; si no, el crecimiento podría requerir
-    más financiación externa.
-  review_trigger: Dejar de creerla ante el primer reporte trimestral de 2027 que muestre
-    deuda neta sobre EBITDA ajustado superior a 2,0x, salvo que la compañía publique
-    una conciliación verificable que demuestre que el exceso es únicamente un efecto
-    temporal y que la razón vuelve a 2,0x o menos en el siguiente trimestre.
+  rationale: La deuda reportada creciente y el FCF negativo de FY2025 hacen relevante
+    distinguir expansión financiada por generación interna de caja de expansión financiada
+    principalmente con deuda. Si la conversión a efectivo mejora, el apalancamiento
+    debería permanecer acotado.
+  review_trigger: Dejar de creerla cuando los estados financieros de FY2027 publicados
+    a más tardar el 2028-04-30 indiquen una razón deuda neta/EBITDA ajustado de 2,0x
+    o más, o impidan calcularla de forma comparable.
   secondary_hypotheses:
   - H2-OPP-MB-VIST
-  statement: Vista financiará su crecimiento sin que el apalancamiento neto supere
-    2,0 veces EBITDA ajustado durante 2027.
+  statement: Vista mantendrá la deuda neta bajo control en 2027, sin que el crecimiento
+    de sus activos requiera un aumento desproporcionado del apalancamiento.
   status: ACTIVE
   ticker: VIST
   version: 1
 - confidence: 0.0
   falsification:
   - condition: El rendimiento total de VIST menos el rendimiento total de XLE es inferior
-      a 10 puntos porcentuales en el periodo indicado.
+      a 10 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede calcularse con precios y distribuciones verificables
-      para ambas inversiones.
+  - condition: El cálculo no incorpora dividendos o utiliza precios que no corresponden
+      a los cierres de ambas fechas.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción supera a XLE únicamente por un ajuste de datos no replicable
-      o por un evento corporativo no incorporado de manera simétrica.
+  - condition: La acción de VIST deja de cotizar durante el periodo y no existe una
+      serie de rendimiento total comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
   - El rendimiento total de VIST menos el rendimiento total de XLE es inferior a 10
-    puntos porcentuales en el periodo indicado.
-  - La comparación no puede calcularse con precios y distribuciones verificables para
-    ambas inversiones.
-  - La acción supera a XLE únicamente por un ajuste de datos no replicable o por un
-    evento corporativo no incorporado de manera simétrica.
+    puntos porcentuales.
+  - El cálculo no incorpora dividendos o utiliza precios que no corresponden a los
+    cierres de ambas fechas.
+  - La acción de VIST deja de cotizar durante el periodo y no existe una serie de
+    rendimiento total comparable.
   horizon: medio
   id: H4-OPP-MB-VIST
   opportunity_id: OPP-MB-VIST
@@ -190,26 +185,25 @@ hypotheses:
     expected: 10.0
     met: null
     metric: Rendimiento total de VIST menos rendimiento total de XLE
-    prediction: Entre el cierre del 2026-12-02 y el cierre del 2027-12-31, el rendimiento
-      total de VIST, convertido a dólares estadounidenses, superará al rendimiento
-      total de XLE en al menos 10 puntos porcentuales. El cálculo incluirá distribuciones
-      y ajustes por eventos corporativos.
-    unit: puntos porcentuales como mínimo
-  priority: important
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
+      total de VIST, medido en dólares e incluyendo dividendos, superará al rendimiento
+      total de XLE por al menos 10 puntos porcentuales.
+    unit: puntos porcentuales, mínimo
+  priority: informational
   probability: 0.5
-  rationale: El rango de analistas no demuestra por sí mismo una infravaloración.
-    Una revaloración sería más defendible si el mercado observa FCF positivo y apalancamiento
-    controlado; sin esa conversión financiera, no hay evidencia suficiente para anticipar
-    que la valoración relativa mejorará.
-  review_trigger: Dejar de creerla si al cierre del 2027-06-30 VIST acumula un rendimiento
-    total inferior al de XLE por 15 puntos porcentuales o más y los resultados publicados
-    hasta entonces no muestran FCF positivo en los últimos cuatro trimestres.
+  rationale: Un aumento verificable de producción y una conversión positiva a FCF
+    podrían reducir la percepción de riesgo asociada a la deuda y a la intensidad
+    de capital, favoreciendo la valoración relativa de Vista. La comparación con XLE
+    permite contrastar el desempeño de mercado con un referente sectorial observable.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si el rendimiento total
+    de VIST supera al de XLE por menos de 10 puntos porcentuales.
   secondary_hypotheses:
+  - H1-OPP-MB-VIST
   - H2-OPP-MB-VIST
   - H3-OPP-MB-VIST
-  statement: La acción de Vista tendrá un rendimiento total superior al del ETF de
-    energía XLE durante 2027 si la mejora de FCF y la disciplina de balance se hacen
-    visibles en los resultados.
+  statement: La acción de Vista superará el rendimiento total del ETF Energy Select
+    Sector SPDR (XLE) durante 2027, si el crecimiento operativo se traduce en mejores
+    resultados financieros.
   status: ACTIVE
   ticker: VIST
   version: 1

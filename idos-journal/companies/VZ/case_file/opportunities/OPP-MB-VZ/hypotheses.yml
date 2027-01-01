@@ -2,20 +2,20 @@ hypotheses:
 - confidence: 0.0
   falsification:
   - condition: El crecimiento interanual de los ingresos por servicios inalámbricos
-      de 2027 es inferior al 2,0%.
+      de 2027 es inferior a 2,0%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía informa una caída interanual de esos ingresos en dos trimestres
-      consecutivos de 2027.
+  - condition: La compañía no publica datos comparables suficientes para calcular
+      el crecimiento con su definición consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
   - El crecimiento interanual de los ingresos por servicios inalámbricos de 2027 es
-    inferior al 2,0%.
-  - La compañía informa una caída interanual de esos ingresos en dos trimestres consecutivos
-    de 2027.
+    inferior a 2,0%.
+  - La compañía no publica datos comparables suficientes para calcular el crecimiento
+    con su definición consistente.
   horizon: medio
   id: H1-OPP-MB-VZ
   opportunity_id: OPP-MB-VZ
@@ -25,42 +25,46 @@ hypotheses:
     deadline: '2028-03-31'
     expected: 2.0
     met: null
-    metric: Crecimiento interanual de ingresos por servicios inalámbricos en 2027
-    prediction: En el ejercicio 2027, los ingresos por servicios inalámbricos crecerán
-      al menos un 2,0% frente a 2026, según las cifras comparables publicadas por
-      la compañía.
+    metric: Crecimiento interanual de ingresos por servicios inalámbricos en FY2027
+    prediction: En el año fiscal 2027, los ingresos por servicios inalámbricos reportados
+      por Verizon crecerán al menos 2,0% interanual, medidos en dólares y usando la
+      definición de la compañía.
     unit: porcentaje mínimo
-  priority: important
+  priority: critical
   probability: 0.5
-  rationale: La demanda recurrente de conectividad y la base instalada de clientes
-    pueden sostener el crecimiento de ingresos por servicios; sin embargo, la información
-    disponible no demuestra una expansión significativa de clientes ni una ventaja
-    competitiva creciente.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2028-03-31
-    muestra dos trimestres consecutivos de caída interanual de los ingresos por servicios
-    inalámbricos.
+  rationale: La conectividad recurrente para consumidores y empresas puede sostener
+    crecimiento aun cuando los ingresos totales avancen con moderación. La evidencia
+    disponible indica escala y márgenes brutos cercanos al 60%, pero no demuestra
+    por sí sola que el crecimiento orgánico sea acelerado; por eso la hipótesis se
+    limita a un umbral verificable de crecimiento.
+  review_trigger: Dejar de creerla si el reporte anual de 2027 muestra crecimiento
+    inferior a 2,0%, o si antes de esa fecha dos trimestres consecutivos reportan
+    contracción interanual en esos ingresos.
   secondary_hypotheses: []
-  statement: Los ingresos por servicios inalámbricos de Verizon crecerán moderadamente
-    durante 2027, sin que ello requiera una aceleración sustancial del negocio.
+  statement: Verizon mantendrá crecimiento orgánico positivo en sus ingresos por servicios
+    inalámbricos durante 2027.
   status: ACTIVE
   ticker: VZ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre reportado para 2027 es inferior a 18.000 millones
-      de dólares.
+  - condition: El flujo de caja libre de FY2027, calculado con la definición reportada
+      por Verizon, es inferior a USD 21,3 mil millones.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía no publica una conciliación que permita verificar el flujo
-      de caja libre con una definición consistente.
+  - condition: La referencia TTM de USD 22,376 mil millones no puede reconciliarse
+      con una cifra en USD comparable; en ese caso, la predicción cuantitativa queda
+      invalidada y no se considera confirmada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre reportado para 2027 es inferior a 18.000 millones de dólares.
-  - La compañía no publica una conciliación que permita verificar el flujo de caja
-    libre con una definición consistente.
+  - El flujo de caja libre de FY2027, calculado con la definición reportada por Verizon,
+    es inferior a USD 21,3 mil millones.
+  - La referencia TTM de USD 22,376 mil millones no puede reconciliarse con una cifra
+    en USD comparable; en ese caso, la predicción cuantitativa queda invalidada y
+    no se considera confirmada.
   horizon: medio
   id: H2-OPP-MB-VZ
   opportunity_id: OPP-MB-VZ
@@ -68,122 +72,125 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-03-31'
-    expected: 18.0
+    expected: 21.3
     met: null
-    metric: Flujo de caja libre del ejercicio 2027
-    prediction: El flujo de caja libre de 2027, calculado conforme a la definición
-      divulgada por Verizon, será de al menos 18.000 millones de dólares.
-    unit: miles de millones de dólares, mínimo
+    metric: Flujo de caja libre de FY2027
+    prediction: El flujo de caja libre de FY2027 será de al menos USD 21,3 mil millones,
+      equivalente al 95% de la referencia TTM de USD 22,376 mil millones una vez confirmadas
+      sus unidades y definición.
+    unit: USD mil millones mínimo, sujeto a validar unidades y definición de la referencia
   priority: critical
   probability: 0.5
-  rationale: La tesis plantea que la generación de caja y la estabilidad del negocio
-    pueden respaldar la compañía. La comprobación requiere contrastar el flujo de
-    caja operativo con las inversiones de capital y usar la definición de flujo de
-    caja libre divulgada por Verizon.
-  review_trigger: Dejar de creerla cuando la publicación de resultados de 2027 indique
-    un flujo de caja libre inferior a 18.000 millones de dólares o revele una reducción
-    material de la métrica por cambios de definición no conciliados.
+  rationale: El flujo de caja libre TTM indicado es 22.376, aunque las unidades de
+    la fuente deben validarse. Una base amplia de ingresos recurrentes y márgenes
+    brutos cercanos al 60% podría respaldar la conversión de caja; la inversión en
+    red, los costos operativos y los intereses pueden limitarla. La predicción exige
+    validar primero que la cifra de referencia esté expresada en miles de millones
+    de USD y sea comparable con la definición de Verizon.
+  review_trigger: Dejar de creerla si un reporte trimestral muestra que el flujo de
+    caja libre acumulado de 2027 cae por debajo de la trayectoria necesaria para alcanzar
+    USD 21,3 mil millones en el año, o si el reporte anual confirma un resultado inferior
+    al umbral.
   secondary_hypotheses:
   - H1-OPP-MB-VZ
-  statement: Verizon mantendrá una generación anual de flujo de caja libre suficiente
-    para sostener sus necesidades de financiación, aunque no se presupone que esta
-    genere crecimiento acelerado.
+  statement: Verizon conservará una generación anual de flujo de caja libre cercana
+    o superior a la observada en el dato TTM disponible, pese a las necesidades de
+    inversión de la red.
   status: ACTIVE
   ticker: VZ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total acumulada de VZ supera a la del S&P 500 en 10
-      puntos porcentuales o más al 2028-12-02.
+  - condition: La reducción de deuda neta/EBITDA ajustado entre FY2026 y FY2027 es
+      inferior a 0,20x.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La reducción sostenida del apalancamiento y una aceleración verificable
-      del crecimiento llevan a una revaloración que excede ese umbral.
+  - condition: La razón aumenta respecto del cierre de FY2026.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total acumulada de VZ supera a la del S&P 500 en 10 puntos porcentuales
-    o más al 2028-12-02.
-  - La reducción sostenida del apalancamiento y una aceleración verificable del crecimiento
-    llevan a una revaloración que excede ese umbral.
-  horizon: largo
+  - La reducción de deuda neta/EBITDA ajustado entre FY2026 y FY2027 es inferior a
+    0,20x.
+  - La razón aumenta respecto del cierre de FY2026.
+  horizon: medio
   id: H3-OPP-MB-VZ
   opportunity_id: OPP-MB-VZ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-12-02'
-    expected: 10.0
+    deadline: '2028-03-31'
+    expected: -0.2
     met: null
-    metric: Rentabilidad total acumulada de VZ menos rentabilidad total acumulada
-      del S&P 500
-    prediction: Entre el 2026-12-02 y el 2028-12-02, la rentabilidad total de VZ,
-      incluidos dividendos reinvertidos, no superará en 10 puntos porcentuales o más
-      la rentabilidad total del S&P 500 durante el mismo periodo.
-    unit: puntos porcentuales como umbral máximo de superación
-  priority: informational
+    metric: Cambio en deuda neta/EBITDA ajustado entre FY2026 y FY2027
+    prediction: La razón deuda neta/EBITDA ajustado al cierre de FY2027 será al menos
+      0,20x inferior a la reportada al cierre de FY2026, con deuda neta y EBITDA definidos
+      consistentemente por Verizon.
+    unit: x máximo
+  priority: important
   probability: 0.5
-  rationale: La tesis identifica el apalancamiento como una restricción y el crecimiento
-    limitado como un freno potencial a una expansión de valoración. No se dispone
-    de estimaciones de mercado suficientes para afirmar que exista una discrepancia
-    demostrable entre precio y fundamentos; por ello, esta hipótesis se evalúa mediante
-    rentabilidad relativa observable.
-  review_trigger: Dejar de creerla si, al 2028-12-02, la rentabilidad total acumulada
-    de VZ supera a la del S&P 500 en 10 puntos porcentuales o más.
+  rationale: La deuda elevada es un riesgo señalado en la tesis. Si el flujo de caja
+    libre se mantiene y la asignación de capital prioriza el balance, el apalancamiento
+    neto puede disminuir. Esta hipótesis mide el resultado relativo al cierre de FY2026
+    para no depender de un nivel inicial no proporcionado.
+  review_trigger: Dejar de creerla si un reporte trimestral de 2027 muestra que deuda
+    neta/EBITDA ajustado supera el nivel de cierre de FY2026 y Verizon no presenta
+    una reducción suficiente de deuda neta o una mejora de EBITDA que permita alcanzar
+    una reducción de 0,20x al cierre del año.
   secondary_hypotheses:
-  - H1-OPP-MB-VZ
   - H2-OPP-MB-VZ
-  statement: El apalancamiento de Verizon limitará el potencial de revalorización
-    de la acción y hará menos probable que supere ampliamente al mercado en un horizonte
-    de dos años.
+  statement: Verizon reducirá su apalancamiento neto durante FY2027, en lugar de financiar
+    la estabilidad del flujo de caja con un aumento relativo de deuda.
   status: ACTIVE
   ticker: VZ
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La razón deuda neta/EBITDA de cierre de 2027 disminuye menos de 0,1
-      veces frente a la cifra comparable de cierre de 2026.
+  - condition: La rentabilidad total de VZ menos la del S&P 500 durante el periodo
+      definido es inferior a 5 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La razón deuda neta/EBITDA aumenta durante 2027.
+  - condition: La rentabilidad total de VZ es inferior a la del S&P 500.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La razón deuda neta/EBITDA de cierre de 2027 disminuye menos de 0,1 veces frente
-    a la cifra comparable de cierre de 2026.
-  - La razón deuda neta/EBITDA aumenta durante 2027.
+  - La rentabilidad total de VZ menos la del S&P 500 durante el periodo definido es
+    inferior a 5 puntos porcentuales.
+  - La rentabilidad total de VZ es inferior a la del S&P 500.
   horizon: medio
   id: H4-OPP-MB-VZ
   opportunity_id: OPP-MB-VZ
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: -0.1
+    deadline: '2027-12-31'
+    expected: 5.0
     met: null
-    metric: Variación de deuda neta/EBITDA frente al cierre de 2026
-    prediction: La razón deuda neta/EBITDA divulgada por Verizon para el cierre de
-      2027 será al menos 0,1 veces menor que la cifra comparable divulgada para el
-      cierre de 2026.
-    unit: veces como máximo
+    metric: Exceso de rentabilidad total de VZ frente al S&P 500 durante 2027
+    prediction: Entre el cierre del 31 de diciembre de 2026 y el cierre del 31 de
+      diciembre de 2027, la rentabilidad total de VZ, incluidos dividendos reinvertidos,
+      excederá la del S&P 500 en al menos 5 puntos porcentuales.
+    unit: puntos porcentuales mínimo
   priority: important
   probability: 0.5
-  rationale: Una generación de caja sostenida puede contribuir a amortizar deuda,
-    pero las inversiones, los dividendos y otros usos de caja podrían limitar la reducción.
-    La hipótesis contrasta explícitamente esa capacidad frente a la restricción financiera
-    señalada en la tesis.
-  review_trigger: Dejar de creerla cuando Verizon publique los resultados de 2027
-    si la razón comparable no ha disminuido al menos 0,1 veces, o antes si un informe
-    trimestral muestra un aumento frente al cierre de 2026.
+  rationale: Una generación de caja sostenida y una reducción del apalancamiento podrían
+    respaldar dividendos y mejorar la percepción del riesgo financiero. Sin embargo,
+    la evidencia disponible no incluye precio, valoración relativa ni rendimiento
+    por dividendo actual; por ello, la hipótesis se formula como una comparación de
+    rendimiento observable y no como una afirmación de infravaloración.
+  review_trigger: Dejar de creerla si, al cierre de cualquier trimestre de 2027, VZ
+    acumula un rezago de al menos 10 puntos porcentuales frente al S&P 500 y los datos
+    publicados no muestran una mejora del flujo de caja libre o del apalancamiento
+    que respalde una recuperación antes del cierre del año.
   secondary_hypotheses:
   - H2-OPP-MB-VZ
-  statement: 'La reducción del apalancamiento será gradual: al cierre de 2027, la
-    razón deuda neta/EBITDA será al menos 0,1 veces inferior a la cifra comparable
-    de cierre de 2026.'
+  - H3-OPP-MB-VZ
+  statement: La rentabilidad total de la acción de Verizon superará a la del S&P 500
+    durante 2027, apoyada por la generación de caja y una percepción menos adversa
+    sobre el balance.
   status: ACTIVE
   ticker: VZ
   version: 1

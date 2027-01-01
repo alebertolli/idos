@@ -1,24 +1,21 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos totales de FY2027 crecen menos de un 3% frente a FY2026.
+  - condition: El crecimiento interanual de los ingresos totales para los doce meses
+      terminados el 2027-12-31 es inferior al 3%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Los ingresos por comisiones de FY2027 disminuyen frente a FY2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento de ingresos totales procede únicamente de ingresos por
-      intereses mientras los ingresos por comisiones caen al menos un 2%.
+  - condition: El crecimiento reportado depende de cambios contables o de perímetro
+      que impiden sostener una comparación consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos totales de FY2027 crecen menos de un 3% frente a FY2026.
-  - Los ingresos por comisiones de FY2027 disminuyen frente a FY2026.
-  - El crecimiento de ingresos totales procede únicamente de ingresos por intereses
-    mientras los ingresos por comisiones caen al menos un 2%.
+  - El crecimiento interanual de los ingresos totales para los doce meses terminados
+    el 2027-12-31 es inferior al 3%.
+  - El crecimiento reportado depende de cambios contables o de perímetro que impiden
+    sostener una comparación consistente.
   horizon: medio
   id: H1-OPP-MB-USB
   opportunity_id: OPP-MB-USB
@@ -28,50 +25,44 @@ hypotheses:
     deadline: '2028-02-15'
     expected: 3.0
     met: null
-    metric: Variación interanual de ingresos totales e ingresos por comisiones en
-      FY2027
-    prediction: En los resultados del ejercicio 2027, los ingresos totales aumentarán
-      al menos un 3% frente a FY2026 y los ingresos por comisiones aumentarán al menos
-      un 2% frente a FY2026.
-    unit: '% mínimo para ingresos totales; ingresos por comisiones: al menos 2%'
-  priority: critical
+    metric: crecimiento interanual de ingresos totales en base comparable
+    prediction: En los resultados publicados a más tardar el 2028-02-15, los ingresos
+      totales de los doce meses terminados el 2027-12-31 serán al menos un 3% superiores
+      a los de los doce meses terminados el 2026-12-31, comparados sobre una base
+      contable consistente.
+    unit: porcentaje mínimo
+  priority: important
   probability: 0.5
-  rationale: La información disponible indica que los ingresos TTM mejoraron frente
-    a FY2025. Si esa mejora refleja actividad subyacente en varios negocios, debería
-    acompañarse de un avance de los ingresos por comisiones, incluidos pagos y servicios,
-    además de los ingresos netos por intereses.
-  review_trigger: Dejar de creerla si los resultados de FY2027 muestran crecimiento
-    de ingresos totales inferior al 3% o una caída interanual de los ingresos por
-    comisiones.
+  rationale: USB opera varias líneas de servicios financieros, lo que podría compensar
+    debilidad en una línea con fortaleza en otra. Sin datos desglosados recientes
+    ni evidencia de ventaja competitiva, esta es una hipótesis que debe verificarse
+    con los resultados segmentados.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran crecimiento
+    de ingresos inferior al 3% en base comparable.
   secondary_hypotheses: []
-  statement: U.S. Bancorp sostendrá el crecimiento de sus negocios bancarios, de pagos
-    y de servicios financieros durante 2027, sin depender exclusivamente de una mejora
-    temporal de los ingresos por intereses.
+  statement: La diversificación de las líneas de negocio de USB permitirá que sus
+    ingresos totales crezcan durante 2027, aunque el paquete disponible no demuestra
+    todavía qué línea será el principal motor.
   status: ACTIVE
   ticker: USB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El beneficio por acción ajustado de FY2027 crece menos de un 5% frente
-      a FY2026.
+  - condition: El retorno sobre capital tangible promedio para los doce meses terminados
+      el 2027-12-31 es inferior al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El beneficio por acción ajustado de al menos dos trimestres de 2027
-      cae interanualmente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El beneficio neto anual cae frente a FY2026 pese a un aumento del beneficio
-      por acción atribuible principalmente a una reducción de acciones.
+  - condition: La entidad no divulga los datos necesarios para calcular la métrica
+      de manera consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El beneficio por acción ajustado de FY2027 crece menos de un 5% frente a FY2026.
-  - El beneficio por acción ajustado de al menos dos trimestres de 2027 cae interanualmente.
-  - El beneficio neto anual cae frente a FY2026 pese a un aumento del beneficio por
-    acción atribuible principalmente a una reducción de acciones.
+  - El retorno sobre capital tangible promedio para los doce meses terminados el 2027-12-31
+    es inferior al 10%.
+  - La entidad no divulga los datos necesarios para calcular la métrica de manera
+    consistente.
   horizon: medio
   id: H2-OPP-MB-USB
   opportunity_id: OPP-MB-USB
@@ -79,51 +70,47 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 5.0
+    expected: 10.0
     met: null
-    metric: Variación interanual del beneficio por acción ajustado de FY2027
-    prediction: El beneficio por acción ajustado de FY2027 será al menos un 5% superior
-      al de FY2026, y el beneficio por acción ajustado de cada uno de los cuatro trimestres
-      de 2027 no será inferior al del trimestre comparable de 2026.
-    unit: '% mínimo'
+    metric: retorno sobre capital tangible promedio
+    prediction: El retorno sobre capital tangible promedio de USB para los doce meses
+      terminados el 2027-12-31 será igual o superior al 10%, según una definición
+      calculada de forma consistente con la divulgación de la entidad.
+    unit: porcentaje mínimo
   priority: critical
   probability: 0.5
-  rationale: El beneficio neto TTM mejoró frente a FY2025, pero la información disponible
-    no permite determinar cuánto de esa mejora es sostenible. La prueba será que el
-    beneficio por acción ajustado avance en el conjunto de 2027 y que el crecimiento
-    no dependa de un único trimestre excepcional.
-  review_trigger: Dejar de creerla si se publican resultados de dos trimestres consecutivos
-    de 2027 con caída interanual del beneficio por acción ajustado, o si el dato anual
-    de FY2027 queda por debajo del crecimiento previsto.
+  rationale: La tesis identifica ingresos y utilidad neta hasta el TTM finalizado
+    el 2026-09-30, pero no valida retornos sobre capital. Por tanto, la hipótesis
+    se limita a una prueba cuantitativa de rentabilidad reportada y no presupone que
+    la rentabilidad sea alta o sostenible.
+  review_trigger: Dejar de creerla cuando la divulgación de resultados de 2027 muestre
+    un retorno sobre capital tangible inferior al 10% o impida calcularlo de forma
+    comparable.
   secondary_hypotheses:
   - H1-OPP-MB-USB
-  statement: La mejora reciente del beneficio neto se traducirá en crecimiento de
-    la rentabilidad por acción, y no se revertirá por presión sobre márgenes, provisiones
-    o gastos.
+  statement: USB conservará una rentabilidad positiva sobre el capital tangible durante
+    2027, pero la información disponible no basta para afirmar que alcance una rentabilidad
+    superior a su coste de capital.
   status: ACTIVE
   ticker: USB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El ROATCE de los últimos doce meses al cierre de 2027 es inferior al
-      12%.
+  - condition: El gasto por provisiones dividido por el promedio de préstamos totales
+      supera el 0,60% en los doce meses terminados el 2027-12-31.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El ratio CET1 al cierre de 2027 es inferior al 9,5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La entidad no publica datos suficientes para calcular o verificar el
-      ROATCE y el CET1 con definiciones consistentes.
+  - condition: Una reclasificación o modificación de la métrica impide comparar el
+      gasto y el saldo de préstamos sobre una base consistente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El ROATCE de los últimos doce meses al cierre de 2027 es inferior al 12%.
-  - El ratio CET1 al cierre de 2027 es inferior al 9,5%.
-  - La entidad no publica datos suficientes para calcular o verificar el ROATCE y
-    el CET1 con definiciones consistentes.
+  - El gasto por provisiones dividido por el promedio de préstamos totales supera
+    el 0,60% en los doce meses terminados el 2027-12-31.
+  - Una reclasificación o modificación de la métrica impide comparar el gasto y el
+    saldo de préstamos sobre una base consistente.
   horizon: medio
   id: H3-OPP-MB-USB
   opportunity_id: OPP-MB-USB
@@ -131,81 +118,75 @@ hypotheses:
   predictions:
   - actual: null
     deadline: '2028-02-15'
-    expected: 12.0
+    expected: 0.6
     met: null
-    metric: ROATCE TTM y ratio CET1 al cierre de 2027
-    prediction: En el cuarto trimestre de 2027, el ROATCE de los últimos doce meses
-      será de al menos el 12% y el ratio CET1 será de al menos el 9,5%.
-    unit: '% mínimo de ROATCE; CET1 mínimo de 9,5%'
+    metric: gasto por provisiones sobre préstamos totales promedio
+    prediction: El gasto por provisiones para pérdidas crediticias de los doce meses
+      terminados el 2027-12-31 no superará el 0,60% del promedio de préstamos totales
+      durante ese periodo.
+    unit: porcentaje máximo
   priority: important
   probability: 0.5
-  rationale: La tesis exige que el crecimiento de ingresos y beneficios produzca retornos
-    adecuados, pero la evidencia disponible no informa sobre retornos de capital ni
-    ratios regulatorios. El ROATCE y el CET1 permiten comprobar si la expansión del
-    beneficio compensa el capital empleado y preserva capacidad de absorción de pérdidas.
-  review_trigger: Dejar de creerla si el informe de resultados de FY2027 muestra ROATCE
-    inferior al 12% o CET1 inferior al 9,5%; si el CET1 cae por debajo del umbral
-    en cualquier trimestre de 2027, revisar la hipótesis de inmediato.
-  secondary_hypotheses:
-  - H2-OPP-MB-USB
-  statement: La generación de beneficios de U.S. Bancorp será compatible con una rentabilidad
-    adecuada sobre el capital y con el mantenimiento de una posición regulatoria sólida
-    durante 2027.
+  rationale: En un banco, el coste del crédito afecta directamente la utilidad y puede
+    contrarrestar el crecimiento de los ingresos. El paquete no aporta datos de morosidad,
+    provisiones ni pérdidas; por ello, esta hipótesis plantea un umbral verificable,
+    no una conclusión sobre la calidad crediticia actual.
+  review_trigger: Dejar de creerla si los resultados de 2027 sitúan el gasto por provisiones
+    por encima del 0,60% del promedio de préstamos.
+  secondary_hypotheses: []
+  statement: La calidad crediticia no se deteriorará lo suficiente como para que las
+    pérdidas crediticias consuman una parte material de los ingresos de USB durante
+    2027.
   status: ACTIVE
   ticker: USB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de USB queda por debajo del índice durante el
-      período.
+  - condition: La rentabilidad total de USB menos la rentabilidad total de KBE es
+      inferior a 5 puntos porcentuales en el periodo definido.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad relativa de USB frente al índice es inferior a 5 puntos
-      porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La comparación no puede realizarse usando precios de cierre y dividendos
-      reinvertidos para ambas alternativas.
+  - condition: No es posible calcular ambas rentabilidades con precios ajustados por
+      distribuciones y fechas de cierre comparables.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de USB queda por debajo del índice durante el período.
-  - La rentabilidad relativa de USB frente al índice es inferior a 5 puntos porcentuales.
-  - La comparación no puede realizarse usando precios de cierre y dividendos reinvertidos
-    para ambas alternativas.
+  - La rentabilidad total de USB menos la rentabilidad total de KBE es inferior a
+    5 puntos porcentuales en el periodo definido.
+  - No es posible calcular ambas rentabilidades con precios ajustados por distribuciones
+    y fechas de cierre comparables.
   horizon: medio
   id: H4-OPP-MB-USB
   opportunity_id: OPP-MB-USB
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-02'
+    deadline: '2027-12-31'
     expected: 5.0
     met: null
-    metric: Rendimiento total relativo de USB frente al índice KBW Nasdaq Bank
-    prediction: Entre el cierre del 2 de diciembre de 2026 y el cierre del 2 de diciembre
-      de 2027, el rendimiento total de USB, incluidos dividendos reinvertidos, superará
-      en al menos 5 puntos porcentuales el rendimiento total del índice KBW Nasdaq
-      Bank.
-    unit: puntos porcentuales, mínimo
+    metric: rentabilidad total relativa de USB frente a KBE
+    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, la rentabilidad
+      total de USB, incluidos dividendos, superará la rentabilidad total de KBE en
+      al menos 5 puntos porcentuales.
+    unit: puntos porcentuales de exceso de rentabilidad
   priority: informational
   probability: 0.5
-  rationale: Si se confirman el crecimiento de ingresos y beneficios y una rentabilidad
-    adecuada sobre el capital, el mercado podría reconocer una mejora más sostenible
-    que la sugerida por la volatilidad de la generación de caja. La comparación con
-    un índice bancario reduce, aunque no elimina, la influencia de los movimientos
-    generales del sector.
-  review_trigger: Dejar de creerla al cierre del 2 de diciembre de 2027 si la rentabilidad
-    total relativa de USB es inferior a 5 puntos porcentuales.
+  rationale: La tesis señala explícitamente que la cotización y el rango de objetivos
+    no bastan para establecer una valoración atractiva. La comparación futura con
+    un índice sectorial proporciona una prueba observable de desempeño relativo, pero
+    no demuestra por sí sola que exista infravaloración.
+  review_trigger: Dejar de creerla al cierre del 2027-12-31 si USB no supera a KBE
+    en al menos 5 puntos porcentuales de rentabilidad total.
   secondary_hypotheses:
   - H1-OPP-MB-USB
   - H2-OPP-MB-USB
   - H3-OPP-MB-USB
-  statement: La acción de U.S. Bancorp superará el rendimiento total del índice KBW
-    Nasdaq Bank durante los doce meses posteriores a la fecha de corte.
+  statement: La acción de USB obtendrá una rentabilidad total superior a la del ETF
+    SPDR S&P Bank ETF (KBE) durante 2027, aunque la información disponible no permite
+    determinar si su valoración inicial descuenta demasiado o demasiado poco crecimiento,
+    rentabilidad o riesgo.
   status: ACTIVE
   ticker: USB
   version: 1

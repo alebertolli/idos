@@ -1,111 +1,93 @@
 calidad_evidencia:
   hechos_verificados: []
   inferencias_llm:
-  - El crecimiento histórico de ingresos y beneficio es compatible con expansión del
-    negocio, pero no prueba que el crecimiento futuro sea sostenible.
-  - La diferencia entre cotización y objetivos observados señala una brecha de expectativas,
-    no establece por sí sola un error de valoración.
-  - La información disponible no basta para confirmar ventaja competitiva durable
-    ni retornos incrementales atractivos sobre capital.
-  - 'XP ofrece una plataforma de productos y servicios financieros en Brasil según
-    la descripción del resumen financiero; fuente: resumen financiero de contexto,
-    2026-12-02.'
-  - 'Ingresos reportados: 12.945 en FY 2022 y 17.773 en FY 2025; fuente: StockAnalysis,
-    financieros de XP, períodos terminados el 2022-12-31 y 2025-12-31.'
-  - 'FCF reportado: -910,15 para TTM terminado el 2026-09-30 y 11.836 para FY 2025
-    terminado el 2025-12-31; fuente: StockAnalysis, financieros de XP.'
-  - 'La cotización fue USD 29,51 al 2026-10-23 y el rango de objetivos de analistas
-    fue USD 14,64–28,78 al 2026-12-02; fuentes: yfinance y StockAnalysis.'
+  - El FCF TTM negativo aumenta la incertidumbre sobre la conversión de beneficios
+    a caja, pero la serie histórica de FCF y el dato TTM requieren conciliación antes
+    de atribuir una tendencia.
+  - La diferencia entre cotización y consenso observado señala una brecha de expectativas,
+    no prueba por sí sola una infravaloración o sobrevaloración.
+  - 'Precio USD 29.51 y momentum de precio a 12 meses de 71.7695% al 2026-10-23, según
+    yfinance: https://finance.yahoo.com/quote/XP/history/ y https://finance.yahoo.com/quote/XP/.'
+  - 'Ingresos FY2022–FY2025 y TTM, beneficio neto FY2022–FY2025 y TTM, y FCF reportado
+    en esos períodos; fuente StockAnalysis con período final 2026-09-30: https://stockanalysis.com/stocks/xp/financials/.'
+  - 'Consenso de objetivos USD 14.47–28.44 y media/mediana USD 20.33, observado el
+    2026-12-31: https://stockanalysis.com/stocks/xp/forecast/ y https://finance.yahoo.com/quote/XP/.'
   preguntas_abiertas:
-  - ¿Qué parte del crecimiento proviene de clientes, activos, precios, adquisiciones
-    o cambios de mezcla?
-  - ¿Cuál es la penetración de XP en su mercado direccionable y cómo evoluciona frente
-    a competidores?
-  - ¿Qué explica la diferencia entre FCF TTM negativo y FCF FY 2025 positivo, usando
-    períodos y unidades comparables?
-  - ¿Cuáles son la dilución, el EBITDA, EBIT y gasto por intereses, y los retornos
-    sobre capital con series verificables?
+  - ¿Qué explica la diferencia entre FCF TTM de -910.15 en la serie financiera y -159340000
+    en estadísticas, incluidas sus unidades y bases de reporte?
+  - ¿Cuál es la penetración de mercado, cuota, retención, coste de adquisición y retorno
+    incremental sobre capital de XP?
+  - ¿Cómo se componen los objetivos de analistas y qué hipótesis de beneficios, múltiplos
+    y horizonte usan?
 catalizadores_previos: &id001
 - descripcion: ''
-  generated_at: '2026-11-20T22:10:32.417988-03:00'
+  generated_at: '2026-12-02T13:39:51.826918-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-XP
   probabilidad_anterior: null
 - descripcion: ''
-  generated_at: '2026-11-20T22:10:32.417988-03:00'
-  horizonte: ''
-  impacto: ''
-  nivel_confianza: ''
-  opp_id: OPP-MB-XP
-  probabilidad_anterior: null
-- descripcion: ''
-  generated_at: '2026-11-20T22:10:32.417988-03:00'
+  generated_at: '2026-12-02T13:39:51.826918-03:00'
   horizonte: ''
   impacto: ''
   nivel_confianza: ''
   opp_id: OPP-MB-XP
   probabilidad_anterior: null
 clasificacion_oportunidad:
-  categoria: Investigación requerida; evidencia fundamental incompleta
-  justificacion: El paquete documenta crecimiento histórico de ingresos y beneficios,
-    pero no permite validar varios ratios clave ni cuantificar mercado direccionable,
-    retornos sobre capital o ventaja competitiva.
+  categoria: Research requerido; evidencia fundamental parcial
+  justificacion: El paquete muestra crecimiento histórico de ingresos y beneficio
+    neto, pero también FCF TTM negativo y brechas de datos que impiden evaluar varios
+    ratios y retornos sobre capital. La cotización tuvo un fuerte avance en los 12
+    meses observados; eso es evidencia de mercado, no una conclusión de valoración.
 comparativa_catalizadores: []
 dominio_business_quality:
-  analisis: La descripción del negocio acredita una plataforma con oferta amplia de
-    productos financieros en Brasil, pero no demuestra tamaño de mercado, penetración,
-    costes de cambio, poder de fijación de precios ni retornos sobre capital. El margen
-    bruto reportado fue 69,9% para TTM terminado el 2026-09-30; faltan datos comparables
-    y desgloses para evaluar su sostenibilidad.
-  rating: Incierto
+  analisis: El modelo descrito ofrece una plataforma amplia de productos financieros
+    en Brasil. Los ingresos y el beneficio neto crecieron en los períodos históricos
+    reportados, pero el FCF TTM fue negativo y no se proporcionan datos de cuota de
+    mercado, retención, coste de adquisición, retornos sobre capital o ventajas competitivas
+    verificables; la reinversión y su rendimiento quedan sin validar.
+  rating: Mixto; evidencia insuficiente para validar calidad alta
 dominio_catalizadores:
-- catalizador: La serie disponible muestra ingresos de 17.773 en FY 2025 frente a
-    12.945 en FY 2022; la continuidad de crecimiento en períodos futuros sería relevante
-    para validar la tesis.
-  fuente: StockAnalysis, financieros de XP, FY 2022 y FY 2025 terminados el 2022-12-31
-    y 2025-12-31.
-- catalizador: El beneficio neto reportado aumentó de 3.579 en FY 2022 a 5.170 en
-    FY 2025; su evolución futura permitiría contrastar crecimiento y conversión en
-    caja.
-  fuente: StockAnalysis, financieros de XP, FY 2022 y FY 2025 terminados el 2022-12-31
-    y 2025-12-31.
+- catalizador: Resultados financieros posteriores con continuidad del crecimiento
+    de ingresos y beneficio neto.
+  hito_observable: Comparar períodos financieros fechados posteriores con las series
+    FY2022–FY2025 y TTM al 2026-09-30.
+- catalizador: Reversión o explicación del FCF TTM negativo.
+  hito_observable: Conciliar FCF, caja y deuda en unidades y períodos comparables
+    en los próximos estados financieros disponibles.
 dominio_esg_supply_chain: {}
 dominio_financial_health: {}
 dominio_growth: {}
 dominio_management: {}
 dominio_riesgos:
-- fuente: StockAnalysis, financieros de XP, TTM y FY 2025 terminados el 2026-09-30
-    y 2025-12-31.
-  riesgo: El FCF reportado para TTM terminado el 2026-09-30 es negativo, mientras
-    que FY 2025 fue positivo; el paquete no explica la variación.
-- fuente: StockAnalysis, estadísticas y financieros de XP, período TTM terminado el
-    2026-09-30.
-  riesgo: No hay datos verificables en el paquete para cuantificar dilución, EBITDA,
-    cobertura de intereses con EBIT, ni runway de caja con unidades comparables.
-- fuente: Resumen financiero de contexto, consultado al 2026-12-02.
-  riesgo: El negocio se concentra en servicios y productos financieros en Brasil según
-    la descripción disponible; no se aportan datos que permitan medir exposición regulatoria
-    o competitiva.
-- fuente: yfinance, historial de XP, período 2025-10-23/2026-10-23.
-  riesgo: La volatilidad de 90 días reportada fue 65,2509% para el período 2025-10-23/2026-10-23.
+- implicacion: El cambio de signo dificulta extrapolar conversión de beneficios a
+    caja; las unidades reportadas en distintas fuentes del paquete no son conciliables.
+  riesgo: El FCF reportado para TTM al 2026-09-30 es negativo, mientras que la serie
+    histórica muestra FCF positivo en FY2025, FY2024 y FY2023.
+- implicacion: El rango no constituye una valoración intrínseca y el paquete no explica
+    los supuestos de los analistas.
+  riesgo: La cotización observada supera el extremo alto del rango de objetivos de
+    analistas suministrado.
+- implicacion: No puede validarse la durabilidad del crecimiento ni la calidad de
+    la asignación de capital.
+  riesgo: No hay evidencia aportada sobre penetración de mercado, cuota, costes de
+    adquisición, retención, retornos sobre capital o remuneración de management.
 error_mercado:
-  catalizador_cambio: Los resultados financieros posteriores al período terminado
-    el 2026-09-30 podrían modificar las expectativas, pero el paquete no identifica
-    fechas ni catalizadores corporativos confirmados.
-  conclusion_error_valoracion: La cotización superaba el extremo alto del rango de
-    objetivos observado; esto documenta una diferencia de precios, no prueba por sí
-    mismo un error de valoración.
-  consenso_actual: La cotización observada fue USD 29,51 al 2026-10-23; el consenso
-    de precio objetivo reportado al 2026-12-02 fue USD 20,53, con rango USD 14,64–28,78.
-  hipotesis_contraria: El paquete no aporta estimaciones de crecimiento, valoración
-    intrínseca ni expectativas operativas detalladas para demostrar que el mercado
-    está equivocado.
-  razonamiento: La comparación usa cotización y consenso en USD, pero no hay método
-    de valoración independiente ni supuestos de negocio suficientes para concluir
-    infravaloración o sobrevaloración.
-generated_at: '2026-12-02T13:39:51.826918-03:00'
+  catalizador_cambio: La publicación de resultados posteriores que permita comprobar
+    si continúa el crecimiento y si el FCF TTM vuelve a terreno positivo podría cambiar
+    la lectura; no se aportan fechas de próximos resultados.
+  conclusion_error_valoracion: La evidencia disponible no permite concluir que exista
+    un error de valoración. La cotización supera el rango de objetivos de analistas
+    suministrado, pero no hay valoración intrínseca verificable ni supuestos de consenso
+    detallados.
+  consenso_actual: La cotización observada fue USD 29.51 al 2026-10-23; el consenso
+    de precio objetivo observado al 2026-12-31 fue USD 20.33 de media y mediana, con
+    rango USD 14.47–28.44.
+  hipotesis_contraria: El desempeño financiero observado incluye ingresos y beneficio
+    neto crecientes en los períodos reportados; el precio objetivo de consenso podría
+    no reflejar una mejora futura que no aparece en las cifras históricas suministradas.
+generated_at: '2026-12-31T23:22:21.328414-03:00'
 integridad_tesis: {}
 opinion_valoracion: ''
 opp_id: OPP-MB-XP
@@ -137,7 +119,7 @@ prompt_inputs:
   insider_ownership: 0
   name: XP Inc.
   operating_margin: 30.87
-  pe_ratio: 8.4
+  pe_ratio: 8.11
   products: ''
   revenue: 3700000000.0
   revenue_growth: 11.35
@@ -150,53 +132,45 @@ ratios_investigados:
   metric: revenue_cagr_3y_pct
   period_end: '2025-12-31'
   sources:
-  - name: StockAnalysis, financieros de XP
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/xp/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: (FCF_t / FCF_t-1) - 1; requiere FCF comparable y positivo en ambos períodos
-  inputs:
-    fcf_history: null
-  limitations: El FCF TTM reportado es negativo (-910,15), mientras FY 2025 es positivo
-    (11.836); no se cumplen los requisitos de positividad y comparabilidad para calcular
-    crecimiento.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_growth_pct
-  period_end: '2026-09-30'
+  period_end: '2025-12-31'
   sources:
-  - name: StockAnalysis, financieros de XP
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/xp/financials/
   status: unavailable
   unit: percent
   value: null
-- formula: FCF / net_income * 100; informar no significativo si net_income <= 0
-  inputs:
-    fcf_history: null
-    net_income_history: null
-  limitations: Los campos históricos de FCF y beneficio neto contienen cifras en unidades
-    reportadas distintas de la observación FCF TTM en moneda financiera del proveedor;
-    falta una base de unidades y moneda verificable y compatible para el cálculo.
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
   metric: fcf_conversion_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis, financieros de XP
+  - name: StockAnalysis financials
     url: https://stockanalysis.com/stocks/xp/financials/
   status: unavailable
   unit: percent
   value: null
 - formula: (total_debt - cash_and_equivalents) / EBITDA
   inputs:
-    cash_and_equivalents: 302427
     ebitda: null
-    total_debt: 160129
-  limitations: EBITDA figura como n/a para TTM terminado el 2026-09-30; además, las
-    series de deuda y efectivo no identifican en el paquete una moneda compatible
-    con la observación de EBITDA.
+    net_cash_history: null
+    total_debt_history: null
+  limitations: EBITDA está reportado como n/a; además, no se puede validar que deuda
+    y caja/net cash estén expresados en una unidad compatible para el cálculo requerido.
   metric: net_debt_ebitda
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis, financieros de XP
+  - name: StockAnalysis statistics
     url: https://stockanalysis.com/stocks/XP/statistics/
+  - name: StockAnalysis financials
+    url: https://stockanalysis.com/stocks/xp/financials/
   status: unavailable
   unit: x
   value: null
@@ -204,14 +178,15 @@ ratios_investigados:
   inputs:
     diluted_shares: null
     diluted_shares_history: null
-    shares_outstanding: 504560000
+    shares_outstanding: 504560000.0
     shares_outstanding_history: null
-  limitations: Sólo hay una observación de acciones en circulación; falta una cifra
-    comparable del período anterior y no se proporciona historia de acciones diluidas.
+  limitations: Sólo se aporta una cifra actual de acciones en circulación; falta una
+    observación comparable del período anterior y no se proporciona historial de acciones
+    diluidas.
   metric: dilution_yoy_pct
   period_end: '2026-09-30'
   sources:
-  - name: StockAnalysis, estadísticas de XP
+  - name: StockAnalysis statistics
     url: https://stockanalysis.com/stocks/XP/statistics/
   status: unavailable
   unit: percent
@@ -247,7 +222,7 @@ ratios_investigados:
   unit: percent
   value: null
 research_input_snapshot:
-  analysis_as_of_date: '2026-12-02'
+  analysis_as_of_date: '2026-12-31'
   business_model: XP Inc. engages in the provision of financial products and services
     in Brazil. It operates XP Platform, an open product platform that provides clients
     to access investment products in the market comprising brokerage securities, fixed
@@ -280,305 +255,354 @@ research_input_snapshot:
   existing_wiki: '## 1. Visión General de la Compañía
 
 
-    XP Inc. es una plataforma financiera con operaciones en Brasil. Desarrolla y selecciona
-    productos propios y de terceros, y los distribuye mediante canales digitales y
-    una red de atención. Su oferta incluye servicios de intermediación y productos
-    de inversión, además de crédito, seguros y otros servicios financieros.
+    XP Inc. es una plataforma financiera con operaciones en Brasil. Su modelo combina
+    distribución de productos financieros propios y de terceros con servicios dirigidos
+    a clientes minoristas, clientes de alto patrimonio e instituciones.
 
 
-    Los segmentos de clientes mencionados en la investigación son inversionistas minoristas
-    y clientes de alto patrimonio. La información disponible no desglosa ingresos,
-    activos de clientes ni rentabilidad por producto o segmento.
+    La descripción disponible señala que XP capta clientes mediante canales digitales
+    y una red omnicanal, y les ofrece acceso a productos y servicios financieros.
+    Entre los productos mencionados figuran corretaje de valores, renta fija, derivados,
+    instrumentos sintéticos, fondos de inversión, carteras gestionadas y gestión patrimonial.
 
 
-    **Alcance de la evidencia:** esta entrada resume los datos incluidos en los materiales
-    de investigación. No se han añadido datos externos. Las cifras y métricas cuya
-    unidad, período o definición no están especificados se identifican como tales.
+    - **Sector:** servicios financieros y gestión/distribución de inversiones.
+
+    - **Geografía documentada:** Brasil.
+
+    - **Modelo:** plataforma financiera integrada, con ingresos vinculados a la distribución
+    y prestación de diversos productos y servicios.
+
+
+    La información disponible no desglosa los ingresos por producto, segmento, geografía
+    o canal.
 
 
     ## 2. Modelo de Negocio y Posición Competitiva
 
 
-    XP distribuye una gama de productos financieros a través de una plataforma abierta.
-    Entre las categorías descritas figuran corretaje e intermediación, renta fija,
-    fondos mutuos, hedge funds y fondos de capital privado. La investigación también
-    menciona crédito, seguros y servicios financieros, pero no aporta resultados desglosados
-    por categoría.
+    ### Drivers potenciales de ingresos
 
 
-    La amplitud de productos y la plataforma digital **podrían** facilitar la venta
-    cruzada y la monetización de la base de clientes. Es una hipótesis plausible,
-    no una conclusión demostrada: faltan datos de penetración por producto, ingresos
-    por cliente, retención y evolución de activos de clientes.
+    La amplitud de la plataforma permite que los ingresos dependan, entre otros factores,
+    de la actividad de clientes, los activos atendidos, la mezcla de productos y las
+    condiciones de mercado. Sin embargo, el paquete no cuantifica cuánto aporta cada
+    factor ni permite determinar qué parte del crecimiento histórico proviene de clientes,
+    activos, precios, adquisiciones o cambios de mezcla.
 
 
-    La evaluación recibida califica a XP como líder competitivo y atribuye posibles
-    ventajas a su marca, plataforma, variedad de productos y base de clientes. A la
-    vez, describe su moat como **estrecho**. Estas son evaluaciones cualitativas del
-    análisis, no métricas verificadas en los materiales disponibles. La industria
-    se caracteriza como competitiva y expuesta a regulación, ciclos de tasas de interés
-    y actividad de mercado.
+    La evaluación recibida atribuye posibles ventajas a la plataforma multiproducto,
+    la marca, la base de clientes y la red de distribución. Esas características podrían
+    favorecer la retención y la distribución cruzada, pero la evidencia disponible
+    no cuantifica su efecto.
 
 
-    Como referencias del mismo sector o de industrias financieras relacionadas figuran
-    [[ITUB]], [[BSBR]], [[IBN]], [[C]], [[JPM]], [[AXP]] y [[MA]]. La inclusión no
-    implica que todas sean comparables directos de XP.
+    ### Moat y competencia
+
+
+    Una evaluación de AOIF califica la amplitud del moat como **estrecha** y la posición
+    competitiva como **líder**. Son valoraciones analíticas, no métricas verificadas
+    en los materiales aportados. La misma evaluación señala competencia de bancos,
+    corredoras, gestores y plataformas financieras en Brasil, con potencial presión
+    sobre comisiones, márgenes y retención.
+
+
+    Como referencias del sector o competidores potencialmente relevantes para futuras
+    comparaciones figuran [[ITUB]], [[BSBR]] e [[IBN]]. La información disponible
+    no contiene una comparación cuantitativa de participación de mercado, crecimiento,
+    costos o retención entre XP y estas compañías.
 
 
     ## 3. Perfil Financiero
 
 
-    | Métrica | Valor reportado | Período / referencia | Limitaciones |
-
-    |---|---:|---|---|
-
-    | Ingresos | 12,945 | FY 2022 | Unidad monetaria no especificada en el material
-    |
-
-    | Ingresos | 17,773 | FY 2025 | Unidad monetaria no especificada; serie atribuida
-    a un proveedor |
-
-    | Ingreso neto | 3,579 | FY 2022 | Unidad monetaria no especificada |
-
-    | Ingreso neto | 5,170 | FY 2025 | Unidad monetaria no especificada; serie atribuida
-    a un proveedor |
-
-    | Crecimiento de ingresos | 11,35% | Período no indicado | Valor suministrado;
-    no se especifica definición ni período de cálculo |
-
-    | Margen operativo | 30,87% | Período no indicado | Valor suministrado; falta
-    referencia temporal y metodología |
-
-    | ROIC | 2,71% | Período no indicado | Valor suministrado; faltan definición y
-    datos de capital invertido |
-
-    | Crecimiento de FCF | 7,26% | FY 2025 | Reportado por proveedor; no se dispone
-    de una serie comparable y reconciliada |
-
-    | FCF TTM | -910,15 | Al 2026-09-30 | Unidad y conciliación no verificadas |
-
-    | Otra observación de FCF | -153.020.000 | Período y unidad no aclarados | No
-    reconciliada con la observación TTM anterior |
-
-    | Current ratio | 1,57 | Al 2026-09-30 | Según Stock Analysis; por encima del
-    umbral de alerta de 0,5 |
-
-    | EBITDA y EBIT | No disponibles | Al 2026-09-30 | Impide evaluar apalancamiento
-    sobre EBITDA con estos datos |
-
-    | Dilución interanual | No disponible | Sin períodos comparables | No permite
-    medir el cambio en acciones |
+    Las cifras financieras siguientes proceden de StockAnalysis, según las referencias
+    incluidas en el paquete de investigación. El material no especifica claramente
+    la unidad de presentación de las cifras de ingresos y beneficio; por ello, se
+    conservan tal como fueron reportadas, sin inferir una unidad.
 
 
-    La serie suministrada muestra un aumento de ingresos y de ingreso neto entre FY
-    2022 y FY 2025. Sin embargo, la falta de unidades y definiciones completas limita
-    la comparabilidad y no permite calcular de forma independiente tasas de crecimiento
-    o márgenes a partir de esas cifras.
+    | Métrica | Período | Valor reportado | Observaciones |
+
+    |---|---:|---:|---|
+
+    | Ingresos | FY 2022, terminado el 2022-12-31 | 12.945 | StockAnalysis; unidad
+    no especificada en el paquete |
+
+    | Ingresos | FY 2025, terminado el 2025-12-31 | 17.773 | StockAnalysis; unidad
+    no especificada en el paquete |
+
+    | Beneficio neto | FY 2022, terminado el 2022-12-31 | 3.579 | StockAnalysis; unidad
+    no especificada en el paquete |
+
+    | Beneficio neto | FY 2025, terminado el 2025-12-31 | 5.170 | StockAnalysis; unidad
+    no especificada en el paquete |
+
+    | Flujo de caja libre (FCF) | FY 2025 | 11.836 | StockAnalysis; unidad no especificada
+    en el paquete |
+
+    | Flujo de caja libre (FCF) | TTM terminado el 2026-09-30 | -910,15 | StockAnalysis;
+    unidad no especificada en el paquete |
+
+    | Current ratio | TTM terminado el 2026-09-30 | 1,57x | No está por debajo del
+    umbral de 0,5x citado en el análisis |
+
+    | PER | Período no especificado | 8,4x | Valor proporcionado por AOIF; faltan
+    fecha, fuente y base de beneficios |
+
+    | ROIC | Período no especificado | 2,71% | Valor proporcionado por AOIF; período
+    y método no especificados |
+
+    | Margen operativo | Período no especificado | 30,87% | Valor proporcionado por
+    AOIF; período y definición no especificados |
+
+    | Crecimiento de ingresos | Período no especificado | 11,35% | Valor proporcionado
+    por AOIF; período y método no especificados |
 
 
-    La evidencia sobre conversión de resultados en caja es incompleta y presenta observaciones
-    de FCF que no se pueden conciliar. No es posible establecer una tendencia fiable
-    de FCF ni evaluar la estructura de capital con los datos disponibles. El análisis
-    recibido también señala que no puede calcularse de forma adecuada la relación
-    deuda neta/EBITDA porque EBITDA y EBIT figuran como no disponibles.
+    La serie citada muestra mayores ingresos y beneficio neto en FY 2025 que en FY
+    2022. Esto documenta crecimiento histórico, pero no determina por sí solo su sostenibilidad
+    ni su composición. El FCF negativo en el período TTM citado contrasta con el valor
+    positivo de FY 2025; el paquete no explica la diferencia ni demuestra si se debe
+    a volatilidad, calendario o deterioro operativo.
+
+
+    No hay datos verificables aportados para cuantificar dilución, EBITDA, cobertura
+    de intereses con EBIT, deuda y efectivo, o runway financiero. Tampoco se dispone
+    de una serie homogénea suficiente para calcular el crecimiento anual compuesto
+    de ingresos o del FCF.
+
+
+    **Fuentes:** StockAnalysis, financieros de XP — FY 2022 y FY 2025, según las fechas
+    de cierre indicadas en el paquete; y estadísticas y financieros de XP para el
+    TTM terminado el 2026-09-30. [Estadísticas de XP](https://stockanalysis.com/stocks/XP/statistics/).
 
 
     ## 4. Management y Gobierno Corporativo
 
 
-    La evaluación disponible describe la calidad del management como regular, la asignación
-    de capital como neutral y el alineamiento de insiders como moderado. Sin embargo,
-    los materiales no incluyen evidencia específica sobre desempeño del liderazgo,
-    historial de decisiones de capital, incentivos, propiedad de insiders ni composición
-    o independencia del board.
+    AOIF caracteriza la calidad del management como **buena**, la asignación de capital
+    como **neutral** y el alineamiento de insiders como **moderado**. Estas son evaluaciones
+    cualitativas; el paquete no aporta evidencia suficiente para verificarlas de forma
+    independiente.
 
 
-    **Conclusión:** no hay base suficiente para emitir una evaluación factual e independiente
-    de management o gobierno corporativo. Las calificaciones anteriores deben tratarse
-    como impresiones cualitativas pendientes de verificación.
+    No se proporcionan datos sobre:
+
+
+    - Composición, independencia o experiencia del board.
+
+    - Remuneración e incentivos de ejecutivos.
+
+    - Propiedad accionaria actual de insiders o evolución de sus participaciones.
+
+    - Historial detallado de decisiones de asignación de capital y sus resultados.
+
+
+    Por tanto, no es posible concluir con confianza si los incentivos del equipo directivo
+    están alineados con los accionistas ni evaluar la efectividad del gobierno corporativo.
 
 
     ## 5. Tesis de Inversión
 
 
-    ### Caso alcista condicionado
+    ### Caso alcista
 
 
-    - XP opera una plataforma financiera diversificada en Brasil y atiende tanto a
-    inversionistas minoristas como a clientes de alto patrimonio.
+    - XP opera una plataforma financiera con una oferta amplia de productos y servicios
+    en Brasil. La combinación de productos propios y de terceros podría facilitar
+    la distribución cruzada y aumentar el valor de la relación con los clientes, aunque
+    el impacto no está cuantificado.
 
-    - La serie del proveedor muestra que los ingresos aumentaron de 12,945 en FY 2022
-    a 17,773 en FY 2025, y el ingreso neto de 3,579 a 5,170. Las unidades no están
-    especificadas, por lo que estas cifras respaldan una señal de crecimiento reportado,
-    no una estimación completa de rentabilidad.
+    - Los datos citados de StockAnalysis muestran que los ingresos aumentaron de 12.945
+    en FY 2022 a 17.773 en FY 2025, y el beneficio neto reportado pasó de 3.579 a
+    5.170 en el mismo intervalo. La continuidad del crecimiento sería evidencia favorable,
+    pero la serie no explica sus fuentes ni establece que vaya a persistir.
 
-    - La variedad de productos y la distribución mediante plataforma digital podrían
-    permitir venta cruzada y monetización de clientes. Esta hipótesis requiere validación
-    con datos por producto, retención y actividad de clientes.
+    - La plataforma, la marca, la base de clientes y la red de distribución podrían
+    respaldar la retención y la competitividad. El análisis de AOIF plantea estas
+    ventajas como componentes potenciales de un moat estrecho; no se aportan métricas
+    para medirlo.
 
-    - El análisis cualitativo identifica marca, plataforma, amplitud de oferta y base
-    de clientes como posibles fuentes de ventaja competitiva, aunque califica el moat
-    como estrecho.
+    - Una recuperación del FCF frente al dato TTM negativo sería relevante para comprobar
+    si la conversión a caja es compatible con el crecimiento del negocio.
 
 
-    La información disponible no permite demostrar retornos atractivos sobre capital,
-    crecimiento sostenible de clientes o una conversión consistente del ingreso neto
-    en caja. Por ello, el caso alcista depende de validar esas variables y no constituye
-    una conclusión de valoración.
+    La tesis requiere comprobar la composición y sostenibilidad del crecimiento, la
+    conversión de beneficios a caja y la posición competitiva frente a participantes
+    como [[ITUB]], [[BSBR]] e [[IBN]].
 
 
     ## 6. Riesgos y Contra-Tesis
 
 
-    - **Conversión de caja no validada:** se reporta un FCF TTM de -910,15 al 2026-09-30
-    y otra observación de -153.020.000 sin período o unidad comparables. Las cifras
-    no están reconciliadas.
-
-    - **Competencia:** bancos, corredoras y plataformas digitales pueden presionar
-    precios, márgenes y retención. Entre las entidades relacionadas que podrían servir
-    como referencias sectoriales están [[ITUB]], [[BSBR]], [[IBN]], [[C]] y [[JPM]].
-
-    - **Exposición a actividad de mercado y tasas:** un deterioro de la actividad
-    de inversión, la captación o la valoración de activos de clientes podría reducir
-    comisiones e ingresos.
-
-    - **Regulación:** la actividad financiera en Brasil está sujeta a regulación;
-    los materiales no cuantifican el impacto potencial de cambios regulatorios.
-
-    - **Apalancamiento no evaluable:** la falta de EBITDA y EBIT disponibles impide
-    analizar el apalancamiento relativo con los datos aportados.
-
-    - **Riesgo de interpretación de métricas:** varios valores carecen de unidad,
-    período o definición, y las observaciones de FCF no son consistentes entre sí.
-
-    - **Dilución no medida:** faltan cifras comparables de acciones para calcular
-    la dilución interanual.
+    ### Caso bajista y riesgos principales
 
 
-    ### Falsadores de la tesis
+    - **Competencia:** la presión sobre comisiones podría reducir márgenes o dificultar
+    la retención y adquisición de clientes. AOIF califica este riesgo como de impacto
+    alto y probabilidad alta; la clasificación es cualitativa.
+
+    - **Flujo de caja:** el FCF reportado para el TTM terminado el 2026-09-30 es negativo,
+    frente a un dato positivo para FY 2025. Si la debilidad persistiera sin una explicación
+    verificable, podría limitar la capacidad de financiar crecimiento y retornos al
+    accionista.
+
+    - **Crecimiento no desglosado:** no se conoce la contribución relativa de clientes,
+    activos, precios, adquisiciones y mezcla de productos. El crecimiento histórico,
+    por sí solo, no demuestra una expansión estructural o rentable.
+
+    - **Ventaja competitiva incierta:** el paquete no cuantifica retención, participación
+    de mercado, costos de adquisición, productividad de asesores ni resiliencia de
+    las comisiones.
+
+    - **Datos incompletos:** no hay información verificable suficiente sobre dilución,
+    deuda, efectivo, EBITDA o cobertura de intereses para evaluar plenamente el riesgo
+    financiero.
+
+    - **Valoración no fundamentada:** no se aporta un valor intrínseco ni un conjunto
+    de supuestos operativos que permita concluir que la acción está infravalorada.
 
 
-    - Los ingresos o el ingreso neto dejan de crecer en períodos futuros comparables.
+    ### Triggers de falsación
 
-    - XP reporta FCF persistentemente negativo sin una explicación reconciliable por
-    período, unidad y componentes.
 
-    - Datos futuros muestran deterioro sostenido de la retención, captación o actividad
-    de clientes, o presión material sobre márgenes.
+    1. Contracción sostenida de ingresos o beneficio neto frente a los períodos históricos
+    citados.
+
+    2. FCF persistentemente negativo o en deterioro, sin una explicación verificable
+    y sin indicios de reversión.
+
+    3. Evidencia de pérdida de clientes, presión estructural sobre comisiones o deterioro
+    de la posición competitiva.
+
+    4. Incapacidad de demostrar que el crecimiento produce una conversión adecuada
+    de beneficios a caja.
 
 
     ## 7. Catalizadores y Timeline
 
 
-    | Evento o catalizador | Fecha esperada | Impacto potencial | Estado de la evidencia
-    |
+    | Fecha o período | Evento / indicador | Impacto potencial |
 
-    |---|---|---|---|
+    |---|---|---|
 
-    | Publicación de resultados posteriores al período terminado el 2026-09-30 | Fecha
-    no especificada | Podría aclarar crecimiento, conversión de beneficios en caja,
-    unidades y discrepancias entre observaciones de FCF | Evento mencionado en la
-    investigación; no se proporciona calendario |
+    | FY 2022–FY 2025, períodos ya reportados | Evolución de ingresos y beneficio
+    neto: 12.945 a 17.773 y 3.579 a 5.170, respectivamente, según StockAnalysis |
+    Referencia histórica; la continuidad del crecimiento podría respaldar la tesis,
+    pero no se puede atribuir a un driver específico con los datos disponibles |
 
-    | Próximos períodos financieros comparables | Sin fecha especificada | Permitirían
-    comprobar si continúa el crecimiento de ingresos e ingreso neto y si la tendencia
-    de FCF es sostenible | Pendiente de publicación y conciliación |
+    | TTM terminado el 2026-09-30, período ya reportado | FCF de -910,15 frente a
+    11.836 en FY 2025, según StockAnalysis | La explicación y evolución posterior
+    ayudarían a distinguir volatilidad de una debilidad persistente |
+
+    | 2027-12-02, horizonte de escenarios incluido en el análisis | Fecha horizonte
+    del análisis bear/bull | No es un evento corporativo anunciado ni una fecha de
+    resultados; es únicamente el horizonte de los escenarios presentados |
+
+    | Fecha no especificada | Resultados financieros posteriores al 2026-09-30 | Podrían
+    modificar las expectativas si aclaran crecimiento, rentabilidad y evolución del
+    FCF; el paquete no proporciona fechas de publicación |
 
 
-    No se proporcionan fechas confirmadas para próximos resultados ni otros eventos
-    corporativos.
+    No se han aportado fechas verificadas para próximos resultados, eventos corporativos
+    u otros catalizadores específicos.
 
 
     ## 8. Marco de Valoración
 
 
-    **No hay una estimación de valor intrínseco sustentada por los materiales disponibles.**
-    El análisis recibido considera insuficiente el margen de seguridad y señala que
-    faltan precio y fecha de referencia verificables, además de definiciones y períodos
-    comparables para varias métricas.
+    No es posible estimar un valor intrínseco defendible con la información disponible.
+    AOIF indica que faltan precio y capitalización actuales, deuda y efectivo, cifras
+    normalizadas y datos suficientes para valorar la generación de caja. El PER de
+    8,4x no incluye fecha, fuente ni definición de beneficios y no debe tratarse como
+    una valoración verificada.
 
 
-    El PER de 6,57 y los valores de EV/EBITDA y FCF yield de 0 se incluyen en el análisis
-    suministrado, pero no se especifican referencias temporales ni metodología. No
-    deben interpretarse como múltiplos validados; los valores de EV/EBITDA y FCF yield
-    podrían reflejar datos ausentes o no calculables.
+    Para una evaluación futura serían apropiados:
 
 
-    Como referencia de mercado —no como valoración intrínseca— al 2026-11-20 se reportó
-    un consenso de precio objetivo de **USD 19,61**, tanto como media como mediana,
-    con un rango observado de **USD 13,74 a USD 26,25**. Los materiales no incluyen
-    una fuente enlazada para estos objetivos ni permiten verificar su metodología.
+    - Un análisis de beneficios normalizados y su relación con los ingresos por segmento
+    o producto.
+
+    - Una valoración basada en beneficios o flujo de caja, con supuestos explícitos
+    de crecimiento, márgenes, conversión a caja y costo del capital.
+
+    - Una comparación con entidades de servicios financieros relevantes, ajustando
+    por diferencias de negocio, crecimiento, rentabilidad y riesgo; compañías del
+    sector como [[ITUB]], [[BSBR]] e [[IBN]] podrían servir como referencias para
+    investigar, no como comparables ya validados.
+
+    - Un análisis de sensibilidad que muestre el efecto de cambios en crecimiento,
+    márgenes y conversión de caja.
 
 
-    El análisis de escenarios utiliza ese rango como ancla observada, no como valoración
-    propia:
+    ### Referencias de escenarios disponibles
 
 
-    | Escenario | Precio objetivo de referencia | Interpretación |
+    El DDD incluye escenarios anclados en el rango de objetivos de analistas observado,
+    pero no los fundamenta en una valoración intrínseca independiente:
+
+
+    | Escenario | Precio objetivo | Base descrita |
 
     |---|---:|---|
 
-    | Bajista | USD 13,74 | Extremo inferior del rango de objetivos recopilado al
-    2026-11-20 |
+    | Bear | USD 14,64 | Extremo bajo del rango de objetivos de analistas observado
+    |
 
-    | Alcista | USD 26,25 | Extremo superior del rango de objetivos recopilado al
-    2026-11-20 |
-
-
-    La cotización por encima del rango de objetivos observado se describe como una
-    discrepancia de expectativas, no como prueba de error de valoración. La cotización
-    exacta no aparece en los materiales aquí proporcionados.
+    | Bull | USD 28,78 | Extremo alto del rango de objetivos de analistas observado
+    |
 
 
-    Para una valoración rigurosa sería necesario definir períodos y unidades, reconciliar
-    el FCF, verificar la base de acciones y dilución, y estimar crecimiento, rentabilidad,
-    riesgo y reinversión. Un enfoque de múltiplos o de flujos de caja no resulta fiable
-    hasta contar con esos datos.
+    El DDD también registra una cotización de USD 29,51 al 2026-10-23 y un consenso
+    de precio objetivo de USD 20,5 al 2026-12-02. La cotización observada superaba
+    el extremo alto del rango de objetivos utilizado para los escenarios. Esta comparación
+    refleja precios y expectativas reportados, no demuestra por sí sola que la acción
+    esté sobrevalorada o infravalorada. El paquete no proporciona un método de valoración
+    independiente ni supuestos operativos detallados.
 
 
     ## 9. Preguntas Abiertas y Agenda de Investigación
 
 
-    1. ¿Cuál es el FCF de XP en períodos consecutivos comparables, con unidades y
-    definiciones consistentes? ¿Cómo se reconcilian las observaciones de FCF TTM de
-    -910,15 y -153.020.000?
+    1. ¿Qué parte del crecimiento de ingresos procede de clientes, activos, precios,
+    adquisiciones y cambios en la mezcla de productos?
 
-    2. ¿Qué partes del FCF corresponden a partidas operativas, inversiones, financiación
-    u otros ajustes?
+    2. ¿Cuál es la penetración de XP en su mercado direccionable y cómo ha evolucionado
+    frente a competidores?
 
-    3. ¿Qué crecimiento de ingresos reporta XP bajo una serie verificable, y qué unidades
-    corresponden a las cifras de FY 2022 y FY 2025?
+    3. ¿Cómo se distribuyen los ingresos y beneficios entre productos, segmentos de
+    clientes y canales?
 
-    4. ¿Qué retornos sobre capital, reinversión, retención, crecimiento de clientes
-    y activos de clientes reporta XP?
+    4. ¿Qué explica la diferencia entre el FCF de FY 2025 y el FCF del TTM terminado
+    el 2026-09-30? ¿Es temporal o persistente?
 
-    5. ¿Qué proporción de ingresos y resultados aporta cada producto, canal y segmento
-    de clientes?
+    5. ¿Cuál es la evolución de la conversión de beneficio neto a flujo de caja operativo
+    y FCF en períodos comparables?
 
-    6. ¿Cuál es la evolución comparable de EBITDA, EBIT, deuda neta y liquidez?
+    6. ¿Cuáles son los niveles y tendencias de deuda, efectivo, dilución, EBITDA y
+    cobertura de intereses?
 
-    7. ¿Cuál ha sido la dilución de acciones en períodos consecutivos?
+    7. ¿Qué períodos, definiciones y fuentes respaldan los valores de ROIC, margen
+    operativo, crecimiento de ingresos y PER proporcionados por AOIF?
 
-    8. ¿Qué métricas sustentan la evaluación de XP como líder y la clasificación de
-    su moat como estrecho?
+    8. ¿Qué evidencia cuantitativa respalda la caracterización de XP como líder y
+    la existencia de un moat, y cómo se compara con [[ITUB]], [[BSBR]] e [[IBN]]?
 
-    9. ¿Qué evidencia respalda las evaluaciones de management, alineamiento de insiders
-    y asignación de capital?
+    9. ¿Cómo han evolucionado la retención, la captación de clientes, los activos
+    atendidos y la presión sobre comisiones?
 
-    10. ¿Cuál era la cotización de referencia al 2026-11-20 y cuál es la fuente verificable
-    del consenso de objetivos de analistas?
+    10. ¿Qué incentivos, propiedad accionaria de insiders y composición del board
+    respaldan las evaluaciones cualitativas de management?
+
+    11. ¿Qué precio y fecha corresponden a la cotización y al consenso empleados en
+    el análisis, y qué metodología sustenta los objetivos de USD 14,64 y USD 28,78?
 
 
-    ### Fuentes citadas en los materiales
-
-
-    - Estadísticas de XP en Stock Analysis: [XP Statistics](https://stockanalysis.com/stocks/XP/statistics/)
-    — citado para current ratio y disponibilidad de dilución; fecha de consulta o
-    publicación no especificada en los materiales.
-
-    - Los datos históricos y las métricas financieras restantes se atribuyen a series
-    o valores de proveedor, pero los materiales no aportan enlaces o referencias bibliográficas
-    verificables.
+    **Estado de la investigación:** evidencia fundamental incompleta. La valoración
+    y la calidad del negocio requieren investigación adicional antes de emitir una
+    conclusión de inversión.
 
 
     ---
@@ -630,7 +654,7 @@ research_input_snapshot:
     ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
     ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
     ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
-    "observed_at": "2026-12-02T16:39:24.381514+00:00", "period_end": "2026-09-30",
+    "observed_at": "2027-01-01T02:21:45.808900+00:00", "period_end": "2026-09-30",
     "sources_used": ["stockanalysis.com"]}'
   geography: ''
   insider_ownership: 0
@@ -775,12 +799,12 @@ research_input_snapshot:
         unit: null
     validated_metric_observations: {}
   scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
-    28.78, "low": 14.64, "mean": 20.53, "median": 20.53, "observed_at": "2026-12-02T13:39:27.557001-03:00",
-    "sources": [{"as_of_date": "2026-12-02", "name": "stockanalysis", "observed_at":
-    "2026-12-02T13:39:27.557001-03:00", "observed_date": "2026-12-02", "target_price":
-    20.53, "url": "https://stockanalysis.com/stocks/xp/forecast/"}, {"as_of_date":
-    "2026-12-02", "name": "yfinance", "observed_at": "2026-12-02T13:39:27.557001-03:00",
-    "observed_date": "2026-12-02", "target_price": 20.53285, "url": "https://finance.yahoo.com/quote/XP/"}]},
+    28.44, "low": 14.47, "mean": 20.33, "median": 20.33, "observed_at": "2026-12-31T23:21:48.802958-03:00",
+    "sources": [{"as_of_date": "2026-12-31", "name": "stockanalysis", "observed_at":
+    "2026-12-31T23:21:48.802958-03:00", "observed_date": "2026-12-31", "target_price":
+    20.45, "url": "https://stockanalysis.com/stocks/xp/forecast/"}, {"as_of_date":
+    "2026-12-31", "name": "yfinance", "observed_at": "2026-12-31T23:21:48.802958-03:00",
+    "observed_date": "2026-12-31", "target_price": 20.213137, "url": "https://finance.yahoo.com/quote/XP/"}]},
     "current_quote": {"as_of_date": "2026-10-23", "currency": "USD", "price": 29.510000228881836,
     "sources": [{"as_of_date": "2026-10-23", "name": "yfinance", "url": "https://finance.yahoo.com/quote/XP/"}]}}'
   sector: Financial Services
@@ -790,84 +814,93 @@ research_trigger:
   event_evidence: null
   input_snapshot_ref:
     path: research_input_snapshot
-    sha256: f5e13d5bd7d33d487c16632876ed2ff2b06c0b01fc9401db3d71b459d392f7c6
+    sha256: fa526fa74023e63e571f3f77619d97b4d38814f2475e06ad95de560421d79fb8
   strategy_id: MULTIBAGGERS
   strategy_version: '1.5'
   trigger_type: monthly
-  triggered_at: '2026-12-02T13:39:51.826918-03:00'
+  triggered_at: '2026-12-31T23:22:21.328414-03:00'
 resumen_ejecutivo: ''
 risk_flags:
 - metric: current_ratio
-  observation: 1,57x para TTM terminado el 2026-09-30; no está por debajo del umbral.
-  source: 'StockAnalysis, estadísticas de XP: https://stockanalysis.com/stocks/XP/statistics/'
+  observation: 1.57 al 2026-09-30; no está por debajo del umbral.
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/XP/statistics/
   threshold: below 0.5
 - metric: dilution_yoy_pct
-  observation: No disponible; falta serie comparable de acciones diluidas o acciones
-    en circulación.
-  source: 'StockAnalysis, estadísticas de XP: https://stockanalysis.com/stocks/XP/statistics/'
-  threshold: above 10%
+  observation: 'No evaluable: falta una cifra histórica comparable de acciones.'
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/XP/statistics/
+  threshold: above 10 percent
 - metric: interest_coverage
-  observation: EBIT reportado como n/a; la cobertura no puede validarse con EBIT y
-    gasto por intereses.
-  source: 'StockAnalysis, estadísticas de XP: https://stockanalysis.com/stocks/XP/statistics/'
+  observation: La fuente reporta 0, pero EBIT es n/a; el dato no permite validar la
+    cobertura calculada requerida.
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/XP/statistics/
   threshold: below 2.0x
 - metric: negative_fcf_runway_months
-  observation: FCF TTM reportado negativo, pero no se calcula runway por falta de
-    datos con unidades y períodos compatibles para caja y burn mensual.
-  source: 'StockAnalysis, financieros de XP: https://stockanalysis.com/stocks/xp/financials/'
+  observation: 'No evaluable: el FCF TTM es negativo, pero la serie de FCF y los datos
+    de caja tienen unidades no especificadas y no conciliadas.'
   threshold: below 12 months
 - metric: net_debt_ebitda
-  observation: No disponible; EBITDA TTM figura como n/a.
-  source: 'StockAnalysis, estadísticas de XP: https://stockanalysis.com/stocks/XP/statistics/'
+  observation: 'No evaluable: EBITDA está reportado como n/a y las unidades de los
+    inputs no están validadas.'
+  source:
+    name: StockAnalysis statistics
+    url: https://stockanalysis.com/stocks/XP/statistics/
   threshold: above 4.0x
 - metric: share_count_cagr_3y_pct
-  observation: No disponible; falta historia de acciones para el período de tres años.
-  source: 'StockAnalysis, estadísticas de XP: https://stockanalysis.com/stocks/XP/statistics/'
-  threshold: above 5%
+  observation: 'No evaluable: falta historial fechado de acciones para el período
+    de tres años.'
+  threshold: above 5 percent
 scenario_analysis:
-  as_of_date: '2026-12-02'
+  as_of_date: '2026-12-31'
   currency: USD
-  horizon_date: '2027-12-02'
+  horizon_date: '2027-12-31'
   scenarios:
   - falsifiers:
-    - Resultados posteriores muestran FCF positivo y sostenido.
-    - El consenso y los datos financieros posteriores se desplazan claramente por
-      encima del rango observado.
+    - FCF comparable posterior vuelve a ser positivo y acompaña el crecimiento de
+      ingresos y beneficio neto.
     id: BEAR
     key_assumptions:
-    - El objetivo bajo observado de USD 14,64 se usa como ancla de escenario.
-    - No se presupone una recuperación del FCF que no esté respaldada por el paquete.
-    rationale: Ancla en el extremo bajo del rango de objetivos de analistas observado.
-      Es un resultado adverso plausible si persiste la debilidad de FCF TTM y las
-      expectativas de mercado se acercan a ese extremo; no es una valoración intrínseca.
+    - El FCF TTM negativo observado al 2026-09-30 persiste o no se explica con datos
+      comparables.
+    - El precio converge hacia el extremo bajo del rango de consenso observado al
+      2026-12-31.
+    rationale: 'Ancla observada: extremo bajo del rango de objetivos de analistas.
+      Es el resultado adverso plausible dentro del rango suministrado ante una lectura
+      desfavorable del FCF TTM negativo y de la brecha entre cotización y objetivos;
+      no es una valoración intrínseca propia.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-31'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/xp/forecast/
     - as_of_date: '2026-09-30'
-      name: StockAnalysis, financieros de XP
+      name: StockAnalysis financials
       url: https://stockanalysis.com/stocks/xp/financials/
-    target_price: 14.64
+    target_price: 14.47
   - falsifiers:
-    - Ingresos o beneficio se contraen en períodos posteriores.
-    - El FCF sigue negativo sin evidencia de reversión en períodos posteriores.
+    - Caída de ingresos o beneficio neto en períodos posteriores comparables.
+    - Persistencia del FCF negativo sin explicación o conciliación verificable.
     id: BULL
     key_assumptions:
-    - El objetivo alto observado de USD 28,78 se usa como ancla de escenario.
-    - El crecimiento histórico de ingresos y beneficio no se interpreta como garantía
-      de continuidad.
-    rationale: Ancla en el extremo alto del rango de objetivos de analistas observado.
-      Representa el mejor resultado plausible respaldado por el rango disponible si
-      el crecimiento histórico de ingresos y beneficio continúa; no es una valoración
-      intrínseca ni supera el extremo observado.
+    - El crecimiento histórico observado de ingresos y beneficio neto continúa.
+    - La generación de FCF mejora frente al dato TTM negativo y puede validarse con
+      períodos y unidades comparables.
+    rationale: 'Ancla observada: extremo alto del rango de objetivos de analistas.
+      Es el resultado favorable plausible dentro del rango si continúa el crecimiento
+      histórico de ingresos y beneficio neto y mejora la generación de caja; no es
+      una valoración intrínseca propia.'
     sources:
-    - as_of_date: '2026-12-02'
-      name: StockAnalysis, consenso de objetivos de analistas
+    - as_of_date: '2026-12-31'
+      name: stockanalysis
       url: https://stockanalysis.com/stocks/xp/forecast/
-    - as_of_date: '2025-12-31'
-      name: StockAnalysis, financieros de XP
+    - as_of_date: '2026-09-30'
+      name: StockAnalysis financials
       url: https://stockanalysis.com/stocks/xp/financials/
-    target_price: 28.78
+    target_price: 28.44
   schema_version: bear_bull_v2
 scenario_validation:
   errors: []
@@ -875,32 +908,34 @@ scenario_validation:
 score_general: 55
 strategy_context: {}
 target_consensus:
-  calculado_at: '2026-12-02T13:39:27.557001-03:00'
+  calculado_at: '2026-12-31T23:21:48.802958-03:00'
   fuentes:
-    stockanalysis: 20.53
-    yfinance: 20.53285
-  mediana: 20.53
+    stockanalysis: 20.45
+    yfinance: 20.213137
+  mediana: 20.33
   n_fuentes: 2
-  promedio: 20.53
+  promedio: 20.33
   source_references:
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: stockanalysis
-    observed_at: '2026-12-02T13:39:27.557001-03:00'
-    observed_date: '2026-12-02'
-    target_price: 20.53
+    observed_at: '2026-12-31T23:21:48.802958-03:00'
+    observed_date: '2026-12-31'
+    target_price: 20.45
     url: https://stockanalysis.com/stocks/xp/forecast/
-  - as_of_date: '2026-12-02'
+  - as_of_date: '2026-12-31'
     name: yfinance
-    observed_at: '2026-12-02T13:39:27.557001-03:00'
-    observed_date: '2026-12-02'
-    target_price: 20.53285
+    observed_at: '2026-12-31T23:21:48.802958-03:00'
+    observed_date: '2026-12-31'
+    target_price: 20.213137
     url: https://finance.yahoo.com/quote/XP/
-  target_high: 28.78
-  target_low: 14.64
-tesis_inversion: XP opera una plataforma brasileña que ofrece productos y servicios
-  financieros. La evidencia disponible muestra aumento de ingresos y beneficio neto
-  entre FY 2022 y FY 2025, pero el FCF TTM reportado es negativo y faltan datos suficientes
-  para validar reinversión, retornos sobre capital, penetración de mercado y sostenibilidad
-  de la ventaja competitiva.
+  target_high: 28.44
+  target_low: 14.47
+tesis_inversion: XP opera una plataforma de productos y servicios financieros en Brasil,
+  con ingresos y beneficio neto históricos crecientes en los períodos suministrados.
+  La hipótesis favorable es que ese crecimiento se sostenga y se traduzca en generación
+  de caja; la evidencia disponible no demuestra penetración de mercado, retornos sobre
+  capital, reinversión incremental ni persistencia de ventajas competitivas. El FCF
+  TTM negativo y la cotización por encima del rango de objetivos de consenso son contrapesos
+  observables.
 ticker: XP
 version: '3.0'
