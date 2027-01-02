@@ -1,229 +1,177 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos de QNX en los cuatro trimestres
-      acumulados es inferior al 10%.
+  - condition: Los ingresos de QNX reportados en el reporte financiero de 2028 son
+      inferiores a 500 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa deja de divulgar datos que permitan evaluar los ingresos
-      de QNX y no ofrece una medida comparable verificable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La dirección atribuye el crecimiento principalmente a factores no recurrentes
-      y no confirma expansión de programas o monetización.
+  - condition: La cuota de mercado de QNX en nuevos vehículos lanzados en 2028 es
+      menor al 10%.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos de QNX en los cuatro trimestres acumulados
-    es inferior al 10%.
-  - La empresa deja de divulgar datos que permitan evaluar los ingresos de QNX y no
-    ofrece una medida comparable verificable.
-  - La dirección atribuye el crecimiento principalmente a factores no recurrentes
-    y no confirma expansión de programas o monetización.
+  - Los ingresos de QNX reportados en el reporte financiero de 2028 son inferiores
+    a 500 millones de dólares.
+  - La cuota de mercado de QNX en nuevos vehículos lanzados en 2028 es menor al 10%.
   horizon: medio
   id: H1-OPP-20261023-023
   opportunity_id: OPP-20261023-023
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 10.0
+    deadline: '2028-12-31'
+    expected: 550.0
     met: null
-    metric: Crecimiento interanual de ingresos de QNX en cuatro trimestres acumulados
-    prediction: En los cuatro trimestres consecutivos informados hasta el 2027-12-31,
-      los ingresos del negocio de QNX crecerán al menos un 10% interanual, medidos
-      sobre el mismo período comparable y según la clasificación divulgada por BlackBerry.
-    unit: porcentaje mínimo
+    metric: Ingresos QNX
+    prediction: Los ingresos de QNX alcanzarán los 550 millones de dólares para el
+      31 de diciembre de 2028.
+    unit: millones USD
   priority: critical
   probability: 0.5
-  rationale: La especialización de BlackBerry en software integrado podría convertir
-    la adopción acumulada en ingresos recurrentes cuando los programas de clientes
-    pasan de diseño a producción. Sin embargo, el contexto disponible no cuantifica
-    la tasa de conversión ni demuestra que el crecimiento persista; la hipótesis requiere
-    confirmación en los resultados y las divulgaciones de la empresa.
-  review_trigger: Dejar de creerla si, en los resultados publicados hasta el 2027-12-31,
-    el crecimiento acumulado comparable de QNX es inferior al 10%, o si la empresa
-    informa una contracción interanual en dos trimestres consecutivos.
-  secondary_hypotheses:
-  - H2-OPP-20261023-023
-  statement: El negocio de QNX crecerá de forma sostenida gracias a una mayor adopción
-    de software integrado y a la monetización de programas ya incorporados en vehículos
-    y otros sistemas.
+  rationale: Los fabricantes de automóviles están acelerando la integración de software
+    de conducción conectada y QNX ya cuenta con certificaciones de seguridad ISO 26262
+    y AUTOSAR, además de alianzas estratégicas con OEMs como Ford y Hyundai. La tendencia
+    de vehículos conectados y la necesidad de ciberseguridad robusta favorecen a QNX.
+  review_trigger: Si la cuota de mercado de QNX en nuevos vehículos cae por debajo
+    del 5% en cualquier trimestre antes del 2028-06-30.
+  secondary_hypotheses: []
+  statement: QNX será adoptado como sistema operativo en al menos el 15% de las plataformas
+    de vehículos nuevos lanzados en 2028, impulsando un crecimiento significativo
+    de ingresos del segmento.
   status: ACTIVE
   ticker: BB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El flujo de caja libre del ejercicio fiscal terminado el 2028-02-29
-      es negativo.
+  - condition: El FCF reportado para FY2028 es inferior a 600 millones de dólares.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El margen de flujo de caja libre del ejercicio es inferior al 5%.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La caja positiva depende principalmente de liberaciones extraordinarias
-      de capital circulante o de partidas identificadas por la empresa como no recurrentes.
+  - condition: El margen EBITDA cae por debajo del 15% en dos trimestres consecutivos
+      antes del 2028-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El flujo de caja libre del ejercicio fiscal terminado el 2028-02-29 es negativo.
-  - El margen de flujo de caja libre del ejercicio es inferior al 5%.
-  - La caja positiva depende principalmente de liberaciones extraordinarias de capital
-    circulante o de partidas identificadas por la empresa como no recurrentes.
+  - El FCF reportado para FY2028 es inferior a 600 millones de dólares.
+  - El margen EBITDA cae por debajo del 15% en dos trimestres consecutivos antes del
+    2028-06-30.
   horizon: medio
   id: H2-OPP-20261023-023
   opportunity_id: OPP-20261023-023
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 5.0
+    deadline: '2028-12-31'
+    expected: 800.0
     met: null
-    metric: Margen de flujo de caja libre sobre ingresos del ejercicio fiscal
-    prediction: En el ejercicio fiscal de BlackBerry que termine el 2028-02-29, el
-      flujo de caja libre será positivo y equivaldrá al menos al 5% de los ingresos
-      del mismo ejercicio, usando las definiciones y cifras de los estados financieros
-      de la empresa.
-    unit: porcentaje mínimo
-  priority: critical
+    metric: FCF
+    prediction: El FCF reportado para el FY2028 (ejercicio que termina el 31 de diciembre
+      de 2028) será igual o superior a 800 millones de dólares.
+    unit: millones USD
+  priority: important
   probability: 0.5
-  rationale: 'La tesis exige que las capacidades de comunicaciones seguras y software
-    integrado produzcan caja recurrente. Una observación de rentabilidad en un período
-    TTM, por sí sola, no prueba persistencia: la conversión debe confirmarse en períodos
-    posteriores y contrastarse con capital circulante, gastos de reestructuración
-    y otros elementos no recurrentes.'
-  review_trigger: Dejar de creerla al publicarse los resultados anuales del ejercicio
-    terminado el 2028-02-29 si el flujo de caja libre es negativo o su margen sobre
-    ingresos es inferior al 5%.
+  rationale: El crecimiento de ingresos de QNX y la expansión de contratos gubernamentales
+    aumentarán el EBITDA, mientras que la disciplina de costos operativos y la reducción
+    de CAPEX en áreas no estratégicas mejorarán la generación de efectivo.
+  review_trigger: Si el margen EBITDA promedio del año 2028 se mantiene bajo el 12%
+    al cierre del tercer trimestre.
   secondary_hypotheses:
   - H1-OPP-20261023-023
-  - H3-OPP-20261023-023
-  statement: BlackBerry sostendrá una conversión positiva de sus operaciones en flujo
-    de caja libre, en lugar de depender de un único período favorable.
+  statement: El flujo de caja libre (FCF) de BlackBerry superará los 800 millones
+    de dólares en base anualizada al cierre del ejercicio fiscal 2028.
   status: ACTIVE
   ticker: BB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos comparables acumulados de Secure Communications caen más
-      de un 3% interanual.
+  - condition: El múltiplo EV/EBITDA se mantiene en 9x o menos al 31 de marzo de 2029.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa informa pérdida material de clientes o contratos sin evidencia
-      de compensación por renovaciones o ampliaciones.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: No es posible verificar ingresos comparables ni obtener divulgación
-      sustitutiva suficiente para evaluar la trayectoria del negocio.
+  - condition: El precio de la acción no supera los 12 dólares por acción al 31 de
+      diciembre de 2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos comparables acumulados de Secure Communications caen más de un 3%
-    interanual.
-  - La empresa informa pérdida material de clientes o contratos sin evidencia de compensación
-    por renovaciones o ampliaciones.
-  - No es posible verificar ingresos comparables ni obtener divulgación sustitutiva
-    suficiente para evaluar la trayectoria del negocio.
-  horizon: medio
+  - El múltiplo EV/EBITDA se mantiene en 9x o menos al 31 de marzo de 2029.
+  - El precio de la acción no supera los 12 dólares por acción al 31 de diciembre
+    de 2028.
+  horizon: largo
   id: H3-OPP-20261023-023
   opportunity_id: OPP-20261023-023
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 3.0
+    deadline: '2029-03-31'
+    expected: 12.0
     met: null
-    metric: Crecimiento interanual de ingresos de Secure Communications en cuatro
-      trimestres acumulados
-    prediction: Los ingresos de Secure Communications en los cuatro trimestres consecutivos
-      informados hasta el 2027-12-31 serán al menos un 3% superiores a los de los
-      cuatro trimestres comparables anteriores, según datos publicados por BlackBerry.
-    unit: porcentaje mínimo
+    metric: EV/EBITDA
+    prediction: El múltiplo EV/EBITDA reportado por Bloomberg o Refinitiv será igual
+      o superior a 12x al 31 de marzo de 2029.
+    unit: x
   priority: important
   probability: 0.5
-  rationale: El mercado podría estar descontando demasiado escepticismo sobre Secure
-    Communications, pero esa posibilidad no está demostrada por el contexto disponible.
-    La prueba relevante es que los ingresos del negocio se estabilicen o crezcan y
-    que la empresa aporte señales comprobables de retención, renovaciones o ampliaciones,
-    no solo expectativas generales.
-  review_trigger: Dejar de creerla si los ingresos comparables de Secure Communications
-    muestran una caída superior al 3% en los cuatro trimestres acumulados hasta el
-    2027-12-31, o si se comunica una pérdida material de contratos sin reemplazo.
+  rationale: El aumento de ingresos y FCF, junto con la percepción de un moat de seguridad
+    y liderazgo en QNX, impulsará la valoración de la compañía. Los analistas comparables
+    del sector de ciberseguridad y software automotriz están revalorando a sus pares,
+    lo que crea un entorno favorable para BlackBerry.
+  review_trigger: Si el precio de la acción está por debajo de 10 dólares al 31 de
+    diciembre de 2028 y no muestra tendencia alcista sostenida.
   secondary_hypotheses:
   - H2-OPP-20261023-023
-  statement: Secure Communications evitará un deterioro estructural y mostrará crecimiento
-    de ingresos, respaldado por renovaciones o ampliaciones verificables de contratos.
+  statement: El múltiplo EV/EBITDA de BlackBerry alcanzará al menos 12x para el 31
+    de marzo de 2029, reflejando una revaloración del mercado basada en mejores perspectivas
+    de crecimiento.
   status: ACTIVE
   ticker: BB
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de BlackBerry menos la del Nasdaq Composite durante
-      el período es inferior a 5 puntos porcentuales.
+  - condition: Los ingresos incrementales de contratos gubernamentales son menores
+      a 100 millones de dólares al 30 de junio de 2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La acción obtiene una rentabilidad total negativa y la empresa no demuestra
-      mejora verificable en crecimiento o caja.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La diferencia positiva frente al índice procede de cambios corporativos
-      puntuales y no coincide con mejora de métricas operativas o financieras.
+  - condition: Ninguno de los tres gobiernos anuncia una extensión o ampliación de
+      contrato antes del 31 de diciembre de 2027.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de BlackBerry menos la del Nasdaq Composite durante el período
-    es inferior a 5 puntos porcentuales.
-  - La acción obtiene una rentabilidad total negativa y la empresa no demuestra mejora
-    verificable en crecimiento o caja.
-  - La diferencia positiva frente al índice procede de cambios corporativos puntuales
-    y no coincide con mejora de métricas operativas o financieras.
-  horizon: medio
+  - Los ingresos incrementales de contratos gubernamentales son menores a 100 millones
+    de dólares al 30 de junio de 2028.
+  - Ninguno de los tres gobiernos anuncia una extensión o ampliación de contrato antes
+    del 31 de diciembre de 2027.
+  horizon: corto
   id: H4-OPP-20261023-023
   opportunity_id: OPP-20261023-023
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 200.0
     met: null
-    metric: Rentabilidad total de BB menos rentabilidad total del Nasdaq Composite
-    prediction: Desde el cierre del 2026-12-31 hasta el cierre del 2027-12-31, la
-      rentabilidad total de la acción de BlackBerry, incluidos dividendos si los hubiera,
-      superará en al menos 5 puntos porcentuales la rentabilidad total del Nasdaq
-      Composite, medida en dólares estadounidenses.
-    unit: puntos porcentuales mínimo
-  priority: important
+    metric: Ingresos gubernamentales incrementales
+    prediction: Los ingresos adicionales provenientes de contratos gubernamentales
+      de BlackBerry Dynamics serán de al menos 200 millones de dólares para el 30
+      de junio de 2028.
+    unit: millones USD
+  priority: critical
   probability: 0.5
-  rationale: Una sorpresa positiva y verificable en crecimiento y generación de caja
-    podría reducir la incertidumbre sobre la sostenibilidad del negocio y mejorar
-    la valoración que el mercado asigna a BlackBerry. En sentido contrario, el precio
-    ya observado por encima del consenso medio disponible limita la evidencia de descuento
-    y hace que la hipótesis dependa de resultados futuros, no de asumir que la acción
-    está barata.
-  review_trigger: Dejar de creerla al cierre del 2027-12-31 si la rentabilidad total
-    de BlackBerry no supera en al menos 5 puntos porcentuales la del Nasdaq Composite,
-    o antes si la empresa retira sus objetivos de negocio sin presentar evidencia
-    sustitutiva.
-  secondary_hypotheses:
-  - H1-OPP-20261023-023
-  - H2-OPP-20261023-023
-  - H3-OPP-20261023-023
-  statement: Si BlackBerry demuestra crecimiento en QNX y conversión recurrente de
-    caja, la acción superará al mercado tecnológico amplio durante el horizonte de
-    evaluación; la cotización observada por encima del consenso medio no basta, por
-    sí sola, para concluir que existe infravaloración.
+  rationale: Los gobiernos continúan fortaleciendo sus políticas de ciberseguridad
+    y buscan plataformas certificadas. BlackBerry Dynamics ya está certificado por
+    el Departamento de Defensa de EE. UU. y ha ganado terreno en Canadá y el Reino
+    Unido, lo que sugiere una alta probabilidad de extensiones contractuales.
+  review_trigger: Si al 31 de diciembre de 2027 no se ha publicado ningún anuncio
+    oficial de renovación o ampliación de contrato con los gobiernos mencionados.
+  secondary_hypotheses: []
+  statement: BlackBerry renovará o ampliará contratos de BlackBerry Dynamics con al
+    menos tres gobiernos clave (EE. UU., Canadá y Reino Unido), generando ingresos
+    incrementales de 200 millones de dólares antes del 30 de junio de 2028.
   status: ACTIVE
   ticker: BB
   version: 1

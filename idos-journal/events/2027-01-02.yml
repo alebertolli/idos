@@ -334,3 +334,234 @@ events:
   event_type: conviction:recalibrated
   source: monthly_reassessment_worker
   timestamp: '2027-01-02T06:49:30.792018'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: dce3e37353d87d2431a1d67af1645d1a759ce0441e6da117325481be4bc9bb0a
+    opp_id: OPP-20261023-023
+    original_status: UNDER_RESEARCH
+    score: 72
+    strategy_version: positive_fundamentals_v1
+    ticker: BB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-02T08:09:16.284844'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    ticker: BB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T08:09:41.861612'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 677677848293a4fbd34a280ce9e7a75ea43b556706c3a53998836894602ac756
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    original_status: UNDER_RESEARCH
+    score: 48
+    strategy_version: '1.5'
+    ticker: BB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-02T08:11:03.648608'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 729784d3120ca9ecdf2c18e882e3cae11d7ba1d0a5fe0b6d37d202c93465420f
+    opp_id: OPP-20261023-024
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: BHP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-02T08:13:19.023523'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-BHP
+    ticker: BHP
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T08:13:44.743547'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-BHP
+    ticker: BHP
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:14:29.427819'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-025
+    ticker: BIIB
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:15:51.492812'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-BIIB
+    ticker: BIIB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T08:16:17.092493'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-BIIB
+    ticker: BIIB
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:17:03.500824'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: d3492cfd68ea340b850c0b1bd904d557ca13ba3eb7b9f6606bf01c6320e5903f
+    opp_id: OPP-20261023-026
+    original_status: UNDER_RESEARCH
+    score: 61
+    strategy_version: positive_fundamentals_v1
+    ticker: BKNG
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-02T08:18:58.541838'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 3be80438678e73962c4fe5e3a8a8cd37b99fb4bf6230cb78a5239f3f2f5ffa5f
+    opp_id: OPP-20261023-027
+    original_status: UNDER_RESEARCH
+    score: 56
+    strategy_version: positive_fundamentals_v1
+    ticker: BKR
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-02T08:21:15.935729'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-BKR-0001
+    ticker: BKR
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T08:21:42.120824'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MULTIBAGGERS-BKR-0001
+    ticker: BKR
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:22:28.050648'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-028
+    ticker: BMY
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:23:42.524803'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-BMY
+    ticker: BMY
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T08:24:10.280410'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-BMY
+    ticker: BMY
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:24:59.132247'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-029
+    ticker: BP
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:26:21.414699'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-BP
+    ticker: BP
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T08:26:48.463142'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-BP
+    ticker: BP
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-02T08:27:35.987624'
