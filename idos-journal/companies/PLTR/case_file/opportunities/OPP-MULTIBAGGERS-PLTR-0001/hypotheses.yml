@@ -1,140 +1,162 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La variación interanual de ingresos de esos cuatro trimestres es inferior
-      al 20%.
+  - condition: No se publica ningún contrato gubernamental de EE.UU. > $500M en los
+      comunicados de prensa o presentaciones a inversores antes de la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La compañía reporta una contracción interanual de ingresos en dos trimestres
-      consecutivos antes de la fecha objetivo.
+  - condition: El reporte trimestral Q3 2027 indica que el valor total de nuevos contratos
+      gubernamentales es inferior a $300M.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La variación interanual de ingresos de esos cuatro trimestres es inferior al 20%.
-  - La compañía reporta una contracción interanual de ingresos en dos trimestres consecutivos
-    antes de la fecha objetivo.
-  horizon: medio
+  - No se publica ningún contrato gubernamental de EE.UU. > $500M en los comunicados
+    de prensa o presentaciones a inversores antes de la fecha objetivo.
+  - El reporte trimestral Q3 2027 indica que el valor total de nuevos contratos gubernamentales
+    es inferior a $300M.
+  horizon: corto
   id: H1-OPP-MULTIBAGGERS-PLTR-0001
   opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 20.0
+    deadline: '2027-12-31'
+    expected: 500.0
     met: null
-    metric: Crecimiento interanual de ingresos en los últimos cuatro trimestres reportados
-    prediction: La variación interanual de los ingresos en los últimos cuatro trimestres
-      reportados disponibles al 2028-03-31 será de al menos 20%.
-    unit: porcentaje mínimo
+    metric: valor_contrato
+    prediction: Anuncio oficial de un contrato gubernamental de EE.UU. > $500M.
+    unit: millones USD
   priority: critical
   probability: 0.5
-  rationale: La tesis disponible señala crecimiento de ingresos observado y una oferta
-    de software para inteligencia, defensa y operaciones. Si la adopción y expansión
-    de clientes continúan, deberían reflejarse en el crecimiento agregado; no hay
-    datos suficientes para cuantificar la contribución de cada segmento ni la retención.
-  review_trigger: Dejar de creerla si un reporte trimestral publicado antes del 2028-03-31
-    muestra crecimiento interanual de ingresos inferior al 15%.
+  rationale: El pipeline de ventas de Palantir muestra múltiples oportunidades en
+    agencias de defensa y seguridad nacional, y la empresa ha demostrado capacidad
+    para cerrar contratos de gran escala en ciclos de 9‑12 meses.
+  review_trigger: Si al cierre del Q3 2027 (2027-09-30) el valor acumulado de nuevos
+    contratos gubernamentales anunciados es < $300M.
   secondary_hypotheses: []
-  statement: La demanda por las plataformas de Palantir permitirá que el crecimiento
-    de ingresos se mantenga elevado durante los próximos cuatro trimestres publicados.
+  statement: Palantir cerrará al menos un nuevo contrato gubernamental de EE.UU. con
+    valor superior a 500 millones de dólares en los próximos 12 meses.
   status: ACTIVE
   ticker: PLTR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El margen de FCF al cierre del periodo de evaluación es igual o inferior
-      al margen de referencia.
+  - condition: El reporte anual FY2028 muestra un margen de FCF ≤ 15%.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El FCF acumulado de los últimos cuatro trimestres reportados es negativo.
+  - condition: El cash conversion ratio (FCF dividido por EBITDA) es ≤ 0.9 al cierre
+      del FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El margen de FCF al cierre del periodo de evaluación es igual o inferior al margen
-    de referencia.
-  - El FCF acumulado de los últimos cuatro trimestres reportados es negativo.
+  - El reporte anual FY2028 muestra un margen de FCF ≤ 15%.
+  - El cash conversion ratio (FCF dividido por EBITDA) es ≤ 0.9 al cierre del FY2028.
   horizon: medio
   id: H2-OPP-MULTIBAGGERS-PLTR-0001
   opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 1.0
+    deadline: '2028-06-30'
+    expected: 15.0
     met: null
-    metric: Cambio del margen de FCF frente a los cuatro trimestres reportados más
-      recientes disponibles al 2027-01-02
-    prediction: Al 2028-03-31, el margen de FCF de los últimos cuatro trimestres reportados
-      superará en al menos 1 punto porcentual el margen de FCF de los cuatro trimestres
-      reportados más recientes disponibles al 2027-01-02.
-    unit: punto porcentual mínimo
+    metric: margen_fcf
+    prediction: FCF / Ingresos > 15% para FY2028.
+    unit: porcentaje
   priority: important
   probability: 0.5
-  rationale: La tesis disponible identifica FCF observado y expansión del margen bruto.
-    Si el crecimiento de ingresos se sostiene y los costos no aumentan proporcionalmente,
-    el margen de FCF podría mejorar. El paquete no cuantifica reinversión ni retornos
-    sobre capital, por lo que esta mejora debe verificarse en los estados financieros.
-  review_trigger: Dejar de creerla si dos reportes trimestrales consecutivos publicados
-    antes del 2028-03-31 muestran un margen de FCF inferior al margen de referencia.
-  secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-PLTR-0001
-  statement: Palantir ampliará su margen de flujo de caja libre respecto de su nivel
-    reciente, señal de que el crecimiento puede convertirse en generación de caja
-    sin deteriorar la eficiencia.
+  rationale: El crecimiento de ingresos de alto margen y la disciplina en gastos operativos
+    han mejorado la generación de efectivo, mientras que la empresa mantiene un balance
+    sólido sin deuda significativa.
+  review_trigger: Si al publicar los resultados FY2028 (fecha estimada 2028-04-30)
+    el margen de FCF es ≤ 15%.
+  secondary_hypotheses: []
+  statement: El margen de flujo de caja libre (FCF) de Palantir superará el 15% de
+    los ingresos totales en el año fiscal 2028.
   status: ACTIVE
   ticker: PLTR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de PLTR iguala o supera el rendimiento total del
-      Nasdaq Composite en el periodo.
+  - condition: El precio de cierre diario máximo en el período hasta la fecha objetivo
+      no supera los $30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia entre el rendimiento total de PLTR y el del Nasdaq Composite
-      es superior a -10 puntos porcentuales.
+  - condition: El múltiplo EV/Revenue se mantiene por debajo de 12x al 31‑03‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de PLTR iguala o supera el rendimiento total del Nasdaq Composite
-    en el periodo.
-  - La diferencia entre el rendimiento total de PLTR y el del Nasdaq Composite es
-    superior a -10 puntos porcentuales.
+  - El precio de cierre diario máximo en el período hasta la fecha objetivo no supera
+    los $30.
+  - El múltiplo EV/Revenue se mantiene por debajo de 12x al 31‑03‑2028.
   horizon: medio
   id: H3-OPP-MULTIBAGGERS-PLTR-0001
   opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-01-02'
-    expected: -10.0
+    deadline: '2028-03-31'
+    expected: 30.0
     met: null
-    metric: Rendimiento total de PLTR menos rendimiento total del Nasdaq Composite
-    prediction: Entre el cierre bursátil más reciente disponible al 2027-01-02 y el
-      último cierre bursátil disponible no posterior al 2028-01-02, el rendimiento
-      total de PLTR será al menos 10 puntos porcentuales inferior al del Nasdaq Composite.
-    unit: puntos porcentuales o menos
+    metric: precio_accion
+    prediction: Precio de cierre diario > $30.
+    unit: USD
   priority: important
   probability: 0.5
-  rationale: La tesis reconoce crecimiento, expansión del margen bruto y FCF observados,
-    pero no aporta datos suficientes para evaluar mercado direccionable, penetración,
-    retención, reinversión, retornos sobre capital ni exposición por segmento. Esa
-    incertidumbre puede limitar la revalorización relativa incluso si los resultados
-    operativos siguen siendo favorables.
-  review_trigger: Dejar de creerla si, en cualquier cierre bursátil al menos seis
-    meses después del inicio del periodo, PLTR supera al Nasdaq Composite por 10 puntos
-    porcentuales o más en rendimiento total acumulado.
+  rationale: Si Palantir mantiene su alto margen bruto y asegura nuevos contratos
+    gubernamentales, los múltiplos de valoración (EV/Revenue) deberían ajustarse al
+    alza, impulsando el precio de la acción.
+  review_trigger: Si el precio de cierre promedio de los últimos 20 días antes del
+    31‑03‑2028 es ≤ $28.
   secondary_hypotheses:
-  - H1-OPP-MULTIBAGGERS-PLTR-0001
   - H2-OPP-MULTIBAGGERS-PLTR-0001
-  statement: Aunque el negocio pueda seguir creciendo, la acción tendrá un rendimiento
-    inferior al del Nasdaq Composite durante los próximos doce meses porque la evidencia
-    disponible no permite determinar si la valoración ya descuenta una mejora sostenida.
+  - H4-OPP-MULTIBAGGERS-PLTR-0001
+  statement: El precio de la acción de PLTR superará los 30 dólares antes del 31 de
+    marzo de 2028.
+  status: ACTIVE
+  ticker: PLTR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Cualquier reporte trimestral de 2028 muestra margen bruto ≤ 80%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El promedio del margen bruto anual 2028 cae por debajo de 78%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Cualquier reporte trimestral de 2028 muestra margen bruto ≤ 80%.
+  - El promedio del margen bruto anual 2028 cae por debajo de 78%.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-PLTR-0001
+  opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 80.0
+    met: null
+    metric: margen_bruto
+    prediction: Margen bruto trimestral > 80% para Q1‑2028, Q2‑2028, Q3‑2028 y Q4‑2028.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: La arquitectura de software basada en licencias y servicios de alto valor
+    añadido permite a Palantir escalar ingresos sin incurrir en costos proporcionales,
+    preservando márgenes elevados.
+  review_trigger: Si el reporte Q2‑2028 (fecha estimada 2028-08-15) indica margen
+    bruto ≤ 80%.
+  secondary_hypotheses: []
+  statement: El margen bruto de Palantir se mantendrá por encima del 80% en cada trimestre
+    del año 2028.
   status: ACTIVE
   ticker: PLTR
   version: 1

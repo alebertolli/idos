@@ -291,3 +291,46 @@ events:
   event_type: research:hypothesis_validation_failed
   source: research_worker
   timestamp: '2027-01-02T00:27:34.126981'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-02T06:48:10.225820'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-02T06:48:10.245259'
+- data:
+    classification: Multibagger Potential
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 101a4fb516c9efa27efdb2c46dbc4dce45c854e57791bf04cc2ab228e0b04b63
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    score: 69
+    strategy_version: '1.5'
+    ticker: PLTR
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2027-01-02T06:49:29.153496'
+- data:
+    from: 70
+    opp_id: OPP-20261022-001
+    ticker: ASML
+    to: 100
+  event_type: conviction:recalibrated
+  source: monthly_reassessment_worker
+  timestamp: '2027-01-02T06:49:30.792018'

@@ -1,122 +1,140 @@
 ## 1. Visión General de la Compañía
 
-Palantir Technologies Inc. (PLTR) desarrolla plataformas de software para integrar datos y sistemas, apoyar decisiones operativas y desplegar aplicaciones. Sus productos identificados en el material son Gotham, orientado a inteligencia, defensa y operaciones, y Foundry, dirigido a organizaciones comerciales y gubernamentales. El resumen de negocio disponible menciona usos de Gotham en inteligencia y defensa; no incluye una descripción geográfica detallada ni un desglose de ingresos por región. [Wiki existente: Business Model; AOIF, pasos 1 y 5]
+Palantir Technologies Inc. (PLTR) desarrolla, implementa y mantiene plataformas de software que integran datos, sistemas y flujos de trabajo para apoyar operaciones y desplegar aplicaciones de IA. Sus clientes operan en entornos complejos, incluidos organismos gubernamentales y empresas comerciales. La implementación puede realizarse en la nube, en instalaciones del cliente o en entornos restringidos.
 
-La compañía opera en software empresarial y gubernamental, con exposición a sectores como industria, energía, salud, finanzas y logística. El paquete de investigación describe una oportunidad vinculada al crecimiento del software y la adopción de analítica e IA empresarial, pero no proporciona cifras de mercado ni una estimación del mercado direccionable. [AOIF, pasos 1 y 3]
+Los productos descritos en la información disponible son:
+
+- **Gotham:** integración y análisis de datos para defensa, inteligencia y operaciones.
+- **Foundry:** plataforma de datos y operaciones para organizaciones comerciales e institucionales.
+
+La compañía atiende principalmente a agencias gubernamentales, defensa e inteligencia —sobre todo en Estados Unidos y Reino Unido— y a empresas que buscan integrar datos, optimizar operaciones o desplegar IA en procesos críticos. Compite dentro del sector de software empresarial, datos e IA, junto a compañías como [[CRM]], [[ACN]] y [[ADBE]], aunque la información disponible no ofrece una comparación cuantitativa directa con ellas.
+
+**Base de evidencia:** análisis de negocio AOIF, fecha de corte de los datos financieros no especificada; fuentes y fechas de mercado indicadas en DDD con fecha de consulta del 2027-01-02.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-Palantir vende software que conecta datos y sistemas de clientes y permite configurar modelos y flujos de trabajo operativos. El modelo descrito combina plataformas y herramientas de integración; el material no especifica con suficiente detalle la composición de ingresos por producto, modalidad de contratación o tipo de cliente. [AOIF, paso 1]
+### Modelo y drivers de ingresos
 
-**Posibles fuentes de crecimiento**
-- Continuidad del crecimiento de ingresos.
-- Adopción y expansión de las plataformas entre clientes comerciales y gubernamentales.
-- Conversión del crecimiento en flujo de caja libre (FCF).
+Palantir desarrolla sus plataformas, integra los datos y sistemas del cliente, adapta las soluciones y las despliega en el entorno requerido. La monetización depende principalmente de contratos de software y de los servicios asociados con la implementación y el mantenimiento. La información aportada no desglosa ingresos por producto, segmento, tipo de contrato ni geografía.
 
-La investigación caracteriza su posición competitiva como líder y su moat potencial como amplio. La justificación cualitativa es la complejidad de integrar datos heterogéneos y convertirlos en flujos de trabajo operativos. Estas son evaluaciones del análisis AOIF, no hechos demostrados mediante métricas de retención, costes de cambio o cuota de mercado en el paquete disponible. La industria se considera competitiva y cambiante, con grandes plataformas tecnológicas, proveedores de nube, integradores y desarrollo interno de clientes como alternativas. [AOIF, pasos 3 y 5]
+Posibles drivers de crecimiento identificados:
 
-Entre las compañías del mismo sector o de ámbitos relacionados figuran [[ACN]], [[ADBE]], [[AAPL]] y [[BB]]. La inclusión indica relación sectorial según la lista suministrada; no demuestra que todas compitan directamente con Palantir.
+- Nuevos contratos gubernamentales, incluidos los relacionados con defensa e inteligencia.
+- Renovaciones y expansión de contratos existentes.
+- Conversión de pilotos comerciales de AIP en despliegues de mayor alcance.
+- Demanda por integración de datos, modernización de operaciones y aplicaciones empresariales de IA.
+
+### Moat y competencia
+
+La posible ventaja competitiva se basa en la integración profunda de datos y flujos de trabajo en las operaciones del cliente. Esa integración puede elevar los costos de sustitución y favorecer la retención y expansión de contratos. AOIF califica la posición competitiva como **líder**, pero describe la amplitud del moat como **estrecha**. Estas evaluaciones son cualitativas y no se acompañan de métricas comparativas.
+
+La industria es competitiva y cambia rápidamente. La ventaja de Palantir dependerá de que sus plataformas sigan siendo útiles frente a alternativas de software, datos e IA, y de que la empresa convierta despliegues iniciales en relaciones comerciales duraderas. Entre compañías relacionadas del sector figuran [[CRM]], [[ACN]], [[ADBE]] y [[CRWD]]; no se aportan datos suficientes para determinar su grado de competencia directa en cada producto o contrato.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor reportado | Fecha / periodo | Observaciones |
-|---|---:|---|---|
-| Ingresos TTM | USD 7.288 mil millones | 2026-09-30 | La comparación con FY 2025 no es homogénea. |
-| Ingresos FY 2025 | USD 4.475 mil millones | FY 2025 | Referencia anual suministrada. |
-| Crecimiento de ingresos | 87,06% | Periodo no aclarado | AOIF advierte que hay que verificar periodo, fuente y metodología. |
-| FCF TTM | USD 4.054 mil millones | 2026-09-30 | Valor reportado en DDD. |
-| Crecimiento de FCF | 126% | TTM al 2026-09-30 | Reportado por el proveedor; metodología comparativa no especificada y no recalculada. |
-| Margen operativo | 45,64% | Periodo no aclarado | Fuente y periodo requieren verificación. |
-| ROIC | 439% | Periodo no aclarado | Fuente, periodo y metodología requieren verificación; no debe interpretarse sin reconciliar los inputs. |
-| Margen bruto | Elevado; cifra no incluida | Serie hasta FY 2025 | DDD señala aumento entre FY 2022 y FY 2025, sin aportar aquí los valores de cada año. |
-| Current ratio | 7,1x | 2026-09-30 | StockAnalysis; no cruza el umbral de alerta indicado (<0,5). |
-| Acciones en circulación | No se aporta valor utilizable en el resumen | — | No hay serie histórica comparable para evaluar dilución. |
+Las cifras siguientes proceden de los inputs de investigación. Varias carecen de periodo, definición o fuente financiera verificable en el material recibido, por lo que no deben tratarse como métricas plenamente comparables.
 
-**Valoración y estructura de capital reportadas**
-
-| Métrica | Valor | Observaciones |
+| Métrica | Valor reportado | Periodo / calidad de evidencia |
 |---|---:|---|
-| P/E | 148,31x | Periodo y metodología no especificados en el paquete. |
-| EV/EBITDA | 148,11x | Periodo y metodología no especificados en el paquete. |
-| FCF yield | 0 | AOIF indica que su interpretación es ambigua con los datos disponibles. |
-| Caja neta | Positiva, según DDD | No se aporta importe en el resumen. |
+| Crecimiento de ingresos | 87,06% | AOIF no especifica periodo, fuente ni definición |
+| CAGR de ingresos a 3 años | 48% | Afirmación de DDD; el cálculo figura como no disponible por falta de referencias explícitas a los inputs |
+| Margen bruto | 84,7% | DDD; periodo no especificado |
+| Margen operativo | 45,64% | AOIF; periodo y definición no especificados |
+| ROIC | 439% | AOIF; periodo y definición no especificados |
+| Crecimiento de FCF TTM | 126% | DDD lo marca como reportado; fuente citada: Stock Analysis |
+| FCF yield | 0 | AOIF; definición y periodo no especificados |
+| P/E | 148,31 | AOIF; fecha y base de cálculo no especificadas |
+| EV/EBITDA | 148,11 | AOIF; fecha y base de cálculo no especificadas |
+| Cobertura de intereses | 0 | DDD; por debajo del umbral de 2,0 utilizado en el análisis |
+| Volatilidad a 90 días | 52,5% | DDD; fecha de referencia no especificada |
 
-Las métricas de crecimiento, margen operativo y ROIC del AOIF deben reconciliarse con estados financieros y periodos comparables antes de usarse en una conclusión. DDD no permite calcular un CAGR de ingresos a tres años por falta de referencias explícitas a los inputs. El FCF yield de cero tampoco debe interpretarse como una medición validada de la generación de caja. [DDD, ratios investigados; AOIF, pasos 2 y 6]
+DDD describe generación de efectivo positiva y efectivo neto positivo, pero la información aportada no incluye saldos de caja y deuda, fechas de balance ni conciliaciones. Por ello, la estructura de capital no puede verificarse de forma independiente. La cobertura de intereses reportada como cero requiere aclaración: no se proporcionan el gasto por intereses, la métrica de beneficio empleada ni los estados financieros subyacentes.
+
+**Fuente financiera explícitamente citada:** Stock Analysis, página de estados financieros de PLTR, consultada el 2027-01-02: [stockanalysis.com/stocks/pltr/financials](https://stockanalysis.com/stocks/pltr/financials/). DDD indica que el CAGR de ingresos no pudo calcularse por falta de referencias explícitas a los inputs de evidencia. AOIF no proporciona enlaces ni fechas para sus métricas.
 
 ## 4. Management y Gobierno Corporativo
 
-AOIF califica la calidad de la dirección como buena, la asignación de capital como creadora de valor y el alineamiento de insiders como moderado. El comentario atribuye a la dirección una orientación de largo plazo y la construcción de productos para clientes con necesidades exigentes; el paquete no aporta evidencia detallada ni una serie que permita verificar esas valoraciones. [AOIF, paso 4]
+AOIF califica la calidad del management como **buena**, el alineamiento de insiders como **moderado** y la asignación de capital como **neutral**. También indica que la compañía ha mantenido una estrategia centrada en sus plataformas y en relaciones de largo plazo con clientes.
 
-No se proporcionan datos suficientes sobre compensación basada en acciones, propiedad de insiders, ventas de insiders, composición del consejo, independencia de sus miembros o evolución de la dilución. Por tanto, la calidad del gobierno corporativo y los incentivos no pueden evaluarse de forma completa con estos materiales.
+La evidencia disponible no incluye datos sobre remuneración ejecutiva, propiedad accionaria de insiders, dilución, transacciones de insiders, composición e independencia del consejo ni resultados de asignación de capital. Por tanto, estas calificaciones deben considerarse preliminares y no sustituyen un análisis de gobierno corporativo basado en documentos de la compañía.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista, sujeto a verificación**
+### Caso alcista
 
-- Palantir desarrolla plataformas que conectan datos y sistemas y los aplican a procesos operativos; AOIF considera que la complejidad de esa integración podría generar una ventaja competitiva. [AOIF, pasos 1 y 3]
-- DDD reporta ingresos TTM de USD 7.288 mil millones y FCF TTM de USD 4.054 mil millones al 2026-09-30. También reporta crecimiento del FCF TTM del 126%, aunque no se especifica la metodología exacta de comparación. [DDD, catalizadores y ratios investigados]
-- DDD describe márgenes brutos elevados y una posición neta de caja reportada. Estos factores podrían dar flexibilidad para financiar la expansión, pero no prueban por sí solos que el crecimiento sea sostenible ni que la empresa tenga una ventaja duradera. [DDD, calidad del negocio e inferencias]
-- AOIF identifica una posible exposición a la demanda de analítica, modernización de datos e IA empresarial, junto con clientes gubernamentales y de sectores comerciales diversos. El paquete no cuantifica la contribución de cada grupo al crecimiento. [AOIF, pasos 1 y 3]
+- **Crecimiento potencial:** DDD atribuye a Palantir un CAGR de ingresos de 48% a tres años, aunque el cálculo no está verificado en el material aportado. AOIF reporta crecimiento de ingresos de 87,06%, sin especificar periodo ni fuente.
+- **Demanda estructural:** la integración de datos, la modernización operativa y el despliegue de IA en procesos críticos pueden sostener la demanda de sus plataformas.
+- **Retención y expansión:** una vez integrados datos y flujos de trabajo, los costos de sustitución podrían favorecer renovaciones y ampliaciones de contratos.
+- **Perfil de márgenes y efectivo:** DDD reporta margen bruto de 84,7%, generación de efectivo positiva y crecimiento de FCF TTM de 126%. Estos datos requieren validación de periodo y definición.
+- **Contratos gubernamentales:** nuevos contratos de defensa o inteligencia podrían elevar los ingresos y, según DDD, contribuir a mejorar el margen bruto.
+- **Balance:** DDD describe efectivo neto positivo, lo que —si se confirma con estados financieros— aportaría flexibilidad financiera.
 
-La tesis requiere confirmar el crecimiento comparable de ingresos, la composición entre clientes comerciales y gubernamentales, la conversión del FCF y el crecimiento de acciones diluidas. El score general de DDD es 69,3, pero el paquete no aporta la metodología necesaria para interpretarlo como una estimación independiente de valor.
+La calificación de calidad de negocio de DDD es **Strong**. No obstante, AOIF señala que la valoración es exigente y que el margen de seguridad es insuficiente. La tesis de crecimiento, por tanto, depende de que el crecimiento y la rentabilidad observados se mantengan y se traduzcan en resultados financieros verificables.
 
 ## 6. Riesgos y Contra-Tesis
 
-- **Dependencia de contratación gubernamental:** ciclos de contratación y presupuestos públicos pueden afectar la demanda. AOIF lo clasifica como riesgo de impacto alto y probabilidad media. [AOIF, paso 5]
-- **Competencia:** grandes plataformas tecnológicas, proveedores de nube, integradores y soluciones desarrolladas internamente por los clientes pueden limitar el crecimiento o la diferenciación. AOIF lo clasifica como riesgo de impacto alto y probabilidad alta. [AOIF, paso 5]
-- **Valoración exigente:** los múltiplos reportados —P/E de 148,31x y EV/EBITDA de 148,11x— hacen que los resultados dependan de expectativas de crecimiento y rentabilidad; los datos suministrados no permiten establecer un valor intrínseco robusto. [AOIF, paso 6]
-- **Dilución no evaluable:** solo se dispone de una observación puntual, sin serie histórica comparable de acciones diluidas ni datos suficientes de compensación basada en acciones. La ausencia de datos no implica que se haya superado un umbral de dilución. [DDD, riesgos y risk flags]
-- **Transparencia financiera insuficiente en el paquete:** faltan desgloses por segmento, clientes, retención, concentración y mercado direccionable. [DDD, riesgos]
-- **Calidad de métricas por reconciliar:** el periodo y la fuente de crecimiento de ingresos, margen operativo y ROIC no están suficientemente especificados; el FCF yield comunicado como cero es ambiguo. [AOIF, pasos 2 y 6]
+### Caso bajista y riesgos clave
 
-**Falsadores señalados en la investigación**
-1. Una desaceleración persistente de ingresos acompañada de contracción del margen bruto o del FCF debilitaría la tesis operativa. [DDD, falsadores]
-2. Una serie de acciones diluidas que mostrara crecimiento elevado reduciría la evidencia de creación de valor por acción, aunque hoy no puede evaluarse ese patrón. [DDD, falsadores]
-3. La falta de continuidad en el crecimiento de ingresos o en la conversión a FCF invalidaría los principales catalizadores identificados. [DDD, catalizadores]
+- **Valoración exigente:** AOIF reporta P/E de 148,31 y EV/EBITDA de 148,11, además de un margen de seguridad insuficiente. Sin fecha ni metodología detalladas, las cifras son indicativas y deben validarse. Si el crecimiento o los márgenes decepcionan, los múltiplos elevados pueden amplificar una caída.
+- **Dependencia gubernamental:** los contratos públicos están expuestos a ciclos presupuestarios, procesos de adquisición, renovaciones y cambios de prioridades políticas.
+- **Conversión comercial incierta:** debe comprobarse si los pilotos comerciales de AIP se convierten en despliegues amplios y contratos recurrentes.
+- **Cobertura de intereses:** DDD reporta un ratio de 0, inferior al umbral de 2,0 empleado en su análisis. La métrica y sus inputs requieren conciliación con los estados financieros.
+- **Volatilidad:** DDD reporta volatilidad a 90 días de 52,5%, señal de fluctuaciones potencialmente pronunciadas del precio.
+- **Competencia y cambios tecnológicos:** la industria evoluciona rápidamente; la diferenciación y la retención podrían debilitarse si alternativas satisfacen mejor las necesidades de los clientes.
+- **Calidad de los datos financieros:** discrepancias potenciales entre métricas, periodos no identificados y ausencia de definiciones impiden una evaluación financiera concluyente.
+
+### Triggers de falsación y seguimiento
+
+DDD enumera como falsadores:
+
+- Que el margen bruto no aumente o no se mantenga por encima del 80%.
+- Que la deuda neta no llegue a niveles negativos.
+
+La redacción original no precisa el periodo de medición ni el umbral de sostenibilidad de estos falsadores. Además, otros indicadores de deterioro a vigilar, identificados en los escenarios AOIF/DDD, son deterioro del FCF y aumento de deuda neta. No se aportan umbrales cuantitativos para estos últimos.
 
 ## 7. Catalizadores y Timeline
 
-| Fecha esperada | Catalizador / hito | Impacto potencial | Estado de la evidencia |
-|---|---|---|---|
-| Próximos resultados financieros; fecha no suministrada | Confirmar continuidad del crecimiento de ingresos y separar crecimiento comercial y gubernamental. | Positivo si el crecimiento es amplio y sostenido; negativo si se desacelera o depende de pocos contratos. | Catalizador señalado por DDD; falta desglose por segmento y clientes. |
-| Próximos resultados financieros; fecha no suministrada | Verificar conversión del crecimiento en FCF y la evolución de los márgenes. | Positivo si FCF y márgenes acompañan el crecimiento; negativo ante contracción persistente. | DDD reporta FCF TTM de USD 4.054 mil millones y crecimiento del 126% al 2026-09-30, sujeto a metodología no especificada. |
-| 2027-01-02 | Referencia de consenso: objetivo medio y mediano reportados de USD 224,84; precio observado de USD 210,54 al 2026-12-31. | Contexto de expectativas del mercado; no valida valor intrínseco ni catalizador fundamental. | DDD; no se especifica aquí la cobertura o metodología del consenso. |
-| Horizonte al 2028-01-02 | Escenarios de sensibilidad anclados en extremos de consenso: USD 80 (bajista) y USD 274 (alcista). | Ilustran un rango de resultados de mercado, no una valoración propia. | DDD, análisis de escenarios; no es una previsión validada. |
+No se proporcionan fechas concretas de anuncios, adjudicaciones o resultados. El impacto de los catalizadores es potencial, no una previsión confirmada.
 
-No se aportan fechas concretas para lanzamientos, contratos, resultados trimestrales u otros eventos corporativos. Los hitos anteriores deben tratarse como puntos de seguimiento, no como anuncios confirmados.
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia / seguimiento |
+|---|---|---|---|
+| Nuevos contratos gubernamentales, de defensa o inteligencia | Sin fecha especificada | Podrían elevar ingresos y, según DDD, mejorar el margen bruto | DDD; seguir anuncios de adjudicaciones, ingresos por segmento y expansión de contratos |
+| Renovación y expansión de contratos existentes | Sin fecha especificada | Podrían apoyar retención y crecimiento de ingresos | AOIF; datos de renovaciones y expansión no incluidos |
+| Conversión de pilotos comerciales de AIP | Sin fecha especificada | Podría ampliar la adopción comercial de las plataformas | AOIF; monitorear pilotos convertidos en despliegues y contratos |
+| Mejora del margen bruto | Sin fecha especificada | Podría mejorar la conversión de FCF | DDD; verificar evolución trimestral y comparabilidad |
+| Escalamiento de ingresos y FCF | Horizonte de escenarios hasta el 2028-01-02 | Determinaría si se sostienen las hipótesis de valoración | Escenarios DDD/AOIF; supuestos y fuentes de objetivos incompletos |
 
 ## 8. Marco de Valoración
 
-El valor intrínseco no es estimable de forma robusta con los datos disponibles. AOIF califica el margen de seguridad como insuficiente y advierte que los múltiplos reportados indican una valoración exigente. DDD concluye que las referencias de consenso no bastan para validar un error de valoración, porque faltan una metodología de valoración y sus inputs. [AOIF, paso 6; DDD, error de mercado]
+AOIF considera que el margen de seguridad es **insuficiente** y que no puede estimarse rigurosamente un valor intrínseco con la información disponible. Faltan estados financieros comparables, supuestos explícitos de crecimiento y rentabilidad, y una fecha verificable para varias métricas y para el precio de referencia.
 
-**Metodología recomendada para investigación posterior**
-- Utilizar un modelo de flujo de caja descontado basado en FCF, con supuestos explícitos de crecimiento, márgenes, conversión de FCF, impuestos, inversión y tasa de descuento.
-- Contrastar el resultado con múltiplos de empresas comparables, teniendo en cuenta diferencias de crecimiento, márgenes, mezcla de clientes y compensación basada en acciones.
-- Evaluar el valor por acción con una trayectoria explícita de acciones diluidas, no solo el valor agregado de la empresa.
+DDD aporta un análisis de escenarios en USD con fecha de corte 2027-01-02 y horizonte 2028-01-02:
 
-**Sensibilidades prioritarias**
-1. Crecimiento de ingresos comerciales y gubernamentales, por separado.
-2. Duración del crecimiento y velocidad de convergencia a tasas más normalizadas.
-3. Evolución del margen operativo y del FCF.
-4. Dilución por compensación basada en acciones y otros cambios en el recuento de acciones.
-5. Tasa de descuento y supuestos terminales.
+| Escenario | Precio objetivo | Supuestos resumidos | Limitaciones |
+|---|---:|---|---|
+| Bajista | $80,00 | Ingresos por debajo del CAGR histórico y deterioro del margen bruto | Las fuentes de los supuestos aparecen como no disponibles |
+| Base | $224,84 | CAGR de ingresos de 48% a tres años y conversión de FCF superior al 100% | Supuestos no verificados; objetivo descrito como promedio del consenso |
 
-El precio observado y los objetivos de consenso incluidos en DDD son referencias de mercado, no objetivos de valor intrínseco. Los escenarios de USD 80 y USD 274 también están anclados en extremos de consenso y no constituyen una valoración independiente. [DDD, consenso y escenarios]
+DDD también indica precio actual de $210,54, consenso de $224,84 y rango de consenso de $80–$274. La fuente y fecha de esos datos no se especifican en el input. DDD plantea que el precio cercano al promedio del consenso podría no reflejar plenamente el potencial si se expanden los contratos y se sostienen los márgenes; en sentido contrario, la falta de materialización de contratos podría llevar el precio hacia el extremo bajo del consenso. Ambas son hipótesis, no resultados confirmados.
+
+Para una valoración futura, sería apropiado contrastar métodos basados en flujos de caja y múltiplos comparables, usando periodos consistentes y supuestos explícitos de crecimiento, márgenes, conversión de FCF y costo de capital. Antes de calcular sensibilidad, es necesario validar los datos de ingresos, FCF, deuda, caja y número de acciones. No se debe interpretar el precio objetivo de consenso como valor intrínseco.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Cuál es el crecimiento comparable de ingresos TTM contra TTM y cómo se desglosa entre clientes comerciales y gubernamentales? [DDD, preguntas abiertas]
-2. ¿Qué proporción de ingresos corresponde a cada producto, segmento, región y tipo de cliente?
-3. ¿Cómo evolucionan la retención, expansión de clientes, concentración contractual y duración de los contratos?
-4. ¿Cuál es la serie histórica de acciones diluidas y cuánto contribuye la compensación basada en acciones a la dilución y al coste económico para los accionistas? [DDD, preguntas abiertas]
-5. ¿Cuál es la fuente, el periodo y la metodología de las cifras de crecimiento de ingresos, margen operativo y ROIC reportadas por AOIF? ¿Cómo se reconcilian con las cifras financieras comparables? [AOIF, paso 2]
-6. ¿Cómo se calcula el crecimiento de FCF TTM del 126% y cuál es su periodo de comparación exacto? [DDD, ratios investigados]
-7. ¿Cuál es el margen bruto por producto o segmento y qué costes de implementación, soporte y adquisición de clientes acompañan el crecimiento?
-8. ¿Qué datos sustentan la evaluación de moat amplio y liderazgo: retención, costes de cambio, cuota, expansión de clientes o resultados operativos medibles? [AOIF, paso 3]
-9. ¿Cuál es el importe de caja, deuda y compromisos financieros, y cómo se calcula la posición neta de caja señalada por DDD?
-10. ¿Qué inputs permitirían construir una valoración independiente y aclarar la cifra de FCF yield reportada como cero? [AOIF, paso 6; DDD, error de mercado]
+1. ¿Qué periodo, fuente y definición corresponden al crecimiento de ingresos de 87,06%, al margen operativo de 45,64%, al ROIC de 439% y a los múltiplos reportados por AOIF?
+2. ¿Cuál es el cálculo verificable del CAGR de ingresos a tres años? DDD indica que no pudo calcularse con referencias explícitas a sus inputs.
+3. ¿Qué periodo cubren el margen bruto de 84,7%, la volatilidad de 52,5% y la cobertura de intereses de 0?
+4. ¿Cómo se reconcilia la cobertura de intereses reportada como cero con la descripción de efectivo neto positivo y generación de efectivo positiva?
+5. ¿Cuáles son los saldos de caja y deuda, la deuda neta y su evolución? ¿Qué evidencia sustenta la caracterización de efectivo neto positivo?
+6. ¿Cuál es el FCF absoluto, cómo se calcula el FCF yield de 0 y qué periodo cubre el crecimiento de FCF TTM de 126%?
+7. ¿Qué proporción de ingresos y crecimiento corresponde a clientes gubernamentales y comerciales, y cómo evolucionan retención, renovaciones y expansión?
+8. ¿Cuántos pilotos comerciales de AIP se convierten en despliegues y contratos de mayor alcance?
+9. ¿Qué información disponible permite evaluar compensación, dilución, propiedad de insiders, composición del consejo e independencia?
+10. ¿Qué fuente y fecha sustentan el precio actual, el rango de consenso y los objetivos de $80 y $224,84? ¿Qué metodología respalda esos objetivos?
+11. ¿Qué métricas comparables permitirían evaluar la posición y valoración de Palantir frente a [[CRM]], [[ACN]], [[ADBE]] y otras compañías relacionadas?
+12. ¿Qué periodo debe utilizarse para definir los falsadores de margen bruto superior al 80% y deuda neta negativa?
 
-**Fuentes y límites:** Esta entrada sintetiza los materiales DDD y AOIF y la sección “Business Model” de la wiki existente. La referencia de current ratio corresponde a StockAnalysis, https://stockanalysis.com/stocks/PLTR/statistics/ (observación reportada al 2026-09-30). No se añadieron datos externos.
+**Fuentes de los inputs de investigación:** DDD y AOIF. Único enlace externo incluido en el material: [Stock Analysis — PLTR Financials](https://stockanalysis.com/stocks/pltr/financials/), consultado el 2027-01-02.
 
 ---
 
