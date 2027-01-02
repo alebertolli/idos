@@ -199,7 +199,7 @@ Total: 182 companies tracked
 - 📄 [[NVDA|NVIDIA Corporation]]
 - 📄 [[PAGS|PagSeguro Digital Ltd.]]
 - 📄 [[PANW|Palo Alto Networks, Inc.]]
-- ⏳ [[PLTR|Palantir Technologies Inc.]]
+- 📄 [[PLTR|Palantir Technologies Inc.]]
 - 📄 [[SNOW|Snowflake Inc.]]
 - 📄 [[SONY|Sony Group Corporation]]
 - 📄 [[SWKS|Skyworks Solutions, Inc.]]
