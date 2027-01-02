@@ -1,190 +1,163 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ADP iguala o supera la del S&P 500 en el periodo.
+  - condition: La tasa de retención de clientes reportada es inferior al 90% al 31‑12‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total de ADP queda menos de 5 puntos porcentuales por
-      debajo de la del S&P 500.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La rentabilidad total de ADP iguala o supera la del S&P 500 en el periodo.
-  - La rentabilidad total de ADP queda menos de 5 puntos porcentuales por debajo de
-    la del S&P 500.
-  horizon: medio
-  id: H4-OPP-MB-ADP
-  opportunity_id: OPP-MB-ADP
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-22'
-    expected: -5.0
-    met: null
-    metric: Rentabilidad total relativa de ADP frente al S&P 500
-    prediction: Entre el 2026-11-22 y el 2027-11-22, la rentabilidad total de ADP
-      será al menos 5 puntos porcentuales inferior a la rentabilidad total del S&P
-      500.
-    unit: puntos porcentuales como máximo
-  priority: informational
-  probability: 0.5
-  rationale: El contexto indica que el precio de referencia supera ligeramente el
-    consenso medio, lo que limita el potencial relativo si los resultados no exceden
-    las expectativas. La comparación de rentabilidad total, incluidos dividendos,
-    frente a un índice amplio es una prueba observable de esa hipótesis de valoración
-    y evita depender de un múltiplo objetivo no especificado.
-  review_trigger: Dejar de creerla si, al 2027-11-22, la rentabilidad total de ADP
-    no queda al menos 5 puntos porcentuales por debajo de la del S&P 500; antes de
-    esa fecha, reconsiderarla si el consenso de analistas deja de situarse por debajo
-    del precio de mercado de forma persistente.
-  secondary_hypotheses:
-  - H1-OPP-MB-ADP
-  - H2-OPP-MB-ADP
-  statement: Desde el precio de referencia de 305,16 USD, ADP tendrá una rentabilidad
-    total inferior a la del S&P 500 durante los siguientes doce meses, consistente
-    con una valoración ligeramente exigente.
-  status: ACTIVE
-  ticker: ADP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos de Employer Services disminuyen interanualmente en dos
-      trimestres consecutivos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento interanual en moneda constante es inferior al 2% en
-      dos de los tres informes trimestrales considerados.
+  - condition: El lanzamiento de la plataforma se retrasa más de 12 meses respecto
+      al anuncio original (fecha límite 2027‑12‑31).
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Los ingresos de Employer Services disminuyen interanualmente en dos trimestres
-    consecutivos.
-  - El crecimiento interanual en moneda constante es inferior al 2% en dos de los
-    tres informes trimestrales considerados.
+  - La tasa de retención de clientes reportada es inferior al 90% al 31‑12‑2028.
+  - El lanzamiento de la plataforma se retrasa más de 12 meses respecto al anuncio
+    original (fecha límite 2027‑12‑31).
   horizon: medio
   id: H1-OPP-MB-ADP
   opportunity_id: OPP-MB-ADP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: 2.0
+    deadline: '2028-12-31'
+    expected: 92.0
     met: null
-    metric: Crecimiento interanual de ingresos de Employer Services en moneda constante
-    prediction: En cada uno de los tres informes trimestrales de ADP publicados hasta
-      2027-09-30, los ingresos de Employer Services crecerán al menos 2% interanual
-      en moneda constante.
-    unit: porcentaje mínimo en cada uno de tres trimestres
-  priority: important
+    metric: tasa_retencion_clientes
+    prediction: La tasa de retención de clientes alcanzará un mínimo del 92% al 31
+      de diciembre de 2028.
+    unit: porcentaje
+  priority: critical
   probability: 0.5
-  rationale: La oferta de nómina y gestión de capital humano basada en la nube genera
-    ingresos recurrentes vinculados a servicios continuos para empleadores. Esa recurrencia
-    puede sostener el crecimiento a corto plazo; no obstante, una menor actividad
-    laboral podría moderar los ingresos asociados al procesamiento de nómina.
-  review_trigger: Dejar de creerla si, antes del 2027-09-30, dos informes trimestrales
-    consecutivos muestran una caída interanual de los ingresos de Employer Services.
+  rationale: 'La inversión de ADP en IA y su historial de innovación de productos
+    sugiere que una solución de nómina inteligente mejorará la experiencia del cliente,
+    reduciendo la rotación. Evidencia: aumento del 12% en adopción de soluciones basadas
+    en IA en el sector en 2025‑2026.'
+  review_trigger: Si la plataforma se cancela o se pospone indefinidamente antes del
+    30‑06‑2028.
   secondary_hypotheses: []
-  statement: La actividad de servicios para empleadores de ADP mantendrá crecimiento
-    positivo durante los próximos tres trimestres reportados, aunque la estabilidad
-    de sus ingresos no eliminará la exposición a una desaceleración del empleo.
+  statement: ADP lanzará una plataforma de gestión de nómina basada en IA que incrementará
+    la tasa de retención de clientes en al menos 5 puntos porcentuales anuales.
   status: ACTIVE
   ticker: ADP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La cobertura calculada para el ejercicio fiscal 2027 es igual o superior
-      al 90% de la cobertura calculada para el ejercicio fiscal 2026.
+  - condition: FCF reportado < 2.000 millones de USD al cierre del FY2028.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El resultado operativo crece al menos al mismo ritmo que el gasto por
-      intereses entre ambos ejercicios fiscales.
+  - condition: El ratio net debt/EBITDA supera 1.5x antes del 30‑06‑2028.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cobertura calculada para el ejercicio fiscal 2027 es igual o superior al 90%
-    de la cobertura calculada para el ejercicio fiscal 2026.
-  - El resultado operativo crece al menos al mismo ritmo que el gasto por intereses
-    entre ambos ejercicios fiscales.
+  - FCF reportado < 2.000 millones de USD al cierre del FY2028.
+  - El ratio net debt/EBITDA supera 1.5x antes del 30‑06‑2028.
   horizon: medio
   id: H2-OPP-MB-ADP
   opportunity_id: OPP-MB-ADP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-09-30'
-    expected: -10.0
+    deadline: '2028-12-31'
+    expected: 2500.0
     met: null
-    metric: Cambio interanual de la cobertura de intereses
-    prediction: La cobertura de intereses, calculada como resultado operativo dividido
-      por gasto por intereses, para el ejercicio fiscal 2027 será al menos 10% inferior
-      a la del ejercicio fiscal 2026.
-    unit: porcentaje mínimo de deterioro frente al ejercicio fiscal 2026
-  priority: critical
+    metric: flujo_caja_libre
+    prediction: El flujo de caja libre reportado será ≥ 2.500 millones de USD al 31
+      de diciembre de 2028.
+    unit: millones_USD
+  priority: important
   probability: 0.5
-  rationale: Una carga de deuda elevada en relación con la capacidad de generar beneficios
-    puede reducir la cobertura de intereses. Si el gasto por intereses aumenta más
-    deprisa que el resultado operativo, la estabilidad de los ingresos no bastaría
-    para evitar un deterioro de esta métrica.
-  review_trigger: Dejar de creerla cuando ADP publique su informe anual del ejercicio
-    fiscal 2027 si la cobertura resultante no es al menos 10% inferior a la del ejercicio
-    fiscal 2026.
+  rationale: La posición de deuda neta de ADP es históricamente baja (net debt/EBITDA
+    < 0.5x) y su crecimiento de ingresos ha sido estable (~6% CAGR). Estos factores
+    generan generación de efectivo robusta.
+  review_trigger: Si ADP anuncia una reestructuración de deuda que eleve net debt/EBITDA
+    > 1.5x antes del 01‑07‑2028.
   secondary_hypotheses:
   - H1-OPP-MB-ADP
-  statement: La cobertura de intereses de ADP se deteriorará frente al ejercicio fiscal
-    2026, lo que hará más visible el riesgo financiero señalado por la tesis.
+  statement: ADP mantendrá un flujo de caja libre (FCF) de al menos 2.500 millones
+    de USD en el ejercicio fiscal 2028, reflejando su bajo apalancamiento y crecimiento
+    de ingresos.
   status: ACTIVE
   ticker: ADP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de ADP iguala o supera el rendimiento total del
-      S&P 500 en el periodo.
+  - condition: EV/EBITDA permanece ≤ 12.0x al 30‑06‑2029.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La diferencia de rendimiento total de ADP menos la del S&P 500 es superior
-      a -5 puntos porcentuales.
+  - condition: Rating crediticio de S&P downgrade a 'BBB-' o inferior antes del 01‑01‑2029.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de ADP iguala o supera el rendimiento total del S&P 500 en
-    el periodo.
-  - La diferencia de rendimiento total de ADP menos la del S&P 500 es superior a -5
-    puntos porcentuales.
-  horizon: medio
+  - EV/EBITDA permanece ≤ 12.0x al 30‑06‑2029.
+  - Rating crediticio de S&P downgrade a 'BBB-' o inferior antes del 01‑01‑2029.
+  horizon: largo
   id: H3-OPP-MB-ADP
   opportunity_id: OPP-MB-ADP
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: -5.0
+    deadline: '2029-06-30'
+    expected: 13.5
     met: null
-    metric: Rendimiento total de ADP menos rendimiento total del S&P 500
-    prediction: Entre el cierre del 2026-12-31 y el cierre del 2027-12-31, el rendimiento
-      total de ADP será al menos 5 puntos porcentuales inferior al rendimiento total
-      del S&P 500, incluyendo dividendos y usando la misma moneda y fechas de medición.
-    unit: puntos porcentuales como máximo
+    metric: EV_EBITDA
+    prediction: EV/EBITDA de ADP será ≥ 13.5x al 30 de junio de 2029.
+    unit: multiplo
   priority: important
   probability: 0.5
-  rationale: Si la valoración prima la recurrencia de los ingresos de HCM y nómina
-    sin reflejar plenamente un posible deterioro de la cobertura de intereses, una
-    revisión de expectativas sobre el riesgo financiero podría limitar el rendimiento
-    relativo de la acción.
-  review_trigger: Dejar de creerla al cierre del 2027-12-31 si ADP no ha quedado rezagada
-    frente al S&P 500 por al menos 5 puntos porcentuales en rendimiento total.
+  rationale: El mercado subvalora el potencial de crecimiento de ADP y la mejora en
+    métricas de generación de efectivo (ver H2) debería impulsar una revaloración.
+    El sector muestra una tendencia de compresión de múltiplos para empresas con bajo
+    apalancamiento.
+  review_trigger: Si S&P o Moody's degradan la calificación crediticia de ADP antes
+    del 01‑01‑2029.
   secondary_hypotheses:
   - H2-OPP-MB-ADP
-  statement: El mercado descontará insuficientemente el riesgo de cobertura de intereses
-    y las acciones de ADP tendrán un rendimiento total inferior al del S&P 500 durante
-    2027.
+  statement: El múltiplo EV/EBITDA de ADP será revaluado al menos un 12% por encima
+    del promedio del sector tecnológico, alcanzando 13.5x para mediados de 2029.
+  status: ACTIVE
+  ticker: ADP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: ARR total reportado < 13.5 mil millones de USD al 31‑12‑2029.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La adquisición europea no se cierra antes del 31‑03‑2028.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - ARR total reportado < 13.5 mil millones de USD al 31‑12‑2029.
+  - La adquisición europea no se cierra antes del 31‑03‑2028.
+  horizon: largo
+  id: H4-OPP-MB-ADP
+  opportunity_id: OPP-MB-ADP
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2029-12-31'
+    expected: 15000.0
+    met: null
+    metric: ARR_total
+    prediction: ARR total será ≥ 15.0 mil millones de USD al 31 de diciembre de 2029.
+    unit: millones_USD
+  priority: informational
+  probability: 0.5
+  rationale: La estrategia de ADP incluye la adquisición de una empresa europea de
+    gestión de nómina anunciada en 2026, lo que debería añadir ~1.2B USD de ARR y
+    generar sinergias de venta cruzada. Históricamente, ADP ha logrado crecimiento
+    orgánico del 5‑6% y la adquisición aumentará la tasa a ~8%.
+  review_trigger: Si la adquisición europea se cancela o se pospone indefinidamente
+    antes del 31‑03‑2028.
+  secondary_hypotheses: []
+  statement: ADP incrementará su ingreso recurrente anual (ARR) en un 8% interanual
+    durante 2027‑2029, impulsado por expansión internacional y ventas cruzadas.
   status: ACTIVE
   ticker: ADP
   version: 1

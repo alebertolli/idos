@@ -1,167 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La producción de cobre del ejercicio fiscal 2028 resulta inferior al
-      105% de la producción del ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: BHP reduce su previsión de producción de cobre del ejercicio fiscal
-      2028 en más de un 5% respecto de su previsión inicial comparable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La producción de cobre del ejercicio fiscal 2028 resulta inferior al 105% de la
-    producción del ejercicio fiscal 2026.
-  - BHP reduce su previsión de producción de cobre del ejercicio fiscal 2028 en más
-    de un 5% respecto de su previsión inicial comparable.
-  horizon: medio
-  id: H1-OPP-20261023-024
-  opportunity_id: OPP-20261023-024
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-08-31'
-    expected: 5.0
-    met: null
-    metric: Variación de la producción de cobre del ejercicio fiscal 2028 frente al
-      ejercicio fiscal 2026
-    prediction: En el ejercicio fiscal 2028, la producción de cobre de BHP será al
-      menos un 5% superior a la del ejercicio fiscal 2026, según las cifras comparables
-      divulgadas por la compañía.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La cartera diversificada y la exposición al cobre podrían permitir crecimiento
-    de volumen si los proyectos y las operaciones existentes se ejecutan según lo
-    previsto. La evidencia recibida no confirma todavía el ritmo ni el calendario
-    de ese crecimiento, por lo que esta hipótesis exige validación con resultados
-    operativos publicados.
-  review_trigger: Dejar de creerla si un informe operativo de BHP reduce en más de
-    un 5% la previsión comparable para el ejercicio fiscal 2028, o si el resultado
-    anual publicado para ese ejercicio no alcanza el umbral previsto.
-  secondary_hypotheses: []
-  statement: BHP aumentará su producción de cobre mediante mejoras operativas y puesta
-    en marcha de capacidad de crecimiento, sin depender exclusivamente de precios
-    más altos.
-  status: ACTIVE
-  ticker: BHP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre del ejercicio fiscal 2027 es igual o inferior
-      a cero.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La deuda neta al cierre del ejercicio fiscal 2027 supera 1,5 veces
-      el EBITDA reportado.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: BHP aumenta su inversión de capital anual en más de un 15% frente al
-      ejercicio fiscal 2026 sin elevar su previsión de producción o capacidad futura.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre del ejercicio fiscal 2027 es igual o inferior a cero.
-  - La deuda neta al cierre del ejercicio fiscal 2027 supera 1,5 veces el EBITDA reportado.
-  - BHP aumenta su inversión de capital anual en más de un 15% frente al ejercicio
-    fiscal 2026 sin elevar su previsión de producción o capacidad futura.
-  horizon: medio
-  id: H2-OPP-20261023-024
-  opportunity_id: OPP-20261023-024
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-08-31'
-    expected: 1.5
-    met: null
-    metric: Deuda neta / EBITDA al cierre del ejercicio fiscal 2027
-    prediction: En el ejercicio fiscal 2027, el flujo de caja libre anual será positivo
-      y la deuda neta al cierre no superará 1,5 veces el EBITDA reportado para ese
-      ejercicio.
-    unit: veces como máximo, con flujo de caja libre anual positivo
-  priority: critical
-  probability: 0.5
-  rationale: La diversificación de activos y materias primas puede amortiguar caídas
-    de ingresos, mientras que la disciplina de inversión puede limitar el deterioro
-    del balance. Sin embargo, la tesis depende de que costos, inversión y distribuciones
-    a accionistas no absorban la caja; no hay evidencia recibida suficiente para dar
-    por demostrada esa capacidad.
-  review_trigger: Dejar de creerla cuando los resultados anuales del ejercicio fiscal
-    2027 muestren flujo de caja libre no positivo o deuda neta superior a 1,5 veces
-    EBITDA; también si una guía oficial anticipa una desviación equivalente.
-  secondary_hypotheses:
-  - H1-OPP-20261023-024
-  statement: BHP conservará disciplina de capital y mantendrá una generación de caja
-    libre positiva en un entorno de precios menos favorables que los de un ciclo alto.
-  status: ACTIVE
-  ticker: BHP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El EV/EBITDA de BHP en la fecha objetivo no supera en al menos un 10%
-      su nivel del 2026-12-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El múltiplo EV/EBITDA de BHP queda igual o por debajo del promedio
-      del conjunto de comparables definido al inicio de la medición.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La mejora del múltiplo coincide con una caída del EBITDA de los últimos
-      doce meses, sin evidencia de una mejora de producción o generación de caja.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El EV/EBITDA de BHP en la fecha objetivo no supera en al menos un 10% su nivel
-    del 2026-12-31.
-  - El múltiplo EV/EBITDA de BHP queda igual o por debajo del promedio del conjunto
-    de comparables definido al inicio de la medición.
-  - La mejora del múltiplo coincide con una caída del EBITDA de los últimos doce meses,
-    sin evidencia de una mejora de producción o generación de caja.
-  horizon: largo
-  id: H3-OPP-20261023-024
-  opportunity_id: OPP-20261023-024
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-08-31'
-    expected: 10.0
-    met: null
-    metric: Aumento del EV/EBITDA de BHP desde 2026-12-31 y prima frente al promedio
-      de comparables
-    prediction: Para el 2028-08-31, el múltiplo EV/EBITDA de BHP basado en el EBITDA
-      de los últimos doce meses será al menos un 10% superior a su múltiplo del 2026-12-31
-      y al promedio del mismo conjunto de comparables en la fecha objetivo.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: Una entrega verificable de crecimiento y caja puede reducir la percepción
-    de riesgo de ejecución y de dependencia de precios de ciclo alto. La información
-    disponible no incluye una valoración fundamental independiente y señala que el
-    consenso está cerca de la cotización, por lo que la hipótesis trata de una posible
-    mejora relativa condicionada a resultados, no de un valor intrínseco ya establecido.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 incumplen los umbrales de caja y apalancamiento de H2, o si al 2028-08-31
-    no se cumple el aumento relativo del múltiplo. Mantener constante el conjunto
-    de comparables y el método de cálculo.
-  secondary_hypotheses:
-  - H1-OPP-20261023-024
-  - H2-OPP-20261023-024
-  statement: La valoración relativa de BHP mejorará si la compañía demuestra crecimiento
-    de cobre y disciplina de caja, aunque no se presupone que la acción esté infravalorada
-    a la fecha de corte.
-  status: ACTIVE
-  ticker: BHP
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El margen de flujo de caja operativo sobre ingresos de los doce meses
       terminados el 2027-12-31 es inferior al 25%.
     metric: ''
@@ -207,6 +46,157 @@ hypotheses:
   - H2-OPP-20261023-024
   statement: La inflación de costos y la inversión necesaria no anularán la conversión
     de ingresos en caja operativa durante los próximos doce meses.
+  status: ACTIVE
+  ticker: BHP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La producción combinada de cobre y potasa del ejercicio fiscal 2028
+      queda por debajo de la del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El aumento de producción se obtiene excediendo en más de un 10% el
+      presupuesto de capital aprobado para los proyectos que lo generan.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La producción combinada de cobre y potasa del ejercicio fiscal 2028 queda por
+    debajo de la del ejercicio fiscal 2027.
+  - El aumento de producción se obtiene excediendo en más de un 10% el presupuesto
+    de capital aprobado para los proyectos que lo generan.
+  horizon: medio
+  id: H1-OPP-20261023-024
+  opportunity_id: OPP-20261023-024
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-08-31'
+    expected: 5.0
+    met: null
+    metric: Variación interanual de la producción combinada de cobre y potasa
+    prediction: En los resultados del ejercicio fiscal 2028, publicados como máximo
+      el 2028-08-31, la producción combinada de cobre y potasa será al menos un 5%
+      superior a la cifra combinada reportada para el ejercicio fiscal 2027.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La tesis atribuye potencial de crecimiento a cobre y potasa, pero la
+    información disponible no permite confirmar producción, costos ni retornos actuales.
+    La hipótesis depende de que los proyectos entren en operación y se ejecuten según
+    lo previsto, no de asumir que ya son rentables.
+  review_trigger: Dejar de creerla si BHP informa que la producción combinada del
+    ejercicio fiscal 2028 no superó la del ejercicio fiscal 2027, o si actualiza al
+    alza en más de un 10% el presupuesto aprobado de los proyectos relevantes antes
+    de publicar los resultados del ejercicio fiscal 2028.
+  secondary_hypotheses:
+  - H2-OPP-20261023-024
+  statement: La producción combinada de cobre y potasa de BHP aumentará en el ejercicio
+    fiscal 2028 frente al ejercicio fiscal 2027, sin que la expansión dependa de superar
+    los presupuestos de capital aprobados para los proyectos pertinentes.
+  status: ACTIVE
+  ticker: BHP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: BHP comunica para al menos uno de esos proyectos un costo final estimado
+      superior en más del 10% al presupuesto aprobado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BHP no divulga información suficiente para comparar el presupuesto
+      aprobado con la estimación actualizada; en ese caso, la hipótesis queda sin
+      verificar, no confirmada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - BHP comunica para al menos uno de esos proyectos un costo final estimado superior
+    en más del 10% al presupuesto aprobado.
+  - BHP no divulga información suficiente para comparar el presupuesto aprobado con
+    la estimación actualizada; en ese caso, la hipótesis queda sin verificar, no confirmada.
+  horizon: medio
+  id: H2-OPP-20261023-024
+  opportunity_id: OPP-20261023-024
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-08-31'
+    expected: 10.0
+    met: null
+    metric: Sobrecosto máximo frente al presupuesto de capital aprobado
+    prediction: A más tardar el 2028-08-31, ningún proyecto de cobre o potasa en construcción
+      cuya inversión aprobada haya sido divulgada tendrá un costo final estimado superior
+      en más del 10% a su presupuesto aprobado, medido en la misma base de comparación
+      que comunique BHP.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La tesis identifica los sobrecostos de inversión como un riesgo que podría
+    reducir los retornos de la expansión. La comparación entre presupuestos aprobados
+    y estimaciones actualizadas permite evaluar esa disciplina sin presuponer costos
+    o retornos que no están disponibles.
+  review_trigger: Dejar de creerla cuando BHP comunique un sobrecosto superior al
+    10% para un proyecto relevante, o cuando una actualización oficial revele que
+    el costo final estimado rebasará ese umbral.
+  secondary_hypotheses:
+  - H1-OPP-20261023-024
+  statement: 'BHP mantendrá disciplina financiera en los proyectos de cobre y potasa:
+    el costo final estimado de cada proyecto relevante no excederá sustancialmente
+    su presupuesto de capital aprobado.'
+  status: ACTIVE
+  ticker: BHP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de BHP supera en al menos 5 puntos porcentuales
+      al del MSCI World Materials en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Los datos de mercado disponibles no permiten calcular rendimientos
+      totales comparables en dólares estadounidenses; en ese caso, la hipótesis queda
+      sin verificar.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de BHP supera en al menos 5 puntos porcentuales al del MSCI
+    World Materials en el periodo definido.
+  - Los datos de mercado disponibles no permiten calcular rendimientos totales comparables
+    en dólares estadounidenses; en ese caso, la hipótesis queda sin verificar.
+  horizon: medio
+  id: H3-OPP-20261023-024
+  opportunity_id: OPP-20261023-024
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-02'
+    expected: 5.0
+    met: null
+    metric: Rendimiento total relativo de BHP frente al MSCI World Materials
+    prediction: Entre el 2027-01-02 y el 2028-01-02, el rendimiento total de la acción
+      de BHP, incluidos dividendos, no superará en 5 puntos porcentuales o más el
+      rendimiento total del índice MSCI World Materials durante el mismo periodo,
+      medidos en dólares estadounidenses.
+    unit: puntos porcentuales; BHP no alcanzará este exceso de rendimiento
+  priority: important
+  probability: 0.5
+  rationale: La tesis señala que la cotización observada estaba dentro del rango de
+    objetivos de analistas y cerca del consenso medio, pero no aporta una valoración
+    intrínseca que demuestre descuento. Sin evidencia de costos competitivos, retornos
+    de proyectos o resiliencia ante precios más débiles, no hay base suficiente para
+    afirmar que el mercado aplicará una prima adicional.
+  review_trigger: Dejar de creerla si, al 2028-01-02, el rendimiento total de BHP
+    supera en al menos 5 puntos porcentuales al del MSCI World Materials durante el
+    periodo definido.
+  secondary_hypotheses:
+  - H1-OPP-20261023-024
+  - H2-OPP-20261023-024
+  statement: La cotización de BHP no obtendrá una revalorización relativa significativa
+    en los próximos doce meses si no aparecen pruebas verificables de crecimiento
+    rentable y disciplina de capital.
   status: ACTIVE
   ticker: BHP
   version: 1

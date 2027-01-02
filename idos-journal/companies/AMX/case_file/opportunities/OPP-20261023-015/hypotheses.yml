@@ -1,157 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos por servicios de 2027 crecen menos de 4,0% a tipos de
-      cambio constantes frente a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía no divulga datos que permitan calcular de forma comparable
-      el crecimiento de ingresos por servicios.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos por servicios de 2027 crecen menos de 4,0% a tipos de cambio constantes
-    frente a 2026.
-  - La compañía no divulga datos que permitan calcular de forma comparable el crecimiento
-    de ingresos por servicios.
-  horizon: medio
-  id: H1-OPP-20261023-015
-  opportunity_id: OPP-20261023-015
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 4.0
-    met: null
-    metric: Crecimiento interanual de ingresos por servicios a tipos de cambio constantes
-    prediction: Los ingresos por servicios consolidados de 2027 crecerán al menos
-      4,0% frente a 2026, calculados a tipos de cambio constantes y con una metodología
-      comparable divulgada por la compañía. La medición se verificará con el informe
-      anual de 2027.
-    unit: '%'
-  priority: critical
-  probability: 0.5
-  rationale: Los servicios recurrentes y la infraestructura existente pueden favorecer
-    la continuidad de ingresos y la venta de más servicios a clientes actuales. Sin
-    datos recientes suficientes, esto es una hipótesis a verificar, no un hecho confirmado.
-  review_trigger: Dejar de creerla si los resultados acumulados de los primeros nueve
-    meses de 2027 muestran crecimiento de ingresos por servicios inferior a 2,0% a
-    tipos de cambio constantes, o si la compañía retira la guía que sustenta la trayectoria
-    de crecimiento.
-  secondary_hypotheses: []
-  statement: Durante 2027, América Móvil mantendrá crecimiento orgánico de ingresos
-    por servicios, apoyado por la monetización de su base de clientes y sus redes
-    en varios mercados.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El flujo de caja libre de 2027, según la definición indicada, es cero
-      o negativo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La razón deuda neta/EBITDA al cierre de 2027 no disminuye al menos
-      0,2 veces frente al cierre de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Un cambio de definición o perímetro impide comparar las métricas y
-      la compañía no proporciona una conciliación suficiente.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El flujo de caja libre de 2027, según la definición indicada, es cero o negativo.
-  - La razón deuda neta/EBITDA al cierre de 2027 no disminuye al menos 0,2 veces frente
-    al cierre de 2026.
-  - Un cambio de definición o perímetro impide comparar las métricas y la compañía
-    no proporciona una conciliación suficiente.
-  horizon: medio
-  id: H2-OPP-20261023-015
-  opportunity_id: OPP-20261023-015
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: 0.2
-    met: null
-    metric: Disminución de deuda neta/EBITDA frente al cierre de 2026
-    prediction: En el ejercicio 2027, el flujo de caja libre definido como flujo de
-      efectivo operativo menos adquisiciones de propiedad, planta y equipo será positivo,
-      y la deuda neta sobre EBITDA al cierre de 2027 será al menos 0,2 veces inferior
-      a la reportada al cierre de 2026, usando definiciones comparables.
-    unit: veces
-  priority: critical
-  probability: 0.5
-  rationale: Si el crecimiento de los servicios se convierte en caja operativa y el
-    gasto de capital se mantiene financiable, la compañía podría invertir en sus redes
-    sin aumentar su dependencia de deuda. Esta relación debe comprobarse con cifras
-    reportadas y definiciones consistentes.
-  review_trigger: Dejar de creerla si, al cierre del tercer trimestre de 2027, el
-    flujo de caja libre acumulado es negativo y la deuda neta/EBITDA supera la cifra
-    comparable de cierre de 2026, sin una explicación temporal cuantificada por la
-    compañía.
-  secondary_hypotheses:
-  - H1-OPP-20261023-015
-  statement: La generación de caja de América Móvil cubrirá el gasto de capital y
-    permitirá mejorar moderadamente su apalancamiento durante 2027.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen EBITDA consolidado de 2027 queda más de 0,5 puntos porcentuales
-      por debajo del margen comparable de 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía modifica la definición de EBITDA y no proporciona cifras
-      comparables para ambos ejercicios.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen EBITDA consolidado de 2027 queda más de 0,5 puntos porcentuales por
-    debajo del margen comparable de 2026.
-  - La compañía modifica la definición de EBITDA y no proporciona cifras comparables
-    para ambos ejercicios.
-  horizon: medio
-  id: H3-OPP-20261023-015
-  opportunity_id: OPP-20261023-015
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-03-31'
-    expected: -0.5
-    met: null
-    metric: Variación del margen EBITDA de 2027 frente a 2026
-    prediction: El margen EBITDA consolidado de 2027, calculado como EBITDA dividido
-      por ingresos y con la definición reportada por la compañía, no caerá más de
-      0,5 puntos porcentuales frente al margen comparable de 2026.
-    unit: puntos porcentuales como caída máxima
-  priority: important
-  probability: 0.5
-  rationale: La competencia, las promociones para retener clientes, los costos de
-    red y las obligaciones regulatorias podrían limitar la conversión del crecimiento
-    en EBITDA. La hipótesis plantea que la escala y la monetización de la infraestructura
-    compensarán esas presiones; requiere datos trimestrales para evaluarse.
-  review_trigger: Dejar de creerla si los resultados acumulados de los primeros nueve
-    meses de 2027 muestran una caída interanual superior a 0,5 puntos porcentuales
-    en el margen EBITDA y la compañía no identifica medidas concretas, cuantificables
-    y con plazo para revertirla.
-  secondary_hypotheses:
-  - H1-OPP-20261023-015
-  statement: El crecimiento de ingresos de América Móvil no se obtendrá a costa de
-    una pérdida material de rentabilidad operativa en 2027.
-  status: ACTIVE
-  ticker: AMX
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: El precio de cierre está más de 10% por debajo del precio objetivo
       mediano contemporáneo del consenso, siempre que existan al menos cinco estimaciones
       vigentes y comparables.
@@ -204,6 +53,160 @@ hypotheses:
   statement: Si se materializan el crecimiento y la disciplina financiera previstos,
     la brecha entre el precio de la acción de América Móvil y el consenso de analistas
     se reducirá durante 2027.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento orgánico consolidado de ingresos por servicios a tipo
+      de cambio constante en 2027 es inferior a 4,0%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no publica datos suficientes para separar el crecimiento
+      orgánico y el efecto cambiario; en ese caso, la predicción no se considera confirmada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento orgánico consolidado de ingresos por servicios a tipo de cambio
+    constante en 2027 es inferior a 4,0%.
+  - La compañía no publica datos suficientes para separar el crecimiento orgánico
+    y el efecto cambiario; en ese caso, la predicción no se considera confirmada.
+  horizon: medio
+  id: H1-OPP-20261023-015
+  opportunity_id: OPP-20261023-015
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 4.0
+    met: null
+    metric: Crecimiento orgánico interanual de ingresos por servicios a tipo de cambio
+      constante
+    prediction: En el ejercicio terminado el 2027-12-31, los ingresos por servicios
+      orgánicos consolidados, medidos a tipo de cambio constante y excluyendo adquisiciones
+      o desinversiones relevantes, crecerán al menos 4,0% interanual.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: La escala de su base de clientes y el carácter esencial de los servicios
+    móviles y fijos pueden sostener el crecimiento de ingresos recurrentes. La expansión
+    del consumo de datos y la monetización de servicios empresariales ofrecen mecanismos
+    plausibles, aunque la competencia, la regulación y las condiciones económicas
+    por país pueden limitar el resultado.
+  review_trigger: Dejar de creerla si la divulgación de resultados de 2027 muestra
+    crecimiento inferior a 4,0%, o si antes del 2027-12-31 dos trimestres consecutivos
+    registran crecimiento orgánico de ingresos por servicios inferior a 2,0%.
+  secondary_hypotheses: []
+  statement: Durante 2027, América Móvil aumentará sus ingresos por servicios en términos
+    orgánicos y a tipo de cambio constante, impulsada por la demanda de conectividad
+    y datos.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La razón entre flujo de caja libre definido en la predicción y EBITDA
+      es inferior a 20% en 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía no divulga datos reconciliables para calcular flujo operativo,
+      inversiones de capital y EBITDA; en ese caso, la hipótesis no queda confirmada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La razón entre flujo de caja libre definido en la predicción y EBITDA es inferior
+    a 20% en 2027.
+  - La compañía no divulga datos reconciliables para calcular flujo operativo, inversiones
+    de capital y EBITDA; en ese caso, la hipótesis no queda confirmada.
+  horizon: medio
+  id: H2-OPP-20261023-015
+  opportunity_id: OPP-20261023-015
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 20.0
+    met: null
+    metric: Flujo de caja libre después de inversiones de capital como porcentaje
+      del EBITDA
+    prediction: Para el ejercicio terminado el 2027-12-31, el flujo de caja libre
+      después de inversiones de capital será al menos 20% del EBITDA del mismo ejercicio.
+      Se calculará como flujo de efectivo de actividades operativas menos adiciones
+      a propiedad, planta y equipo e intangibles, dividido por EBITDA reportado.
+    unit: '%'
+  priority: critical
+  probability: 0.5
+  rationale: Una base amplia de clientes y los ingresos recurrentes de conectividad
+    pueden sostener la generación operativa de caja. La hipótesis requiere que esa
+    generación alcance para financiar las inversiones de red y el capital de trabajo;
+    por ello, el EBITDA por sí solo no basta para confirmar la calidad de caja.
+  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran una
+    conversión inferior a 20%, o si antes de esa fecha la conversión acumulada de
+    los últimos doce meses cae por debajo de 15% en dos reportes trimestrales consecutivos.
+  secondary_hypotheses:
+  - H1-OPP-20261023-015
+  statement: En 2027, América Móvil convertirá una proporción significativa de su
+    EBITDA en flujo de caja libre después de inversiones de capital, pese a la intensidad
+    de inversión de su negocio.
+  status: ACTIVE
+  ticker: AMX
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de AMX menos el rendimiento total del MSCI Emerging
+      Markets durante el período es inferior a 8 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: Si AMX no cotiza durante todo el período o no es posible calcular rendimientos
+      totales comparables con dividendos reinvertidos, la predicción no se considera
+      confirmada.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de AMX menos el rendimiento total del MSCI Emerging Markets
+    durante el período es inferior a 8 puntos porcentuales.
+  - Si AMX no cotiza durante todo el período o no es posible calcular rendimientos
+    totales comparables con dividendos reinvertidos, la predicción no se considera
+    confirmada.
+  horizon: medio
+  id: H3-OPP-20261023-015
+  opportunity_id: OPP-20261023-015
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-01'
+    expected: 8.0
+    met: null
+    metric: Rendimiento total de AMX menos rendimiento total del MSCI Emerging Markets
+    prediction: Entre el 2027-01-01 y el 2028-01-01, el rendimiento total de AMX en
+      la Bolsa de Nueva York, expresado en dólares estadounidenses e incluyendo dividendos,
+      superará en al menos 8 puntos porcentuales el rendimiento total del índice MSCI
+      Emerging Markets, también en dólares e incluyendo dividendos.
+    unit: puntos porcentuales
+  priority: important
+  probability: 0.5
+  rationale: La demanda estructural de datos y la naturaleza esencial de la conectividad
+    podrían sostener las expectativas de ingresos y caja. Sin embargo, la dispersión
+    de objetivos de analistas no demuestra infravaloración, y la intensidad de capital,
+    las divisas, la regulación y la competencia pueden impedir una revaluación. Esta
+    hipótesis prueba desempeño relativo, no afirma que la acción esté infravalorada.
+  review_trigger: Dejar de creerla al cierre del 2028-01-01 si la ventaja de rendimiento
+    total frente al MSCI Emerging Markets es inferior a 8 puntos porcentuales; antes
+    de esa fecha, retirarla si una revisión de la tesis confirma deterioro persistente
+    de caja o un aumento material de riesgos regulatorios o financieros.
+  secondary_hypotheses:
+  - H1-OPP-20261023-015
+  - H2-OPP-20261023-015
+  statement: La acción de América Móvil tendrá un rendimiento total superior al del
+    mercado emergente amplio durante los doce meses posteriores a la fecha de corte,
+    reflejando una eventual reducción de la incertidumbre sobre la resiliencia de
+    su negocio.
   status: ACTIVE
   ticker: AMX
   version: 1

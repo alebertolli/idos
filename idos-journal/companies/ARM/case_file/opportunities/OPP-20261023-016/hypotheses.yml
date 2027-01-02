@@ -1,161 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Los ingresos por regalías del ejercicio fiscal 2028 son menos de un
-      18% superiores a los del ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía informa que la adopción de CSS o la demanda de chips basados
-      en Arm no se traduce en mayores regalías durante el periodo.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos por regalías del ejercicio fiscal 2028 son menos de un 18% superiores
-    a los del ejercicio fiscal 2026.
-  - La compañía informa que la adopción de CSS o la demanda de chips basados en Arm
-    no se traduce en mayores regalías durante el periodo.
-  horizon: medio
-  id: H1-OPP-20261023-016
-  opportunity_id: OPP-20261023-016
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-05-31'
-    expected: 18.0
-    met: null
-    metric: Crecimiento acumulado de ingresos por regalías, ejercicio fiscal 2026
-      a ejercicio fiscal 2028
-    prediction: En el ejercicio fiscal 2028, los ingresos por regalías serán al menos
-      un 18% superiores a los del ejercicio fiscal 2026, según los estados financieros
-      anuales de Arm.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: CSS permite a los clientes integrar subsistemas de cómputo Arm más completos,
-    lo que puede elevar el valor sujeto a regalías por chip y reducir el tiempo de
-    diseño. La demanda de servidores con Arm y de dispositivos con mayores capacidades
-    de IA ofrece una vía adicional de expansión; el resultado debe reflejarse en los
-    ingresos por regalías publicados por la compañía.
-  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
-    2027 muestran que los ingresos por regalías crecieron menos de un 10% frente al
-    ejercicio fiscal 2026 y la dirección no identifica pedidos o diseños contratados
-    que sustenten una aceleración posterior.
-  secondary_hypotheses:
-  - H2-OPP-20261023-016
-  statement: La expansión de Arm Compute Subsystems (CSS) y la demanda de cómputo
-    para IA sostendrán un crecimiento de doble dígito alto en los ingresos por regalías
-    de Arm.
-  status: ACTIVE
-  ticker: ARM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El margen operativo no-GAAP del ejercicio fiscal 2028 aumenta menos
-      de 2 puntos porcentuales frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen operativo no-GAAP del ejercicio fiscal 2028 es inferior al
-      del ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El margen operativo no-GAAP del ejercicio fiscal 2028 aumenta menos de 2 puntos
-    porcentuales frente al ejercicio fiscal 2026.
-  - El margen operativo no-GAAP del ejercicio fiscal 2028 es inferior al del ejercicio
-    fiscal 2026.
-  horizon: medio
-  id: H2-OPP-20261023-016
-  opportunity_id: OPP-20261023-016
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-05-31'
-    expected: 2.0
-    met: null
-    metric: Variación del margen operativo no-GAAP, ejercicio fiscal 2026 a ejercicio
-      fiscal 2028
-    prediction: El margen operativo no-GAAP del ejercicio fiscal 2028 será al menos
-      2 puntos porcentuales superior al margen operativo no-GAAP del ejercicio fiscal
-      2026, calculado con la misma definición reportada por Arm.
-    unit: puntos porcentuales como mínimo
-  priority: important
-  probability: 0.5
-  rationale: El modelo de licencias y regalías puede escalar sobre una base de propiedad
-    intelectual reutilizable y generar apalancamiento operativo. La hipótesis requiere
-    que los ingresos crezcan más rápido que los gastos operativos y que la inversión
-    necesaria para competir en IA y desarrollar CSS no deteriore los márgenes.
-  review_trigger: Dejar de creerla si los resultados del ejercicio fiscal 2027 muestran
-    una caída interanual del margen operativo no-GAAP y Arm atribuye esa caída a un
-    aumento estructural de gastos, sin una mejora prevista para el ejercicio fiscal
-    2028.
-  secondary_hypotheses:
-  - H1-OPP-20261023-016
-  statement: El crecimiento de los ingresos de Arm se traducirá en una mejora de la
-    rentabilidad operativa, sin que el gasto en I+D y comercialización absorba la
-    mayor parte del crecimiento incremental.
-  status: ACTIVE
-  ticker: ARM
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: Los ingresos por licencias y otros ingresos de propiedad intelectual
-      del ejercicio fiscal 2028 son iguales o inferiores a los del ejercicio fiscal
-      2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Arm informa de cancelaciones o restricciones regulatorias que reduzcan
-      materialmente la capacidad de licenciar su propiedad intelectual y esas pérdidas
-      no son compensadas por nuevos acuerdos.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Los ingresos por licencias y otros ingresos de propiedad intelectual del ejercicio
-    fiscal 2028 son iguales o inferiores a los del ejercicio fiscal 2026.
-  - Arm informa de cancelaciones o restricciones regulatorias que reduzcan materialmente
-    la capacidad de licenciar su propiedad intelectual y esas pérdidas no son compensadas
-    por nuevos acuerdos.
-  horizon: medio
-  id: H3-OPP-20261023-016
-  opportunity_id: OPP-20261023-016
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-05-31'
-    expected: 5.0
-    met: null
-    metric: Crecimiento acumulado de ingresos por licencias y otros ingresos de propiedad
-      intelectual, ejercicio fiscal 2026 a ejercicio fiscal 2028
-    prediction: Los ingresos por licencias y otros ingresos de propiedad intelectual
-      del ejercicio fiscal 2028 serán al menos un 5% superiores a los del ejercicio
-      fiscal 2026.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: RISC-V ofrece una alternativa abierta que puede atraer diseños sensibles
-    a costes, mientras que las restricciones de exportación o licenciamiento en Estados
-    Unidos y China pueden limitar acuerdos. Sin embargo, sustituir una arquitectura
-    establecida exige inversión en software, herramientas y validación; la hipótesis
-    se comprobará mediante los ingresos por licencias publicados y los avisos regulatorios
-    de Arm.
-  review_trigger: Dejar de creerla si Arm comunica una restricción regulatoria que
-    bloquea licencias relevantes en China o Estados Unidos y estima que el impacto
-    anualizado no será compensado en los dos ejercicios fiscales siguientes.
-  secondary_hypotheses:
-  - H1-OPP-20261023-016
-  statement: La competencia de RISC-V y las restricciones regulatorias no impedirán
-    que Arm mantenga un crecimiento positivo de ingresos por licencias y otros ingresos
-    de propiedad intelectual.
-  status: ACTIVE
-  ticker: ARM
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de ARM iguala o supera la de SOXX en el periodo
       definido.
     metric: ''
@@ -205,6 +50,175 @@ hypotheses:
     iShares Semiconductor ETF (SOXX) durante los próximos 18 meses, si las expectativas
     de crecimiento ya incorporadas en su valoración superan la conversión observable
     de adopción de IA y CSS en ingresos.
+  status: ACTIVE
+  ticker: ARM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento interanual de ingresos totales del ejercicio fiscal
+      2028 es inferior al 15%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El crecimiento interanual de ingresos por regalías del ejercicio fiscal
+      2028 es inferior al 20%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa deja de publicar información suficiente para verificar por
+      separado los ingresos por regalías.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento interanual de ingresos totales del ejercicio fiscal 2028 es inferior
+    al 15%.
+  - El crecimiento interanual de ingresos por regalías del ejercicio fiscal 2028 es
+    inferior al 20%.
+  - La empresa deja de publicar información suficiente para verificar por separado
+    los ingresos por regalías.
+  horizon: medio
+  id: H1-OPP-20261023-016
+  opportunity_id: OPP-20261023-016
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-05-31'
+    expected: 15.0
+    met: null
+    metric: Crecimiento interanual de ingresos totales e ingresos por regalías en
+      el ejercicio fiscal 2028
+    prediction: En los resultados del ejercicio fiscal 2028, que termina el 31 de
+      marzo de 2028, Arm reportará crecimiento interanual de al menos 15% en ingresos
+      totales y de al menos 20% en ingresos por regalías, según sus cifras publicadas.
+    unit: '% mínimo en ingresos totales; 20% mínimo en regalías'
+  priority: critical
+  probability: 0.5
+  rationale: Si Arm mantiene su posición de IP y sus diseños se incorporan a más productos
+    y mercados, la expansión de los volúmenes desplegados puede generar regalías recurrentes.
+    La tesis contempla además CSS y nuevas cargas de trabajo, aunque la información
+    disponible no permite cuantificar su contribución actual ni asegurar la velocidad
+    de adopción.
+  review_trigger: Dejar de creerla cuando Arm publique los resultados del ejercicio
+    fiscal 2028; también si antes de esa fecha comunica una caída interanual de regalías
+    en dos trimestres consecutivos.
+  secondary_hypotheses: []
+  statement: Arm convertirá la expansión de cargas de trabajo de cómputo en crecimiento
+    de ingresos durante el ejercicio fiscal 2028, con regalías como componente principal
+    del avance.
+  status: ACTIVE
+  ticker: ARM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La mejora del margen de flujo de caja libre entre los ejercicios fiscales
+      2027 y 2028 es inferior a 2 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen de flujo de caja libre del ejercicio fiscal 2028 es inferior
+      al del ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No es posible calcular ambos márgenes de forma comparable con cifras
+      publicadas.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La mejora del margen de flujo de caja libre entre los ejercicios fiscales 2027
+    y 2028 es inferior a 2 puntos porcentuales.
+  - El margen de flujo de caja libre del ejercicio fiscal 2028 es inferior al del
+    ejercicio fiscal 2027.
+  - No es posible calcular ambos márgenes de forma comparable con cifras publicadas.
+  horizon: medio
+  id: H2-OPP-20261023-016
+  opportunity_id: OPP-20261023-016
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-05-31'
+    expected: 2.0
+    met: null
+    metric: Variación del margen de flujo de caja libre, ejercicio fiscal 2028 frente
+      al ejercicio fiscal 2027
+    prediction: El margen de flujo de caja libre del ejercicio fiscal 2028 será al
+      menos 2 puntos porcentuales superior al del ejercicio fiscal 2027. El margen
+      se calculará como flujo de caja libre dividido por ingresos totales, usando
+      la definición publicada por Arm; si la empresa no publica flujo de caja libre,
+      se calculará como flujo de caja operativo menos compras de propiedad, planta
+      y equipo.
+    unit: puntos porcentuales de mejora mínima
+  priority: important
+  probability: 0.5
+  rationale: Un modelo de IP con regalías recurrentes podría convertir el crecimiento
+    de ingresos en caja sin requerir que los costes aumenten al mismo ritmo. Sin embargo,
+    el resultado depende de la composición de ingresos, los gastos operativos, los
+    cobros y las inversiones; la información entregada no basta para establecer una
+    tendencia de margen ni su nivel actual.
+  review_trigger: Dejar de creerla cuando se publiquen los resultados anuales del
+    ejercicio fiscal 2028 o si, antes de esa publicación, Arm informa de una caída
+    interanual del flujo de caja libre en dos trimestres consecutivos sin explicar
+    un efecto temporal identificable.
+  secondary_hypotheses:
+  - H1-OPP-20261023-016
+  statement: La conversión de actividad comercial en ingresos recurrentes permitirá
+    que el margen de flujo de caja libre de Arm mejore en el ejercicio fiscal 2028
+    respecto al ejercicio fiscal 2027.
+  status: ACTIVE
+  ticker: ARM
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El rendimiento total de Arm supera o iguala el rendimiento total del
+      SOX en el periodo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: No se dispone de precios ajustados por dividendos comparables para
+      calcular el rendimiento relativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El rendimiento total de Arm supera o iguala el rendimiento total del SOX en el
+    periodo definido.
+  - No se dispone de precios ajustados por dividendos comparables para calcular el
+    rendimiento relativo.
+  horizon: medio
+  id: H3-OPP-20261023-016
+  opportunity_id: OPP-20261023-016
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-04'
+    expected: -5.0
+    met: null
+    metric: Rendimiento total de ARM menos rendimiento total del SOX
+    prediction: Entre el cierre del 4 de enero de 2027 y el cierre del 4 de enero
+      de 2028, el rendimiento total de la acción de Arm será al menos 5 puntos porcentuales
+      inferior al del índice PHLX Semiconductor Sector (SOX), medido en dólares y
+      con dividendos reinvertidos.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: La información disponible no incluye múltiplos actuales completos ni
+    estimaciones operativas suficientes para demostrar que el precio ofrece margen
+    de seguridad. Esto no prueba que Arm esté sobrevalorada, pero deja abierta la
+    posibilidad de que las expectativas ya incorporen un crecimiento elevado y de
+    que la acción tenga menos margen frente a decepciones sobre regalías, competencia
+    o negociación con clientes.
+  review_trigger: Dejar de creerla al cierre del 2028-01-04 si la acción de Arm no
+    ha quedado al menos 5 puntos porcentuales por detrás del SOX; antes de esa fecha,
+    reconsiderarla si una revisión documentada de estimaciones y valoración muestra
+    que el crecimiento esperado no exige múltiplos superiores a los comparables.
+  secondary_hypotheses:
+  - H1-OPP-20261023-016
+  - H2-OPP-20261023-016
+  statement: La incertidumbre sobre la valoración limitará el rendimiento relativo
+    de la acción de Arm durante los próximos doce meses, incluso si la tesis de crecimiento
+    del negocio sigue siendo plausible.
   status: ACTIVE
   ticker: ARM
   version: 1

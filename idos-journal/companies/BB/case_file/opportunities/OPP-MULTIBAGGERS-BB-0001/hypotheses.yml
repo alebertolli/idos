@@ -1,0 +1,184 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: Los ingresos de QNX del ejercicio fiscal 2028 crecen menos del 10%
+      interanual.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía deja de proporcionar información suficiente para verificar
+      los ingresos de QNX.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Los ingresos de QNX del ejercicio fiscal 2028 crecen menos del 10% interanual.
+  - La compañía deja de proporcionar información suficiente para verificar los ingresos
+    de QNX.
+  horizon: medio
+  id: H1-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 10.0
+    met: null
+    metric: Crecimiento interanual de ingresos de QNX en el ejercicio fiscal 2028
+    prediction: En el ejercicio fiscal que finalice el 29 de febrero de 2028, los
+      ingresos de QNX crecerán al menos un 10% interanual, según la información segmentada
+      publicada por la compañía.
+    unit: porcentaje mínimo
+  priority: important
+  probability: 0.5
+  rationale: QNX es una de las actividades de software y servicios identificadas en
+    la tesis. Si la recuperación operativa es sostenible, debería traducirse en crecimiento
+    visible en los ingresos del segmento, no solo en una mejora agregada del flujo
+    de caja libre.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2028, publicados previsiblemente antes del 2028-04-30, muestran crecimiento de
+    QNX inferior al 10% interanual.
+  secondary_hypotheses: []
+  statement: El negocio QNX de BlackBerry acelerará su crecimiento y se consolidará
+    como principal motor operativo durante los próximos ejercicios.
+  status: ACTIVE
+  ticker: BB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El FCF de los doce meses terminados el 2028-02-28 es nulo o negativo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El margen de FCF del periodo es inferior al 5%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El FCF de los doce meses terminados el 2028-02-28 es nulo o negativo.
+  - El margen de FCF del periodo es inferior al 5%.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 5.0
+    met: null
+    metric: Margen de FCF sobre ingresos en el ejercicio fiscal 2028
+    prediction: En los doce meses terminados el 28 de febrero de 2028, BlackBerry
+      reportará FCF positivo y un margen de FCF de al menos el 5% de los ingresos
+      del mismo periodo.
+    unit: porcentaje mínimo
+  priority: critical
+  probability: 0.5
+  rationale: El contexto señala que el FCF reciente aumentó, aunque los ingresos del
+    FY 2026 fueron inferiores a los del FY 2023. Una generación positiva de FCF en
+    un periodo anual posterior permitiría comprobar si la mejora refleja disciplina
+    operativa y no un efecto transitorio.
+  review_trigger: Dejar de creerla si los resultados anuales del ejercicio fiscal
+    2028 publicados antes del 2028-04-30 informan FCF negativo o margen de FCF inferior
+    al 5%.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-BB-0001
+  statement: BlackBerry mantendrá una generación positiva de flujo de caja libre y
+    convertirá la mejora reciente en una métrica financiera sostenible.
+  status: ACTIVE
+  ticker: BB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El margen bruto del ejercicio fiscal 2028 queda por debajo del reportado
+      para el ejercicio fiscal 2027.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La compañía modifica la presentación de sus segmentos o métricas de
+      forma que impida una comparación razonable.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El margen bruto del ejercicio fiscal 2028 queda por debajo del reportado para
+    el ejercicio fiscal 2027.
+  - La compañía modifica la presentación de sus segmentos o métricas de forma que
+    impida una comparación razonable.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-04-30'
+    expected: 0.0
+    met: null
+    metric: Variación del margen bruto del ejercicio fiscal 2028 frente al ejercicio
+      fiscal 2027
+    prediction: El margen bruto del ejercicio fiscal 2028 será, como mínimo, igual
+      al margen bruto reportado para el ejercicio fiscal 2027.
+    unit: puntos porcentuales como mínimo
+  priority: important
+  probability: 0.5
+  rationale: El contexto identifica una mejora del margen bruto como compatible con
+    una recuperación operativa, pero no acredita su sostenibilidad. Mantener o ampliar
+    el margen en periodos posteriores ofrecería una comprobación observable de la
+    calidad de esa recuperación.
+  review_trigger: Dejar de creerla si la publicación de resultados del ejercicio fiscal
+    2028 antes del 2028-04-30 muestra una reducción interanual del margen bruto comparable.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-BB-0001
+  statement: La mejora financiera se reflejará en una rentabilidad bruta sostenida,
+    en vez de limitarse a una mejora aislada del FCF.
+  status: ACTIVE
+  ticker: BB
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de BB menos la del Nasdaq-100 en el periodo es
+      inferior a 10 puntos porcentuales.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El rendimiento relativo queda por debajo de cero, aunque se cumplan
+      las hipótesis operativas y financieras.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de BB menos la del Nasdaq-100 en el periodo es inferior
+    a 10 puntos porcentuales.
+  - El rendimiento relativo queda por debajo de cero, aunque se cumplan las hipótesis
+    operativas y financieras.
+  horizon: medio
+  id: H4-OPP-MULTIBAGGERS-BB-0001
+  opportunity_id: OPP-MULTIBAGGERS-BB-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-07-02'
+    expected: 10.0
+    met: null
+    metric: Rentabilidad total de BB menos rentabilidad total del Nasdaq-100
+    prediction: Entre el 2027-01-02 y el 2028-07-02, la rentabilidad total de BB,
+      incluidos dividendos si los hubiera, superará la del Nasdaq-100 por al menos
+      10 puntos porcentuales.
+    unit: puntos porcentuales como mínimo
+  priority: important
+  probability: 0.5
+  rationale: La tesis plantea que la cotización podría estar descontando una mejora
+    sostenida aún no demostrada. La confirmación de crecimiento de QNX y FCF positivo
+    podría reducir esa incertidumbre y favorecer el rendimiento relativo; sin confirmación,
+    la valoración podría seguir siendo vulnerable.
+  review_trigger: Dejar de creerla el 2028-07-02 si BB no ha superado al Nasdaq-100
+    por al menos 10 puntos porcentuales desde la fecha de corte.
+  secondary_hypotheses:
+  - H1-OPP-MULTIBAGGERS-BB-0001
+  - H2-OPP-MULTIBAGGERS-BB-0001
+  - H3-OPP-MULTIBAGGERS-BB-0001
+  statement: La acción de BlackBerry superará al Nasdaq-100 en rentabilidad total
+    durante los próximos 18 meses si la mejora operativa se confirma en los resultados
+    financieros.
+  status: ACTIVE
+  ticker: BB
+  version: 1

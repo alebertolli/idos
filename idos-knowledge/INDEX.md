@@ -7,7 +7,7 @@ aliases:
 
 # IDOS Company Index
 
-Total: 180 companies tracked
+Total: 182 companies tracked
 
 ## Basic Materials
 - 📄 [[AEM|Agnico Eagle Mines Limited]]
@@ -75,6 +75,7 @@ Total: 180 companies tracked
 - 📄 [[PM|Philip Morris International Inc.]]
 - 📄 [[SYY|Sysco Corporation]]
 - 📄 [[TGT|Target Corporation]]
+- 📄 [[UL|Unilever PLC]]
 - 📄 [[WMT|Walmart Inc.]]
 
 ## Energy
@@ -198,6 +199,7 @@ Total: 180 companies tracked
 - 📄 [[NVDA|NVIDIA Corporation]]
 - 📄 [[PAGS|PagSeguro Digital Ltd.]]
 - 📄 [[PANW|Palo Alto Networks, Inc.]]
+- 📄 [[PLTR|Palantir Technologies Inc.]]
 - 📄 [[SNOW|Snowflake Inc.]]
 - 📄 [[SONY|Sony Group Corporation]]
 - 📄 [[SWKS|Skyworks Solutions, Inc.]]

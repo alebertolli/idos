@@ -1,0 +1,40 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida'
+- 'Market error: No se valida un error de valoración: el precio objetivo de consenso
+  supera la cotización, pero el paquete no ofrece un método ni inputs suficientes
+  para estimar valor intrínseco.'
+- 'Thesis: Amazon combina comercio minorista, publicidad, suscripciones y AWS, según
+  la descripción del modelo de negocio del resumen financiero. La evidencia disponible
+  muestra ingresos TTM de USD 797.455 mil m'
+generated_at: '2027-01-01T19:51:05.184461-03:00'
+id: ass-60b3e2a4
+recommendation: REVIEW
+risks:
+- analisis: FCF reportado de -USD 46.89 mil millones en TTM al 2026-09-30, frente
+    a utilidad neta TTM positiva; falta desglose que permita distinguir inversión
+    temporal de deterioro económico.
+  fuente: Stock Analysis, https://stockanalysis.com/stocks/AMZN/statistics/, período
+    TTM terminado 2026-09-30.
+  riesgo: Generación de caja
+- analisis: El current ratio reportado es 0.99 y el net cash reportado es -190615
+    en unidades de fuente no especificadas, ambos al 2026-09-30; no se deriva un ratio
+    deuda/EBITDA por incompatibilidad verificable de unidades.
+  fuente: Stock Analysis, https://stockanalysis.com/stocks/AMZN/statistics/ y https://stockanalysis.com/stocks/amzn/financials/,
+    período terminado 2026-09-30.
+  riesgo: Apalancamiento y liquidez
+- analisis: El paquete no contiene cuotas, precios, retención, costes de cambio ni
+    datos comparativos de rivales; la persistencia de ventajas en comercio, publicidad
+    y nube queda sin validar.
+  fuente: La descripción del modelo de negocio del resumen financiero, sin período
+    ni URL de soporte competitivo.
+  riesgo: Competencia y erosión de ventaja
+- analisis: No hay historia de acciones diluidas ni desglose de inversión de capital
+    o retornos incrementales; no es posible validar dilución, disciplina de reinversión
+    ni retornos sobre capital.
+  fuente: Evidencia financiera por campo del paquete; no incluye los datos requeridos.
+  riesgo: Asignación de capital y dilución
+score: 62
+status: COMPLETED
+version: '3.0'

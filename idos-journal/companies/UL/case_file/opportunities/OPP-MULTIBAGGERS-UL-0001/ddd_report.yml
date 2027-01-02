@@ -1,0 +1,574 @@
+calidad_evidencia:
+  hechos_verificados: []
+  inferencias_llm:
+  - El FCF positivo y el margen bruto observado respaldan capacidad operativa actual,
+    pero no prueban crecimiento multibagger ni retornos superiores sobre capital.
+  - El rango de consenso permite anclas de escenario, no una conclusión de valor intrínseco.
+  - La cotización reportada fue USD 64.26 al 2026-12-31; la fuente indicada es yfinance.
+  - El margen bruto reportado fue 47.07% TTM y el FCF reportado en el historial fue
+    7,219 millones en TTM al 2026-06-30; fuente StockAnalysis.
+  - El rango de objetivos de analistas reportado fue USD 67.12–80.07 al 2027-01-01;
+    fuentes stockanalysis y yfinance.
+  preguntas_abiertas:
+  - ¿Cuál es el crecimiento orgánico por segmento, volumen y precio, y cómo evoluciona
+    frente a competidores?
+  - ¿Cuál es el ROIC por segmento y qué reinversión se necesita para sostener crecimiento
+    rentable?
+  - ¿Qué evidencia verificable existe sobre cuotas, penetración de mercado, fortaleza
+    de marca y erosión competitiva?
+  - ¿Cuál es la política de asignación de capital y la trayectoria de acciones diluidas
+    en períodos comparables?
+catalizadores_previos: &id001 []
+clasificacion_oportunidad:
+  categoria: Investigación requerida; perfil multibaggers
+  justificacion: El paquete asigna discovery_type RESEARCH_REQUIRED y discovery_profile
+    multibaggers. La evidencia financiera disponible muestra generación positiva de
+    FCF, pero no basta para validar una tesis de crecimiento multibagger.
+comparativa_catalizadores: []
+dominio_business_quality:
+  analisis: El resumen describe una compañía de bienes de consumo con cuatro segmentos
+    y operación en varias regiones, pero no entrega métricas de penetración, cuota,
+    precios, crecimiento orgánico, ROIC ni inversión por segmento. El margen bruto
+    reportado fue 47.07% TTM al 2026-06-30 y el FCF reportado fue positivo; sin datos
+    comparables de capital invertido y reinversión, no puede evaluarse si esos resultados
+    reflejan una ventaja sostenible.
+  rating: Calidad operativa parcialmente respaldada; ventaja competitiva y retornos
+    sobre capital no validados
+dominio_catalizadores:
+- catalizador: Confirmación de crecimiento de ingresos y FCF en períodos comparables
+    podría validar mejor el mecanismo de crecimiento; el paquete no incluye guía corporativa
+    ni fechas de publicación futura.
+  hito: Próximos datos financieros comparables de ingresos y FCF.
+- catalizador: Una evolución sostenida del margen bruto podría respaldar la capacidad
+    de mantener rentabilidad mientras se invierte en marcas y productos.
+  hito: Verificar margen bruto en informes financieros posteriores.
+- catalizador: La cotización y el rango de objetivos de analistas son referencias
+    observadas que pueden actualizarse; no son catalizadores operativos ni valoración
+    intrínseca.
+  hito: Revisar cotización y consenso con fecha y fuentes nuevas.
+dominio_esg_supply_chain: {}
+dominio_financial_health: {}
+dominio_growth: {}
+dominio_management: {}
+dominio_riesgos:
+- evidencia: StockAnalysis, historial financiero; valores y períodos detallados en
+    ratios_investigados.
+  riesgo: 'Crecimiento insuficientemente demostrado: los ingresos reportados para
+    FY 2022–FY 2025 y TTM no forman una serie que permita calcular con precisión un
+    CAGR comparable de tres años.'
+- evidencia: StockAnalysis, historial financiero al 2026-06-30.
+  riesgo: La deuda neta reportada fue negativa en net cash por USD 26,167 millones
+    al 2026-06-30, pero el paquete no permite contrastarla con EBITDA en unidades
+    compatibles para calcular net_debt_ebitda.
+- evidencia: StockAnalysis, estadísticas al 2026-06-30.
+  riesgo: La liquidez corriente reportada fue 0.74x al 2026-06-30; queda por encima
+    del umbral de observación configurado de 0.5x, sin que esto constituya por sí
+    solo una conclusión sobre liquidez.
+- evidencia: StockAnalysis, historial financiero.
+  riesgo: La variabilidad histórica del FCF —incluyendo variaciones anuales reportadas
+    de -14.81% en FY 2025 y 4.13% TTM al 2026-06-30— limita la extrapolación de caja
+    futura.
+error_mercado:
+  catalizador_cambio: Una mejora verificable en crecimiento de ingresos y FCF, acompañada
+    de márgenes sostenidos, podría cambiar la lectura; el paquete no proporciona guía
+    empresarial ni calendario de catalizadores.
+  conclusion_error_valoracion: No se puede validar un error de valoración con la evidencia
+    disponible. El consenso observado está por encima de la cotización, pero no hay
+    método de valoración ni estimaciones operativas suficientes para atribuir la diferencia
+    a una misvaloración.
+  consenso_actual: El consenso de analistas reportado tiene objetivo medio y mediano
+    de USD 72.73, con rango de USD 67.12–80.07, frente a cotización de USD 64.26 al
+    2026-12-31. Son observaciones del paquete, no una estimación de valor intrínseco.
+  hipotesis_contraria: El precio podría no reflejar adecuadamente la resiliencia de
+    los márgenes y la generación de caja; en sentido contrario, una cotización inferior
+    al extremo bajo del consenso puede reflejar expectativas de crecimiento débil
+    o deterioro que no se resuelven con los datos disponibles.
+  razonamiento: El momentum de precio a 12 meses fue -1.2145% y el drawdown informado
+    fue 13.8490% al 2026-12-31. El FCF TTM fue positivo, aunque el historial anual
+    incluido muestra variación y no demuestra aceleración estructural.
+generated_at: '2027-01-01T08:08:52.753850-03:00'
+integridad_tesis: {}
+opinion_valoracion: ''
+opp_id: OPP-MULTIBAGGERS-UL-0001
+prompt_inputs:
+  business_model: 'Unilever PLC operates as a fast-moving consumer goods company in
+    the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments:
+    Beauty & Wellbeing, Personal Care, Home Care, and Foods. The Beauty & Wellbeing
+    segment offers hair care, such as shampoo, conditioner, and styling; face, hand,
+    and body moisturizer skin care products; and Prestige Beauty and Wellbeing products.
+    The Personal Care segment provides soap and shower skin cleansing products; and
+    deodorant and oral care, including toothpaste, toothbrush, and mouthwash products.
+    The Home Care segment offers washing powders and liquids, and rinse conditioner
+    fabric care products; and a range of home and hygiene cleaning products. The Foods
+    segment provides cooking aids and mini meals comprising soups, bouillons, and
+    seasonings, as well as mayonnaise and ketchup condiments; and Unilever food solutions.
+    The company provides its products under the AXE, Clear, Cif, Closeup, Comfort,
+    Dermalogica, Domestos, Dove, Dove Men+Care, Hellmann''s, Horlicks, Knorr, LUX,
+    Lifebuoy, Liquid I.V., Nexxus, Nutrafol, OMO, Pond''s, Paula''s Choice, Pepsodent,
+    Radiant, Rexona, Sunlight, Sunsilk, Surf, TRESemmé, and Vaseline brand names.
+    Unilever PLC was founded in 1860 and is headquartered in London, the United Kingdom.'
+  ceo_tenure: 0
+  debt_to_equity: 0.0175
+  fcf_adjusted: null
+  insider_ownership: 0
+  name: Unilever PLC
+  operating_margin: 20.03
+  pe_ratio: 13.92
+  products: ''
+  revenue: 57830000000.0
+  revenue_growth: 0.23
+  roic: 15.46
+  sector: Consumer Defensive
+  ticker: UL
+ratios_investigados:
+- formula: (revenue_t / revenue_t-3)^(1/3) - 1
+  inputs:
+    revenue_history: 'Serie disponible en StockAnalysis: FY 2023, FY 2024, FY 2025
+      y TTM al 2026-06-30.'
+  limitations: La serie no contiene un período t-3 exactamente comparable con TTM
+    al 2026-06-30; TTM y ejercicios fiscales no son períodos equivalentes para la
+    fórmula solicitada.
+  metric: revenue_cagr_3y_pct
+  period_end: '2026-06-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ul/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (FCF_t / FCF_t-1) - 1
+  inputs:
+    fcf_history: FCF TTM al 2026-06-30 y FCF FY 2025, FY 2024, FY 2023 y FY 2022.
+  limitations: No hay dos períodos consecutivos comparables y positivos para calcular
+    el crecimiento exigido; TTM al 2026-06-30 no es comparable directamente con FY
+    2025.
+  metric: fcf_growth_pct
+  period_end: '2026-06-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ul/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: Se descartó el cálculo porque Research no identificó referencias explícitas
+    a sus inputs de evidencia.
+  metric: fcf_conversion_pct
+  period_end: '2026-06-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ul/financials/
+  status: unavailable
+  unit: percent
+  value: null
+- formula: (total_debt - cash_and_equivalents) / EBITDA; equivalente a -net_cash /
+    EBITDA cuando net_cash = cash - debt
+  inputs:
+    ebitda: 12430000000.0
+    net_cash_history: -26167.0
+  limitations: La fuente no especifica en el paquete una unidad compatible entre net_cash_history
+    y EBITDA; no se puede combinar con seguridad ni inferir una conversión de escala.
+  metric: net_debt_ebitda
+  period_end: '2026-06-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/ul/financials/
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/UL/statistics/
+  status: unavailable
+  unit: x
+  value: null
+- formula: (diluted_shares_t / diluted_shares_t-1) - 1
+  inputs:
+    shares_outstanding: 2150000000.0
+  limitations: Sólo se proporciona un dato actual de acciones en circulación; falta
+    una observación comparable de acciones diluidas o acciones en circulación del
+    período previo.
+  metric: dilution_yoy_pct
+  period_end: '2026-06-30'
+  sources:
+  - name: StockAnalysis
+    url: https://stockanalysis.com/stocks/UL/statistics/
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: share_count_cagr_3y_pct
+  status: unavailable
+  unit: percent
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: current_ratio
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: interest_coverage
+  status: unavailable
+  unit: x
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: fcf_runway_months
+  status: unavailable
+  unit: months
+  value: null
+- limitations: El modelo de Research omitió este ratio; no se infiere un valor y queda
+    pendiente de evidencia verificable.
+  metric: gross_margin_pct
+  status: unavailable
+  unit: percent
+  value: null
+research_input_snapshot:
+  analysis_as_of_date: '2027-01-01'
+  business_model: 'Unilever PLC operates as a fast-moving consumer goods company in
+    the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments:
+    Beauty & Wellbeing, Personal Care, Home Care, and Foods. The Beauty & Wellbeing
+    segment offers hair care, such as shampoo, conditioner, and styling; face, hand,
+    and body moisturizer skin care products; and Prestige Beauty and Wellbeing products.
+    The Personal Care segment provides soap and shower skin cleansing products; and
+    deodorant and oral care, including toothpaste, toothbrush, and mouthwash products.
+    The Home Care segment offers washing powders and liquids, and rinse conditioner
+    fabric care products; and a range of home and hygiene cleaning products. The Foods
+    segment provides cooking aids and mini meals comprising soups, bouillons, and
+    seasonings, as well as mayonnaise and ketchup condiments; and Unilever food solutions.
+    The company provides its products under the AXE, Clear, Cif, Closeup, Comfort,
+    Dermalogica, Domestos, Dove, Dove Men+Care, Hellmann''s, Horlicks, Knorr, LUX,
+    Lifebuoy, Liquid I.V., Nexxus, Nutrafol, OMO, Pond''s, Paula''s Choice, Pepsodent,
+    Radiant, Rexona, Sunlight, Sunsilk, Surf, TRESemmé, and Vaseline brand names.
+    Unilever PLC was founded in 1860 and is headquartered in London, the United Kingdom.'
+  capital_allocation: N/A
+  ceo_tenure: 0
+  current_price: 64.26000213623047
+  current_price_as_of_date: '2026-12-31'
+  current_price_source: yfinance
+  debt_maturity_profile: N/A
+  debt_to_equity: 0.0175
+  excess_return_roic_wacc: null
+  existing_wiki: ''
+  fcf_adjusted: null
+  financial_data_evidence: '{"conflicts": [], "currency": null, "field_sources": {"analyst_consensus":
+    ["stockanalysis.com"], "beta_5y": ["stockanalysis.com"], "capex_history": ["stockanalysis.com"],
+    "cash_and_investments_history": ["stockanalysis.com"], "current_ratio": ["stockanalysis.com"],
+    "debt_ebitda": ["stockanalysis.com"], "debt_equity_ratio": ["stockanalysis.com"],
+    "ebit": ["stockanalysis.com"], "ebitda": ["stockanalysis.com"], "ebitda_margin_pct":
+    ["stockanalysis.com"], "enterprise_value": ["stockanalysis.com"], "eps_growth_forecast_3y_pct":
+    ["stockanalysis.com"], "eps_history": ["stockanalysis.com"], "ev_ebit": ["stockanalysis.com"],
+    "ev_ebitda": ["stockanalysis.com"], "ev_fcf": ["stockanalysis.com"], "ev_sales":
+    ["stockanalysis.com"], "fcf": ["stockanalysis.com"], "fcf_growth_history": ["stockanalysis.com"],
+    "fcf_history": ["stockanalysis.com"], "fcf_margin_history": ["stockanalysis.com"],
+    "fcf_margin_pct": ["stockanalysis.com"], "fcf_per_share": ["stockanalysis.com"],
+    "fcf_yield_pct": ["stockanalysis.com"], "financial_data_as_of_date": ["stockanalysis.com"],
+    "financial_data_observed_at": ["stockanalysis.com"], "financial_history": ["stockanalysis.com"],
+    "financial_metric_metadata": ["stockanalysis.com"], "financial_period_type": ["stockanalysis.com"],
+    "financials_data_updated_date": ["stockanalysis.com"], "forward_pe": ["stockanalysis.com"],
+    "forward_ps": ["stockanalysis.com"], "gross_margin_history": ["stockanalysis.com"],
+    "gross_margin_pct": ["stockanalysis.com"], "gross_profit_history": ["stockanalysis.com"],
+    "ma_200d": ["stockanalysis.com"], "ma_50d": ["stockanalysis.com"], "market_cap":
+    ["stockanalysis.com"], "net_cash_history": ["stockanalysis.com"], "net_income_history":
+    ["stockanalysis.com"], "operating_cash_flow_history": ["stockanalysis.com"], "operating_income_history":
+    ["stockanalysis.com"], "operating_margin_history": ["stockanalysis.com"], "operating_margin_pct":
+    ["stockanalysis.com"], "p_fcf_ratio": ["stockanalysis.com"], "payout_ratio_pct":
+    ["stockanalysis.com"], "pb_ratio": ["stockanalysis.com"], "pe_ratio_ttm": ["stockanalysis.com"],
+    "peg_ratio": ["stockanalysis.com"], "period_end_date": ["stockanalysis.com"],
+    "pretax_margin_pct": ["stockanalysis.com"], "price_target_avg": ["stockanalysis.com"],
+    "provider_data_updated_date": ["stockanalysis.com"], "ps_ratio_ttm": ["stockanalysis.com"],
+    "quick_ratio": ["stockanalysis.com"], "revenue_growth_forecast_3y_pct": ["stockanalysis.com"],
+    "revenue_growth_history": ["stockanalysis.com"], "revenue_growth_pct": ["stockanalysis.com"],
+    "revenue_history": ["stockanalysis.com"], "revenue_ttm": ["stockanalysis.com"],
+    "roa_pct": ["stockanalysis.com"], "roe_pct": ["stockanalysis.com"], "roic_pct":
+    ["stockanalysis.com"], "shares_outstanding": ["stockanalysis.com"], "short_pct_of_float":
+    ["stockanalysis.com"], "short_ratio": ["stockanalysis.com"], "total_debt_history":
+    ["stockanalysis.com"], "volume_avg": ["stockanalysis.com"]}, "observations": {},
+    "observed_at": "2027-01-01T11:08:21.432134+00:00", "period_end": "2026-06-30",
+    "sources_used": ["stockanalysis.com"]}'
+  geography: ''
+  insider_ownership: 0
+  interest_coverage_ratio: N/D (sin dato verificado)
+  moat_description: ''
+  name: Unilever PLC
+  operating_margin: 20.03
+  prior_catalysts: *id001
+  products: ''
+  quote_currency: USD
+  recent_events: 'Unilever PLC operates as a fast-moving consumer goods company in
+    the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments:
+    Beauty & Wellbeing, Personal Care, Home Care, and Foods. The Beauty & Wellbeing
+    segment offers hair care, such as shampoo, conditioner, and styling; face, hand,
+    and body moisturizer skin care products; and Prestige Beauty and Wellbeing products.
+    The Personal Care segment provides soap and shower skin cleansing products; and
+    deodorant and oral car'
+  revenue: 57830000000.0
+  revenue_growth: 0.23
+  roic: 15.46
+  scenario_financial_evidence:
+    source_observations:
+      cash_and_investments_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      current_ratio:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebit:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      ebitda:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: provider_financial_currency
+      fcf_growth_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      fcf_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_margin_pct:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      gross_profit_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      interest_coverage_ratio:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_cash_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      net_income_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+      revenue_ttm:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      shares_outstanding:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/UL/statistics
+        sources:
+        - stockanalysis.com
+        unit: null
+      total_debt_history:
+        currency: null
+        period_end: '2026-06-30'
+        period_type: TTM
+        source_url: https://stockanalysis.com/stocks/ul/financials
+        sources:
+        - stockanalysis.com
+        unit: null
+    validated_metric_observations: {}
+  scenario_market_evidence: '{"analyst_target_consensus": {"currency": "USD", "high":
+    80.07, "low": 67.12, "mean": 72.73, "median": 72.73, "observed_at": "2027-01-01T08:08:24.367815-03:00",
+    "sources": [{"as_of_date": "2027-01-01", "name": "stockanalysis", "observed_at":
+    "2027-01-01T08:08:24.367815-03:00", "observed_date": "2027-01-01", "target_price":
+    73.18, "url": "https://stockanalysis.com/stocks/ul/forecast/"}, {"as_of_date":
+    "2027-01-01", "name": "yfinance", "observed_at": "2027-01-01T08:08:24.367815-03:00",
+    "observed_date": "2027-01-01", "target_price": 72.27984, "url": "https://finance.yahoo.com/quote/UL/"}]},
+    "current_quote": {"as_of_date": "2026-12-31", "currency": "USD", "price": 64.26000213623047,
+    "sources": [{"as_of_date": "2026-12-31", "name": "yfinance", "url": "https://finance.yahoo.com/quote/UL/"}]}}'
+  sector: Consumer Defensive
+  ticker: UL
+research_trigger:
+  discovery_snapshot_hash: 0b615102d935aaf35ad882cdc08895da38c1700e7b3f3c580646261c7fa0238a
+  event_evidence: null
+  input_snapshot_ref:
+    path: research_input_snapshot
+    sha256: a8aaec15e11903dd79e67536dd0caf9333daeb65a44e2fd98cad9000cc2e8cbf
+  strategy_id: MULTIBAGGERS
+  strategy_version: '1.5'
+  trigger_type: monthly
+  triggered_at: '2027-01-01T08:08:52.753850-03:00'
+resumen_ejecutivo: ''
+risk_flags:
+- assessment_note: No cruza el umbral configurado; no constituye decisión de inversión.
+  metric: current_ratio
+  observation: 0.74x reportado al 2026-06-30; el umbral configurado para observación
+    es por debajo de 0.5x.
+- assessment_note: Falta una serie comparable de acciones.
+  metric: dilution_yoy_pct
+  observation: 'No disponible; umbral configurado de observación: superior a 10%.'
+- assessment_note: Requiere verificación de EBIT y gasto por intereses antes de interpretarse.
+  metric: interest_coverage
+  observation: 'La fuente reporta 0 al 2026-06-30, pero el paquete no permite validar
+    si es una cobertura calculada o un valor ausente codificado como cero; umbral
+    configurado: por debajo de 2.0x.'
+- assessment_note: No se infiere runway.
+  metric: negative_fcf_runway_months
+  observation: 'No aplica al FCF TTM reportado, que es positivo al 2026-06-30; umbral
+    configurado: menos de 12 meses cuando el FCF es negativo.'
+- assessment_note: Las unidades de los inputs del paquete no son verificablemente
+    compatibles.
+  metric: net_debt_ebitda
+  observation: 'No disponible; umbral configurado de observación: superior a 4.0x.'
+- assessment_note: No hay serie histórica de acciones para el cálculo.
+  metric: share_count_cagr_3y_pct
+  observation: 'No disponible; umbral configurado de observación: superior a 5%.'
+scenario_analysis:
+  as_of_date: '2027-01-01'
+  currency: USD
+  horizon_date: '2028-01-01'
+  scenarios:
+  - falsifiers:
+    - Resultados posteriores que demuestren crecimiento sostenido de ingresos y FCF
+      en períodos comparables.
+    id: BEAR
+    key_assumptions:
+    - Se utiliza como resultado de escenario el objetivo bajo observado del consenso.
+    - No se supone aceleración operativa, ya que el paquete no incluye guía empresarial
+      ni crecimiento orgánico futuro.
+    rationale: Ancla en el extremo bajo observado del consenso de analistas, no valoración
+      intrínseca propia. Es el resultado adverso dentro del rango publicado; la evidencia
+      de ingresos sin crecimiento claro y de variación del FCF hace prudente no asumir
+      que el extremo alto sea el resultado alcanzable.
+    sources:
+    - as_of_date: '2027-01-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ul/forecast/
+    - as_of_date: '2026-06-30'
+      name: StockAnalysis
+      url: https://stockanalysis.com/stocks/ul/financials/
+    target_price: 67.12
+  - falsifiers:
+    - Deterioro sostenido de ingresos, margen bruto o FCF en datos financieros posteriores.
+    id: BULL
+    key_assumptions:
+    - Se utiliza como resultado de escenario el objetivo alto observado del consenso.
+    - La generación positiva de FCF y el margen bruto reportados se mantienen o mejoran;
+      esa continuidad es un supuesto, no un hecho futuro.
+    rationale: Ancla en el extremo alto observado del consenso de analistas, no valoración
+      intrínseca propia. Representa el mejor resultado dentro del rango publicado
+      y requeriría que la capacidad de sostener margen bruto y FCF se traduzca en
+      mejores resultados futuros, algo que el paquete aún no acredita.
+    sources:
+    - as_of_date: '2027-01-01'
+      name: stockanalysis
+      url: https://stockanalysis.com/stocks/ul/forecast/
+    - as_of_date: '2026-06-30'
+      name: StockAnalysis
+      url: https://stockanalysis.com/stocks/ul/financials/
+    target_price: 80.07
+  schema_version: bear_bull_v2
+scenario_validation:
+  errors: []
+  status: valid_pending_decision_board
+score_general: 66.57
+strategy_context: {}
+target_consensus:
+  calculado_at: '2027-01-01T08:08:24.367815-03:00'
+  fuentes:
+    stockanalysis: 73.18
+    yfinance: 72.27984
+  mediana: 72.73
+  n_fuentes: 2
+  promedio: 72.73
+  source_references:
+  - as_of_date: '2027-01-01'
+    name: stockanalysis
+    observed_at: '2027-01-01T08:08:24.367815-03:00'
+    observed_date: '2027-01-01'
+    target_price: 73.18
+    url: https://stockanalysis.com/stocks/ul/forecast/
+  - as_of_date: '2027-01-01'
+    name: yfinance
+    observed_at: '2027-01-01T08:08:24.367815-03:00'
+    observed_date: '2027-01-01'
+    target_price: 72.27984
+    url: https://finance.yahoo.com/quote/UL/
+  target_high: 80.07
+  target_low: 67.12
+tesis_inversion: La tesis a investigar es que Unilever pueda sostener marcas y distribución
+  en bienes de consumo, convertir esa escala en crecimiento orgánico rentable y mantener
+  generación de caja para reinversión y retornos al accionista. El paquete identifica
+  cuatro segmentos —Beauty & Wellbeing, Personal Care, Home Care y Foods—, pero no
+  aporta datos de participación, penetración, retornos sobre capital, reinversión,
+  crecimiento orgánico ni asignación de capital para validar ese mecanismo. La evidencia
+  financiera disponible respalda márgenes brutos y FCF positivos, pero no establece
+  una ventaja competitiva duradera ni una trayectoria de crecimiento suficiente para
+  una tesis multibagger.
+ticker: UL
+version: '3.0'

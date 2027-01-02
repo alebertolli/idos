@@ -1,146 +1,142 @@
 ## 1. Visión General de la Compañía
 
-**Automatic Data Processing, Inc. (ADP)** ofrece soluciones de nómina, recursos humanos y gestión de capital humano (HCM), junto con servicios externalizados de RR. HH. y PEO. Su actividad combina plataformas de software en la nube con el procesamiento recurrente de nóminas y tareas administrativas para empleadores.
+**Automatic Data Processing, Inc. (ADP)** ofrece servicios recurrentes de nómina, recursos humanos y gestión de capital humano (HCM). Su modelo combina plataformas de software en la nube con procesamiento de nómina, cumplimiento normativo, implementación y soporte.
 
-- **Sector:** software empresarial y servicios de nómina, RR. HH. y HCM.
-- **Clientes:** pequeñas empresas y empresas medianas y grandes.
-- **Productos mencionados:** RUN Powered by ADP, dirigido a pequeñas empresas, y ADP Workforce Now, orientado a empresas medianas y grandes.
-- **Geografía:** los materiales proporcionados no detallan la distribución geográfica de ingresos ni el alcance operativo por región.
-- **Estado de la evidencia:** el resumen del negocio procede del análisis AOIF; no se proporcionó una fuente primaria enlazada para estos datos.
+Los productos mencionados en la investigación incluyen **RUN Powered by ADP**, dirigido a pequeñas empresas, y **ADP Workforce Now**, orientado a empresas medianas y grandes. Los clientes identificados son pequeñas, medianas y grandes empresas. La información disponible no especifica la distribución geográfica de los ingresos ni el peso relativo de cada mercado.
+
+ADP participa en los sectores de software empresarial, servicios de nómina y externalización de procesos de RR. HH. Entre las compañías relacionadas de la lista sectorial pueden considerarse, por la exposición general a software o servicios tecnológicos, [[ACN]], [[CRM]] y [[MSFT]]; no se presentan como comparables directos de ADP.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-ADP desarrolla y mantiene plataformas de software, integra datos de empleadores y empleados y procesa nóminas y tareas de RR. HH. Su oferta incluye soluciones en la nube y servicios externalizados. Los ingresos recurrentes asociados a estos servicios son un elemento central del modelo; los materiales disponibles no cuantifican el peso de cada línea ni sus tasas de retención.
+### Drivers de ingresos
 
-**Drivers de ingresos y crecimiento identificados:**
+- **Servicios recurrentes de nómina y HCM:** procesamiento de nóminas y administración de funciones de RR. HH.
+- **Adopción de RUN:** una mayor penetración de RUN en pequeñas empresas podría ampliar los ingresos recurrentes.
+- **Crecimiento del segmento PEO:** la demanda de soluciones integradas de empleo podría aumentar la cuota de mercado. La investigación no aporta cifras de crecimiento o participación del segmento.
+- **Retención y expansión de clientes:** el crecimiento dependerá, entre otros factores, de la retención y de la evolución de empleados y nóminas procesados; estos son indicadores a monitorear, no resultados cuantificados en los datos disponibles.
 
-- Expansión de la base de clientes en la nube.
-- Venta cruzada de soluciones de nómina, HCM y servicios relacionados.
-- Digitalización y externalización de procesos de RR. HH.
-- Necesidad de gestionar requisitos normativos y continuidad operativa.
+### Ventaja competitiva
 
-**Moat y posición competitiva:** el análisis AOIF califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Atribuye ventajas potenciales a la escala, reputación, integración de nómina y RR. HH., experiencia regulatoria y costes de cambio asociados a las migraciones y a la continuidad del servicio. Son evaluaciones cualitativas del análisis suministrado, no métricas verificadas de forma independiente.
+El análisis aportado describe una ventaja basada en:
 
-La industria incluye proveedores de software HCM, nómina y PEO. Los datos aportados no nombran competidores concretos. [[ACN]], [[CRM]] y [[MSFT]] aparecen en la lista de compañías relacionadas de la wiki, pero esa lista por sí sola no confirma que sean competidores directos de ADP.
+- Escala y reputación.
+- Relaciones duraderas con clientes.
+- Conocimiento de procesos regulatorios y de nómina.
+- Costes y complejidad de migrar datos de personal y sistemas de nómina.
+- Integración entre plataformas, datos, cumplimiento, implementación y soporte.
+
+La evaluación de investigación califica la amplitud del moat como **amplia** y la posición competitiva como **líder**. Son valoraciones cualitativas del análisis recibido; no se acompañan de datos de cuota de mercado ni de comparaciones verificables con competidores. La digitalización, la adopción de HCM en la nube y la externalización de procesos se identifican como tendencias favorables, aunque la industria también presenta competencia y cambios tecnológicos.
 
 ## 3. Perfil Financiero
 
-Las cifras de crecimiento y rentabilidad siguientes provienen de los análisis suministrados. No se proporcionó una reconciliación entre periodos, definiciones o fuentes para todas las métricas.
+Las cifras siguientes son las proporcionadas por los análisis recibidos. No todas cuentan con una referencia primaria o metodología detallada en la cadena de evidencia.
 
-| Métrica | Valor reportado | Periodo / referencia | Fuente y observaciones |
-|---|---:|---|---|
-| CAGR de ingresos a 3 años | ~7,3% | No especificado en el dato | DDD. El registro de ratios indica que el cálculo está **no disponible** por falta de referencias explícitas a sus inputs. Tratar el ~7,3% como cifra del análisis, no como ratio verificado. |
-| Crecimiento de ingresos | 6,5% | Periodo no especificado | AOIF; metodología y periodo no detallados. |
-| Margen bruto | ~48,8% | Periodo no especificado | DDD; cifra aproximada. |
-| Margen operativo | 26,74% | Periodo no especificado | AOIF; no se detalla metodología. |
-| ROIC | 57,64% | Periodo no especificado | AOIF; no se detalla metodología. |
-| FCF | 5,25 mil millones USD | Periodo no especificado | DDD; no se aporta fuente enlazada ni definición del periodo. |
-| Crecimiento del FCF | 14,05% | TTM, periodo de referencia indicado como 2026-09-30 | Reportado por DDD. Fuente: [Stock Analysis — estadísticas de ADP](https://stockanalysis.com/stocks/ADP/statistics/), consultada según el registro el 2026-12-31. |
-| Cobertura de intereses | 0 | Periodo indicado como 2026-09-30 | DDD atribuye el dato a [Stock Analysis — estadísticas de ADP](https://stockanalysis.com/stocks/ADP/statistics/), con fecha 2026-12-31. El valor requiere validación: los materiales no explican la fórmula, los componentes ni si el cero refleja un dato faltante o una cobertura efectivamente nula. |
-| FCF yield | 0 | Periodo no especificado | AOIF; no se aporta metodología ni datos subyacentes. No es posible interpretarlo con seguridad como rendimiento económico real. |
-| PER | 28,2 | Fecha no especificada | AOIF; fuente y precio de referencia no indicados. |
-| EV/EBITDA | 19,47 | Fecha no especificada | AOIF; fuente y componentes de EV no indicados. |
+| Métrica | Valor informado | Observación |
+|---|---:|---|
+| Crecimiento de ingresos | 6,5% | Métrica reportada en el análisis AOIF; no se especifica aquí periodo ni metodología. |
+| CAGR de ingresos a 3 años | No disponible | La métrica fue descartada por falta de referencias explícitas a sus datos de entrada. |
+| Margen operativo | 26,74% | Valor reportado en AOIF; periodo no especificado. |
+| ROIC | 57,64% | Valor reportado en AOIF; periodo y metodología no especificados. |
+| Flujo de caja libre (FCF) | 5.250 M USD | Valor indicado en DDD; no se aporta desglose ni serie histórica. |
+| Crecimiento del FCF | 14,05% | Reportado por Stock Analysis para el periodo terminado el 30-09-2026, según el dato proporcionado. |
+| Deuda neta | 2.070 M USD | Valor indicado en DDD; no se aporta fecha de balance. |
+| Ratio corriente | 1,03 | Valor indicado en DDD; fecha y fuente específica no detalladas. |
+| Cobertura de intereses | 0 | Señalado por DDD como dato de Stock Analysis y marcado como riesgo; requiere verificación por su posible relevancia y ausencia de metodología explicada. |
+| Conversión de FCF | No verificada | AOIF indica que no se aportan cifras históricas para evaluar la tendencia. |
+| FCF yield | 0 | Valor reportado en AOIF, pero no debe interpretarse como rendimiento económico confirmado sin metodología y precio de referencia. |
 
-**Estructura de capital:** no se aportan cifras verificables de deuda bruta, caja, deuda neta, vencimientos ni proyección de deuda a tres años. DDD señala una cobertura de intereses de 0 como alerta, pero la inconsistencia potencial del dato impide concluir, sin validación, que exista incapacidad de pago. AOIF indica que no cuenta con suficiente información para estimar de forma independiente el valor intrínseco.
+La investigación describe la tendencia financiera como **estable** y caracteriza la generación de efectivo como sólida. Sin embargo, la falta de una serie histórica de FCF y de datos verificables de conversión limita la evaluación de esa conclusión.
+
+**Fuente cuantitativa citada en la investigación:** Stock Analysis, página de estadísticas de ADP, consulta/fecha indicada **01-01-2027**: [stockanalysis.com/stocks/ADP/statistics](https://stockanalysis.com/stocks/ADP/statistics/).
 
 ## 4. Management y Gobierno Corporativo
 
-El análisis AOIF califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**. No se suministran nombres de directivos, métricas de remuneración, historial de decisiones de capital ni documentación de respaldo para esas calificaciones.
+La evaluación cualitativa recibida califica la calidad del management como **buena**, la asignación de capital como **creadora de valor** y el alineamiento de insiders como **moderado**.
 
-| Aspecto | Evaluación disponible | Información faltante |
-|---|---|---|
-| Calidad del management | Buena, según AOIF | Evidencia y criterios detallados. |
-| Asignación de capital | Crea valor, según AOIF | Historial de recompras, dividendos, adquisiciones y retornos sobre inversión. |
-| Alineamiento de insiders | Moderado, según AOIF | Participación accionaria, transacciones de insiders e incentivos. |
-| Consejo de administración | Sin evaluación disponible | Composición, independencia, comités, permanencia y competencias. |
-
-No es posible evaluar con los materiales actuales la estructura de incentivos ni la supervisión del consejo.
+No se aportan nombres de ejecutivos, historial de decisiones de capital, remuneración, porcentajes de propiedad interna, composición del consejo ni información sobre independencia de sus integrantes. Por tanto, estas valoraciones no permiten una evaluación independiente del liderazgo o del gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-**Caso alcista — hipótesis respaldada parcialmente por los análisis suministrados:**
+El caso alcista se apoya en los siguientes elementos:
 
-1. **Ingresos recurrentes y expansión de clientes:** ADP combina nómina, HCM y servicios externalizados. Los análisis reportan crecimiento de ingresos de 6,5% y un CAGR aproximado a tres años de 7,3%, aunque el segundo dato no pudo validarse en el registro de ratios.
-2. **Escala y costes de cambio:** la integración de nómina y RR. HH., la continuidad operativa y la experiencia regulatoria podrían dificultar la migración de clientes. AOIF califica el moat como amplio y la posición competitiva como líder.
-3. **Rentabilidad y generación de caja:** DDD reporta margen bruto cercano al 48,8% y FCF de 5,25 mil millones USD; AOIF reporta margen operativo de 26,74% y ROIC de 57,64%. Los periodos y métodos de cálculo no están suficientemente especificados para tratarlos como cifras comparables o auditadas.
-4. **Crecimiento del FCF:** el registro DDD informa crecimiento TTM del FCF de 14,05% para el periodo de referencia 2026-09-30, citando [Stock Analysis](https://stockanalysis.com/stocks/ADP/statistics/) (consulta indicada: 2026-12-31).
-5. **Oportunidad de expansión:** una mayor adopción de soluciones en la nube podría ampliar la base de clientes y apoyar el crecimiento, pero el material no aporta objetivos cuantificados de adopción o ingresos.
+1. **Ingresos recurrentes:** la combinación de nómina, HCM y externalización de funciones de RR. HH. puede generar relaciones comerciales persistentes.
+2. **Costes de cambio y escala:** la integración de sistemas, datos y procesos de cumplimiento puede dificultar la migración de clientes.
+3. **Oportunidad de expansión:** una mayor adopción de RUN en pequeñas empresas y el crecimiento de soluciones PEO podrían impulsar ingresos recurrentes.
+4. **Perfil financiero informado:** el análisis reporta 5.250 M USD de FCF, deuda neta de 2.070 M USD, margen operativo de 26,74% y ROIC de 57,64%. La falta de periodos y referencias detalladas para varias cifras reduce la posibilidad de validarlas.
+5. **Crecimiento del FCF reportado:** Stock Analysis informa un crecimiento de FCF de 14,05% para el periodo terminado el 30-09-2026, según los datos aportados.
 
-La clasificación de “multibagger” incluida en DDD es una **opinión del análisis**, no una conclusión demostrada por los datos presentados. La evidencia disponible sustenta una tesis de calidad y crecimiento potencial, pero no permite validar por sí sola un rendimiento multibagger.
+La tesis depende de que ADP mantenga la retención de clientes, crezca sin deteriorar márgenes y convierta los ingresos en efectivo. La etiqueta de oportunidad «multibagger» del análisis DDD no está respaldada por un horizonte, una valoración independiente ni un cálculo de retorno potencial; debe tratarse como una clasificación de investigación, no como una conclusión demostrada.
 
 ## 6. Riesgos y Contra-Tesis
 
-**Caso bajista:** la tesis depende de que ADP mantenga el crecimiento, la calidad del servicio y la rentabilidad. Un deterioro de márgenes, un aumento de deuda o problemas operativos podrían reducir la confianza en la estabilidad de los ingresos. DDD considera que la acción presenta una ligera sobrevaloración, pero los datos de precio y consenso carecen de fecha de referencia claramente identificada en el registro.
+### Riesgos principales
 
-| Riesgo | Evidencia o evaluación disponible | Qué debe verificarse |
-|---|---|---|
-| Cobertura de intereses | DDD reporta 0 para 2026-09-30 y lo marca por debajo del umbral de 2,0. Fuente indicada: [Stock Analysis](https://stockanalysis.com/stocks/ADP/statistics/), consulta 2026-12-31. | Fórmula, unidades, cifras subyacentes y posible dato faltante. |
-| Dilución de acciones | No hay datos de dilución interanual; no se puede evaluar el umbral del 10%. | Evolución de acciones diluidas y compensación basada en acciones. |
-| Ciberseguridad y datos | AOIF identifica incidentes de ciberseguridad, pérdida o uso indebido de datos sensibles como riesgos de alto impacto y probabilidad media. | Incidentes, controles, costes y divulgaciones de la compañía. |
-| Errores de nómina o interrupciones | AOIF los clasifica como riesgos de alto impacto y probabilidad media. | Historial de interrupciones, acuerdos de servicio y consecuencias para clientes. |
-| Deterioro de márgenes | Un descenso inesperado del margen bruto podría presionar la valoración, según DDD. | Tendencia histórica comparable y causas de variaciones. |
-| Mayor deuda neta | DDD identifica un aumento de deuda neta como catalizador bajista; el escenario bajista asume un incremento superior a 3 mil millones USD. | Deuda neta actual, calendario de vencimientos y capacidad de servicio. |
-| Valoración y margen de seguridad | AOIF califica el margen de seguridad como insuficiente; DDD indica que el precio de referencia de 318,32 USD supera el consenso promedio de 314,06 USD. | Fecha de esos precios, actualidad del consenso y metodología de valoración. |
+- **Desaceleración del crecimiento:** una menor adopción o presión competitiva podría reducir el crecimiento de ingresos.
+- **Deterioro de la conversión de efectivo:** una caída del FCF o de su conversión debilitaría la tesis de calidad financiera.
+- **Ciberseguridad y continuidad operativa:** incidentes, interrupciones o pérdida de disponibilidad podrían afectar datos de clientes y procesamiento de nóminas. AOIF los califica como de impacto alto y probabilidad media.
+- **Competencia y cambios tecnológicos:** podrían afectar retención, crecimiento o poder de precios. AOIF los califica como de impacto y probabilidad medios.
+- **Cobertura de intereses:** DDD marca una cobertura de 0, por debajo del umbral de 2,0 utilizado en su análisis. La cifra requiere validación antes de extraer conclusiones sobre solvencia.
+- **Dilución de acciones:** faltan datos de variación interanual de acciones diluidas, por lo que no se puede evaluar este riesgo.
+- **Valoración:** el precio informado de 317,76 USD supera el objetivo del escenario bajista de 250 USD y queda cerca del objetivo base de 314,06 USD. Esto deja poco margen frente al escenario base bajo los supuestos presentados, pero no constituye por sí solo una valoración independiente.
 
-**Falsadores indicados en DDD:**
+### Triggers de falsación
 
-- La cobertura de intereses permanece en 0. Este falsador requiere cautela hasta confirmar que la métrica y el periodo estén correctamente interpretados.
-- Se produce un incremento inesperado de la dilución de acciones.
+La tesis perdería respaldo si se observaran:
 
-El escenario bajista de DDD también se debilitaría si mejoraran el margen bruto y la deuda neta. Por el contrario, asumir un margen bruto inferior al 45% y un aumento de deuda neta superior a 3 mil millones USD conduciría a un precio objetivo de escenario de 250 USD; no es una previsión verificada.
+- Desaceleración sostenida del crecimiento de ingresos.
+- Deterioro de la conversión de FCF.
+- En los escenarios aportados: CAGR de ingresos inferior al 5% o conversión de FCF por debajo del 100% en el caso base.
+- Pérdida de retención, presión significativa sobre márgenes o dificultades para mantener la disponibilidad y seguridad de los servicios.
+
+Los umbrales de escenarios son supuestos de investigación, no resultados observados.
 
 ## 7. Catalizadores y Timeline
 
-Los materiales no proporcionan fechas esperadas para catalizadores corporativos específicos. Los horizontes y precios de los escenarios son supuestos del análisis, no calendarios de eventos.
+No se proporcionan fechas concretas de eventos corporativos o hitos de producto. El horizonte explícito del análisis de escenarios es **01-01-2028**, con fecha de evaluación indicada en la investigación como **01-01-2027**.
 
-| Catalizador o evento | Fecha / horizonte disponible | Impacto potencial | Estado |
+| Catalizador | Fecha esperada | Impacto potencial | Evidencia y limitación |
 |---|---|---|---|
-| Expansión de la base de clientes en la nube | Sin fecha proporcionada | Podría apoyar el crecimiento de ingresos y la valoración si se traduce en adopción y retención. | Hipótesis de DDD; sin métricas de seguimiento cuantificadas. |
-| Mejora de la cobertura de intereses | Sin fecha proporcionada | Podría reducir la percepción de riesgo financiero y respaldar una valoración superior. | Catalizador de DDD; primero debe validarse el valor reportado de 0. |
-| Escenario alcista | Horizonte: 2027-12-01; fecha base: 2026-12-31 | Precio objetivo de escenario de 370 USD, condicionado a CAGR de ingresos superior al 7% y margen bruto superior al 49%. | Escenario de DDD; no es guía de la compañía ni consenso. |
-| Escenario bajista | Horizonte: 2027-12-01; fecha base: 2026-12-31 | Precio objetivo de escenario de 250 USD, condicionado a margen bruto inferior al 45% y aumento de deuda neta superior a 3 mil millones USD. | Escenario de DDD; no es guía de la compañía ni consenso. |
+| Mayor adopción de RUN en pequeñas empresas | Sin fecha aportada | Positivo si eleva clientes e ingresos recurrentes | Catalizador cualitativo; no se incluyen métricas de adopción. |
+| Crecimiento de PEO y demanda de soluciones integradas | Sin fecha aportada | Positivo si amplía la cuota de mercado | No se aportan datos de crecimiento del segmento. |
+| Ganancia de contratos empresariales de gran escala | Sin fecha aportada | Podría reforzar crecimiento y expectativas | Identificado como posible catalizador de cambio; no se detallan contratos concretos. |
 
 ## 8. Marco de Valoración
 
-AOIF considera insuficiente el margen de seguridad y señala que los datos disponibles no permiten construir una estimación independiente y sólida del valor intrínseco. Faltan, entre otros elementos, un precio de referencia fechado, acciones diluidas, deuda y caja, FCF normalizado y una metodología completa.
+La información disponible no permite estimar de forma independiente el valor intrínseco. AOIF señala que faltan un flujo de caja libre normalizado, una deuda neta con fecha de referencia, supuestos verificables y un precio de referencia claramente fechado. También reporta un PER de 28,16 y EV/EBITDA de 19,47, sin detallar periodo o fuente en los datos recibidos.
 
-**Métricas disponibles, sujetas a validación:**
+### Referencias de escenarios proporcionadas
 
-- PER: 28,2.
-- EV/EBITDA: 19,47.
-- FCF yield: 0, sin metodología ni componentes proporcionados.
-- Precio de referencia incluido en DDD: 318,32 USD.
-- Promedio de consenso indicado por DDD: 314,06 USD.
+| Escenario | Precio objetivo | Supuestos principales | Falsadores indicados |
+|---|---:|---|---|
+| Bajista | 250,00 USD | CAGR de ingresos de 2% y compresión del margen de FCF | Ingresos por encima de 3% CAGR o conversión de FCF superior al 120% |
+| Base | 314,06 USD | CAGR de ingresos cercano al 7% y conversión de FCF cercana al 115% | CAGR inferior al 5% o conversión de FCF por debajo del 100% |
 
-Las cifras de precio y múltiplos no incluyen una fecha común confirmada ni una fuente identificada en los materiales. Por ello no deben combinarse como si fueran observaciones simultáneas. La afirmación de que el precio supera el consenso se limita al dato proporcionado por DDD y requiere actualizar su fecha antes de tomar decisiones.
+Los escenarios tienen horizonte **01-01-2028** y fecha de análisis **01-01-2027**. Sus fuentes aparecen sin identificar en el material recibido; deben interpretarse como supuestos y referencias de consenso, no como resultados de una valoración auditada.
 
-**Análisis de escenarios suministrado por DDD** (fecha base: 2026-12-31; horizonte: 2027-12-01):
+DDD informa un precio de **317,76 USD** y un rango de objetivos de **250–370 USD**, atribuido a Stock Analysis y Yahoo Finance, sin fecha de extracción específica para esos valores. El precio informado supera el objetivo bajista y es ligeramente superior al objetivo base. Esto sugiere sensibilidad a los supuestos de crecimiento y margen, pero no permite concluir de manera definitiva que ADP esté sobrevalorada o infravalorada.
 
-| Escenario | Precio objetivo | Supuestos clave |
-|---|---:|---|
-| Bajista | 250 USD | Margen bruto inferior al 45%; aumento de deuda neta superior a 3 mil millones USD. |
-| Alcista | 370 USD | CAGR de ingresos superior al 7%; margen bruto superior al 49%. |
-
-Estos escenarios no incluyen fuentes explícitas para sus supuestos ni una metodología detallada de valoración. Deben tratarse como sensibilidades hipotéticas, no como precios objetivo confirmados. Para una valoración independiente se requieren, como mínimo, cifras conciliadas de flujo de caja, deuda neta, acciones diluidas, crecimiento esperado y coste de capital.
+Para una valoración más sólida convendría contrastar múltiplos con empresas comparables pertinentes. [[ACN]], [[CRM]] y [[MSFT]] pueden servir como referencias amplias de software o servicios tecnológicos, pero no son equivalentes directos al modelo de nómina y HCM de ADP.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **¿Cuál es la dilución anual de acciones?** DDD indica que no hay datos disponibles para evaluar el umbral del 10%.
-2. **¿Cuál es la proyección de deuda neta a tres años?** Los materiales la identifican como pregunta abierta y no incluyen saldo actual, vencimientos ni proyección.
-3. **¿Qué significa exactamente la cobertura de intereses de 0?** Confirmar periodo, fórmula, unidades y componentes con una fuente primaria o una serie financiera reconciliada.
-4. **¿Cuál es la tendencia histórica comparable del margen bruto?** Validar la cifra cercana al 48,8% y establecer periodo, definición y evolución.
-5. **¿Qué periodo y metodología corresponden a las métricas financieras?** Conciliar el crecimiento de ingresos de 6,5%, el CAGR de ~7,3%, el FCF de 5,25 mil millones USD y el crecimiento del FCF de 14,05%.
-6. **¿Cuáles son la deuda bruta, la caja y la deuda neta actuales?** Necesario para evaluar solvencia y valorar el riesgo del escenario bajista.
-7. **¿Cuáles son las tasas de retención, expansión de clientes y adopción de nube?** Permitirían comprobar la calidad de los ingresos recurrentes y el potencial del catalizador de crecimiento.
-8. **¿Cómo se distribuyen los ingresos por segmentos y geografía?** Los materiales no aportan esa desagregación.
-9. **¿Cuál es la composición del capital y el gobierno corporativo?** Investigar participación de insiders, remuneración, consejo, independencia y asignación de capital.
-10. **¿Cuál es el precio de referencia fechado y cómo se calculó el consenso?** Necesario para comprobar la comparación de 318,32 USD frente a 314,06 USD y los múltiplos indicados.
+1. ¿Cuál es el crecimiento de ingresos por segmento y en qué periodos se calcularon el 6,5% de crecimiento y el CAGR no disponible?
+2. ¿Cuál es la serie histórica de FCF, inversión de capital y conversión de FCF? ¿Cómo se comparan con las hipótesis de 115% del escenario base?
+3. ¿Cuál es la fecha de referencia y el desglose de la deuda neta de 2.070 M USD?
+4. ¿Cómo se calcula la cobertura de intereses reportada como 0 y es un dato comparable con el umbral empleado por DDD?
+5. ¿Qué evolución han tenido retención de clientes, empleados procesados, nóminas procesadas y adopción de RUN?
+6. ¿Qué peso y crecimiento tiene PEO dentro del negocio?
+7. ¿Cuál es la variación de acciones diluidas y qué efecto tienen la remuneración en acciones y las recompras?
+8. ¿Qué evidencia respalda las calificaciones de moat amplio, posición líder y asignación de capital creadora de valor?
+9. ¿Cuáles son la composición, independencia y experiencia del consejo, y qué métricas vinculan la remuneración ejecutiva con resultados de largo plazo?
+10. ¿Qué contratos empresariales concretos podrían actuar como catalizadores y en qué plazos?
+11. ¿Qué supuestos, periodo y fuentes sustentan el rango de objetivos de 250–370 USD y los múltiplos reportados?
+12. ¿Cómo se distribuyen ingresos y riesgos por geografía, segmento y tipo de cliente?
 
-**Fuentes incluidas en los materiales:** [Stock Analysis — estadísticas de ADP](https://stockanalysis.com/stocks/ADP/statistics/) (fecha de consulta registrada: 2026-12-31; algunos datos identificados con periodo terminado el 2026-09-30). Las demás métricas y evaluaciones se atribuyen a los análisis DDD y AOIF; no se proporcionaron enlaces adicionales.
+**Estado de la recomendación:** pendiente de decisión del comité. La prioridad de investigación es validar las cifras de FCF, cobertura de intereses, acciones diluidas y supuestos de valoración antes de convertir la tesis cualitativa en una conclusión de inversión.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ARM|Arm Holdings plc]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[PLTR|Palantir Technologies Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 - **Same Industry**: [[ADBE|Adobe Inc.]], [[CRM|Salesforce, Inc.]], [[DOCU|DocuSign, Inc.]], [[SNOW|Snowflake Inc.]]

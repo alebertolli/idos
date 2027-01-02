@@ -1,203 +1,190 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: WTI promedio mensual < $75 USD/barril en cualquiera de los tres meses
+  - condition: Los ingresos consolidados acumulados de los cuatro trimestres terminados
+      el 2027-12-31 caen más de un 2% frente al período comparable anterior.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: Crecimiento de ingresos Q1 2027 ≤ 5% YoY
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - WTI promedio mensual < $75 USD/barril en cualquiera de los tres meses
-  - Crecimiento de ingresos Q1 2027 ≤ 5% YoY
-  horizon: corto
-  id: H4-OPP-20261023-027
-  opportunity_id: OPP-20261023-027
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-04-30'
-    expected: 80.0
-    met: null
-    metric: Precio WTI promedio
-    prediction: WTI promedio mensual ≥ $80 USD/barril en los meses de enero, febrero
-      y marzo 2027; ingresos de BKR Q1 2027 ≥ 12% superior al Q1 2026.
-    unit: USD/barril
-  priority: important
-  probability: 0.5
-  rationale: Factores geopolíticos (restricciones de suministro en Oriente Medio)
-    y la recuperación de la demanda post‑COVID‑19 están alineados con proyecciones
-    de la EIA que indican precios sostenidos > $80/barril en 2027.
-  review_trigger: Si al 30‑04‑2027 el WTI promedio de los tres meses anteriores es
-    < $75 USD/barril, la hipótesis se invalida.
-  secondary_hypotheses: []
-  statement: El precio promedio del WTI superará los $80 USD/barril durante al menos
-    tres meses consecutivos antes del 30 de abril de 2027, impulsando los ingresos
-    de BKR en un 12% YoY en el Q1 2027.
-  status: ACTIVE
-  ticker: BKR
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La compañía informa una caída interanual de ingresos orgánicos consolidados
-      para el período de doce meses terminado el 2027-12-31.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El crecimiento orgánico del período es inferior al 3% interanual.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía atribuye la desaceleración principalmente a una contracción
-      persistente de pedidos o actividad en más de un negocio principal.
+  - condition: La información segmentaria disponible muestra descensos simultáneos
+      en ambos segmentos durante al menos dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La compañía informa una caída interanual de ingresos orgánicos consolidados para
-    el período de doce meses terminado el 2027-12-31.
-  - El crecimiento orgánico del período es inferior al 3% interanual.
-  - La compañía atribuye la desaceleración principalmente a una contracción persistente
-    de pedidos o actividad en más de un negocio principal.
+  - Los ingresos consolidados acumulados de los cuatro trimestres terminados el 2027-12-31
+    caen más de un 2% frente al período comparable anterior.
+  - La información segmentaria disponible muestra descensos simultáneos en ambos segmentos
+    durante al menos dos trimestres consecutivos.
   horizon: medio
   id: H1-OPP-20261023-027
   opportunity_id: OPP-20261023-027
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 3.0
+    deadline: '2028-02-15'
+    expected: 0.0
     met: null
-    metric: crecimiento interanual de ingresos orgánicos consolidados
-    prediction: En el período de doce meses terminado el 2027-12-31, los ingresos
-      orgánicos consolidados crecerán al menos un 3% interanual, según la definición
-      de crecimiento orgánico que publique la compañía.
+    metric: Variación interanual de ingresos consolidados acumulados en cuatro trimestres
+    prediction: En los cuatro trimestres consecutivos terminados el 2027-12-31, los
+      ingresos consolidados acumulados de BKR serán al menos iguales a los de los
+      cuatro trimestres comparables anteriores, según estados financieros de la compañía.
     unit: porcentaje mínimo
   priority: important
   probability: 0.5
-  rationale: La diversificación entre tecnología, equipos y servicios podría amortiguar
-    la debilidad de un segmento con la actividad de otros. Sin datos segmentarios
-    recientes, pedidos ni guía aportados, esta es una hipótesis que debe comprobarse
-    en los informes futuros, no una conclusión sobre la resiliencia actual.
-  review_trigger: Dejar de creerla si un informe trimestral publicado antes del 2027-12-31
-    muestra dos trimestres consecutivos de caída interanual de ingresos orgánicos
-    consolidados.
+  rationale: 'La combinación de equipos, servicios y actividades industriales podría
+    amortiguar la exposición a un único tramo del ciclo energético. La tesis es plausible,
+    pero aún no está verificada: faltan datos actuales por segmento, pedidos y guía.'
+  review_trigger: Dejar de creerla si, al publicarse los resultados del cuarto trimestre
+    de 2027 o a más tardar el 2028-02-15, los ingresos acumulados comparables han
+    caído más de un 2%.
   secondary_hypotheses: []
-  statement: Baker Hughes mantendrá crecimiento orgánico en sus negocios de tecnología
-    y servicios energéticos durante los próximos doce meses, pese a la exposición
-    al ciclo de inversión de sus clientes.
+  statement: La amplitud de los negocios de BKR permitirá sostener los ingresos consolidados
+    durante los próximos cuatro trimestres, aun si se debilita la actividad de petróleo
+    y gas.
   status: ACTIVE
   ticker: BKR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La caja libre acumulada para los doce meses terminados el 2027-12-31
-      es nula o negativa.
+  - condition: El FCF acumulado de esos cuatro trimestres es igual o inferior a cero.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La caja libre representa menos del 5% de los ingresos del período.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La compañía logra el umbral únicamente mediante una reducción de inversión
-      que la dirección describa como temporal o incompatible con sus necesidades operativas.
+  - condition: La compañía reporta una definición distinta que impide reconciliar
+      flujo operativo menos inversiones de capital y no publica una conciliación suficiente.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La caja libre acumulada para los doce meses terminados el 2027-12-31 es nula o
-    negativa.
-  - La caja libre representa menos del 5% de los ingresos del período.
-  - La compañía logra el umbral únicamente mediante una reducción de inversión que
-    la dirección describa como temporal o incompatible con sus necesidades operativas.
+  - El FCF acumulado de esos cuatro trimestres es igual o inferior a cero.
+  - La compañía reporta una definición distinta que impide reconciliar flujo operativo
+    menos inversiones de capital y no publica una conciliación suficiente.
   horizon: medio
   id: H2-OPP-20261023-027
   opportunity_id: OPP-20261023-027
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-02-29'
-    expected: 5.0
+    deadline: '2028-02-15'
+    expected: 0.0
     met: null
-    metric: caja libre como porcentaje de ingresos
-    prediction: La caja libre acumulada para los doce meses terminados el 2027-12-31
-      será positiva y equivaldrá al menos al 5% de los ingresos del mismo período,
-      usando la definición de caja libre divulgada por la compañía.
-    unit: porcentaje mínimo
+    metric: FCF acumulado en cuatro trimestres
+    prediction: El flujo de caja libre acumulado de los cuatro trimestres terminados
+      el 2027-12-31 será positivo, calculado como flujo de caja operativo menos inversiones
+      de capital y usando la definición reportada por la compañía.
+    unit: mayor que cero, en moneda de reporte
   priority: critical
   probability: 0.5
-  rationale: La generación de caja observada en el contexto podría respaldar una propuesta
-    de valor, pero no se proporcionan cifras para evaluar su nivel, conversión en
-    caja o sostenibilidad. La hipótesis pone a prueba si esa capacidad persiste a
-    través de un ciclo operativo futuro.
-  review_trigger: Dejar de creerla si la caja libre acumulada de los últimos doce
-    meses resulta negativa en dos informes trimestrales consecutivos publicados antes
-    del 2027-12-31.
+  rationale: La evidencia recibida incluye una observación de FCF TTM de fuente única,
+    pero no permite confirmar su evolución ni su sostenibilidad. La amplitud de servicios
+    y negocios industriales podría contribuir a conservar caja; la inversión de capital
+    y el ciclo operativo podrían contrarrestarlo.
+  review_trigger: Dejar de creerla si los resultados del cuarto trimestre de 2027
+    muestran FCF acumulado no positivo para los cuatro trimestres, o si no es posible
+    verificar la métrica con información pública a más tardar el 2028-02-15.
   secondary_hypotheses:
   - H1-OPP-20261023-027
-  statement: Baker Hughes conservará generación positiva de caja libre durante el
-    período de doce meses terminado el 2027-12-31, sin depender de una reducción extraordinaria
-    de inversión que comprometa la operación.
+  statement: BKR mantendrá generación positiva de flujo de caja libre en los próximos
+    doce meses, respaldando la resiliencia financiera de la tesis.
   status: ACTIVE
   ticker: BKR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El rendimiento total de BKR iguala o supera el del índice de referencia
-      en el período.
+  - condition: El rendimiento total de BKR menos el rendimiento total de XES es inferior
+      a 5 puntos porcentuales en la fecha objetivo.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: BKR supera al índice en 5 puntos porcentuales o más.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La acción supera al índice y los resultados publicados muestran simultáneamente
-      crecimiento orgánico y caja libre por encima de los umbrales de H1 y H2.
+  - condition: BKR obtiene un rendimiento total negativo durante el período, aunque
+      supere a XES.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El rendimiento total de BKR iguala o supera el del índice de referencia en el
-    período.
-  - BKR supera al índice en 5 puntos porcentuales o más.
-  - La acción supera al índice y los resultados publicados muestran simultáneamente
-    crecimiento orgánico y caja libre por encima de los umbrales de H1 y H2.
+  - El rendimiento total de BKR menos el rendimiento total de XES es inferior a 5
+    puntos porcentuales en la fecha objetivo.
+  - BKR obtiene un rendimiento total negativo durante el período, aunque supere a
+    XES.
   horizon: medio
   id: H3-OPP-20261023-027
   opportunity_id: OPP-20261023-027
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: -5.0
+    deadline: '2028-01-02'
+    expected: 5.0
     met: null
-    metric: rendimiento total de BKR menos rendimiento total del índice de referencia
-    prediction: Entre el 2026-12-31 y el 2027-12-31, el rendimiento total de BKR,
-      incluidos dividendos, será al menos 5 puntos porcentuales inferior al rendimiento
-      total del índice S&P 500 Oil & Gas Equipment & Services Select Industry Index,
-      o su sucesor oficial si cambia el nombre.
-    unit: puntos porcentuales o menos
+    metric: Rendimiento total de BKR menos rendimiento total de XES
+    prediction: Entre el 2027-01-02 y el 2028-01-02, el rendimiento total de BKR,
+      incluidos dividendos, superará en al menos 5 puntos porcentuales el rendimiento
+      total de XES, medido en la misma moneda y durante el mismo intervalo.
+    unit: puntos porcentuales como mínimo
   priority: important
   probability: 0.5
-  rationale: El precio inferior al consenso observado no demuestra por sí solo infravaloración
-    ni margen de seguridad. Sin métricas de valoración, datos de balance y estimaciones
-    cuantificadas, existe riesgo de que la brecha frente al consenso dependa de expectativas
-    cuya realización todavía no está verificada. Esta hipótesis contraria es provisional
-    y se contrasta con rendimientos relativos observables.
-  review_trigger: Dejar de creerla si, al cierre del 2027-06-30, BKR acumula un rendimiento
-    total superior al índice en al menos 5 puntos porcentuales desde el 2026-12-31
-    y el último informe disponible confirma crecimiento orgánico positivo.
+  rationale: Una valoración que no reflejara una resiliencia comprobada podría ajustarse
+    cuando los resultados reduzcan la incertidumbre. Sin datos actuales de múltiplos
+    ni una valoración comparativa, esto se plantea como una hipótesis de desempeño
+    relativo, no como una afirmación de infravaloración.
+  review_trigger: Dejar de creerla el 2028-01-02 si la diferencia de rendimiento total
+    frente a XES es inferior a 5 puntos porcentuales.
   secondary_hypotheses:
   - H1-OPP-20261023-027
   - H2-OPP-20261023-027
-  statement: La acción de Baker Hughes tendrá un rendimiento total inferior al de
-    un índice amplio de empresas de servicios y tecnología energética durante los
-    próximos doce meses, porque la información disponible no permite descartar que
-    el precio ya refleje expectativas optimistas sobre la resiliencia y la ejecución.
+  statement: Si la resiliencia operativa y la generación de caja se confirman, las
+    acciones de BKR superarán al mercado de equipos y servicios energéticos durante
+    los próximos doce meses.
+  status: ACTIVE
+  ticker: BKR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La razón pedidos/facturación acumulada para los cuatro trimestres es
+      inferior a 1,00.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: BKR no divulga métricas comparables suficientes para calcular la razón
+      antes del 2028-02-15; en ese caso, la hipótesis queda sin confirmar y no se
+      debe tratar como evidencia de respaldo de la tesis.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La razón pedidos/facturación acumulada para los cuatro trimestres es inferior
+    a 1,00.
+  - BKR no divulga métricas comparables suficientes para calcular la razón antes del
+    2028-02-15; en ese caso, la hipótesis queda sin confirmar y no se debe tratar
+    como evidencia de respaldo de la tesis.
+  horizon: medio
+  id: H4-OPP-20261023-027
+  opportunity_id: OPP-20261023-027
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-02-15'
+    expected: 1.0
+    met: null
+    metric: Razón pedidos/facturación acumulada en cuatro trimestres
+    prediction: Si BKR divulga pedidos y facturación comparables para los cuatro trimestres
+      terminados el 2027-12-31, la razón pedidos/facturación acumulada será igual
+      o superior a 1,00.
+    unit: veces como mínimo
+  priority: important
+  probability: 0.5
+  rationale: La cartera tecnológica y la amplitud de servicios podrían respaldar la
+    demanda, pero la evidencia disponible no incluye pedidos ni guía. Por ello, el
+    nivel y la tendencia de pedidos deben comprobarse directamente en los informes
+    de la compañía.
+  review_trigger: Dejar de creerla si la razón publicada para el período es inferior
+    a 1,00; si no se publica una métrica verificable antes del 2028-02-15, suspender
+    la hipótesis por falta de evidencia.
+  secondary_hypotheses:
+  - H1-OPP-20261023-027
+  statement: La demanda comercial reflejada en pedidos de BKR será suficiente para
+    sostener la actividad futura, sin depender únicamente de la ejecución de pedidos
+    existentes.
   status: ACTIVE
   ticker: BKR
   version: 1

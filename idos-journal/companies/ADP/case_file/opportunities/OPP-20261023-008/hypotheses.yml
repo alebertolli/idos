@@ -1,203 +1,189 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ADP es igual o inferior a la del S&P 500 durante
-      el periodo definido.
+  - condition: La retención de ingresos de clientes de Employer Services es inferior
+      al 95% en dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad total relativa de ADP queda por debajo de menos 5 puntos
-      porcentuales.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El margen de flujo de caja libre del ejercicio fiscal 2027 cae por
-      debajo del 17%.
+  - condition: ADP deja de divulgar una métrica comparable y los datos sustitutos
+      disponibles muestran una caída material de clientes o de ingresos recurrentes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ADP es igual o inferior a la del S&P 500 durante el periodo
-    definido.
-  - La rentabilidad total relativa de ADP queda por debajo de menos 5 puntos porcentuales.
-  - El margen de flujo de caja libre del ejercicio fiscal 2027 cae por debajo del
-    17%.
-  horizon: medio
-  id: H4-OPP-20261023-008
-  opportunity_id: OPP-20261023-008
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2027-11-19'
-    expected: 5.0
-    met: null
-    metric: Rentabilidad total relativa de ADP frente al S&P 500
-    prediction: Entre el 2026-11-19 y el 2027-11-19, la rentabilidad total de ADP,
-      incluidos dividendos, superará en al menos 5 puntos porcentuales la rentabilidad
-      total del S&P 500.
-    unit: puntos porcentuales
-  priority: important
-  probability: 0.5
-  rationale: La recurrencia de los servicios y la conversión de beneficios en caja
-    pueden reducir la incertidumbre sobre los resultados y respaldar la valoración.
-    La hipótesis también depende de que el mercado no descuente excesivamente el crecimiento
-    futuro y de que no se produzca una compresión generalizada de múltiplos.
-  review_trigger: Dejar de creerla el 2027-11-19 si ADP no supera al S&P 500 en rentabilidad
-    total durante el periodo, o antes si los resultados del ejercicio fiscal 2027
-    muestran un margen de flujo de caja libre inferior al 17%.
-  secondary_hypotheses:
-  - H3-OPP-20261023-008
-  statement: La combinación de ingresos recurrentes y generación de caja permitirá
-    que ADP supere al mercado estadounidense en rentabilidad total durante los doce
-    meses posteriores a la fecha de corte.
-  status: ACTIVE
-  ticker: ADP
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: La retención de ingresos de clientes del ejercicio fiscal 2027 cae
-      más de 0,5 puntos porcentuales frente al ejercicio fiscal 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: ADP deja de divulgar una métrica comparable y los indicadores alternativos
-      de retención o pérdida de clientes que divulgue muestran un deterioro material.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - La retención de ingresos de clientes del ejercicio fiscal 2027 cae más de 0,5
-    puntos porcentuales frente al ejercicio fiscal 2026.
-  - ADP deja de divulgar una métrica comparable y los indicadores alternativos de
-    retención o pérdida de clientes que divulgue muestran un deterioro material.
+  - La retención de ingresos de clientes de Employer Services es inferior al 95% en
+    dos trimestres consecutivos.
+  - ADP deja de divulgar una métrica comparable y los datos sustitutos disponibles
+    muestran una caída material de clientes o de ingresos recurrentes.
   horizon: medio
   id: H1-OPP-20261023-008
   opportunity_id: OPP-20261023-008
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
-    expected: -0.5
+    deadline: '2028-06-30'
+    expected: 95.0
     met: null
-    metric: Cambio interanual en la retención de ingresos de clientes
-    prediction: En el ejercicio fiscal terminado en 2027-06-30, la retención de ingresos
-      de clientes divulgada por ADP será como máximo 0,5 puntos porcentuales inferior
-      a la del ejercicio fiscal 2026. La comparación se hará con la misma definición
-      de la empresa en ambos ejercicios.
-    unit: puntos porcentuales como máximo de descenso
+    metric: Retención de ingresos de clientes de Employer Services
+    prediction: En la información publicada hasta 2028-06-30, la retención de ingresos
+      de clientes de Employer Services será al menos del 95% en cada uno de los cuatro
+      trimestres más recientes para los que ADP divulgue la métrica.
+    unit: porcentaje mínimo por trimestre
   priority: critical
   probability: 0.5
-  rationale: La nómina y el cumplimiento normativo son procesos recurrentes y críticos
-    para los clientes; sustituirlos puede exigir migración de datos, integración y
-    validación operativa. El contexto plantea este mecanismo como tesis, pero no aporta
-    datos que confirmen su magnitud.
-  review_trigger: Dejar de creerla si la retención de ingresos de clientes del ejercicio
-    fiscal 2027 cae más de 0,5 puntos porcentuales frente al ejercicio fiscal 2026,
-    o si ADP informa de pérdidas de clientes atribuibles a fallos de servicio o de
-    cumplimiento.
+  rationale: Los procesos de nómina y cumplimiento son recurrentes y su sustitución
+    puede exigir cambios operativos para el empleador. Ese mecanismo podría sostener
+    la retención, pero la información disponible no basta para cuantificarlo; la hipótesis
+    depende de métricas futuras divulgadas por ADP.
+  review_trigger: Dejar de creerla si la retención de ingresos divulgada cae por debajo
+    del 95% en dos trimestres consecutivos antes de 2028-06-30.
   secondary_hypotheses: []
-  statement: La relevancia operativa de nómina y HCM y los costes de migración permitirán
-    a ADP mantener una retención de ingresos de clientes elevada hasta el ejercicio
-    fiscal 2027.
+  statement: La retención de clientes de ADP se mantendrá elevada, consistente con
+    que la integración de nómina, RR. HH. y cumplimiento favorece la continuidad del
+    servicio.
   status: ACTIVE
   ticker: ADP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento orgánico de ingresos del ejercicio fiscal 2027 es inferior
-      a 5%.
+  - condition: El crecimiento orgánico y ajustado por divisa de los ingresos de Employer
+      Services es inferior al 5% en los doce meses terminados el 2028-06-30.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La empresa no proporciona datos suficientes para separar el crecimiento
-      orgánico de los efectos de adquisiciones, desinversiones y divisas; en ese caso
-      la hipótesis queda sin confirmar.
+  - condition: El crecimiento informado depende principalmente de adquisiciones o
+      de efectos de divisa y no alcanza el umbral en una comparación orgánica comparable.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento orgánico de ingresos del ejercicio fiscal 2027 es inferior a 5%.
-  - La empresa no proporciona datos suficientes para separar el crecimiento orgánico
-    de los efectos de adquisiciones, desinversiones y divisas; en ese caso la hipótesis
-    queda sin confirmar.
+  - El crecimiento orgánico y ajustado por divisa de los ingresos de Employer Services
+    es inferior al 5% en los doce meses terminados el 2028-06-30.
+  - El crecimiento informado depende principalmente de adquisiciones o de efectos
+    de divisa y no alcanza el umbral en una comparación orgánica comparable.
   horizon: medio
   id: H2-OPP-20261023-008
   opportunity_id: OPP-20261023-008
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-08-31'
+    deadline: '2028-06-30'
     expected: 5.0
     met: null
-    metric: Crecimiento orgánico interanual de ingresos
-    prediction: Los ingresos orgánicos de ADP crecerán al menos 5% interanual en el
-      ejercicio fiscal terminado en 2027-06-30, según la medida de crecimiento orgánico
-      que la empresa divulgue. Si no la divulga, se utilizará el crecimiento de ingresos
-      excluyendo adquisiciones, desinversiones y efectos de divisas, cuando esos ajustes
-      puedan calcularse con datos publicados.
-    unit: porcentaje mínimo
+    metric: Crecimiento orgánico de ingresos de Employer Services, ajustado por divisa
+    prediction: En los doce meses terminados el 2028-06-30, los ingresos de Employer
+      Services crecerán al menos un 5% frente a los doce meses anteriores, sobre una
+      base orgánica y ajustada por divisa según la metodología divulgada por ADP.
+    unit: porcentaje mínimo interanual
   priority: critical
   probability: 0.5
-  rationale: La renovación de servicios recurrentes y la posibilidad de ampliar servicios
-    por cliente podrían sostener el crecimiento. Esta hipótesis no presupone adquisiciones
-    ni ingresos de iniciativas de IA y queda expuesta a presión sobre clientes, competencia
-    y menor capacidad de trasladar precios.
-  review_trigger: Dejar de creerla si el crecimiento orgánico del ejercicio fiscal
-    2027 es inferior a 5%, o si una actualización de resultados antes del cierre del
-    ejercicio lleva a la empresa a reducir su previsión por debajo de ese umbral.
+  rationale: Una base amplia de clientes y la venta integrada de servicios podrían
+    sostener el crecimiento de ingresos. La hipótesis debe comprobarse con cifras
+    que separen, en la medida en que ADP las divulgue, crecimiento orgánico, adquisiciones
+    y efectos de divisa.
+  review_trigger: Dejar de creerla si ADP informa, en dos períodos trimestrales consecutivos,
+    una tasa anualizada de crecimiento orgánico inferior al 5%, o si el resultado
+    de los doce meses terminados el 2028-06-30 queda por debajo de ese umbral.
   secondary_hypotheses:
   - H1-OPP-20261023-008
-  statement: La base recurrente de ADP sostendrá un crecimiento orgánico de ingresos
-    de al menos 5% en el ejercicio fiscal 2027.
+  statement: El crecimiento orgánico de Employer Services se mantendrá suficientemente
+    sólido para respaldar la tesis de ingresos recurrentes, sin depender de adquisiciones.
   status: ACTIVE
   ticker: ADP
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La rentabilidad total de ADP supera a la del S&P 500 en más de 5 puntos
-      porcentuales en el periodo indicado.
+  - condition: La expansión del margen operativo ajustado entre los períodos comparados
+      es inferior a 0,3 puntos porcentuales.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: No se pueden obtener precios de cierre ajustados por dividendos para
-      ADP y el S&P 500 en ambas fechas; en ese caso la hipótesis no puede verificarse.
+  - condition: El margen disminuye, o la mejora no se mantiene al excluir cambios
+      de clasificación o partidas que ADP identifique como ajustes.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La rentabilidad total de ADP supera a la del S&P 500 en más de 5 puntos porcentuales
-    en el periodo indicado.
-  - No se pueden obtener precios de cierre ajustados por dividendos para ADP y el
-    S&P 500 en ambas fechas; en ese caso la hipótesis no puede verificarse.
+  - La expansión del margen operativo ajustado entre los períodos comparados es inferior
+    a 0,3 puntos porcentuales.
+  - El margen disminuye, o la mejora no se mantiene al excluir cambios de clasificación
+    o partidas que ADP identifique como ajustes.
   horizon: medio
   id: H3-OPP-20261023-008
   opportunity_id: OPP-20261023-008
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2027-12-31'
-    expected: 5.0
+    deadline: '2028-06-30'
+    expected: 0.3
     met: null
-    metric: Rentabilidad total de ADP menos rentabilidad total del S&P 500
-    prediction: Entre el cierre de 2026-12-31 y el cierre de 2027-12-31, la rentabilidad
-      total de ADP, incluidos dividendos, no superará en más de 5 puntos porcentuales
-      la rentabilidad total del S&P 500 en dólares estadounidenses.
-    unit: puntos porcentuales como máximo de exceso de rentabilidad
+    metric: Cambio interanual del margen operativo ajustado
+    prediction: El margen operativo ajustado de los doce meses terminados el 2028-06-30
+      será al menos 0,3 puntos porcentuales superior al de los doce meses terminados
+      el 2027-06-30, usando la misma definición de ADP en ambos períodos.
+    unit: puntos porcentuales de expansión mínima
   priority: important
   probability: 0.5
-  rationale: El contexto indica que el consenso disponible no evidencia un descuento
-    y que no hay datos suficientes para establecer un valor justo independiente. Si
-    la valoración no ofrece margen de seguridad, la resiliencia del negocio podría
-    no traducirse por sí sola en rentabilidad relativa superior. Es una hipótesis
-    de mercado, no una estimación de valor intrínseco.
-  review_trigger: Dejar de creerla si, al cierre de 2027-12-31, ADP supera al S&P
-    500 en más de 5 puntos porcentuales de rentabilidad total desde 2026-12-31.
+  rationale: 'Si los ingresos recurrentes crecen más rápido que los costes de prestar
+    y desarrollar los servicios, ADP podría mejorar el margen. No se presupone que
+    esa mejora ya esté demostrada: debe verificarse con una definición consistente
+    y reconciliada de ajustes.'
+  review_trigger: Dejar de creerla si los resultados publicados para los doce meses
+    terminados el 2028-06-30 muestran una expansión inferior a 0,3 puntos porcentuales
+    frente al período comparable.
+  secondary_hypotheses:
+  - H2-OPP-20261023-008
+  statement: ADP ampliará su margen operativo ajustado, señal de que el crecimiento
+    recurrente puede traducirse en apalancamiento operativo.
+  status: ACTIVE
+  ticker: ADP
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de ADP menos la rentabilidad total del S&P 500
+      es inferior a 5 puntos porcentuales en el período indicado.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad relativa es negativa al 2028-07-01.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de ADP menos la rentabilidad total del S&P 500 es inferior
+    a 5 puntos porcentuales en el período indicado.
+  - La rentabilidad relativa es negativa al 2028-07-01.
+  horizon: medio
+  id: H4-OPP-20261023-008
+  opportunity_id: OPP-20261023-008
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-07-01'
+    expected: 5.0
+    met: null
+    metric: Rentabilidad total relativa de ADP frente al S&P 500
+    prediction: La rentabilidad total para el accionista de ADP, incluidos dividendos,
+      superará en al menos 5 puntos porcentuales la del S&P 500 entre el 2027-01-01
+      y el 2028-07-01.
+    unit: puntos porcentuales de exceso mínimo
+  priority: important
+  probability: 0.5
+  rationale: Si la retención y el crecimiento se mantienen, los resultados podrían
+    superar las expectativas implícitas en el precio y respaldar una rentabilidad
+    relativa favorable. La evidencia disponible no demuestra que exista un descuento
+    de valoración, por lo que esta hipótesis debe evaluarse mediante un resultado
+    de mercado observable, no mediante una afirmación de infravaloración.
+  review_trigger: Dejar de creerla el 2028-07-01 si la rentabilidad total acumulada
+    de ADP no supera en al menos 5 puntos porcentuales la del S&P 500 desde el 2027-01-01.
   secondary_hypotheses:
   - H1-OPP-20261023-008
   - H2-OPP-20261023-008
-  statement: Sin evidencia de un descuento de valoración en la fecha de corte, ADP
-    no superará de forma material al mercado estadounidense durante los doce meses
-    siguientes.
+  - H3-OPP-20261023-008
+  statement: La persistencia operativa y el crecimiento de ADP se traducirán en una
+    rentabilidad bursátil superior a la del mercado, aunque la tesis no depende de
+    que la acción esté actualmente infravalorada.
   status: ACTIVE
   ticker: ADP
   version: 1

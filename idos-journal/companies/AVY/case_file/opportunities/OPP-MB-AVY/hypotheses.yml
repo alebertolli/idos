@@ -1,152 +1,6 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: Las ventas orgánicas consolidadas de 2027 crecen menos del 3% frente
-      a 2026.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa informa una caída de ventas orgánicas en ambos semestres
-      de 2027.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - Las ventas orgánicas consolidadas de 2027 crecen menos del 3% frente a 2026.
-  - La empresa informa una caída de ventas orgánicas en ambos semestres de 2027.
-  horizon: medio
-  id: H1-OPP-MB-AVY
-  opportunity_id: OPP-MB-AVY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2028-04-30'
-    expected: 3.0
-    met: null
-    metric: Crecimiento de ventas orgánicas consolidadas en el ejercicio fiscal 2027
-      frente a 2026
-    prediction: En el ejercicio fiscal 2027, las ventas orgánicas consolidadas crecerán
-      al menos un 3% frente al ejercicio fiscal 2026, excluyendo los efectos de divisas
-      y adquisiciones o desinversiones según la definición de la empresa.
-    unit: porcentaje mínimo
-  priority: important
-  probability: 0.5
-  rationale: La oferta combina materiales de etiquetado y soluciones de identificación
-    digital, que podrían beneficiarse de la demanda recurrente de etiquetado y de
-    la adopción gradual de tecnologías de identificación. El contexto disponible no
-    permite confirmar el tamaño del mercado, la penetración ni la contribución de
-    cada línea; por eso, la hipótesis depende de comprobar crecimiento orgánico divulgado
-    por la empresa.
-  review_trigger: Dejar de creerla si el informe anual de 2027 muestra crecimiento
-    orgánico inferior al 3%, o antes si la empresa revisa a la baja su perspectiva
-    anual por deterioro de la demanda o pérdida de clientes.
-  secondary_hypotheses: []
-  statement: Avery Dennison sostendrá crecimiento orgánico en sus negocios de materiales
-    y soluciones de identificación, aun cuando la demanda de clientes fluctúe.
-  status: ACTIVE
-  ticker: AVY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El FCF es inferior al 90% del beneficio neto atribuible en cualquiera
-      de los dos ejercicios.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no presenta una conciliación suficiente para verificar de
-      forma consistente el FCF y su conversión a caja.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El FCF es inferior al 90% del beneficio neto atribuible en cualquiera de los dos
-    ejercicios.
-  - La empresa no presenta una conciliación suficiente para verificar de forma consistente
-    el FCF y su conversión a caja.
-  horizon: medio
-  id: H2-OPP-MB-AVY
-  opportunity_id: OPP-MB-AVY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-04-30'
-    expected: 90.0
-    met: null
-    metric: FCF dividido por beneficio neto atribuible en cada ejercicio
-    prediction: En cada uno de los ejercicios fiscales 2027 y 2028, el flujo de caja
-      libre será al menos el 90% del beneficio neto atribuible, calculado con las
-      cifras reportadas por la empresa y manteniendo la misma definición de FCF en
-      ambos años.
-    unit: porcentaje mínimo
-  priority: critical
-  probability: 0.5
-  rationale: El contexto indica variación material del FCF TTM entre ejercicios y
-    no aporta una explicación operativa de esa trayectoria. La hipótesis requiere
-    que la conversión de beneficios en caja se mantenga durante dos ejercicios, reduciendo
-    la posibilidad de que el nivel de FCF dependa de cambios temporales en capital
-    circulante o inversión.
-  review_trigger: Dejar de creerla al publicarse el informe anual de 2027 si la conversión
-    queda por debajo del 90%; si se cumple en 2027, la hipótesis queda confirmada
-    solo provisionalmente hasta comprobar 2028.
-  secondary_hypotheses:
-  - H1-OPP-MB-AVY
-  statement: La generación de flujo de caja libre de Avery Dennison será suficientemente
-    recurrente para respaldar sus resultados, en lugar de depender de un ejercicio
-    excepcional.
-  status: ACTIVE
-  ticker: AVY
-  version: 1
-- confidence: 0.0
-  falsification:
-  - condition: El ROIC calculado con la metodología definida es inferior al 10% en
-      cualquiera de los dos ejercicios.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: La empresa no divulga datos que permitan calcular el ROIC de forma
-      consistente y verificable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  falsification_conditions:
-  - El ROIC calculado con la metodología definida es inferior al 10% en cualquiera
-    de los dos ejercicios.
-  - La empresa no divulga datos que permitan calcular el ROIC de forma consistente
-    y verificable.
-  horizon: medio
-  id: H3-OPP-MB-AVY
-  opportunity_id: OPP-MB-AVY
-  parent_id: ''
-  predictions:
-  - actual: null
-    deadline: '2029-04-30'
-    expected: 10.0
-    met: null
-    metric: ROIC anual
-    prediction: El ROIC de Avery Dennison será de al menos el 10% en cada uno de los
-      ejercicios fiscales 2027 y 2028, usando una metodología constante basada en
-      beneficio operativo después de impuestos y capital invertido promedio.
-    unit: porcentaje mínimo en cada ejercicio
-  priority: important
-  probability: 0.5
-  rationale: La tesis depende de que el crecimiento de materiales e identificación
-    digital genere retornos adecuados, pero el contexto no proporciona ROIC, costo
-    de capital ni datos de reinversión. Un ROIC sostenido por encima de un umbral
-    observable sería una prueba financiera de que la rentabilidad acompaña a la expansión.
-  review_trigger: Dejar de creerla cuando se publiquen los resultados de 2027 si el
-    ROIC es inferior al 10%; si supera el umbral, mantener la hipótesis pendiente
-    hasta los resultados de 2028.
-  secondary_hypotheses:
-  - H1-OPP-MB-AVY
-  - H2-OPP-MB-AVY
-  statement: Avery Dennison mantendrá una rentabilidad sobre el capital invertido
-    compatible con la creación de valor, en vez de perseguir crecimiento a costa de
-    retornos insuficientes.
-  status: ACTIVE
-  ticker: AVY
-  version: 1
-- confidence: 0.0
-  falsification:
   - condition: La rentabilidad total de AVY menos la del S&P 500 es inferior a 5 puntos
       porcentuales al cierre de la fecha objetivo.
     metric: ''
@@ -192,6 +46,146 @@ hypotheses:
     a la del mercado estadounidense durante los dos años posteriores al cierre de
     2026, reflejando una valoración que reconoce crecimiento y generación de caja
     sostenibles.
+  status: ACTIVE
+  ticker: AVY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El crecimiento orgánico de ventas informado para el cuarto trimestre
+      de 2027 será inferior a 2,0%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no divulgará una métrica comparable de crecimiento orgánico
+      para ese trimestre antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El crecimiento orgánico de ventas informado para el cuarto trimestre de 2027 será
+    inferior a 2,0%.
+  - La empresa no divulgará una métrica comparable de crecimiento orgánico para ese
+    trimestre antes de la fecha objetivo.
+  horizon: medio
+  id: H1-OPP-MB-AVY
+  opportunity_id: OPP-MB-AVY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 2.0
+    met: null
+    metric: Crecimiento orgánico interanual de ventas en el cuarto trimestre de 2027
+    prediction: En el cuarto trimestre de 2027, Avery Dennison informará crecimiento
+      orgánico de ventas de al menos 2,0% interanual, según la definición que utilice
+      la empresa y excluyendo los efectos de divisas y adquisiciones cuando estén
+      disponibles.
+    unit: '% mínimo'
+  priority: critical
+  probability: 0.5
+  rationale: La empresa opera en materiales de etiquetas, cintas e identificación
+    digital, pero la información disponible no permite verificar el crecimiento orgánico
+    ni la penetración de esos negocios. Por ello, esta hipótesis plantea una prueba
+    concreta de crecimiento sin dar por validada la oportunidad de mercado.
+  review_trigger: Dejar de creerla si el dato publicado para el cuarto trimestre de
+    2027 es inferior a 2,0%, o si no existe una métrica comparable disponible al 2028-03-31.
+  secondary_hypotheses: []
+  statement: El negocio de Avery Dennison registrará crecimiento orgánico positivo,
+    pero moderado, en el cuarto trimestre de 2027.
+  status: ACTIVE
+  ticker: AVY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El flujo de caja libre TTM al 2027-12-31 será igual o inferior a USD
+      1.000 millones.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La empresa no divulgará los datos necesarios para calcular de forma
+      comparable el flujo de caja libre TTM al cierre de 2027 antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El flujo de caja libre TTM al 2027-12-31 será igual o inferior a USD 1.000 millones.
+  - La empresa no divulgará los datos necesarios para calcular de forma comparable
+    el flujo de caja libre TTM al cierre de 2027 antes de la fecha objetivo.
+  horizon: medio
+  id: H2-OPP-MB-AVY
+  opportunity_id: OPP-MB-AVY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 1000.0
+    met: null
+    metric: Flujo de caja libre TTM al 2027-12-31
+    prediction: El flujo de caja libre de los últimos doce meses al 2027-12-31 será
+      superior a USD 1.000 millones.
+    unit: USD millones, más de
+  priority: critical
+  probability: 0.5
+  rationale: El flujo de caja libre TTM informado al 2026-09-30 fue de USD 1.038 millones.
+    La hipótesis propone que esa capacidad se sostenga, aunque la información disponible
+    no permite verificar la reinversión necesaria ni la estabilidad de la conversión
+    de caja.
+  review_trigger: Dejar de creerla si el flujo de caja libre TTM divulgado para el
+    2027-12-31 es igual o inferior a USD 1.000 millones, o si no puede calcularse
+    con datos públicos al 2028-03-31.
+  secondary_hypotheses: []
+  statement: Avery Dennison mantendrá una generación anualizada de flujo de caja libre
+    superior a USD 1.000 millones hasta el cierre de 2027.
+  status: ACTIVE
+  ticker: AVY
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: La rentabilidad total de AVY será igual o superior a la de XLY durante
+      el intervalo definido.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: La rentabilidad total de AVY quedará menos de 5 puntos porcentuales
+      por debajo de la de XLY.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - La rentabilidad total de AVY será igual o superior a la de XLY durante el intervalo
+    definido.
+  - La rentabilidad total de AVY quedará menos de 5 puntos porcentuales por debajo
+    de la de XLY.
+  horizon: medio
+  id: H3-OPP-MB-AVY
+  opportunity_id: OPP-MB-AVY
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-01-02'
+    expected: -5.0
+    met: null
+    metric: Rentabilidad total de AVY menos rentabilidad total de XLY
+    prediction: Entre el cierre del 2027-01-02 y el cierre del 2028-01-02, la rentabilidad
+      total de AVY, incluidos dividendos, será al menos 5 puntos porcentuales inferior
+      a la rentabilidad total de XLY en el mismo intervalo.
+    unit: puntos porcentuales o menos
+  priority: important
+  probability: 0.5
+  rationale: 'La información disponible no permite contrastar las expectativas de
+    analistas ni establecer si la valoración actual incorpora un escenario de menor
+    crecimiento o presión sobre márgenes. Por eso, esta hipótesis no presupone una
+    valoración concreta: pone a prueba el desempeño relativo de la acción frente a
+    un referente del sector cíclico de consumo.'
+  review_trigger: Dejar de creerla al 2028-01-02 si la diferencia de rentabilidad
+    total de AVY frente a XLY es superior a -5 puntos porcentuales.
+  secondary_hypotheses:
+  - H1-OPP-MB-AVY
+  - H2-OPP-MB-AVY
+  statement: Durante los próximos doce meses, la rentabilidad total de AVY quedará
+    por debajo de la del ETF Consumer Discretionary Select Sector SPDR Fund (XLY),
+    lo que sería consistente con que el mercado siga siendo cauteloso ante el crecimiento
+    y la sostenibilidad de márgenes aún no verificados.
   status: ACTIVE
   ticker: AVY
   version: 1

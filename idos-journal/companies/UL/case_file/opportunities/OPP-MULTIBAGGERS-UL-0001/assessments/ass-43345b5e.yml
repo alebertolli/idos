@@ -1,0 +1,34 @@
+confidence: MEDIUM
+engine: ResearchWorker
+findings:
+- 'Classification: Investigación requerida; perfil multibaggers'
+- 'Market error: No se puede validar un error de valoración con la evidencia disponible.
+  El consenso observado está por encima de la cotización, pero no hay método de valoración
+  ni estimaciones operativas suficientes para atribuir la diferencia a una misvaloración.'
+- 'Thesis: La tesis a investigar es que Unilever pueda sostener marcas y distribución
+  en bienes de consumo, convertir esa escala en crecimiento orgánico rentable y mantener
+  generación de caja para reinversión y '
+generated_at: '2027-01-01T08:10:23.972365-03:00'
+id: ass-43345b5e
+recommendation: REVIEW
+risks:
+- evidencia: StockAnalysis, historial financiero; valores y períodos detallados en
+    ratios_investigados.
+  riesgo: 'Crecimiento insuficientemente demostrado: los ingresos reportados para
+    FY 2022–FY 2025 y TTM no forman una serie que permita calcular con precisión un
+    CAGR comparable de tres años.'
+- evidencia: StockAnalysis, historial financiero al 2026-06-30.
+  riesgo: La deuda neta reportada fue negativa en net cash por USD 26,167 millones
+    al 2026-06-30, pero el paquete no permite contrastarla con EBITDA en unidades
+    compatibles para calcular net_debt_ebitda.
+- evidencia: StockAnalysis, estadísticas al 2026-06-30.
+  riesgo: La liquidez corriente reportada fue 0.74x al 2026-06-30; queda por encima
+    del umbral de observación configurado de 0.5x, sin que esto constituya por sí
+    solo una conclusión sobre liquidez.
+- evidencia: StockAnalysis, historial financiero.
+  riesgo: La variabilidad histórica del FCF —incluyendo variaciones anuales reportadas
+    de -14.81% en FY 2025 y 4.13% TTM al 2026-06-30— limita la extrapolación de caja
+    futura.
+score: 66.57
+status: COMPLETED
+version: '3.0'

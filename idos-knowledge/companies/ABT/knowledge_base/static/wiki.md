@@ -1,148 +1,121 @@
 ## 1. Visión General de la Compañía
 
-Abbott Laboratories ([[ABT]]) es una compañía global de atención sanitaria que desarrolla, fabrica y comercializa productos sanitarios y médicos. El perfil de investigación describe cuatro segmentos: productos farmacéuticos establecidos, diagnóstico, nutrición y dispositivos médicos. Sus clientes y usuarios incluyen hospitales, laboratorios clínicos, bancos de sangre, profesionales de la salud, clínicas y centros de atención.
+Abbott Laboratories ([[ABT]]) es una compañía global de atención sanitaria que desarrolla, fabrica y comercializa productos en cuatro segmentos: productos farmacéuticos establecidos, diagnóstico, nutrición y dispositivos médicos. Su cadena de valor incluye investigación y desarrollo, diseño y validación clínica, abastecimiento de materias primas y componentes, fabricación bajo estándares regulados y comercialización.
 
-El modelo combina productos, instrumentos y pruebas, junto con actividades de investigación y desarrollo, validación clínica, cumplimiento regulatorio y fabricación. Los materiales disponibles no detallan la distribución geográfica de los ingresos ni la contribución de cada segmento.
+Sus clientes y usuarios incluyen hospitales, laboratorios clínicos, bancos de sangre, profesionales de la salud y sistemas sanitarios. La información disponible describe una compañía diversificada y de escala global, pero no aporta el desglose geográfico de ingresos ni la contribución de cada segmento.
 
-La información de esta entrada se limita a los contextos de investigación DDD y AOIF proporcionados. No se aportaron citas a informes corporativos ni otras fuentes primarias; por tanto, las métricas y evaluaciones recibidas deben tratarse como datos reportados por esos análisis, no como cifras verificadas de manera independiente.
-
-**Clasificación preliminar:** oportunidad de calidad a precio justo (*quality at fair price*), con valoración e integridad de tesis aún insuficientemente verificadas.
+Entre las compañías relacionadas del sector están [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[DHR]], [[GILD]], [[GSK]], [[JNJ]], [[LLY]] y [[MDT]]. También pueden ser relevantes [[CAH]] y [[CVS]] por su exposición a la distribución y prestación de servicios sanitarios.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Drivers de ingresos
+**Productos y clientes.** Abbott vende productos sanitarios a través de cuatro segmentos. La información disponible identifica, entre otros, medicamentos genéricos y productos farmacéuticos establecidos, así como sistemas, instrumentos y pruebas de diagnóstico de laboratorio y de punto de atención. Los clientes abarcan tanto instituciones sanitarias como profesionales de la salud.
 
-Los posibles motores identificados en la investigación son:
+**Drivers de ingresos.** La demanda de diagnóstico, nutrición, dispositivos médicos y manejo de enfermedades crónicas se señala como posible motor estructural. Sin embargo, no se aporta una descomposición del crecimiento orgánico por precio, volumen, adquisiciones y tipo de cambio, ni por segmento.
 
-- Venta de productos farmacéuticos establecidos y genéricos.
-- Sistemas, instrumentos y pruebas de diagnóstico de laboratorio, molecular y de punto de atención.
-- Productos y dispositivos médicos, nutrición y soluciones vinculadas a necesidades sanitarias.
-- Demanda de diagnóstico y atención de enfermedades crónicas.
-- Productos recurrentes y consumibles; su peso y evolución no están cuantificados en la información disponible.
+**Ventajas competitivas descritas en el análisis:**
 
-No se proporcionan ingresos, crecimiento orgánico, precios, volúmenes ni márgenes por segmento. Por ello, no es posible determinar qué negocios explican el crecimiento reportado ni comparar sus economías unitarias.
+- Marcas reconocidas y escala global.
+- Relaciones con hospitales y laboratorios.
+- Conocimiento regulatorio y capacidades de desarrollo, validación y fabricación.
+- Diversificación entre segmentos sanitarios.
 
-### Ventajas competitivas potenciales
+El análisis AOIF califica el moat como amplio y la posición competitiva como líder. Son evaluaciones cualitativas del análisis recibido, no conclusiones respaldadas aquí por series comparativas de participación de mercado, márgenes o retención de clientes. La diversificación podría apoyar la resiliencia, pero su contribución no está cuantificada.
 
-AOIF describe posibles ventajas derivadas de la escala global, las marcas, las relaciones con hospitales y laboratorios y el conocimiento regulatorio. También identifica una cadena de valor que incluye I+D, diseño y validación clínica, cumplimiento regulatorio y fabricación.
-
-Estas características podrían contribuir a barreras competitivas, pero los contextos no aportan pruebas específicas sobre su magnitud, duración o impacto económico. La amplitud de segmentos podría reducir la dependencia de un solo negocio, aunque no se conoce la correlación entre ellos ni la contribución efectiva de cada uno a la resiliencia.
-
-**Evaluación recibida:** AOIF califica la amplitud del *moat* como amplia y la posición competitiva como líder. Son evaluaciones del análisis suministrado, no conclusiones verificadas con datos comparativos.
-
-La exposición y los riesgos sanitarios pueden ser relevantes para otras compañías del sector, entre ellas [[ABBV]], [[AMGN]], [[AZN]], [[BIIB]], [[BMY]], [[DHR]], [[GILD]], [[GSK]], [[JNJ]], [[LLY]] y [[MDT]]. La información disponible no contiene una comparación directa de cuota de mercado, márgenes o ventajas frente a ellas.
+La dinámica competitiva exige innovación continua y ejecución en diagnóstico y dispositivos médicos. Entre las compañías sectoriales que podrían compartir exposición a competencia, regulación o innovación están [[DHR]], [[JNJ]], [[LLY]] y [[MDT]].
 
 ## 3. Perfil Financiero
 
-Las cifras siguientes aparecen en AOIF o DDD. No se aportaron periodos, definiciones, conciliaciones ni enlaces a fuentes primarias para las métricas de AOIF. Deben validarse antes de usarse en una valoración.
+Las métricas siguientes proceden de los análisis suministrados. No se incluye una serie histórica completa ni información suficiente para validar comparabilidad, definiciones o evolución por segmento.
 
-| Métrica | Valor reportado | Alcance y limitación |
-|---|---:|---|
-| Crecimiento de ingresos | 10,0 % | AOIF; periodo y metodología no especificados. No se confirma si es crecimiento orgánico. |
-| Margen operativo | 15,65 % | AOIF; periodo y definición no especificados. |
-| ROIC | 7,99 % | AOIF; periodo y metodología no especificados. |
-| PER | 41,09 | AOIF; fecha, precio y base de beneficios no especificados. |
-| EV/EBITDA | 19,06 | AOIF; fecha y metodología no especificadas. |
-| FCF yield | 0 | AOIF; no se aportó cálculo o base de datos. No debe interpretarse como FCF efectivamente nulo. |
-| FCF TTM | 6.760 millones | DDD; moneda financiera del proveedor y periodo exacto no aclarados en el contexto. |
-| Conversión de FCF | No calculable | AOIF indica que no se aportan cifras de flujo operativo, inversión en capital ni FCF para calcularla. |
+| Métrica | Valor reportado | Periodo / observación | Fuente o limitación |
+|---|---:|---|---|
+| Crecimiento de ingresos | 10,0% | TTM al 30-09-2026 | Observación seleccionada de StockAnalysis; el input advierte que debe verificarse su periodo y comparabilidad. |
+| Margen operativo | 15,65% | No especificado en el input | AOIF; sin serie histórica ni definición adicional. |
+| ROIC | 7,99% | No especificado en el input | AOIF; sin metodología ni serie comparativa. |
+| FCF | USD 6.760 millones | TTM terminado el 30-09-2026 | Observación seleccionada de StockAnalysis, según DDD. |
+| FCF yield | 0% | No especificado | AOIF; dato no interpretable sin precio de referencia y metodología. |
+| PER | 41,09 | No especificado | AOIF; requiere validar fecha y base de cálculo. |
+| EV/EBITDA | 19,06 | No especificado | AOIF; requiere validar fecha y base de cálculo. |
 
-DDD describe la salud financiera como **adecuada** y la tendencia financiera como estable según AOIF. Sin datos completos sobre deuda, efectivo, acciones en circulación, vencimientos o flujo de caja, no es posible evaluar la estructura de capital ni la conversión de beneficios en caja con rigor.
+El AOIF califica la tendencia financiera como estable, pero señala que no dispone de cifras de flujo de caja operativo para calcular conversión a FCF. DDD califica la salud financiera como adecuada; no proporciona, en el material recibido, deuda neta, vencimientos, liquidez ni estructura de capital que permitan comprobar esa evaluación.
+
+**Referencia de mercado observada:** la cotización reportada es de USD 110,54 al 31-12-2026. El consenso observado el 01-01-2027 presenta una media y mediana de USD 119,35, con un rango de USD 100 a USD 130. Estas observaciones no constituyen una valoración independiente ni confirman el valor intrínseco.
 
 ## 4. Management y Gobierno Corporativo
 
-La evidencia disponible sobre liderazgo y gobierno es limitada. AOIF califica la calidad del management como regular, la asignación de capital como neutral y el alineamiento de insiders como débil. DDD señala que no se incluyeron nombres de directivos, historial detallado de asignación de capital, incentivos, operaciones de insiders, adquisiciones ni composición del consejo.
+El análisis AOIF califica la calidad de management como buena, la asignación de capital como neutral y el alineamiento de insiders como débil. DDD señala que no se aportaron datos verificables sobre remuneración, propiedad accionaria, retorno de adquisiciones, recompras o dividendos.
 
-Estas calificaciones no se acompañan de métricas ni de fuentes verificables en los contextos suministrados. No se puede concluir, con esta información, si los incentivos de largo plazo están alineados con la creación de valor por acción ni evaluar la independencia, experiencia o diversidad del consejo.
-
-**Pendiente de investigar:** historial de retornos sobre capital, recompra y emisión de acciones, adquisiciones, remuneración ejecutiva, tenencia accionaria de insiders y composición del board.
+No hay información en los inputs sobre nombres y trayectoria del equipo directivo, composición o independencia del consejo, estructura de comités, objetivos de remuneración ni transacciones de insiders. Por tanto, estas valoraciones deben considerarse preliminares y no permiten una evaluación completa del gobierno corporativo.
 
 ## 5. Tesis de Inversión
 
-### Caso alcista — hipótesis a validar
+La tesis favorable es que Abbott combina una cartera diversificada de productos sanitarios con escala global, marcas, relaciones con instituciones sanitarias y experiencia regulatoria. Si esas capacidades sostienen crecimiento rentable y conversión de resultados en caja, la diversificación podría contribuir a la estabilidad del negocio.
 
-1. **Diversificación sanitaria.** La exposición a productos farmacéuticos establecidos, diagnóstico, nutrición y dispositivos podría ofrecer varias fuentes de ingresos. La resiliencia que esto proporcionaría es una hipótesis: no se aportan datos de ingresos y márgenes por segmento ni de correlación entre ellos.
-2. **Capacidades reguladas y clínicas.** Investigación, validación clínica, cumplimiento regulatorio y fabricación podrían dificultar la entrada de competidores. No se presentó evidencia que cuantifique esas barreras o demuestre su traducción en retornos superiores.
-3. **Demanda estructural.** AOIF plantea que el diagnóstico, los dispositivos médicos y la atención de enfermedades crónicas pueden apoyar el crecimiento. No se incluyen estimaciones de mercado ni evidencia segmentada que confirme cuánto crecimiento capturaría Abbott.
-4. **Generación de caja potencialmente relevante.** DDD reporta FCF TTM de 6.760 millones, pero la moneda del proveedor, el periodo exacto y el cálculo no están suficientemente documentados en el material disponible. AOIF, por su parte, indica que faltan cifras para calcular conversión de FCF.
+La evidencia disponible es compatible con esa tesis, pero incompleta:
 
-### Estado de la tesis
+- El crecimiento de ingresos reportado es de 10,0% TTM al 30-09-2026; debe verificarse con documentación primaria y contextualizarse por segmento.
+- Se reporta FCF TTM de USD 6.760 millones para el periodo terminado el 30-09-2026, aunque no se aporta la conversión desde beneficio o flujo operativo.
+- El análisis AOIF considera amplio el moat y describe a Abbott como líder competitivo, sin aportar datos comparativos que permitan corroborarlo.
+- El DDD clasifica la oportunidad como **quality at fair price** y la valoración como **justa**, pero también indica que el valor intrínseco no puede estimarse robustamente con la información suministrada.
 
-La tesis favorable depende de que los resultados y la guía confirmen crecimiento rentable y conversión sostenida de caja. La investigación asigna a ese catalizador una probabilidad del 35 % y confianza baja; no se aportó evidencia primaria de cumplimiento o fracaso. No hay base suficiente para clasificar a Abbott como *compounder* ni para concluir que el precio ofrece un margen de seguridad adecuado.
+La tesis permanece activa en el análisis recibido; esa clasificación no elimina la necesidad de validar resultados, guía y calidad del flujo de caja con informes corporativos y regulatorios primarios. **Fuentes de esta sección:** análisis DDD y AOIF suministrados; observaciones de StockAnalysis citadas en DDD, con fecha de periodo indicada arriba. No se aportaron enlaces directos a los documentos subyacentes.
 
 ## 6. Riesgos y Contra-Tesis
 
-### Riesgos principales
-
-| Riesgo | Evaluación recibida | Posible consecuencia |
+| Riesgo | Impacto / probabilidad indicados | Implicación para la tesis |
 |---|---|---|
-| Calidad, seguridad del producto, resultados clínicos, retiros o interrupciones de fabricación | Impacto alto; probabilidad media en AOIF y DDD | Daño a ventas, reputación, operaciones o respuesta regulatoria. |
-| Cambios regulatorios, demoras de autorización o litigios vinculados a productos | Impacto alto; probabilidad media en AOIF | Retrasos comerciales, costes adicionales o restricciones de producto. |
-| Desaceleración o menor rentabilidad de uno o más segmentos | Impacto medio; probabilidad media en DDD | La diversificación podría no compensar el deterioro de un negocio. |
-| Conversión de beneficios en caja inferior a la esperada | No cuantificada | Menor capacidad de financiar inversión, deuda o retornos al accionista. |
-| Riesgos de cadena de suministro y ESG | Evidencia insuficiente; DDD los califica como riesgo medio | No se conocen incidentes, concentración de proveedores ni auditorías específicas. |
+| Crecimiento o rentabilidad inferiores a lo esperado, incluida una conversión de caja menor | Medio / media (DDD) | Debilitaría el argumento de calidad a precio razonable si el crecimiento no se traduce en caja. |
+| Riesgos regulatorios, de calidad del producto o de responsabilidad | Alto / media (DDD) | Podrían ocasionar retiradas, costes, interrupciones o daño reputacional. |
+| Retos de ejecución, innovación o competencia en dispositivos médicos y diagnóstico, con posible pérdida de participación | Alto / media (AOIF) | Pondrían en cuestión el liderazgo y la durabilidad del moat. |
+| Retiradas, problemas de calidad o incumplimiento de estándares de fabricación | Alto / baja (AOIF) | Podrían afectar tanto la continuidad de suministro como la confianza de clientes y reguladores. |
+| Falta de evidencia segmentada sobre crecimiento y márgenes | No cuantificado | Impide distinguir crecimiento orgánico sostenible de efectos de precio, adquisiciones o divisas. |
 
-### Contra-tesis y falsación
+La contra-tesis es que la diversificación y la reputación no basten para sostener el crecimiento rentable: una ejecución débil, presión competitiva o incidencias regulatorias podrían reducir márgenes, participación o conversión de caja.
 
-Una contra-tesis plausible es que la diversificación no baste para compensar problemas de calidad, retrasos regulatorios o deterioro de rentabilidad en segmentos concretos. Asimismo, los múltiplos reportados por AOIF podrían resultar exigentes si el crecimiento o la conversión de caja no se sostienen; no obstante, los periodos y bases de cálculo de esos múltiplos no están documentados.
+**Triggers de falsación a vigilar:**
 
-La tesis alcista se debilitaría si los informes verificables mostraran deterioro persistente del crecimiento rentable, de los márgenes o del FCF; si se materializaran problemas relevantes de calidad o regulación; o si los segmentos dejaran de compensarse entre sí. Los umbrales cuantitativos para considerar falsada la tesis aún no están definidos.
-
-DDD indica que la tesis permanece activa y que no se presentaron señales suficientes para afirmar que se haya vulnerado una categoría de integridad de tesis. Esto refleja la información disponible, no una comprobación independiente.
+- Informes que muestren deterioro sostenido del crecimiento orgánico, de los márgenes o de la generación de caja.
+- Evidencia de pérdida de participación o de dificultades de innovación en diagnóstico o dispositivos médicos.
+- Retiradas relevantes, problemas de calidad recurrentes o incumplimientos regulatorios que afecten a productos o fabricación.
+- Una revisión a la baja de la guía que no pueda explicarse por factores temporales o claramente delimitados.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas de abajo son horizontes indicativos del análisis, no fechas confirmadas de eventos corporativos.
+Las probabilidades son estimaciones del DDD, no probabilidades observadas en el mercado. No se aportaron fechas corporativas concretas para estos eventos.
 
-| Horizonte | Catalizador | Probabilidad reportada | Impacto / confianza | Evidencia y condición |
+| Catalizador | Horizonte estimado | Probabilidad indicada | Impacto potencial | Estado de evidencia |
 |---|---|---:|---|---|
-| Corto plazo; sin fecha de publicación especificada | Resultados y guía que confirmen crecimiento rentable y conversión de caja | 35 % | Impacto medio; confianza baja | Catalizador condicional. DDD no aporta evidencia primaria de cumplimiento o fracaso. |
-| Medio plazo; sin calendario de autorización o lanzamiento especificado | Aprobación y lanzamiento comercial de una nueva plataforma de diagnóstico de enfermedades infecciosas | 30 % | Impacto alto; confianza baja | DDD redujo la probabilidad desde 45 % por falta de confirmación; no se aportó evidencia de aprobación, lanzamiento o desestimación. |
+| Resultados y guía verificables que confirmen crecimiento rentable y conversión de caja | Corto plazo | 45% | Medio | Catalizador recurrente. DDD elevó la estimación desde 35%, pero señaló que no se aportó evidencia primaria nueva de cumplimiento. |
+| Aprobación y lanzamiento comercial de una nueva plataforma de diagnóstico de enfermedades infecciosas | Medio plazo | 30% | Alto | Sin documentación primaria nueva sobre aprobación, estado o calendario; el DDD mantuvo la estimación previa. |
 
-No se debe asumir que la plataforma mencionada recibió autorización o que tiene una fecha de lanzamiento anunciada. Ambos puntos requieren verificación documental.
+El segundo catalizador debe tratarse como una hipótesis pendiente de confirmar: el material disponible no identifica la plataforma ni proporciona un hito regulatorio o fecha esperada.
 
 ## 8. Marco de Valoración
 
-### Datos disponibles y limitaciones
+**Lectura disponible.** DDD considera la acción justamente valorada y clasifica la oportunidad como *quality at fair price*. La diferencia entre la cotización reportada de USD 110,54 al 31-12-2026 y el consenso medio de USD 119,35 observado el 01-01-2027 es indicativa, no una estimación de valor intrínseco. El rango observado de objetivos es USD 100–130.
 
-DDD informa que, al **31 de diciembre de 2026**, la cotización observada era de **110,54 USD** y el consenso de analistas observado era de **119,35 USD**. También indica que el precio estaba por debajo de la media del consenso y dentro del rango de objetivos observado. No se aportan nombres de analistas, fuentes de cotización ni distribución del consenso.
+El AOIF reporta PER de 41,09 y EV/EBITDA de 19,06, pero no especifica fecha ni metodología. También califica el margen de seguridad como insuficiente y señala que no puede estimar robustamente el valor intrínseco porque faltan un precio de referencia verificable y datos de flujo de caja libre adecuados.
 
-El análisis recibió una opinión de valoración **justa** y calificó como **incierta** la conclusión de que hubiera un error de mercado. AOIF reporta PER de 41,09 y EV/EBITDA de 19,06, pero no especifica fecha ni definiciones; esos múltiplos no deben combinarse automáticamente con el precio del 31 de diciembre de 2026.
+**Marco apropiado para una investigación adicional:**
 
-AOIF considera insuficiente el margen de seguridad y señala que el valor intrínseco no puede estimarse con rigor por falta de datos como deuda neta, acciones en circulación y un precio de referencia verificable para su cálculo. Tampoco hay flujo de caja segmentado o supuestos de crecimiento y márgenes que permitan una valoración independiente.
+- Contrastar múltiplos —como PER y EV/EBITDA— con el historial de Abbott y compañías comparables, una vez validados fecha, definición y datos financieros.
+- Realizar una valoración por flujo de caja descontado solo cuando se disponga de flujos normalizados, crecimiento orgánico, márgenes, conversión de caja, reinversión y estructura de capital verificables.
+- Separar los resultados por segmento y distinguir crecimiento orgánico de adquisiciones, precio, volumen y divisas.
 
-### Escenarios indicativos recibidos
-
-El análisis DDD proporciona escenarios a un horizonte del **31 de diciembre de 2027**, con fecha de referencia del **31 de diciembre de 2026**. Se describen como anclas del rango de objetivos observado, no como una valoración independiente ni como precios garantizados.
-
-| Escenario | Precio objetivo | Interpretación indicada |
-|---|---:|---|
-| Bajista | 100 USD | Ancla en el extremo inferior del rango de objetivos observado. |
-| Alcista | 130 USD | Ancla en el extremo superior del rango de objetivos observado. |
-
-### Enfoque de valoración apropiado y sensibilidad pendiente
-
-Para valorar el negocio con mayor rigor habría que combinar flujos de caja descontados con comparables de compañías sanitarias diversificadas, teniendo en cuenta diferencias entre segmentos. La sensibilidad debería cubrir, como mínimo, crecimiento orgánico, márgenes por segmento, conversión de FCF, inversión necesaria, tasa de descuento, deuda neta y acciones diluidas.
-
-No hay datos suficientes para asignar valores defendibles a esos supuestos. Por tanto, los escenarios de 100–130 USD deben considerarse referencias reportadas por DDD, no una conclusión de valor intrínseco.
+**Sensibilidad de escenarios reportada por DDD:** horizonte al 01-01-2028, con USD 100 en el escenario bajista y USD 130 en el alcista. Son anclas tomadas de los extremos del rango de objetivos de analistas observado; no son valores intrínsecos independientes ni escenarios sustentados por supuestos financieros detallados. El escenario alcista requeriría evidencia favorable sobre crecimiento rentable y ejecución. El DDD califica como incierto que exista un error de valoración.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. ¿Qué muestran los informes anuales y trimestrales primarios más recientes sobre ingresos, beneficios, flujo de caja, deuda y acciones diluidas?
-2. ¿Cuál es la contribución, crecimiento orgánico, margen y tendencia de cada segmento?
-3. ¿Qué periodo y definición corresponden al crecimiento de ingresos del 10,0 %, al margen operativo del 15,65 % y al ROIC del 7,99 % reportados por AOIF?
-4. ¿Cómo se concilia el FCF TTM de 6.760 millones reportado por DDD con la falta de cifras de flujo operativo, inversión en capital y FCF señalada por AOIF?
-5. ¿Cuál es la conversión de beneficios en FCF y qué parte de ese flujo depende de factores temporales?
-6. ¿Cuáles son la deuda neta, los vencimientos, el coste de financiación y la estructura accionaria actuales?
-7. ¿Qué evidencia cuantitativa respalda las evaluaciones de *moat* amplio y posición de liderazgo, y cómo se compara Abbott con [[DHR]], [[JNJ]] y [[MDT]]?
-8. ¿Cuál es el estado regulatorio y comercial de la plataforma de diagnóstico de enfermedades infecciosas mencionada como catalizador?
-9. ¿Qué antecedentes existen sobre retiros, problemas de calidad, litigios, interrupciones de fabricación y concentración de proveedores?
-10. ¿Qué datos sustentan las evaluaciones de calidad del management, asignación de capital y alineamiento de insiders?
-11. ¿Qué fuentes respaldan la cotización, el consenso de 119,35 USD y el rango utilizado para los escenarios de valoración?
-12. ¿Cómo se calculó el FCF yield reportado como 0 por AOIF, y corresponde a un dato ausente, un valor redondeado o una medición efectiva?
-13. ¿Qué hitos concretos y fechas esperadas existen para los resultados y la posible plataforma de diagnóstico?
-
-**Fuentes de esta entrada:** contexto de investigación DDD y análisis AOIF proporcionados; fecha de referencia de valoración indicada por DDD: 2026-12-31. No se incluyeron enlaces ni referencias directas a documentos primarios en los materiales recibidos.
+1. ¿Qué muestran los informes corporativos y regulatorios primarios más recientes sobre resultados, guía y evolución de cada segmento?
+2. ¿Cuál es la composición del crecimiento orgánico por precio, volumen, adquisiciones y efectos cambiarios?
+3. ¿Cómo evolucionan los márgenes y la conversión de flujo operativo a FCF por segmento y en el conjunto de la compañía?
+4. ¿Qué deuda, vencimientos, liquidez y compromisos financieros presenta Abbott, y cómo han evolucionado?
+5. ¿Cuáles son las fuentes y fechas exactas de PER, EV/EBITDA, ROIC, margen operativo y FCF yield reportados por AOIF?
+6. ¿Qué datos comparativos sustentan las calificaciones de moat amplio y posición de liderazgo?
+7. ¿Qué plataforma de diagnóstico de enfermedades infecciosas constituye el catalizador mencionado, y cuál es su estado regulatorio y calendario comercial?
+8. ¿Qué evidencia existe sobre remuneración, propiedad accionaria de insiders, consejo, asignación de capital y retorno de adquisiciones?
+9. ¿Cuál es la exposición geográfica de ingresos y fabricación, y qué concentraciones de proveedores o riesgos de continuidad de suministro son materiales?
+10. ¿Cómo se comparan las métricas y los riesgos de Abbott con los de pares relevantes, incluidos [[DHR]], [[JNJ]], [[LLY]] y [[MDT]], usando definiciones y periodos comparables?
 
 ---
 

@@ -1,0 +1,162 @@
+hypotheses:
+- confidence: 0.0
+  falsification:
+  - condition: No se publica ningún contrato gubernamental de EE.UU. > $500M en los
+      comunicados de prensa o presentaciones a inversores antes de la fecha objetivo.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El reporte trimestral Q3 2027 indica que el valor total de nuevos contratos
+      gubernamentales es inferior a $300M.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - No se publica ningún contrato gubernamental de EE.UU. > $500M en los comunicados
+    de prensa o presentaciones a inversores antes de la fecha objetivo.
+  - El reporte trimestral Q3 2027 indica que el valor total de nuevos contratos gubernamentales
+    es inferior a $300M.
+  horizon: corto
+  id: H1-OPP-MULTIBAGGERS-PLTR-0001
+  opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2027-12-31'
+    expected: 500.0
+    met: null
+    metric: valor_contrato
+    prediction: Anuncio oficial de un contrato gubernamental de EE.UU. > $500M.
+    unit: millones USD
+  priority: critical
+  probability: 0.5
+  rationale: El pipeline de ventas de Palantir muestra múltiples oportunidades en
+    agencias de defensa y seguridad nacional, y la empresa ha demostrado capacidad
+    para cerrar contratos de gran escala en ciclos de 9‑12 meses.
+  review_trigger: Si al cierre del Q3 2027 (2027-09-30) el valor acumulado de nuevos
+    contratos gubernamentales anunciados es < $300M.
+  secondary_hypotheses: []
+  statement: Palantir cerrará al menos un nuevo contrato gubernamental de EE.UU. con
+    valor superior a 500 millones de dólares en los próximos 12 meses.
+  status: ACTIVE
+  ticker: PLTR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El reporte anual FY2028 muestra un margen de FCF ≤ 15%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El cash conversion ratio (FCF dividido por EBITDA) es ≤ 0.9 al cierre
+      del FY2028.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El reporte anual FY2028 muestra un margen de FCF ≤ 15%.
+  - El cash conversion ratio (FCF dividido por EBITDA) es ≤ 0.9 al cierre del FY2028.
+  horizon: medio
+  id: H2-OPP-MULTIBAGGERS-PLTR-0001
+  opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-06-30'
+    expected: 15.0
+    met: null
+    metric: margen_fcf
+    prediction: FCF / Ingresos > 15% para FY2028.
+    unit: porcentaje
+  priority: important
+  probability: 0.5
+  rationale: El crecimiento de ingresos de alto margen y la disciplina en gastos operativos
+    han mejorado la generación de efectivo, mientras que la empresa mantiene un balance
+    sólido sin deuda significativa.
+  review_trigger: Si al publicar los resultados FY2028 (fecha estimada 2028-04-30)
+    el margen de FCF es ≤ 15%.
+  secondary_hypotheses: []
+  statement: El margen de flujo de caja libre (FCF) de Palantir superará el 15% de
+    los ingresos totales en el año fiscal 2028.
+  status: ACTIVE
+  ticker: PLTR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: El precio de cierre diario máximo en el período hasta la fecha objetivo
+      no supera los $30.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El múltiplo EV/Revenue se mantiene por debajo de 12x al 31‑03‑2028.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - El precio de cierre diario máximo en el período hasta la fecha objetivo no supera
+    los $30.
+  - El múltiplo EV/Revenue se mantiene por debajo de 12x al 31‑03‑2028.
+  horizon: medio
+  id: H3-OPP-MULTIBAGGERS-PLTR-0001
+  opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-03-31'
+    expected: 30.0
+    met: null
+    metric: precio_accion
+    prediction: Precio de cierre diario > $30.
+    unit: USD
+  priority: important
+  probability: 0.5
+  rationale: Si Palantir mantiene su alto margen bruto y asegura nuevos contratos
+    gubernamentales, los múltiplos de valoración (EV/Revenue) deberían ajustarse al
+    alza, impulsando el precio de la acción.
+  review_trigger: Si el precio de cierre promedio de los últimos 20 días antes del
+    31‑03‑2028 es ≤ $28.
+  secondary_hypotheses:
+  - H2-OPP-MULTIBAGGERS-PLTR-0001
+  - H4-OPP-MULTIBAGGERS-PLTR-0001
+  statement: El precio de la acción de PLTR superará los 30 dólares antes del 31 de
+    marzo de 2028.
+  status: ACTIVE
+  ticker: PLTR
+  version: 1
+- confidence: 0.0
+  falsification:
+  - condition: Cualquier reporte trimestral de 2028 muestra margen bruto ≤ 80%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  - condition: El promedio del margen bruto anual 2028 cae por debajo de 78%.
+    metric: ''
+    threshold: 0.0
+    triggered: false
+  falsification_conditions:
+  - Cualquier reporte trimestral de 2028 muestra margen bruto ≤ 80%.
+  - El promedio del margen bruto anual 2028 cae por debajo de 78%.
+  horizon: largo
+  id: H4-OPP-MULTIBAGGERS-PLTR-0001
+  opportunity_id: OPP-MULTIBAGGERS-PLTR-0001
+  parent_id: ''
+  predictions:
+  - actual: null
+    deadline: '2028-12-31'
+    expected: 80.0
+    met: null
+    metric: margen_bruto
+    prediction: Margen bruto trimestral > 80% para Q1‑2028, Q2‑2028, Q3‑2028 y Q4‑2028.
+    unit: porcentaje
+  priority: critical
+  probability: 0.5
+  rationale: La arquitectura de software basada en licencias y servicios de alto valor
+    añadido permite a Palantir escalar ingresos sin incurrir en costos proporcionales,
+    preservando márgenes elevados.
+  review_trigger: Si el reporte Q2‑2028 (fecha estimada 2028-08-15) indica margen
+    bruto ≤ 80%.
+  secondary_hypotheses: []
+  statement: El margen bruto de Palantir se mantendrá por encima del 80% en cada trimestre
+    del año 2028.
+  status: ACTIVE
+  ticker: PLTR
+  version: 1

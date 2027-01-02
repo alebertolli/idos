@@ -1,0 +1,662 @@
+events:
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    ticker: BB
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T08:05:35.280916'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    ticker: BB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T08:05:35.295221'
+- data:
+    classification: Growth
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 55b5d6988181bdf13f9cb302ab198d7818822ae89635741adfe80c9b7a2ece96
+    opp_id: OPP-MULTIBAGGERS-BB-0001
+    score: 70
+    strategy_version: '1.5'
+    ticker: BB
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2027-01-01T08:06:57.865473'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T08:07:30.184405'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T08:07:30.189131'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MULTIBAGGERS-PLTR-0001
+    ticker: PLTR
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T08:08:20.096353'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-UL-0001
+    ticker: UL
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T08:08:52.745389'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-UL-0001
+    ticker: UL
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T08:08:52.751442'
+- data:
+    classification: Investigación requerida; perfil multibaggers
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: a8aaec15e11903dd79e67536dd0caf9333daeb65a44e2fd98cad9000cc2e8cbf
+    opp_id: OPP-MULTIBAGGERS-UL-0001
+    score: 66.57
+    strategy_version: '1.5'
+    ticker: UL
+  event_type: research:completed
+  source: research_worker
+  timestamp: '2027-01-01T08:10:24.030978'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: 89b72e44f33920ce7be448173cfb339856c3fb26eaa323c23ccedc20b22af8cd
+    opp_id: OPP-20261023-002
+    original_status: UNDER_RESEARCH
+    score: 85
+    strategy_version: positive_fundamentals_v1
+    ticker: AAPL
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:00:32.085207'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AAPL
+    ticker: AAPL
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:00:49.364816'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-AAPL
+    ticker: AAPL
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:01:30.277294'
+- data:
+    errors:
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-20261023-001
+    ticker: ABBV
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:02:43.487110'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABBV
+    ticker: ABBV
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:03:08.015349'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-ABBV
+    ticker: ABBV
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:03:45.679229'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABEV
+    ticker: ABEV
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:04:12.540893'
+- data:
+    classification: Investigación requerida; evidencia insuficiente para validar una
+      tesis de crecimiento compuesto
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 08ebe0dbac696b1da0a71f11ddef91391c8dca0bb1cd5ca4fc3c38dda00ccf97
+    opp_id: OPP-MB-ABEV
+    original_status: UNDER_RESEARCH
+    score: 48
+    strategy_version: '1.5'
+    ticker: ABEV
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:05:32.186743'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-20261023-003
+    ticker: ABNB
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:06:29.102386'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ABNB
+    ticker: ABNB
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:06:47.008563'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-ABNB
+    ticker: ABNB
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:07:34.601142'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 15ae597c63d941fa4d67d26f5b04562a011849f8382d584ae2042fc4cab07a69
+    opp_id: OPP-20261023-004
+    original_status: UNDER_RESEARCH
+    score: 65
+    strategy_version: positive_fundamentals_v1
+    ticker: ABT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:09:24.949985'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-20261023-005
+    ticker: ACN
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:10:20.061735'
+- data:
+    classification: compounder_castigado
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 7d239865be27e7d0f9e66c5b3bc749e47d6dc064dc1fa713f1acba9b12e66940
+    opp_id: OPP-20261023-006
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: ADBE
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:12:00.386712'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 3
+    input_snapshot_sha256: 8ade59355874880b3bf80223fb34923fae3f99c7227d7f455ab8b81cda17e5c9
+    opp_id: OPP-20261023-007
+    original_status: UNDER_RESEARCH
+    score: 63
+    strategy_version: positive_fundamentals_v1
+    ticker: ADI
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:13:51.597685'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ADI
+    ticker: ADI
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T14:14:11.575558'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: re-research-30d
+    opp_id: OPP-MB-ADI
+    ticker: ADI
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T14:14:44.757113'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: re-research-30d
+    hypotheses: 4
+    input_snapshot_sha256: d72ea4b65ee506a0e30c199f7010e0a41163f839eb675e108c3cc9f5c9f141a0
+    opp_id: OPP-20261023-008
+    original_status: UNDER_RESEARCH
+    score: 70
+    strategy_version: positive_fundamentals_v1
+    ticker: ADP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T14:16:48.192093'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence:
+      event_id: f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f
+      event_type: quarterly_results
+      observed_at: '2027-01-01T18:41:03.916990+00:00'
+      occurred_at: '2026-12-10'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=COST
+      summary: El calendario de resultados indica la fecha 2026-12-10. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: COST
+    event_type: quarterly_results
+    hypotheses: 4
+    input_snapshot_sha256: f839420fd3c39e72af58996bdf9e580414f38ef9f228d40b18a425e4ff8d167a
+    opp_id: OPP-20261023-042
+    original_status: UNDER_RESEARCH
+    score: 78
+    strategy_version: positive_fundamentals_v1
+    ticker: COST
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T15:43:00.774456'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T15:43:26.439450'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence:
+      event_id: f7ca87cb2f8185976f5309a50cc5d9f2a801002c2c24c11ab745e39b82af1a5f
+      event_type: quarterly_results
+      observed_at: '2027-01-01T18:41:03.916990+00:00'
+      occurred_at: '2026-12-10'
+      source_name: Yahoo Finance earnings calendar via yfinance
+      source_url: https://finance.yahoo.com/calendar/earnings/?symbol=COST
+      summary: El calendario de resultados indica la fecha 2026-12-10. La fecha no
+        confirma por sí sola la publicación del reporte; Research debe verificar el
+        resultado en una fuente primaria.
+      ticker: COST
+    event_type: quarterly_results
+    opp_id: OPP-MB-COST
+    ticker: COST
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T15:44:20.291918'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    - net_debt_ebitda
+    opp_id: OPP-MB-ADP
+    ticker: ADP
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:33:52.440096'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ADP
+    ticker: ADP
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:33:52.457871'
+- data:
+    classification: multibagger
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 65b418b3a2ccddfc0e24bf1f40cd9bcd0f413f9e9b5ebde9401a1fed2fe5bff5
+    opp_id: OPP-MB-ADP
+    original_status: UNDER_RESEARCH
+    score: 81.65
+    strategy_version: '1.5'
+    ticker: ADP
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:35:06.785222'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MB-AEG
+    ticker: AEG
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:35:33.233478'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AEG
+    ticker: AEG
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:35:33.253123'
+- data:
+    classification: Investigación requerida; evidencia fundamental incompleta
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: d497d819ecbf559971bcddf485c0945356e0d0b422427ed87c8588cefbce6512
+    opp_id: OPP-MB-AEG
+    original_status: UNDER_RESEARCH
+    score: 42
+    strategy_version: '1.5'
+    ticker: AEG
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:37:08.576129'
+- data:
+    errors:
+    - 'H2: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-009
+    ticker: AEM
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:38:20.359273'
+- data:
+    metrics:
+    - fcf_conversion_pct
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:38:48.087059'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:38:48.109361'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-AIG
+    ticker: AIG
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:39:27.172074'
+- data:
+    classification: hype
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 5992d372fd5f7d7d6864e1f0626b9667c559ab094af8241aac181ec5ef9a0d47
+    opp_id: OPP-20261023-011
+    original_status: UNDER_RESEARCH
+    score: 56
+    strategy_version: positive_fundamentals_v1
+    ticker: ALAB
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:41:16.302944'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: c7fc07a430f1e563d3656be239374bdceb53ef984184a8e75c68bbe02e357acb
+    opp_id: OPP-20261023-010
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: positive_fundamentals_v1
+    ticker: AMAT
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:43:03.693542'
+- data:
+    classification: compounder
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: c8cf8d6dea7ce80022612c5eca59c608420cb036f991409d7d2a6d87f82c015b
+    opp_id: OPP-20261023-012
+    original_status: UNDER_RESEARCH
+    score: 57
+    strategy_version: positive_fundamentals_v1
+    ticker: AMD
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:45:04.975153'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-20261023-013
+    ticker: AMGN
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:46:15.630773'
+- data:
+    classification: quality_at_fair_price
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: f75ada7ad5d496153e23485d7bb2c22ae17863ed7c6c2f803c09ad76c4aeaa7e
+    opp_id: OPP-20261023-015
+    original_status: UNDER_RESEARCH
+    score: 59
+    strategy_version: positive_fundamentals_v1
+    ticker: AMX
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:48:02.094333'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-AMX
+    ticker: AMX
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:48:23.255964'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-AMX
+    ticker: AMX
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:49:04.387091'
+- data:
+    metrics:
+    - revenue_cagr_3y_pct
+    - fcf_conversion_pct
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    ticker: AMZN
+  event_type: research:ratio_calculation_discarded
+  source: research_worker
+  timestamp: '2027-01-01T19:49:33.639544'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    ticker: AMZN
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:49:33.669524'
+- data:
+    classification: Investigación requerida
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 3
+    input_snapshot_sha256: 98920f1dd7c47f77949237ed172848f042666ff85e6a329d7a10e510e78cd2ef
+    opp_id: OPP-MULTIBAGGERS-AMZN-0001
+    original_status: UNDER_RESEARCH
+    score: 62
+    strategy_version: '1.5'
+    ticker: AMZN
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:51:05.253144'
+- data:
+    classification: ciclica
+    ddd_empty: false
+    event_evidence: null
+    event_type: monthly
+    hypotheses: 4
+    input_snapshot_sha256: 7af5ccb63aac977634baf823238eef9b67d6168d6c7e92dab6ec87cdd9720c88
+    opp_id: OPP-20261023-014
+    original_status: UNDER_RESEARCH
+    score: 55
+    strategy_version: positive_fundamentals_v1
+    ticker: ANF
+  event_type: research:force_reprocess
+  source: research_worker
+  timestamp: '2027-01-01T19:52:50.069664'
+- data:
+    metrics:
+    - share_count_cagr_3y_pct
+    - current_ratio
+    - interest_coverage
+    - fcf_runway_months
+    - gross_margin_pct
+    opp_id: OPP-MB-ANF
+    ticker: ANF
+  event_type: research:ratio_disposition_omitted
+  source: research_worker
+  timestamp: '2027-01-01T19:53:11.374619'
+- data:
+    errors:
+    - 'H1: prediction or trigger references an expired year'
+    - 'H2: prediction or trigger references an expired year'
+    - 'H3: prediction or trigger references an expired year'
+    event_evidence: null
+    event_type: monthly
+    opp_id: OPP-MB-ANF
+    ticker: ANF
+  event_type: research:hypothesis_validation_failed
+  source: research_worker
+  timestamp: '2027-01-01T19:53:57.624421'

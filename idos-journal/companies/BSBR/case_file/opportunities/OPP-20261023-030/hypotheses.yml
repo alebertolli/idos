@@ -1,219 +1,200 @@
 hypotheses:
 - confidence: 0.0
   falsification:
-  - condition: El crecimiento interanual de los ingresos recurrentes en 2027 es inferior
-      a 8%.
+  - condition: El agregado de ingresos por intereses y comisiones cae interanualmente
+      en dos o más de esos cuatro trimestres.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La entidad no publica cifras comparables que permitan calcular el crecimiento
-      con una definición consistente.
+  - condition: El banco deja de divulgar información suficiente para calcular el agregado
+      de forma comparable; en ese caso, la predicción se considerará no verificable,
+      no confirmada.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El crecimiento interanual de los ingresos recurrentes en 2027 es inferior a 8%.
-  - La entidad no publica cifras comparables que permitan calcular el crecimiento
-    con una definición consistente.
+  - El agregado de ingresos por intereses y comisiones cae interanualmente en dos
+    o más de esos cuatro trimestres.
+  - El banco deja de divulgar información suficiente para calcular el agregado de
+    forma comparable; en ese caso, la predicción se considerará no verificable, no
+    confirmada.
   horizon: medio
   id: H1-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 8.0
+    deadline: '2027-12-31'
+    expected: 4.0
     met: null
-    metric: Crecimiento interanual de ingresos recurrentes consolidados en 2027
-    prediction: En los resultados de 2027, los ingresos recurrentes consolidados en
-      reales brasileños —definidos como margen financiero más ingresos por comisiones—
-      crecerán al menos 8% frente a 2026, usando cifras comparables y sin ajuste cambiario.
-    unit: porcentaje mínimo
+    metric: Trimestres con crecimiento interanual de ingresos por intereses y comisiones
+      agregados
+    prediction: En cada uno de los cuatro trimestres consecutivos publicados hasta
+      2027-12-31, los ingresos por intereses y comisiones, en conjunto, serán superiores
+      a los del mismo trimestre del año anterior, medidos en la moneda de reporte.
+    unit: trimestres consecutivos
   priority: important
   probability: 0.5
-  rationale: 'La diversificación entre crédito, depósitos, comisiones y otros servicios
-    podría amortiguar la debilidad de una línea de negocio. Es una hipótesis por comprobar:
-    la información disponible no aporta cifras primarias de crecimiento ni de composición
-    de ingresos.'
-  review_trigger: Dejar de creerla si los resultados anuales de 2027 muestran un crecimiento
-    inferior a 8%, o si antes de esa fecha dos trimestres consecutivos reportan una
-    caída interanual de los ingresos recurrentes.
-  secondary_hypotheses: []
-  statement: La franquicia bancaria universal de BSBR sostendrá el crecimiento de
-    sus ingresos recurrentes durante 2027, sin depender exclusivamente de una expansión
-    de la cartera.
+  rationale: Una base amplia de clientes y una oferta de productos comerciales y mayoristas
+    pueden diversificar las fuentes de ingresos. Esa amplitud solo respaldará la tesis
+    si se traduce en crecimiento observable de ingresos por intereses y comisiones,
+    sin depender de una afirmación no verificada sobre la retención o el uso de productos.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
+    una caída interanual del agregado definido, usando cifras comparables.
+  secondary_hypotheses:
+  - H2-OPP-20261023-030
+  - H3-OPP-20261023-030
+  statement: La franquicia comercial de BSBR sostendrá el crecimiento de sus ingresos
+    recurrentes durante los próximos cuatro trimestres, aunque la evidencia disponible
+    al corte no permite afirmar que exista una ventaja competitiva duradera.
   status: ACTIVE
   ticker: BSBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: La cartera vencida superior a 90 días supera 5,0% al cierre de 2027.
+  - condition: El costo de riesgo supera el nivel de referencia en más de 0,50 puntos
+      porcentuales en dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: El costo de crédito de 2027 supera 5,0% de la cartera promedio.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: Un cambio de definición impide comparar los indicadores y no se publica
-      una serie reconciliada.
+  - condition: La entidad modifica la definición del indicador sin publicar una conciliación
+      que permita compararlo con el nivel de referencia.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - La cartera vencida superior a 90 días supera 5,0% al cierre de 2027.
-  - El costo de crédito de 2027 supera 5,0% de la cartera promedio.
-  - Un cambio de definición impide comparar los indicadores y no se publica una serie
-    reconciliada.
+  - El costo de riesgo supera el nivel de referencia en más de 0,50 puntos porcentuales
+    en dos trimestres consecutivos.
+  - La entidad modifica la definición del indicador sin publicar una conciliación
+    que permita compararlo con el nivel de referencia.
   horizon: medio
   id: H2-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
-    expected: 5.0
+    deadline: '2027-12-31'
+    expected: 0.5
     met: null
-    metric: Cartera vencida superior a 90 días como porcentaje de la cartera total
-      al cierre de 2027
-    prediction: En la información de cierre de 2027, la cartera vencida con atraso
-      superior a 90 días representará como máximo 5,0% de la cartera total y el costo
-      de crédito anual no superará 5,0% de la cartera promedio, según las definiciones
-      reportadas por el banco.
-    unit: porcentaje máximo
+    metric: Aumento máximo del costo de riesgo frente al último trimestre comparable
+      publicado al corte
+    prediction: La razón de costo de riesgo de cada uno de los cuatro trimestres publicados
+      hasta 2027-12-31 no superará en más de 0,50 puntos porcentuales el valor del
+      mismo indicador del último trimestre comparable divulgado al 2027-01-02.
+    unit: puntos porcentuales
   priority: critical
   probability: 0.5
-  rationale: La generación de ingresos y la rentabilidad pueden deteriorarse si aumenta
-    la morosidad y las provisiones consumen una proporción creciente del margen financiero.
-    No se dispone aquí de datos primarios para determinar el nivel actual de riesgo
-    crediticio, por lo que los umbrales son criterios prospectivos de seguimiento,
-    no una descripción de la situación presente.
-  review_trigger: Dejar de creerla ante el primer reporte trimestral que muestre cartera
-    vencida superior a 90 días por encima de 5,0% o costo de crédito anualizado por
-    encima de 5,0%, salvo que el banco publique una conciliación verificable que explique
-    una reclasificación no económica.
-  secondary_hypotheses: []
-  statement: La calidad de activos de BSBR se mantendrá dentro de un rango compatible
-    con una operación bancaria estable hasta el cierre de 2027.
+  rationale: La resiliencia de un banco universal depende de que la amplitud de ingresos
+    no sea anulada por pérdidas crediticias. La tesis neutral exige comprobar la evolución
+    del costo de riesgo y no asumir que la cartera o la disciplina de crédito son
+    robustas.
+  review_trigger: Dejar de creerla al publicarse dos trimestres consecutivos por encima
+    del umbral de deterioro, siempre que la comparación sea metodológicamente válida.
+  secondary_hypotheses:
+  - H1-OPP-20261023-030
+  - H3-OPP-20261023-030
+  statement: La calidad de activos no se deteriorará materialmente frente al último
+    nivel comparable publicado al 2027-01-02.
   status: ACTIVE
   ticker: BSBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: Menos de dos trimestres de 2027 registran rentabilidad sobre el patrimonio
-      promedio de al menos 15%.
+  - condition: El ROAE queda más de 2 puntos porcentuales por debajo del nivel de
+      referencia durante dos trimestres consecutivos.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La rentabilidad alcanza el umbral únicamente mediante ajustes no recurrentes
-      o una metodología que no permite comparación con los demás trimestres.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El costo de crédito supera 5,0% de la cartera promedio y la rentabilidad
-      cae por debajo de 15% en dos trimestres consecutivos.
+  - condition: No es posible reconstruir una comparación homogénea por cambios metodológicos
+      no conciliados.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - Menos de dos trimestres de 2027 registran rentabilidad sobre el patrimonio promedio
-    de al menos 15%.
-  - La rentabilidad alcanza el umbral únicamente mediante ajustes no recurrentes o
-    una metodología que no permite comparación con los demás trimestres.
-  - El costo de crédito supera 5,0% de la cartera promedio y la rentabilidad cae por
-    debajo de 15% en dos trimestres consecutivos.
-  horizon: medio
+  - El ROAE queda más de 2 puntos porcentuales por debajo del nivel de referencia
+    durante dos trimestres consecutivos.
+  - No es posible reconstruir una comparación homogénea por cambios metodológicos
+    no conciliados.
+  horizon: largo
   id: H3-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-03-31'
+    deadline: '2028-06-30'
     expected: 2.0
     met: null
-    metric: Trimestres de 2027 con rentabilidad sobre el patrimonio promedio de al
-      menos 15%
-    prediction: La rentabilidad sobre el patrimonio promedio de los últimos doce meses
-      será igual o superior a 15% en al menos dos de los cuatro trimestres de 2027,
-      calculada con la metodología publicada por BSBR y sin mezclar métricas ajustadas
-      y no ajustadas.
-    unit: trimestres mínimos
+    metric: Caída máxima del ROAE respecto del último nivel comparable publicado al
+      corte
+    prediction: El ROAE de los cuatro trimestres publicados hasta 2028-06-30, calculado
+      con la misma metodología que el nivel de referencia del último informe comparable
+      disponible al 2027-01-02, no será inferior a ese nivel en más de 2 puntos porcentuales.
+    unit: puntos porcentuales
   priority: important
   probability: 0.5
-  rationale: Una rentabilidad adecuada depende de que el margen y los ingresos por
-    servicios absorban los costos operativos, de financiación y de riesgo. La tesis
-    provisional no cuenta con datos primarios que permitan confirmar una recuperación
-    ni establecer la rentabilidad actual; por ello, esta hipótesis debe contrastarse
-    con resultados reportados y con la trayectoria del costo de crédito.
-  review_trigger: Dejar de creerla si dos trimestres consecutivos de 2027 reportan
-    rentabilidad sobre el patrimonio promedio inferior a 15%, o si los resultados
-    de 2027 no alcanzan el umbral en al menos dos trimestres.
+  rationale: La tesis positiva requiere que la escala y diversidad del negocio se
+    conviertan en rentabilidad resiliente. La presión de costos, competencia, tasas
+    o pérdidas crediticias podría impedirlo; por eso la hipótesis se contrasta con
+    una métrica reportada y un umbral explícito.
+  review_trigger: Dejar de creerla si dos informes trimestrales consecutivos muestran
+    un ROAE inferior al nivel de referencia por más de 2 puntos porcentuales, sobre
+    una base comparable.
   secondary_hypotheses:
+  - H1-OPP-20261023-030
   - H2-OPP-20261023-030
-  statement: BSBR sostendrá una rentabilidad sobre el patrimonio compatible con una
-    recuperación operativa durante 2027, siempre que la calidad de activos no se deteriore
-    materialmente.
+  statement: La rentabilidad sobre patrimonio de BSBR se mantendrá cerca de su nivel
+    de referencia, en lugar de sufrir una contracción sostenida que revele que los
+    ingresos no compensan el costo de crédito, fondeo y operación.
   status: ACTIVE
   ticker: BSBR
   version: 1
 - confidence: 0.0
   falsification:
-  - condition: El descuento de BSBR frente a la mediana de comparables es inferior
-      a 15% al cierre de 2027.
+  - condition: El múltiplo precio/valor en libros de BSBR aumenta más de un 10% en
+      términos relativos frente al índice o cesta de comparación durante el período.
     metric: ''
     threshold: 0.0
     triggered: false
-  - condition: La comparación no puede reproducirse con datos públicos homogéneos
-      de precio y valor contable.
-    metric: ''
-    threshold: 0.0
-    triggered: false
-  - condition: El descuento alcanza 15% o más, pero H2 se incumple o H3 no alcanza
-      su umbral; en ese caso, el descuento no confirma infravaloración fundamental.
+  - condition: No hay datos públicos comparables para calcular ambos múltiplos en
+      las fechas inicial y final.
     metric: ''
     threshold: 0.0
     triggered: false
   falsification_conditions:
-  - El descuento de BSBR frente a la mediana de comparables es inferior a 15% al cierre
-    de 2027.
-  - La comparación no puede reproducirse con datos públicos homogéneos de precio y
-    valor contable.
-  - El descuento alcanza 15% o más, pero H2 se incumple o H3 no alcanza su umbral;
-    en ese caso, el descuento no confirma infravaloración fundamental.
+  - El múltiplo precio/valor en libros de BSBR aumenta más de un 10% en términos relativos
+    frente al índice o cesta de comparación durante el período.
+  - No hay datos públicos comparables para calcular ambos múltiplos en las fechas
+    inicial y final.
   horizon: medio
   id: H4-OPP-20261023-030
   opportunity_id: OPP-20261023-030
   parent_id: ''
   predictions:
   - actual: null
-    deadline: '2028-01-31'
-    expected: 15.0
+    deadline: '2027-12-31'
+    expected: 10.0
     met: null
-    metric: Descuento del múltiplo precio/valor contable de BSBR frente a la mediana
-      de comparables
-    prediction: Al cierre de 2027, el múltiplo precio/valor contable de BSBR presentará
-      un descuento de al menos 15% frente a la mediana de Itaú Unibanco, Bradesco
-      y Banco do Brasil, calculado con precios de cierre y valor contable por acción
-      disponibles en esa fecha. Esta predicción se considerará compatible con una
-      posible infravaloración relativa solo si H2 se cumple y H3 alcanza su umbral.
-    unit: porcentaje mínimo
-  priority: important
+    metric: Aumento relativo máximo del múltiplo precio/valor en libros frente a bancos
+      brasileños comparables
+    prediction: Entre el cierre del 2027-01-02 y el cierre del 2027-12-31, la variación
+      porcentual del múltiplo precio/valor en libros de BSBR no superará en más de
+      un 10% la variación del múltiplo equivalente de un índice o cesta pública de
+      bancos brasileños, usando la misma fecha inicial y final y metodologías comparables.
+    unit: porcentaje
+  priority: informational
   probability: 0.5
-  rationale: 'La referencia de consenso superior a la cotización, mencionada en el
-    contexto, no demuestra por sí sola infravaloración: puede reflejar expectativas
-    demasiado optimistas o riesgos no incorporados. Una comparación de múltiplos junto
-    con resultados observables permitirá comprobar si el mercado reduce el descuento
-    o si este persiste por fundamentos más débiles.'
-  review_trigger: Dejar de creer que existe una oportunidad relativa respaldada por
-    fundamentos si el descuento es inferior a 15% al cierre de 2027 o si, aun superando
-    ese umbral, BSBR incumple H2 o H3.
+  rationale: Al corte no se ha establecido que el precio descuente en exceso los riesgos
+    ni que exista un descuento suficiente. Una expansión relativa del múltiplo podría
+    anticipar una mejora, pero no debe darse por supuesta sin una señal observable
+    de resultados y calidad de activos.
+  review_trigger: Dejar de creerla si, al cierre de 2027-12-31, el múltiplo relativo
+    de BSBR ha aumentado más del 10% y los datos utilizados son comparables.
   secondary_hypotheses:
   - H2-OPP-20261023-030
   - H3-OPP-20261023-030
-  statement: Si BSBR cumple los umbrales operativos y de calidad de activos establecidos,
-    su valoración relativa podría mejorar frente a bancos brasileños comparables;
-    si no los cumple, no se confirmará una tesis de infravaloración basada en esa
-    mejora.
+  statement: No habrá evidencia suficiente para sostener una revaloración relativa
+    significativa de BSBR frente al conjunto de bancos brasileños antes de comprobar
+    una mejora persistente de sus fundamentales.
   status: ACTIVE
   ticker: BSBR
   version: 1

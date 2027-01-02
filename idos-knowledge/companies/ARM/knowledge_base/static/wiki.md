@@ -2,152 +2,141 @@
 
 ## 1. Visión General de la Compañía
 
-Arm Holdings plc diseña y licencia propiedad intelectual (IP) para semiconductores, incluidas arquitecturas, IP de CPU, GPU y aceleradores NPU, subsistemas y herramientas de software. Sus clientes —empresas de semiconductores y fabricantes de equipos originales (OEM)— usan esa tecnología para diseñar sus propios chips. Arm monetiza mediante pagos por licencias y regalías asociadas, entre otros factores, al volumen de chips basados en Arm y al valor de IP incorporado por chip. [AOIF, pasos 1 y 2; DDD, resumen ejecutivo]
+Arm Holdings plc diseña y licencia propiedad intelectual (IP) para semiconductores, junto con software, herramientas y productos relacionados. La compañía participa en el sector de semiconductores, pero su modelo descrito en la información disponible se centra en el diseño y licenciamiento de IP, no en la fabricación directa de chips.
 
-La compañía opera en el sector de semiconductores y propiedad intelectual relacionada. La geografía de sus ingresos, operaciones y exposición por país no está detallada en la información disponible. Sus oportunidades de crecimiento mencionadas incluyen cómputo, inteligencia artificial (IA), centros de datos, automoción, IoT y edge computing; su contribución concreta por mercado no está desglosada. [AOIF, pasos 1 y 3; DDD, dominio de crecimiento]
+Sus clientes incluyen empresas de semiconductores y fabricantes de equipos originales (OEM). La información aportada no detalla la distribución geográfica de ingresos, operaciones o clientes.
 
-Compañías y referencias sectoriales relacionadas: [[AAPL]], [[AMD]], [[ASML]] y [[AVGO]]. La información disponible también identifica a TSMC y Samsung como dependencias relevantes de la cadena de suministro. [DDD, dominio ESG y cadena de suministro]
+**Modelo de ingresos:** Arm concede licencias para el uso de su tecnología y puede recibir regalías vinculadas a chips que incorporan esa IP. La escala potencial del modelo depende, entre otros factores, de la adopción de sus diseños y del volumen de chips comercializados por sus clientes.
+
+**Compañías relacionadas:** [[AMD]], [[ADI]], [[ALAB]], [[AVGO]], [[ASML]] y [[AMAT]] pertenecen a ámbitos relacionados con semiconductores; [[AAPL]] es relevante como participante del ecosistema tecnológico y posible usuario de arquitecturas de cómputo.
 
 ## 2. Modelo de Negocio y Posición Competitiva
 
-### Fuentes de ingresos y drivers
+### Cadena de valor y fuentes de ingresos
 
-| Elemento | Descripción |
-|---|---|
-| Licencias | Pagos por el acceso a arquitecturas, IP, subsistemas y herramientas de Arm. |
-| Regalías | Ingresos vinculados al volumen de chips basados en Arm y a las condiciones de licencia. |
-| Drivers de revenue | Volumen de chips enviados; regalía por unidad; adopción de nuevas generaciones de arquitectura; mayor valor de contenido por chip. |
-| Productos mencionados | IP de CPU, IP de GPU y aceleradores NPU. |
+Arm crea y mantiene diseños de IP, software y herramientas; sus clientes incorporan esa tecnología en sus propios productos. Los principales drivers de ingresos identificados son:
 
-Fuente: [AOIF, paso 1].
+- Nuevas licencias y mayor adopción de IP por parte de los clientes.
+- Regalías asociadas al volumen de chips comercializados que incorporan tecnología Arm.
+- La posible monetización de IP, CSS y otros productos relacionados.
 
-El caso de inversión plantea que la difusión de Arm en IA, automoción, edge y otros mercados puede ampliar la adopción de su IP. Esto es una hipótesis de crecimiento: la información suministrada no separa ingresos, unidades o regalías por mercado. [DDD, dominio de crecimiento; AOIF, pasos 1 y 3]
+El catálogo descrito en la información suministrada incluye IP de CPU, GPU y aceleradores NPU.
 
-### Moat y competencia
+### Posición competitiva y moat
 
-El análisis de AOIF caracteriza el moat como amplio y la posición competitiva como líder. Los elementos señalados son la propiedad intelectual, la compatibilidad con un amplio ecosistema de software y herramientas y los costos de migración para clientes. [AOIF, paso 3]
+El análisis recibido caracteriza a Arm como líder y atribuye a su posición competitiva un moat potencialmente amplio. Las bases propuestas para ese moat son la IP, la compatibilidad con el ecosistema de software y herramientas y los posibles costes de migración entre arquitecturas.
 
-La competencia incluye arquitecturas abiertas como RISC‑V, diseños internos de clientes y otras alternativas. La dinámica de la industria también está expuesta al ciclo de semiconductores. [DDD, dominio de riesgos; AOIF, paso 5]
+**Inferencia, no hecho verificado en los materiales aportados:** si la adopción de la arquitectura y su ecosistema se mantiene, esos factores podrían sostener costes de cambio y favorecer la continuidad de las licencias y regalías. La evidencia suministrada no incluye datos recientes que midan esos costes, la retención de clientes o la evolución de la cuota competitiva.
 
-La expansión hacia centros de datos, IA, automoción e IoT ofrece oportunidades potenciales, pero no constituye por sí sola evidencia de participación de mercado o de ingresos incrementales ya realizados. [AOIF, paso 3; DDD, catalizadores]
+La demanda de cómputo en móviles, centros de datos, IoT y automoción se presenta como una fuente potencial de oportunidades. No se aportan cifras de ingresos por mercado final ni evidencia que permita cuantificar la exposición de Arm a cada uno.
 
 ## 3. Perfil Financiero
 
-| Métrica | Valor informado | Contexto y limitaciones |
-|---|---:|---|
-| Crecimiento de ingresos | 23,84% | AOIF; el análisis lo presenta como indicador de crecimiento, pero no especifica en el extracto el período de comparación. DDD informa 23,8% TTM. |
-| Margen operativo | 17,02% | AOIF; DDD informa 17,0%. |
-| ROIC | 14,11% | AOIF; no se proporciona serie histórica. |
-| Flujo de caja libre (FCF) TTM | USD 1,21 mil millones | DDD; AOIF señala que no cuenta con cifras ni serie histórica suficientes para analizar conversión de beneficios en FCF. |
-| PER | 193,79 | AOIF; fecha y metodología no especificadas en el extracto. |
-| EV/EBITDA | 159,46 | AOIF; fecha y metodología no especificadas en el extracto. |
-| FCF yield | 0% | AOIF; la metodología o base de cálculo no está detallada. |
+Las métricas siguientes provienen de las observaciones recogidas en los inputs de investigación. No se proporcionaron estados financieros, conciliaciones ni series históricas completas para validarlas de forma independiente.
 
-Fuentes: [DDD, dominio financiero y resumen ejecutivo]; [AOIF, pasos 2 y 6].
+| Métrica | Valor reportado | Periodo o fecha | Observaciones |
+|---|---:|---|---|
+| Crecimiento de ingresos TTM | 23,84% | TTM al 2026-09-30 | Observación reportada; una sola fuente no permite establecer por sí sola la sostenibilidad del crecimiento. |
+| Margen operativo | 17,02% | Periodo no especificado | Valor facilitado en el análisis AOIF; falta la serie histórica y la definición precisa del periodo. |
+| ROIC | 14,11% | Periodo no especificado | Valor facilitado en el análisis AOIF; no se aportó metodología de cálculo. |
+| Flujo de caja libre (FCF) TTM | 1.210 millones, en la moneda indicada por el proveedor | Periodo TTM; fecha de observación no precisada en el input | Atribuido a Stock Analysis. No se aportaron conciliación ni detalle de moneda y componentes. |
+| Margen de seguridad | Insuficiente | Evaluación AOIF | La evaluación señala que no se pudo estimar el valor intrínseco de forma independiente con los datos disponibles. |
+| PER | 195,3x | Fecha de observación no especificada | Métrica suministrada en AOIF; faltan periodo de beneficios y metodología. |
+| EV/EBITDA | 160,01x | Fecha de observación no especificada | Métrica suministrada en AOIF; faltan definiciones y datos de conciliación. |
+| Rendimiento de FCF | 0% | Fecha de observación no especificada | Valor de AOIF; no se aportan cálculo ni contexto suficientes para interpretarlo. |
 
-**Lectura de la evidencia:** los datos suministrados señalan crecimiento de ingresos y rentabilidad operativa, pero no aportan series históricas, desglose entre licencias y regalías ni una conciliación entre beneficios y FCF. La cifra de FCF de DDD no viene acompañada de método de cálculo, por lo que debe verificarse antes de usarla en una valoración. [DDD, dominio financiero; AOIF, pasos 2 y 6]
+La evaluación de salud financiera del expediente es **adecuada**, pero la información es insuficiente para examinar caja, deuda, vencimientos, conversión de beneficios en FCF o necesidades de financiación. Tampoco se aportan datos para caracterizar la estructura de capital.
 
-### Estructura de capital
-
-DDD describe la ausencia de deuda significativa en los datos disponibles, pero no aporta deuda bruta, efectivo, deuda neta ni ratios de apalancamiento. El nivel exacto de deuda neta es una pregunta abierta. [DDD, dominio financiero y preguntas abiertas]
+**Fuente citada en el material de investigación:** [Stock Analysis](https://stockanalysis.com/stocks/arm/), para la observación de FCF TTM. El input no incluye la fecha exacta de consulta ni una referencia a una página o documento financiero específico. No se proporcionaron citas a estados financieros o documentos regulatorios primarios.
 
 ## 4. Management y Gobierno Corporativo
 
-Las evaluaciones disponibles califican la gestión como buena. AOIF señala que la asignación de capital crea valor y que el equipo debe sostener la inversión en I+D y el ecosistema de software mientras convierte nuevas áreas de cómputo en ingresos. DDD también atribuye al equipo directivo capacidad para escalar el negocio de licencias y diversificar la oferta. [AOIF, paso 4; DDD, dominio de management]
+El análisis disponible califica la calidad de management como buena en AOIF, pero indica que la información suministrada no permite una revisión detallada de incentivos, asignación de capital ni transacciones. La asignación de capital se describe como neutral y el alineamiento de insiders como moderado, sin datos trazables que permitan verificar esas evaluaciones.
 
-AOIF caracteriza el alineamiento de insiders como moderado. No se proporcionan datos sobre participación accionaria de insiders, transacciones recientes, remuneración, composición del consejo, independencia de sus miembros ni mecanismos concretos de incentivos. No es posible evaluar esos aspectos con la evidencia disponible.
+No se aportaron nombres o trayectorias de directivos, composición del consejo, estructura de comités, remuneración, propiedad de insiders ni historial detallado de decisiones de capital. Por tanto, esas calificaciones deben tratarse como evaluaciones preliminares y no como conclusiones verificadas.
 
 ## 5. Tesis de Inversión
 
 ### Caso alcista
 
-- **Modelo de licencias y regalías:** permite monetizar la adopción de IP por parte de clientes y el volumen de chips basados en Arm. Sin embargo, la afirmación de que el modelo genera flujos recurrentes y alta retención de clientes aparece como inferencia del análisis DDD, no como hecho verificado en los materiales proporcionados. [AOIF, paso 1; DDD, calidad de evidencia]
-- **Ecosistema y costos de migración:** la propiedad intelectual, la compatibilidad con software y herramientas y los costos de migración son la base del moat descrito por AOIF. [AOIF, paso 3]
-- **Crecimiento:** los datos aportados indican crecimiento de ingresos de 23,84% en AOIF y 23,8% TTM en DDD, junto con margen operativo de aproximadamente 17%. No se ofrece desglose que permita atribuir ese crecimiento específicamente a IA o edge. [AOIF, paso 2; DDD, dominio financiero y de crecimiento]
-- **Oportunidad de expansión:** una mayor adopción de IP, CSS u otros productos de Arm podría acelerar ingresos y monetización; el catalizador sigue sin confirmación explícita en la evidencia suministrada. [DDD, dominio de catalizadores]
-- **Clasificación analítica:** DDD clasifica la oportunidad como *compounder*, apoyándose en el modelo de licenciamiento, la rentabilidad y el crecimiento reportado. La clasificación no equivale a una conclusión de valoración demostrada. [DDD, clasificación de oportunidad]
+- **Modelo escalable:** licenciar IP y cobrar regalías puede permitir participar en la expansión de los volúmenes de chips sin fabricar directamente esos chips. La magnitud del apalancamiento operativo no está cuantificada en los materiales disponibles.
+- **Ecosistema y costes de cambio potenciales:** la combinación de IP, software y herramientas podría favorecer la continuidad de uso de la arquitectura. Es una hipótesis que requiere evidencia reciente sobre adopción, retención y costes de migración.
+- **Exposición a tendencias de cómputo:** móviles, centros de datos, IoT y automoción se identifican como ámbitos con potencial para ampliar las oportunidades de adopción.
+- **Crecimiento reportado:** el crecimiento de ingresos TTM de 23,84% al 2026-09-30 es una señal favorable en el expediente, aunque no demuestra por sí mismo la duración del crecimiento ni su composición.
+- **Catalizadores de monetización:** una mayor adopción de IP, CSS u otros productos podría reflejarse en ingresos y regalías incrementales. El expediente no confirma todavía acuerdos concretos nuevos ni la contribución incremental de regalías.
 
-### Valoración de la tesis
-
-DDD califica la acción como infravalorada y menciona un precio de USD 170 frente a un objetivo medio de USD 264,9. Sin embargo, no se proporcionan la fecha de ese precio, la metodología del objetivo, las estimaciones utilizadas ni evidencia suficiente para validar esa conclusión. AOIF considera insuficiente el margen de seguridad y afirma que no puede estimar un valor intrínseco defendible con la información disponible. Por tanto, la valoración favorable de DDD debe tratarse como una opinión no corroborada por el análisis de valoración de AOIF. [DDD, error de mercado y opinión de valoración; AOIF, paso 6]
+La clasificación de oportunidad recibida es **compounder**. La tesis permanece activa en el expediente, pero no se aportó evidencia suficiente para concluir que el mercado esté infravalorando la duración del moat o la monetización futura.
 
 ## 6. Riesgos y Contra-Tesis
 
-| Riesgo | Impacto / probabilidad informados | Posible efecto en la tesis |
-|---|---|---|
-| Adopción de RISC‑V, diseños internos de clientes u otras alternativas | Alto / medio | Podría reducir la cuota de Arm o su poder de fijación de precios. |
-| Restricciones regulatorias entre EE. UU. y China | Alto / medio | Podrían limitar oportunidades comerciales o afectar a clientes y licencias. |
-| Desaceleración del ciclo de semiconductores | Alto / medio | Podría reducir licencias, unidades enviadas y regalías. |
-| Dependencia de fundiciones, incluidas TSMC y Samsung | Riesgo ESG y de cadena de suministro calificado como medio | Una disrupción o limitación de suministro podría afectar a los clientes que fabrican chips basados en Arm. |
-| Valoración exigente según métricas aportadas | AOIF informa PER de 193,79 y EV/EBITDA de 159,46 | Si el crecimiento y la monetización no cumplen las expectativas implícitas, la valoración podría comprimirse. |
+### Caso bajista
 
-Fuentes: [DDD, dominios de riesgos y ESG/cadena de suministro]; [AOIF, pasos 5 y 6].
+- **Valoración exigente:** el análisis AOIF reporta PER de 195,3x y EV/EBITDA de 160,01x, con margen de seguridad insuficiente. Dada la falta de fechas y metodologías detalladas, estas métricas requieren validación; aun así, el expediente identifica la dependencia de expectativas elevadas como riesgo importante.
+- **Adopción menor a la esperada:** una desaceleración en la adopción de IP, CSS o aceleradores podría reducir el crecimiento de licencias y regalías.
+- **Arquitecturas alternativas o diseños internos:** clientes que desarrollen sus propias soluciones, o que prefieran arquitecturas alternativas, podrían reducir la adopción y el poder de negociación de Arm.
+- **Concentración de clientes:** se identifica como riesgo, pero no se proporcionan datos de concentración ni la contribución de los principales clientes.
+- **Dependencia del ecosistema:** una pérdida de compatibilidad, atractivo o soporte del ecosistema podría debilitar las ventajas competitivas propuestas.
+- **Riesgo de medición financiera:** la falta de series comparables, datos de deuda y conciliación de FCF dificulta evaluar la resistencia financiera y la calidad de los beneficios.
 
-### Contra-tesis
+### Triggers de falsación o deterioro de la tesis
 
-El mercado podría estar sobrestimando la capacidad de Arm para capturar participación en IA e IoT, subestimando la competencia de alternativas o esperando una monetización de nuevas áreas que no llegue a materializarse. DDD presenta esta posibilidad como hipótesis contraria, no como un hecho confirmado. [DDD, error de mercado]
+- Resultados que muestren una desaceleración persistente de licencias, regalías o ingresos sin señales de compensación por nuevos productos.
+- Evidencia de menor adopción o retención de la arquitectura, o de desplazamiento relevante hacia alternativas y diseños internos.
+- Deterioro persistente de márgenes o generación de FCF frente al crecimiento de ingresos.
+- Confirmación de una concentración de clientes mayor a la que la tesis puede soportar.
+- Evidencia de que la monetización de IP, CSS u otros productos no se traduce en regalías o ingresos incrementales.
 
-### Triggers de falsación
-
-- Deterioro sostenido del crecimiento de ingresos, las regalías o el volumen de chips basados en Arm.
-- Reducción del margen operativo o del ROIC sin una explicación temporal verificable.
-- Evidencia de sustitución por RISC‑V, diseños internos u otras arquitecturas que afecte materialmente la posición competitiva.
-- Incapacidad de demostrar que la adopción de IP, CSS u otros productos genera ingresos o regalías incrementales.
-- Restricciones regulatorias o disrupciones de suministro que afecten de forma material el negocio.
-
-Estos triggers son criterios de seguimiento derivados de los riesgos y catalizadores señalados en DDD y AOIF; no se informa que alguno haya ocurrido. [DDD, dominios de riesgos y catalizadores; AOIF, pasos 3 y 5]
+El expediente no identifica señales verificadas de pérdida del moat, destrucción de capital o final del crecimiento estructural; tampoco aporta evidencia suficiente para descartarlas de forma concluyente.
 
 ## 7. Catalizadores y Timeline
 
-Las fechas de catalizadores no están especificadas. El análisis DDD sitúa los catalizadores en un horizonte medio y proporciona probabilidades analíticas; no se aportan contratos firmados ni anuncios que los confirmen. El análisis de escenarios se fecha **2026-12-31** y utiliza horizonte **2027-12-31**. [DDD, catalizadores y análisis de escenarios]
+Las fechas siguientes no representan fechas anunciadas de eventos corporativos. Son horizontes de seguimiento basados en el análisis recibido.
 
-| Catalizador | Horizonte indicado | Probabilidad DDD | Impacto / confianza | Evidencia y estado |
+| Catalizador | Horizonte indicado | Probabilidad del análisis | Impacto potencial | Evidencia y condición de confirmación |
 |---|---|---:|---|---|
-| Nuevas licencias con fabricantes o proveedores tecnológicos de IA, seguidas de regalías incrementales | Medio | 35% | Impacto alto; confianza baja | Vigente en el análisis, pero no hay evidencia aportada de contratos firmados ni de regalías posteriores. |
-| Mayor adopción y monetización de IP, CSS u otros productos de Arm | Medio | 40% | Impacto alto; confianza media | El crecimiento de ingresos y FCF se considera compatible con la hipótesis, pero DDD indica que falta confirmación explícita. |
+| Mayor monetización de IP, CSS u otros productos y regalías incrementales | Medio | 40% | Alto | Confirmar mediante resultados futuros que el crecimiento de ingresos y regalías se atribuye a mayor adopción. |
+| Nuevas licencias con actores de IA o tecnología, seguidas de regalías incrementales | Medio | 35% | Alto | No se aportó evidencia primaria nueva de acuerdos concretos ni de regalías incrementales. |
+| Evolución del crecimiento de ingresos | Próximos resultados; sin fecha especificada | No asignada | Relevante para la tesis | Contrastar el crecimiento TTM reportado de 23,84% al 2026-09-30 con periodos posteriores y con su composición. |
+| Evolución de márgenes y FCF | Próximos resultados; sin fecha especificada | No asignada | Relevante para la calidad financiera | Seguir márgenes y generación de FCF con periodos comparables y conciliaciones. |
 
-Fuente: [DDD, dominio de catalizadores y comparativa de catalizadores].
-
-**Escenarios DDD con horizonte 2027-12-31:**
-
-| Escenario | Precio objetivo | Racional resumido |
-|---|---:|---|
-| Bajista (BEAR) | USD 130 | La competencia de RISC‑V y las posibles restricciones regulatorias limitarían la capacidad de crecimiento. |
-| Alcista (BULL) | USD 480 | Acuerdos de licencias de IA y expansión de CSS impulsarían un crecimiento superior al 30%, según el escenario. |
-
-Los precios objetivo y supuestos son escenarios de DDD, no resultados observados ni estimaciones verificadas de forma independiente. [DDD, análisis de escenarios, fecha de referencia 2026-12-31; horizonte 2027-12-31]
+Las probabilidades de 40% y 35% corresponden a estimaciones del expediente, no a resultados confirmados. Ambas se mantienen sin cambios respecto de la estimación anterior indicada en los inputs.
 
 ## 8. Marco de Valoración
 
-AOIF concluye que no es posible estimar un valor intrínseco defendible con la información disponible: faltan una serie histórica de FCF y supuestos explícitos de proyección. También informa un margen de seguridad insuficiente, FCF yield de 0%, PER de 193,79 y EV/EBITDA de 159,46. No se detallan la fecha ni las convenciones empleadas para calcular estos múltiplos. [AOIF, paso 6]
+La valoración independiente no puede estimarse con suficiente fundamento a partir de los datos aportados: faltan proyecciones financieras, supuestos de crecimiento y márgenes, tratamiento de regalías, tasa de descuento y conciliación de caja y deuda.
 
-Para una valoración posterior, conviene:
+El expediente incluye estos datos de referencia:
 
-1. Separar ingresos por licencias y regalías, y modelar por separado los drivers de cada fuente.
-2. Estimar volumen de chips, regalía por unidad y cambios de mezcla o contenido de IP por chip, con supuestos explícitos.
-3. Incorporar crecimiento, márgenes, inversión en I+D, conversión de beneficios en FCF y requerimientos de capital.
-4. Contrastar una valoración basada en flujos de caja con métricas de mercado, evitando tomar los escenarios de DDD como valor intrínseco.
-5. Sensibilizar los resultados ante menor crecimiento, presión competitiva de RISC‑V, cambios en regalías y riesgos regulatorios.
+| Dato | Valor | Interpretación y limitación |
+|---|---:|---|
+| Cotización observada | USD 171,56 | Fecha indicada: 2026-12-31. |
+| PER | 195,3x | Periodo de beneficios y método de cálculo no especificados. |
+| EV/EBITDA | 160,01x | Definiciones y fecha de observación no especificadas. |
+| Objetivo de escenario bajista | USD 125 | Escenario al 2028-01-02; utiliza el extremo inferior del rango de objetivos de analistas como ancla adversa, no como valoración independiente. |
+| Objetivo de escenario alcista | USD 500 | Escenario al 2028-01-02; utiliza el extremo superior del rango de objetivos de analistas como ancla favorable, no como valoración independiente. |
 
-El análisis DDD aporta escenarios bajista y alcista de USD 130 y USD 480, respectivamente, pero el material disponible no incluye probabilidades por escenario, supuestos detallados de flujos ni un escenario base. El objetivo medio de USD 264,9 que DDD menciona tampoco viene acompañado de metodología suficiente para reproducirlo. Por ello, no puede derivarse de estos datos un precio objetivo fundamentado de forma independiente. [DDD, error de mercado y análisis de escenarios; AOIF, paso 6]
+La opinión de valoración del expediente es **sobrevalorado** y la conclusión sobre un posible error de valoración del mercado es **incierta**. Los objetivos de USD 125 y USD 500 deben tratarse como referencias de escenarios derivadas de objetivos de analistas, no como valores intrínsecos calculados.
+
+Un marco de valoración adecuado debería modelar por separado licencias y regalías, incorporar escenarios de adopción y volúmenes de chips, y evaluar la conversión en FCF. La sensibilidad debería cubrir, como mínimo, crecimiento de ingresos, regalías por unidad o volumen, márgenes, duración de la ventaja competitiva y tasa de descuento. Los datos aportados no permiten asignar valores independientes a esos supuestos.
 
 ## 9. Preguntas Abiertas y Agenda de Investigación
 
-1. **Deuda y liquidez:** ¿Cuál es la deuda bruta, el efectivo, la deuda neta y el apalancamiento financiero actuales? DDD identifica expresamente esta cuestión como abierta.
-2. **Contratos de IA:** ¿Se han firmado recientemente acuerdos de licencia con fabricantes o proveedores de tecnología de IA? ¿Qué términos, compromisos y regalías posteriores pueden verificarse? DDD señala que no dispone de evidencia confirmatoria.
-3. **Monetización de IA, CSS y nuevos productos:** ¿Qué parte del crecimiento corresponde a licencias, unidades, regalías y mezcla de productos? ¿Se observa una aceleración atribuible a IP, CSS u otros productos?
-4. **Calidad del FCF:** ¿Cómo se calcula el FCF TTM de USD 1,21 mil millones señalado por DDD y cuál es su evolución histórica? ¿Cómo se reconcilia con beneficios, capital circulante e inversiones?
-5. **Geografía y concentración:** ¿Cómo se distribuyen los ingresos, clientes y exposición regulatoria por país y cliente?
-6. **Riesgo competitivo:** ¿Qué evidencia cuantitativa existe sobre adopción de RISC‑V, diseños internos de clientes y costos efectivos de migración?
-7. **Gobierno corporativo:** ¿Cuál es la participación accionaria de insiders, la composición del consejo, la independencia de sus miembros y la estructura de remuneración?
-8. **Valoración:** ¿Qué fecha y metodología respaldan los múltiplos de AOIF, el precio de USD 170 y el objetivo medio de USD 264,9 mencionados por DDD? ¿Qué supuestos sostienen los escenarios de USD 130 y USD 480?
-9. **Cadena de suministro:** ¿Cuál es la exposición directa e indirecta a fundiciones como TSMC y Samsung y qué alternativas o mitigaciones existen?
+1. ¿Qué muestran los estados financieros y documentos regulatorios primarios más recientes sobre caja, deuda, vencimientos y compromisos?
+2. ¿Cuál es la conversión de beneficio en FCF a lo largo de varios periodos y cómo se concilia el FCF reportado?
+3. ¿Cuál es la concentración por cliente y qué proporción de regalías se vincula a licencias, productos o segmentos específicos?
+4. ¿Qué parte del crecimiento reciente procede de licencias, regalías, CSS u otros productos?
+5. ¿Existen acuerdos recientes con empresas de IA o tecnología y, en su caso, qué regalías incrementales han generado?
+6. ¿Qué evidencia reciente existe sobre cuota, retención de clientes, adopción por mercado final y costes de migración?
+7. ¿Cómo evolucionan los ingresos por geografía y por exposición a móviles, centros de datos, IoT y automoción?
+8. ¿Qué supuestos y periodos sustentan el PER, EV/EBITDA, margen operativo, ROIC y rendimiento de FCF reportados?
+9. ¿Qué datos verificables permiten evaluar la asignación de capital, incentivos, propiedad de insiders y gobierno corporativo?
+10. ¿Las licencias nuevas y la adopción de IP se traducen en regalías sostenidas y crecimiento de FCF, o dependen de volúmenes y condiciones cíclicas?
 
-**Base documental disponible:** [DDD, análisis aportado; datos de escenarios fechados 2026-12-31 y horizonte 2027-12-31] y [AOIF, análisis aportado; los extractos no indican una fecha independiente]. No se proporcionaron enlaces externos ni citas a documentos primarios.
+**Agenda inmediata de seguimiento:** revisar resultados futuros con datos comparables de licencias, regalías, adopción de IP/CSS, márgenes y FCF; obtener documentos regulatorios primarios; y validar métricas de valoración, concentración de clientes y estructura de capital.
 
 ---
 
 ## Related Companies
 
-- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
+- **Same Sector**: [[AAPL|Apple Inc.]], [[ACN|Accenture plc]], [[ADBE|Adobe Inc.]], [[ADI|Analog Devices, Inc.]], [[ADP|Automatic Data Processing, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMAT|Applied Materials, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[ASML|ASML Holding N.V.]], [[AVGO|Broadcom Inc.]], [[BB|BlackBerry Limited]], [[CLS|Celestica Inc.]], [[CRM|Salesforce, Inc.]], [[CRWD|CrowdStrike Holdings, Inc.]], [[CSCO|Cisco Systems, Inc.]], [[DOCU|DocuSign, Inc.]], [[GRMN|Garmin Ltd.]], [[HPQ|HP Inc.]], [[MSFT|Microsoft Corporation]], [[MSI|Motorola Solutions, Inc.]], [[NVDA|NVIDIA Corporation]], [[PAGS|PagSeguro Digital Ltd.]], [[PANW|Palo Alto Networks, Inc.]], [[PLTR|Palantir Technologies Inc.]], [[SNOW|Snowflake Inc.]], [[SONY|Sony Group Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TWLO|Twilio Inc.]], [[TXN|Texas Instruments Incorporated]], [[VRSN|VeriSign, Inc.]], [[XYZ|Block, Inc.]]
 - **Same Industry**: [[ADI|Analog Devices, Inc.]], [[ALAB|Astera Labs, Inc.]], [[AMD|Advanced Micro Devices, Inc.]], [[AVGO|Broadcom Inc.]], [[NVDA|NVIDIA Corporation]], [[SWKS|Skyworks Solutions, Inc.]], [[TSM|Taiwan Semiconductor Manufacturing Company Limited]], [[TXN|Texas Instruments Incorporated]]
